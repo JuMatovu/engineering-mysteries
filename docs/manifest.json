@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 241,
+  "count": 247,
   "episodes": [
     {
       "number": 1,
@@ -16279,6 +16279,414 @@
       "sha256": "a49fd4d7d87cf9c219485331f84add1e4000bc0cc90ebfd5930a6ddcad65b717",
       "bytes": 17302893,
       "thumbnail": "media/241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Thumbnail.jpg"
+    },
+    {
+      "number": 242,
+      "title": "How Does Jute Become the Golden Fibre in Sacks?",
+      "description": "Genuine jute sacks, South Asian jute fields, actual harvesting, water retting, fibre extraction, washing, drying, historic bales, labelled spinning illustration and authentic 1981 weaving footage at a jute-and-linen textile mill. Distinguishes river retting from leaf fibre extraction and flax dew retting.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 34836816,
+      "archive": "engineering-mysteries-archive-24",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-242-Captions.srt",
+          "role": "captions",
+          "size": 2823,
+          "sha256": "63d46e7a4e7c975828573c86537a4a7547954761852d9af622f702acb8a94a75",
+          "episode": 242,
+          "zip_path": "242/Engineering-Mysteries-242-Captions.srt",
+          "url": "media/242/Engineering-Mysteries-242-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-242-Credits.txt",
+          "role": "credits",
+          "size": 2787,
+          "sha256": "1e00c5ade2eff730c8a9c308cd17c255e0612f77b4146f18ce39bff96fc07f66",
+          "episode": 242,
+          "zip_path": "242/Engineering-Mysteries-242-Credits.txt",
+          "url": "media/242/Engineering-Mysteries-242-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-242-How-Jute-Becomes-Golden-Fibre-Sacks.mp4",
+          "role": "video",
+          "size": 33835514,
+          "sha256": "9607481733c822548c61c4048bfc8bf081d3a342563d4eec609e1196e23c75f0",
+          "episode": 242,
+          "zip_path": "242/Engineering-Mysteries-242-How-Jute-Becomes-Golden-Fibre-Sacks.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-242-How-Jute-Becomes-Golden-Fibre-Sacks.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-242-Narration.txt",
+          "role": "narration",
+          "size": 1834,
+          "sha256": "ace9f1000ddab9cba7c7e0d4ab122bbe8cdff64f3129516bd9f4becafd83b726",
+          "episode": 242,
+          "zip_path": "242/Engineering-Mysteries-242-Narration.txt",
+          "url": "media/242/Engineering-Mysteries-242-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-242-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 991067,
+          "sha256": "59c09e1f237f5b222efb690baa9e256f1073d820e37b04b081cd1727c7921a4b",
+          "episode": 242,
+          "zip_path": "242/Engineering-Mysteries-242-Thumbnail.jpg",
+          "url": "media/242/Engineering-Mysteries-242-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-242-YouTube.txt",
+          "role": "youtube",
+          "size": 2791,
+          "sha256": "69cc7e3f537c872413f674e1bb2ef93065cd428ced43a77ee5d57a674bec0af6",
+          "episode": 242,
+          "zip_path": "242/Engineering-Mysteries-242-YouTube.txt",
+          "url": "media/242/Engineering-Mysteries-242-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-242-How-Jute-Becomes-Golden-Fibre-Sacks.mp4",
+      "sha256": "9607481733c822548c61c4048bfc8bf081d3a342563d4eec609e1196e23c75f0",
+      "bytes": 33835514,
+      "thumbnail": "media/242/Engineering-Mysteries-242-Thumbnail.jpg"
+    },
+    {
+      "number": 243,
+      "title": "Why Does a Suction Cup Stick Without Glue?",
+      "description": "A real science demonstration, actual cup on glass, and professionally engineered vacuum glass lifting example reveal the pressure difference and seal.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23838624,
+      "archive": "engineering-mysteries-archive-24",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-243-Captions.srt",
+          "role": "captions",
+          "size": 2568,
+          "sha256": "6c116e631169d3b8a6b758e1c1cf59bb74495b05408b130071e0d216af9fae88",
+          "episode": 243,
+          "zip_path": "243/Engineering-Mysteries-243-Captions.srt",
+          "url": "media/243/Engineering-Mysteries-243-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-243-Credits.txt",
+          "role": "credits",
+          "size": 1501,
+          "sha256": "0d2540d08ece3348e67bec50ca199b7d6d62d5d41051f8232fb04e78cf6f6867",
+          "episode": 243,
+          "zip_path": "243/Engineering-Mysteries-243-Credits.txt",
+          "url": "media/243/Engineering-Mysteries-243-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-243-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 368485,
+          "sha256": "996860bd2d073df230c78ca8334450c810cdef213ed8b7ec05342b6d74e2f60d",
+          "episode": 243,
+          "zip_path": "243/Engineering-Mysteries-243-Thumbnail.jpg",
+          "url": "media/243/Engineering-Mysteries-243-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-243-Why-Suction-Cups-Stick-Without-Glue.mp4",
+          "role": "video",
+          "size": 23464280,
+          "sha256": "af45eaa2af80c0bf3f2ec6d04cd788f65ee207f5138ef465d35ad04878179c1d",
+          "episode": 243,
+          "zip_path": "243/Engineering-Mysteries-243-Why-Suction-Cups-Stick-Without-Glue.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-243-Why-Suction-Cups-Stick-Without-Glue.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-243-YouTube.txt",
+          "role": "youtube",
+          "size": 1790,
+          "sha256": "a185175445a203e4ae56b81ebe0dcac322db43e3c8ee44f05786391826b3b952",
+          "episode": 243,
+          "zip_path": "243/Engineering-Mysteries-243-YouTube.txt",
+          "url": "media/243/Engineering-Mysteries-243-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-243-Why-Suction-Cups-Stick-Without-Glue.mp4",
+      "sha256": "af45eaa2af80c0bf3f2ec6d04cd788f65ee207f5138ef465d35ad04878179c1d",
+      "bytes": 23464280,
+      "thumbnail": "media/243/Engineering-Mysteries-243-Thumbnail.jpg"
+    },
+    {
+      "number": 244,
+      "title": "How Door Hinges Get Their Smooth Pivot",
+      "description": "A butt hinge is a precise pivot, formed by shaping two leaves around a common pin. Real traditional Ghanaian hinge-making footage, authentic hinges and a real installation demonstration complement explanatory modern stamping diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13696400,
+      "archive": "engineering-mysteries-archive-24",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Captions.srt",
+          "role": "captions",
+          "size": 3067,
+          "sha256": "a6174cd2d6e9d0ab83bb13d336091c597f7a5634cf580c3e0ece69b1ce4f1a27",
+          "episode": 244,
+          "zip_path": "244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Captions.srt",
+          "url": "media/244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Credits.txt",
+          "role": "credits",
+          "size": 1823,
+          "sha256": "db60fec93218a6f919aa3c7cbbb709529212fd61b82a3600d7f0bd6ff3d88662",
+          "episode": 244,
+          "zip_path": "244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Credits.txt",
+          "url": "media/244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 479715,
+          "sha256": "368699a6156fca490941ecca2845aac455402de3312066aaf04fb0bbe7403081",
+          "episode": 244,
+          "zip_path": "244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Thumbnail.jpg",
+          "url": "media/244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-YouTube.txt",
+          "role": "youtube",
+          "size": 2184,
+          "sha256": "4dcbed6dfa9d58b718c8e1d14dc10df895f451f39b7acb2d8c3c6ff35dcc156c",
+          "episode": 244,
+          "zip_path": "244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-YouTube.txt",
+          "url": "media/244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot.mp4",
+          "role": "video",
+          "size": 13209611,
+          "sha256": "6a062cd68e410260c9ddba8f18d43c4cd9f88f998b17af7f4d2ee9203b7a639b",
+          "episode": 244,
+          "zip_path": "244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot.mp4",
+      "sha256": "6a062cd68e410260c9ddba8f18d43c4cd9f88f998b17af7f4d2ee9203b7a639b",
+      "bytes": 13209611,
+      "thumbnail": "media/244/Engineering-Mysteries-244-How-Door-Hinges-Get-Their-Smooth-Pivot-Thumbnail.jpg"
+    },
+    {
+      "number": 245,
+      "title": "How Does a Silkworm Cocoon Become Silk Cloth?",
+      "description": "Authentic moving silkworm footage, a real cocooning frame, cocoon selection and boiling photos, authentic reeling machines in Turkey and Suzhou, genuine silk weaving and finished cloth. Conventional reeled filament processing and its effect on the pupa are explained without graphic content.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 25316332,
+      "archive": "engineering-mysteries-archive-24",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-245-Captions.srt",
+          "role": "captions",
+          "size": 2726,
+          "sha256": "4f58f1efdda39613cb598c8173359a45fc3d7ea34fe82a153ed33de3845d29f3",
+          "episode": 245,
+          "zip_path": "245/Engineering-Mysteries-245-Captions.srt",
+          "url": "media/245/Engineering-Mysteries-245-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-245-Credits.txt",
+          "role": "credits",
+          "size": 2946,
+          "sha256": "b698901b3f77413f083bac005a86bcec942431382c39effaf560a42da9910f40",
+          "episode": 245,
+          "zip_path": "245/Engineering-Mysteries-245-Credits.txt",
+          "url": "media/245/Engineering-Mysteries-245-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-245-How-Silkworm-Cocoons-Become-Silk-Cloth.mp4",
+          "role": "video",
+          "size": 24559846,
+          "sha256": "7404a8d59eecc86b0bf145b0d00f643c8d3a0c9d6ba506f3ef197bc3f5daba4a",
+          "episode": 245,
+          "zip_path": "245/Engineering-Mysteries-245-How-Silkworm-Cocoons-Become-Silk-Cloth.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-245-How-Silkworm-Cocoons-Become-Silk-Cloth.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-245-Narration.txt",
+          "role": "narration",
+          "size": 1805,
+          "sha256": "69d4826bedf6e5b8ae079ec5bca34387497814b3d91739accdb2f1753f829144",
+          "episode": 245,
+          "zip_path": "245/Engineering-Mysteries-245-Narration.txt",
+          "url": "media/245/Engineering-Mysteries-245-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-245-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 746078,
+          "sha256": "b1d03a57edb1fb0a3beafa4c459649e9c0373c08077ae63a7390e0cdf2ef28e5",
+          "episode": 245,
+          "zip_path": "245/Engineering-Mysteries-245-Thumbnail.jpg",
+          "url": "media/245/Engineering-Mysteries-245-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-245-YouTube.txt",
+          "role": "youtube",
+          "size": 2931,
+          "sha256": "d9b531311cadf325bea0c335f095c9bd4aae82baa2544865379773bc8f7c0707",
+          "episode": 245,
+          "zip_path": "245/Engineering-Mysteries-245-YouTube.txt",
+          "url": "media/245/Engineering-Mysteries-245-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-245-How-Silkworm-Cocoons-Become-Silk-Cloth.mp4",
+      "sha256": "7404a8d59eecc86b0bf145b0d00f643c8d3a0c9d6ba506f3ef197bc3f5daba4a",
+      "bytes": 24559846,
+      "thumbnail": "media/245/Engineering-Mysteries-245-Thumbnail.jpg"
+    },
+    {
+      "number": 246,
+      "title": "How Padlocks Are Manufactured and Assembled",
+      "description": "Real padlock examples and clearly labelled non-detailed diagrams explain metal shaping, material selection, surface finishing, factory assembly and inspection. No bypass, disassembly or internal security-mechanism details are shown.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12412646,
+      "archive": "engineering-mysteries-archive-24",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Captions.srt",
+          "role": "captions",
+          "size": 3322,
+          "sha256": "869ae0b38530d3f453052137ac56f105b6349ed1a53a95407963676f80759732",
+          "episode": 246,
+          "zip_path": "246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Captions.srt",
+          "url": "media/246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Credits.txt",
+          "role": "credits",
+          "size": 2306,
+          "sha256": "8bd8e52965a634b28c91de61e5474e65505c97ffa11d6943bcc60b736b2f45c2",
+          "episode": 246,
+          "zip_path": "246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Credits.txt",
+          "url": "media/246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 571071,
+          "sha256": "353f8edfcd8fb31d221a2da71e802abe9d9af0cc89e99f00832e4a6f11a99c5a",
+          "episode": 246,
+          "zip_path": "246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Thumbnail.jpg",
+          "url": "media/246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-YouTube.txt",
+          "role": "youtube",
+          "size": 2670,
+          "sha256": "f7a3c8c56b871dfe6f99c8cb674daccd11b5e14d96da94b1f07e5dd323ac7352",
+          "episode": 246,
+          "zip_path": "246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-YouTube.txt",
+          "url": "media/246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled.mp4",
+          "role": "video",
+          "size": 11833277,
+          "sha256": "5b960911b9f729167c0513a23e0d5c0e308eb412befbcc21ca604d6ab2f84cb8",
+          "episode": 246,
+          "zip_path": "246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled.mp4",
+      "sha256": "5b960911b9f729167c0513a23e0d5c0e308eb412befbcc21ca604d6ab2f84cb8",
+      "bytes": 11833277,
+      "thumbnail": "media/246/Engineering-Mysteries-246-How-Padlocks-Are-Manufactured-and-Assembled-Thumbnail.jpg"
+    },
+    {
+      "number": 247,
+      "title": "How Does a Toilet Tank Know When to Stop Filling?",
+      "description": "Genuine float-valve cistern footage and authentic modern fill valve photos reveal water level, buoyancy and mechanical feedback.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 38935295,
+      "archive": "engineering-mysteries-archive-24",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-247-Captions.srt",
+          "role": "captions",
+          "size": 2613,
+          "sha256": "674c94c4178d14db850e186af76ae0218e5276651e6c517f2d9f82e724d0e931",
+          "episode": 247,
+          "zip_path": "247/Engineering-Mysteries-247-Captions.srt",
+          "url": "media/247/Engineering-Mysteries-247-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-247-Credits.txt",
+          "role": "credits",
+          "size": 1296,
+          "sha256": "1349bd7d5a8d3e8a448affe2d427d87a4287e17463493d41360b95a76cf07fb8",
+          "episode": 247,
+          "zip_path": "247/Engineering-Mysteries-247-Credits.txt",
+          "url": "media/247/Engineering-Mysteries-247-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-247-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 385189,
+          "sha256": "ee77bdca7dc34b7cbbd43b44ce06f841eed9477afd4e6d5af5b6bb8b723f4def",
+          "episode": 247,
+          "zip_path": "247/Engineering-Mysteries-247-Thumbnail.jpg",
+          "url": "media/247/Engineering-Mysteries-247-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-247-Why-a-Toilet-Tank-Refills-Automatically.mp4",
+          "role": "video",
+          "size": 38544627,
+          "sha256": "9e372bf8267e293fab5f920b4a75d6d70dbc2ef4d64f473cf14c52b81d1d10d5",
+          "episode": 247,
+          "zip_path": "247/Engineering-Mysteries-247-Why-a-Toilet-Tank-Refills-Automatically.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-247-Why-a-Toilet-Tank-Refills-Automatically.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-247-YouTube.txt",
+          "role": "youtube",
+          "size": 1570,
+          "sha256": "be8976fc9d400d2b844780aab4b6b90628ec3e3822532ec6cd7cdc8793a7d0bb",
+          "episode": 247,
+          "zip_path": "247/Engineering-Mysteries-247-YouTube.txt",
+          "url": "media/247/Engineering-Mysteries-247-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-247-Why-a-Toilet-Tank-Refills-Automatically.mp4",
+      "sha256": "9e372bf8267e293fab5f920b4a75d6d70dbc2ef4d64f473cf14c52b81d1d10d5",
+      "bytes": 38544627,
+      "thumbnail": "media/247/Engineering-Mysteries-247-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -16843,6 +17251,26 @@
         239,
         240,
         241
+      ]
+    },
+    {
+      "number": 24,
+      "repo": "engineering-mysteries-archive-24",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-24.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-24/releases/download/archive-v1/Engineering-Mysteries-Archive-24.zip",
+      "zip_sha256": "2156c4740660b4cea9abf84b13b24572881abb54353d12bcfed06bca6f5d4567",
+      "zip_bytes": 149066814,
+      "source_bytes": 149036113,
+      "release_bytes": 294513969,
+      "files": 32,
+      "episodes": [
+        242,
+        243,
+        244,
+        245,
+        246,
+        247
       ]
     }
   ]

@@ -1,0 +1,136 @@
+1
+00:00:00,120 --> 00:00:03,411
+A toilet tank refills after every flush,
+
+2
+00:00:03,411 --> 00:00:06,702
+then stops automatically without an electronic sensor.
+
+3
+00:00:07,032 --> 00:00:10,694
+Actual cistern footage shows the float mechanism moving
+
+4
+00:00:10,694 --> 00:00:12,983
+as the water level rises.
+
+5
+00:00:13,313 --> 00:00:16,816
+The refill valve connects the tank to its supply.
+
+6
+00:00:16,816 --> 00:00:19,541
+A float controls its opening and closing.
+
+7
+00:00:19,871 --> 00:00:23,200
+When the flush valve releases water into the bowl,
+
+8
+00:00:23,200 --> 00:00:25,790
+the water level inside the tank drops.
+
+9
+00:00:26,120 --> 00:00:29,560
+Buoyancy supports the float, which moves downward as
+
+10
+00:00:29,560 --> 00:00:31,280
+the water level falls.
+
+11
+00:00:31,610 --> 00:00:35,024
+A mechanical linkage or float assembly changes the
+
+12
+00:00:35,024 --> 00:00:37,584
+valve's position as the float drops.
+
+13
+00:00:37,914 --> 00:00:40,863
+This permits fresh water into the tank,
+
+14
+00:00:40,863 --> 00:00:42,970
+replacing water lost during flushing.
+
+15
+00:00:43,300 --> 00:00:47,516
+Older designs often use a large ball attached to a lever.
+
+16
+00:00:47,846 --> 00:00:50,948
+In many newer valves, a smaller float moves
+
+17
+00:00:50,948 --> 00:00:53,274
+vertically near the valve body instead.
+
+18
+00:00:53,604 --> 00:00:55,990
+Incoming water lifts the float.
+
+19
+00:00:55,990 --> 00:01:00,285
+Its position provides a mechanical indication of water level.
+
+20
+00:01:00,615 --> 00:01:04,044
+At the intended level, the float mechanism closes
+
+21
+00:01:04,044 --> 00:01:06,187
+the inlet, stopping refill flow.
+
+22
+00:01:06,517 --> 00:01:08,741
+This is a simple feedback system:
+
+23
+00:01:08,741 --> 00:01:10,594
+water level moves the float,
+
+24
+00:01:10,594 --> 00:01:13,930
+which controls the flow back into the same tank.
+
+25
+00:01:14,260 --> 00:01:17,868
+Water pressure, buoyancy, and the movement of the
+
+26
+00:01:17,868 --> 00:01:21,476
+mechanical valve parts supply the necessary control without
+
+27
+00:01:21,476 --> 00:01:23,280
+needing a digital sensor.
+
+28
+00:01:23,610 --> 00:01:26,982
+An overflow path often directs excess water toward
+
+29
+00:01:26,982 --> 00:01:29,089
+the bowl if shutoff fails.
+
+30
+00:01:29,419 --> 00:01:32,756
+Not every toilet uses a storage tank or
+
+31
+00:01:32,756 --> 00:01:36,094
+this exact valve design, but many common gravity
+
+32
+00:01:36,094 --> 00:01:38,180
+toilets follow the same principle.
+
+33
+00:01:38,510 --> 00:01:41,784
+A small float converts water level into automatic
+
+34
+00:01:41,784 --> 00:01:44,649
+valve movement, stopping the refill for you.
+

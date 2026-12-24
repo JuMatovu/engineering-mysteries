@@ -1,0 +1,195 @@
+1
+00:00:00,120 --> 00:00:03,205
+A padlock looks like one metal object, but
+
+2
+00:00:03,205 --> 00:00:05,133
+many manufactured parts join together.
+
+3
+00:00:05,453 --> 00:00:08,026
+The outside has a body that houses the
+
+4
+00:00:08,026 --> 00:00:10,278
+mechanism and a curved metal piece called
+
+5
+00:00:10,278 --> 00:00:10,921
+the shackle.
+
+6
+00:00:11,241 --> 00:00:13,481
+Depending on the model, bodies can be
+
+7
+00:00:13,481 --> 00:00:15,720
+machined from brass, cast from alloys, or
+
+8
+00:00:15,720 --> 00:00:16,680
+made from steel.
+
+9
+00:00:17,000 --> 00:00:19,712
+A solid body is shaped to specified
+
+10
+00:00:19,712 --> 00:00:22,037
+dimensions, then finished to remove rough
+
+11
+00:00:22,037 --> 00:00:22,424
+edges.
+
+12
+00:00:22,744 --> 00:00:25,048
+Some steel padlocks use several metal
+
+13
+00:00:25,048 --> 00:00:28,119
+plates assembled into one body instead of a
+
+14
+00:00:28,119 --> 00:00:29,271
+single solid block.
+
+15
+00:00:29,591 --> 00:00:32,628
+Each body style has different manufacturing
+
+16
+00:00:32,628 --> 00:00:34,653
+requirements, depending on intended
+
+17
+00:00:34,653 --> 00:00:36,678
+durability, weight and appearance.
+
+18
+00:00:36,998 --> 00:00:39,452
+The shackle starts from a suitable metal
+
+19
+00:00:39,452 --> 00:00:41,556
+blank, formed into the required curved
+
+20
+00:00:41,556 --> 00:00:41,906
+shape.
+
+21
+00:00:42,226 --> 00:00:44,687
+Steel shackles can receive heat treatment
+
+22
+00:00:44,687 --> 00:00:47,148
+to provide the material properties chosen
+
+23
+00:00:47,148 --> 00:00:48,379
+for that product.
+
+24
+00:00:48,699 --> 00:00:51,398
+A protective finish may be applied to the
+
+25
+00:00:51,398 --> 00:00:53,759
+shackle or body to reduce corrosion in
+
+26
+00:00:53,759 --> 00:00:54,096
+service.
+
+27
+00:00:54,416 --> 00:00:56,533
+The locking mechanism is manufactured
+
+28
+00:00:56,533 --> 00:00:58,649
+separately, as a precision assembly
+
+29
+00:00:58,649 --> 00:01:00,765
+designed for the particular model.
+
+30
+00:01:01,085 --> 00:01:03,041
+Factory workers fit finished components
+
+31
+00:01:03,041 --> 00:01:05,780
+into the body and assemble the padlock.
+
+32
+00:01:06,100 --> 00:01:08,572
+Different types, including keyed and
+
+33
+00:01:08,572 --> 00:01:10,550
+combination products, require different
+
+34
+00:01:10,550 --> 00:01:12,528
+assembly and inspection procedures.
+
+35
+00:01:12,848 --> 00:01:15,195
+A keyed product is checked using its
+
+36
+00:01:15,195 --> 00:01:17,541
+matched key, and the finished lock must
+
+37
+00:01:17,541 --> 00:01:18,547
+operate as designed.
+
+38
+00:01:18,867 --> 00:01:21,025
+Dimensional and functional checks help
+
+39
+00:01:21,025 --> 00:01:23,615
+catch faulty components before the product
+
+40
+00:01:23,615 --> 00:01:24,478
+is packaged.
+
+41
+00:01:24,799 --> 00:01:27,756
+Products intended for outdoor use can have
+
+42
+00:01:27,756 --> 00:01:29,869
+different material choices and surface
+
+43
+00:01:29,869 --> 00:01:31,559
+finishes from indoor models.
+
+44
+00:01:31,879 --> 00:01:34,109
+Padlocks balance consistent dimensions,
+
+45
+00:01:34,109 --> 00:01:36,898
+smooth movement, durability and weather
+
+46
+00:01:36,898 --> 00:01:37,455
+resistance.
+
+47
+00:01:37,775 --> 00:01:41,010
+Behind that simple shape is the work of
+
+48
+00:01:41,010 --> 00:01:43,032
+metal forming, surface finishing, component
+
+49
+00:01:43,032 --> 00:01:44,650
+assembly and quality control.

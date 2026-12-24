@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,587
+A suction cup clings to smooth glass without glue,
+
+2
+00:00:03,587 --> 00:00:06,284
+magnets or a clamp holding its edges.
+
+3
+00:00:06,614 --> 00:00:09,633
+This real demonstration shows a holding force caused
+
+4
+00:00:09,633 --> 00:00:11,898
+by the air around the cup.
+
+5
+00:00:12,228 --> 00:00:15,951
+The flexible rim seals against a smooth surface,
+
+6
+00:00:15,951 --> 00:00:18,743
+separating enclosed space from outside air.
+
+7
+00:00:19,073 --> 00:00:22,167
+Compressing the cup against the surface pushes trapped
+
+8
+00:00:22,167 --> 00:00:24,101
+air out around its rim.
+
+9
+00:00:24,431 --> 00:00:26,720
+As the cup recovers its shape,
+
+10
+00:00:26,720 --> 00:00:30,535
+the enclosed volume increases while the seal keeps air out.
+
+11
+00:00:30,865 --> 00:00:33,883
+With fewer molecules inside that volume,
+
+12
+00:00:33,883 --> 00:00:37,908
+internal pressure becomes lower than the surrounding atmosphere.
+
+13
+00:00:38,238 --> 00:00:40,763
+Outside air pushes on the cup.
+
+14
+00:00:40,763 --> 00:00:43,710
+Lower internal pressure cannot balance that force.
+
+15
+00:00:44,040 --> 00:00:48,607
+The pressure difference across the sealed area provides the holding force.
+
+16
+00:00:48,937 --> 00:00:51,490
+Greater sealed area can increase force,
+
+17
+00:00:51,490 --> 00:00:54,468
+but actual performance depends on the seal.
+
+18
+00:00:54,798 --> 00:00:57,541
+Rough or porous surfaces can let small amounts
+
+19
+00:00:57,541 --> 00:01:00,283
+of air leak in, which is why cups
+
+20
+00:01:00,283 --> 00:01:02,340
+may lose their grip over time.
+
+21
+00:01:02,670 --> 00:01:07,611
+As air leaks inside, pressures equalize and the holding force declines.
+
+22
+00:01:07,941 --> 00:01:11,341
+Breaking the rim seal lets air enter quickly,
+
+23
+00:01:11,341 --> 00:01:13,466
+releasing the previously attached cup.
+
+24
+00:01:13,797 --> 00:01:18,537
+Specialized industrial lifting systems use engineered suction equipment,
+
+25
+00:01:18,537 --> 00:01:23,277
+sometimes with active vacuum pumps and safety monitoring.
+
+26
+00:01:23,607 --> 00:01:27,612
+Those systems are designed and rated for particular tasks.
+
+27
+00:01:27,612 --> 00:01:31,172
+An ordinary household suction cup is not equivalent
+
+28
+00:01:31,172 --> 00:01:32,952
+to a lifting device.
+
+29
+00:01:33,283 --> 00:01:36,624
+The atmosphere pushes more strongly outside than the
+
+30
+00:01:36,624 --> 00:01:38,713
+low-pressure space can push back.
+
+31
+00:01:39,043 --> 00:01:42,247
+That sticky feeling comes from a pressure difference
+
+32
+00:01:42,247 --> 00:01:44,650
+maintained by a flexible, sealed rim.
+
