@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,706
+These steaming pipes in Kenya carry energy from deep underground to a power station.
+
+2
+00:00:05,120 --> 00:00:09,695
+At Olkaria near Naivasha, the Great Rift Valley’s volcanic geology provides a remarkable energy source.
+
+3
+00:00:10,120 --> 00:00:14,712
+Heat from magma bodies deep below the surface warms water within fractured rocks.
+
+4
+00:00:15,120 --> 00:00:19,710
+Engineers drill wells into the geothermal reservoir, bringing hot fluid to the surface under pressure.
+
+5
+00:00:20,120 --> 00:00:24,500
+At Olkaria, steam separators split the hot water and steam, providing dry steam for turbines.
+
+6
+00:00:25,120 --> 00:00:29,711
+Networks of pipes carry the separated steam from the wells toward the power station.
+
+7
+00:00:30,120 --> 00:00:34,710
+Inside the powerhouse, steam expands through turbine blades, spinning a shaft at high speed.
+
+8
+00:00:35,120 --> 00:00:39,720
+The rotating shaft drives a generator, converting the turbine’s motion into electrical energy.
+
+9
+00:00:40,120 --> 00:00:44,712
+Separated geothermal water is returned underground through reinjection wells to help manage the reservoir.
+
+10
+00:00:45,120 --> 00:00:49,695
+Unlike sunshine, geothermal heat is available around the clock, although plants require maintenance and careful management.
+
+11
+00:00:50,120 --> 00:00:54,711
+Kenya’s engineers are turning a naturally hot underground resource into electricity for the national grid.
+
+12
+00:00:55,120 --> 00:00:59,630
+From volcanic heat to steam to spinning turbines. Kenya is harnessing the energy beneath its feet.
+

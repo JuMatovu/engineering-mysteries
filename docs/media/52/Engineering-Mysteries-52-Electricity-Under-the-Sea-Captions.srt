@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,470
+Electricity travels through hidden cables beneath the ocean. But how do engineers put them there?
+
+2
+00:00:05,120 --> 00:00:09,694
+Submarine power cables can connect offshore wind farms with electricity networks on land, or link separate regions.
+
+3
+00:00:10,120 --> 00:00:14,520
+This unusual-looking vessel, the Nexans Aurora, was designed to install cables beneath the sea.
+
+4
+00:00:15,120 --> 00:00:19,770
+Specialized installation vessels carry long lengths of heavy cable, ready to be paid out across the seabed.
+
+5
+00:00:20,120 --> 00:00:24,570
+As the installation progresses, the cable passes from the vessel down through the water toward the seabed.
+
+6
+00:00:25,120 --> 00:00:29,698
+Researchers from the United States observed cable installation during development of the Block Island Wind Farm.
+
+7
+00:00:30,120 --> 00:00:34,330
+Depending on local conditions, a cable may be buried beneath the seabed to provide protection.
+
+8
+00:00:35,120 --> 00:00:39,610
+One method uses a jet plow that loosens suitable seabed sediment, creating space for the cable.
+
+9
+00:00:40,120 --> 00:00:44,640
+Then disturbed sediment can settle again around the cable, leaving much of the equipment hidden from view.
+
+10
+00:00:45,120 --> 00:00:49,790
+Researchers monitor how installation affects the seabed and how suspended sediment settles back down.
+
+11
+00:00:50,120 --> 00:00:54,714
+A completed submarine cable can carry electrical power across water without a bridge or overhead transmission line.
+
+12
+00:00:55,120 --> 00:00:59,690
+So beneath those waves, there may be an extraordinary connection bringing electricity to homes on land.
+

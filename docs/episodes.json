@@ -3255,5 +3255,525 @@
     "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-49-Why-Solar-Towers-Glow.mp4",
     "sha256": "fd9b8dd6e2e51b1c7fdb6767a472ab850b3678c43bf0ded41c90a7d96161a0de",
     "bytes": 13412783
+  },
+  {
+    "number": 50,
+    "title": "Wind Turbines Under the Sea?",
+    "description": "Tidal stream turbines harness naturally moving seawater. See actual tidal currents, real tidal turbine designs and a marine-energy research facility, together with original explanatory animation. Tidal stream power is predictable, though generation varies through the tide.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10650494,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-50-Tidal-Stream-Turbines-Captions.srt",
+        "role": "captions",
+        "size": 1586,
+        "sha256": "3683be22fa24ff17e32ba330fb0ba9d9e553e2acf749ccc0f6b0bb97f13f8cc9",
+        "episode": 50,
+        "zip_path": "50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Captions.srt",
+        "url": "media/50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-50-Tidal-Stream-Turbines-Credits.txt",
+        "role": "credits",
+        "size": 2245,
+        "sha256": "03ff114e1368613efc510be738b5db589d7a32cb1cfb13dc499c3b03e7d0405f",
+        "episode": 50,
+        "zip_path": "50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Credits.txt",
+        "url": "media/50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-50-Tidal-Stream-Turbines-Description.txt",
+        "role": "youtube",
+        "size": 2643,
+        "sha256": "a4c571c4843ea684846fff2656284542fa416338bba86ed359d04a154cc8fac1",
+        "episode": 50,
+        "zip_path": "50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Description.txt",
+        "url": "media/50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Description.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-50-Tidal-Stream-Turbines-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 523915,
+        "sha256": "9c3f7194c3911b3cf35a996920f11704f25c604295b44cd77cc62ffa43f1755d",
+        "episode": 50,
+        "zip_path": "50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Thumbnail.jpg",
+        "url": "media/50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-50-Tidal-Stream-Turbines.mp4",
+        "role": "video",
+        "size": 10120105,
+        "sha256": "c2bfbc85803a7a2532f3480cc515b8c1db767907acc667f163d8b11f80b35910",
+        "episode": 50,
+        "zip_path": "50/Engineering-Mysteries-50-Tidal-Stream-Turbines.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-50-Tidal-Stream-Turbines.mp4"
+      }
+    ],
+    "thumbnail": "media/50/Engineering-Mysteries-50-Tidal-Stream-Turbines-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-50-Tidal-Stream-Turbines.mp4",
+    "sha256": "c2bfbc85803a7a2532f3480cc515b8c1db767907acc667f163d8b11f80b35910",
+    "bytes": 10120105
+  },
+  {
+    "number": 51,
+    "title": "Wind Turbine Blades Can Twist?",
+    "description": "Wind turbine blades can change their angle, a movement called pitch. Learn the difference between pitch, rotor rotation and yaw, and why modern turbines adapt as the wind changes. Original conceptual diagrams show the general science, not operating instructions.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 6155009,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Captions.srt",
+        "role": "captions",
+        "size": 1619,
+        "sha256": "42c9630c71396255dd781cf3303aa012b9cbbf40a46b7d9cddb30ad9ce1ad298",
+        "episode": 51,
+        "zip_path": "51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Captions.srt",
+        "url": "media/51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Credits.txt",
+        "role": "credits",
+        "size": 2248,
+        "sha256": "7a50e6a67859b04a4f172eb8521b57d99dc32dc847fd93fcd9851b6bd368bed5",
+        "episode": 51,
+        "zip_path": "51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Credits.txt",
+        "url": "media/51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Description.txt",
+        "role": "youtube",
+        "size": 2637,
+        "sha256": "b9a328461329150e3a6f8c2b922b6907c60ce08d62d5f7cc3927a7f42d57d6f5",
+        "episode": 51,
+        "zip_path": "51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Description.txt",
+        "url": "media/51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Description.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 349247,
+        "sha256": "e3a57f80c7780034dcd7d0a97cfc2646f2e2518805dfdec9da455da75fc52c30",
+        "episode": 51,
+        "zip_path": "51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Thumbnail.jpg",
+        "url": "media/51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch.mp4",
+        "role": "video",
+        "size": 5799258,
+        "sha256": "4e23e55666051bd3e77407729232d48f0ee448cb2e477a5f183799388a8ac7df",
+        "episode": 51,
+        "zip_path": "51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch.mp4"
+      }
+    ],
+    "thumbnail": "media/51/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-51-Wind-Turbine-Blade-Pitch.mp4",
+    "sha256": "4e23e55666051bd3e77407729232d48f0ee448cb2e477a5f183799388a8ac7df",
+    "bytes": 5799258
+  },
+  {
+    "number": 52,
+    "title": "How Are Electricity Cables Laid Under the Sea?",
+    "description": "Discover how electrical connections cross open water. Real cable installation footage and a specialist cable-laying vessel meet original conceptual diagrams of offshore connections, cable descent and sediment settlement. The Nexans Aurora footage is a separate example of a specialist ship, not footage of the Block Island installation.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11743207,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-52-Electricity-Under-the-Sea-Captions.srt",
+        "role": "captions",
+        "size": 1657,
+        "sha256": "9587d69b06d994d12646c8dc324bcb48280db81cb4d841be229817fb4720b48e",
+        "episode": 52,
+        "zip_path": "52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Captions.srt",
+        "url": "media/52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-52-Electricity-Under-the-Sea-Credits.txt",
+        "role": "credits",
+        "size": 2089,
+        "sha256": "1b23bf401c4b9f849a652d1bd44e3edbee4991746900dbff29389ea55263221d",
+        "episode": 52,
+        "zip_path": "52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Credits.txt",
+        "url": "media/52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-52-Electricity-Under-the-Sea-Description.txt",
+        "role": "youtube",
+        "size": 2568,
+        "sha256": "eff219af09a824ba50c934e97f7a8da85f4ae21aa3a98328f93634ab138e78f9",
+        "episode": 52,
+        "zip_path": "52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Description.txt",
+        "url": "media/52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Description.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-52-Electricity-Under-the-Sea-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 372827,
+        "sha256": "474fb639e19633131b4d203db6d278b87e002c1c593396f33bf85a2a65b9697a",
+        "episode": 52,
+        "zip_path": "52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Thumbnail.jpg",
+        "url": "media/52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-52-Electricity-Under-the-Sea.mp4",
+        "role": "video",
+        "size": 11364066,
+        "sha256": "54cc06a4dcfd15ec1d2fd014c6a87611a994b7a4cc6ea2095e5ba8ae64ee393d",
+        "episode": 52,
+        "zip_path": "52/Engineering-Mysteries-52-Electricity-Under-the-Sea.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-52-Electricity-Under-the-Sea.mp4"
+      }
+    ],
+    "thumbnail": "media/52/Engineering-Mysteries-52-Electricity-Under-the-Sea-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-52-Electricity-Under-the-Sea.mp4",
+    "sha256": "54cc06a4dcfd15ec1d2fd014c6a87611a994b7a4cc6ea2095e5ba8ae64ee393d",
+    "bytes": 11364066
+  },
+  {
+    "number": 53,
+    "title": "How Do Electricity Lines Cross Mountains?",
+    "description": "Discover how high-voltage transmission lines cross challenging mountain terrain. Original conceptual diagrams explain suspended conductors, sag, clearances and insulators. A real Swiss helicopter vegetation-maintenance flight reveals a side of infrastructure most viewers never see. The video shows general engineering rather than construction or operating instructions.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12767940,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-53-Mountain-Power-Lines-Captions.srt",
+        "role": "captions",
+        "size": 1804,
+        "sha256": "3d370ba248cd0c604d4b368aae8f854711ceaefa031127b974d2c09fdb5465f8",
+        "episode": 53,
+        "zip_path": "53/Engineering-Mysteries-53-Mountain-Power-Lines-Captions.srt",
+        "url": "media/53/Engineering-Mysteries-53-Mountain-Power-Lines-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-53-Mountain-Power-Lines-Credits.txt",
+        "role": "credits",
+        "size": 1856,
+        "sha256": "bf3dce59bd9a1a73fa8d12d22fbf72d54090fb5ad0d6b778c9bb9cc6297ef741",
+        "episode": 53,
+        "zip_path": "53/Engineering-Mysteries-53-Mountain-Power-Lines-Credits.txt",
+        "url": "media/53/Engineering-Mysteries-53-Mountain-Power-Lines-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-53-Mountain-Power-Lines-Description.txt",
+        "role": "youtube",
+        "size": 2364,
+        "sha256": "39a2a59ebd6ee67d36d34d6fece51fc2db2f50afdf98aa44bd9ce6f5a175456e",
+        "episode": 53,
+        "zip_path": "53/Engineering-Mysteries-53-Mountain-Power-Lines-Description.txt",
+        "url": "media/53/Engineering-Mysteries-53-Mountain-Power-Lines-Description.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-53-Mountain-Power-Lines-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 580831,
+        "sha256": "3da406a0d01b3664521fccc9c7b8d7c9fe6a030096e8c3a6a51804649e13d85c",
+        "episode": 53,
+        "zip_path": "53/Engineering-Mysteries-53-Mountain-Power-Lines-Thumbnail.jpg",
+        "url": "media/53/Engineering-Mysteries-53-Mountain-Power-Lines-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-53-Mountain-Power-Lines.mp4",
+        "role": "video",
+        "size": 12181085,
+        "sha256": "38ad046c814a797acb7cdc29e5f3be9f1cb0597fb2082f791c62d7e8fe7f2abf",
+        "episode": 53,
+        "zip_path": "53/Engineering-Mysteries-53-Mountain-Power-Lines.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-53-Mountain-Power-Lines.mp4"
+      }
+    ],
+    "thumbnail": "media/53/Engineering-Mysteries-53-Mountain-Power-Lines-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-53-Mountain-Power-Lines.mp4",
+    "sha256": "38ad046c814a797acb7cdc29e5f3be9f1cb0597fb2082f791c62d7e8fe7f2abf",
+    "bytes": 12181085
+  },
+  {
+    "number": 54,
+    "title": "How Kenya Turns Earth Heat Into Electricity",
+    "description": "Kenya harnesses volcanic heat to produce electricity. Volcanic heat beneath the Great Rift Valley. Learn the science with real footage and original animated diagrams.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10227835,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Captions.srt",
+        "role": "captions",
+        "size": 1583,
+        "sha256": "1c1c4b11720fae850b0cfe979091dd0d78acd651a966ffc67dca8d39c3b8feee",
+        "episode": 54,
+        "zip_path": "54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Captions.srt",
+        "url": "media/54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Credits.txt",
+        "role": "credits",
+        "size": 2306,
+        "sha256": "cac2af459c839b3c775e3a6e264229c22049040ce74405db4604cf3ce46e0e30",
+        "episode": 54,
+        "zip_path": "54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Credits.txt",
+        "url": "media/54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 541867,
+        "sha256": "ec2856ee61ec1ce4983585f5b6d8b401ce45922e5b88110ebcaea710d4d351a6",
+        "episode": 54,
+        "zip_path": "54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Thumbnail.jpg",
+        "url": "media/54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-YouTube.txt",
+        "role": "youtube",
+        "size": 2664,
+        "sha256": "a38af23d527ac7856c436ba9c204fd1c77565da0c179c7a0a9d0be9ded67c9a0",
+        "episode": 54,
+        "zip_path": "54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-YouTube.txt",
+        "url": "media/54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity.mp4",
+        "role": "video",
+        "size": 9679415,
+        "sha256": "ced52b03252a1fe5bf4178e8ab27d50486afe2c617e564479e8b8a9385ae3a4c",
+        "episode": 54,
+        "zip_path": "54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity.mp4"
+      }
+    ],
+    "thumbnail": "media/54/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-54-How-Kenya-Turns-Earth-Heat-Into-Electricity.mp4",
+    "sha256": "ced52b03252a1fe5bf4178e8ab27d50486afe2c617e564479e8b8a9385ae3a4c",
+    "bytes": 9679415
+  },
+  {
+    "number": 55,
+    "title": "How Seawater Becomes Drinking Water",
+    "description": "A desalination plant removes dissolved salt. Ordinary filtration cannot remove dissolved ions. Learn the science with real footage and original animated diagrams.",
+    "category": "Water engineering",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 8498911,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Captions.srt",
+        "role": "captions",
+        "size": 1609,
+        "sha256": "d23f0b1dee5a14014aebe684abac255d48c320aa39444e858888a164e465e370",
+        "episode": 55,
+        "zip_path": "55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Captions.srt",
+        "url": "media/55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Credits.txt",
+        "role": "credits",
+        "size": 1608,
+        "sha256": "4946486acd4f4ab518510851dd7a0a0e3e9d837fe2fc1852bdc8e20d709661cf",
+        "episode": 55,
+        "zip_path": "55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Credits.txt",
+        "url": "media/55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 469433,
+        "sha256": "19ec536e93e6bf1bac6ec333067dca03eb536d1bf187d00266b5f7ca758cc453",
+        "episode": 55,
+        "zip_path": "55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Thumbnail.jpg",
+        "url": "media/55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-YouTube.txt",
+        "role": "youtube",
+        "size": 1968,
+        "sha256": "972ec983aaaccaa21bcff6094f01f2705d2b6b10eb40a172a348159932def0a5",
+        "episode": 55,
+        "zip_path": "55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-YouTube.txt",
+        "url": "media/55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water.mp4",
+        "role": "video",
+        "size": 8024293,
+        "sha256": "c774f26e7164bbae9e99d635682ab7c47ca0765bd75a2686f3d36a4fb44cc879",
+        "episode": 55,
+        "zip_path": "55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water.mp4"
+      }
+    ],
+    "thumbnail": "media/55/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-55-How-Seawater-Becomes-Drinking-Water.mp4",
+    "sha256": "c774f26e7164bbae9e99d635682ab7c47ca0765bd75a2686f3d36a4fb44cc879",
+    "bytes": 8024293
+  },
+  {
+    "number": 56,
+    "title": "How Sand Cleans Drinking Water",
+    "description": "Water treatment works by trapping particles in a sand bed. Particles are trapped on grains throughout the filter bed. Learn the science with real footage and original animated diagrams.",
+    "category": "Water engineering",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 6920988,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Captions.srt",
+        "role": "captions",
+        "size": 1600,
+        "sha256": "4dc27e0381c04ea3e6e5a1079a2935cb3831d754c8d57796984696232a8ae73b",
+        "episode": 56,
+        "zip_path": "56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Captions.srt",
+        "url": "media/56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Credits.txt",
+        "role": "credits",
+        "size": 1790,
+        "sha256": "4fc792b257b19ab5e7805c36f4dccfa6fcfd12533cc1671ef6e59bbf33823236",
+        "episode": 56,
+        "zip_path": "56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Credits.txt",
+        "url": "media/56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 471617,
+        "sha256": "26473297350a5c011389faf5416551f1d7a7bf7805df07540437b4acf769de3d",
+        "episode": 56,
+        "zip_path": "56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Thumbnail.jpg",
+        "url": "media/56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-YouTube.txt",
+        "role": "youtube",
+        "size": 2170,
+        "sha256": "996e94e1cba755ee560def9f13d1fdadcecdb3ca5896001f789cffc56231e550",
+        "episode": 56,
+        "zip_path": "56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-YouTube.txt",
+        "url": "media/56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water.mp4",
+        "role": "video",
+        "size": 6443811,
+        "sha256": "ef1f6ef7ed022a0efe11c260ed4e1aea7065ed2bccf2c8e04c4809da1df13943",
+        "episode": 56,
+        "zip_path": "56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water.mp4"
+      }
+    ],
+    "thumbnail": "media/56/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-56-How-Sand-Cleans-Drinking-Water.mp4",
+    "sha256": "ef1f6ef7ed022a0efe11c260ed4e1aea7065ed2bccf2c8e04c4809da1df13943",
+    "bytes": 6443811
+  },
+  {
+    "number": 57,
+    "title": "The Bacteria That Clean Sewage",
+    "description": "A treatment plant depends on living microorganisms. Physical treatment removes larger solids. Learn the science with real footage and original animated diagrams.",
+    "category": "Water engineering",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11738122,
+    "archive": "engineering-mysteries-archive-06",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Captions.srt",
+        "role": "captions",
+        "size": 1649,
+        "sha256": "83fc709008ccab506ed2cb7c9e5ac1154ade8d8710222fe7b3d2f24aea27bb1c",
+        "episode": 57,
+        "zip_path": "57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Captions.srt",
+        "url": "media/57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Credits.txt",
+        "role": "credits",
+        "size": 2243,
+        "sha256": "c9c37799eab58017623bb5dd6e5db63bf9f34339963720de02453a2812d467c7",
+        "episode": 57,
+        "zip_path": "57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Credits.txt",
+        "url": "media/57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 392484,
+        "sha256": "587b7a7e693ed648258a33fc4c006568c6e9e6a0669c0f106f40f58f213436b3",
+        "episode": 57,
+        "zip_path": "57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Thumbnail.jpg",
+        "url": "media/57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-YouTube.txt",
+        "role": "youtube",
+        "size": 2613,
+        "sha256": "63dd74ba361aac144bda3d20575784b76f0ea765ebc93b046b42e16f0a3fb664",
+        "episode": 57,
+        "zip_path": "57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-YouTube.txt",
+        "url": "media/57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage.mp4",
+        "role": "video",
+        "size": 11339133,
+        "sha256": "d2e988ef768d0e0116fcd0b7aca7785a75b7188314f80a5c9c1f7354e5e8690e",
+        "episode": 57,
+        "zip_path": "57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage.mp4"
+      }
+    ],
+    "thumbnail": "media/57/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage.mp4",
+    "sha256": "d2e988ef768d0e0116fcd0b7aca7785a75b7188314f80a5c9c1f7354e5e8690e",
+    "bytes": 11339133
   }
 ]

@@ -1,0 +1,19 @@
+Engineering Mysteries episode 51 — Wind Turbine Blades Can Twist?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Drone video of wind turbine near Kunda in Estonia — Sillerkiil, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Drone_video_of_wind_turbine_near_Kunda_in_Estonia.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (public 480p transcode excerpts, edited layout, thumbnail, audio removed).
+Passing a wind turbine wing in Uruguay — Photograph by Mike Peel (www.mikepeel.net), CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Passing_a_wind_turbine_wing_in_Uruguay.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (real blade transport, excerpt, overlay, original audio removed).
+Brooklyn Wind Turbine — Tom Ackroyd, CC0: https://commons.wikimedia.org/wiki/File:Brooklyn_Wind_Turbine.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (actual wind turbine, public transcode excerpt, original audio omitted).
+Aerogenerador abla — MdeVicente, CC0: https://commons.wikimedia.org/wiki/File:Aerogenerador_abla.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (actual turbine footage, crop, overlay, audio omitted).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Gentle wind after shower accompanied by thunders — CutSomeSlackenstein, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Gentle_wind_after_shower_accompanied_by_thunders.ogg ; https://creativecommons.org/licenses/by/4.0/ (illustrative recorded weather ambience mixed beneath voice, not recorded at these turbines).
+No music added. All source video audio removed.
+
+Factual sources:
+US Department of Energy, Explore a Wind Turbine (pitch, feathering, yaw): https://www.energy.gov/cmei/systems/explore-wind-turbine-text-version
+DOE How Do Wind Turbines Work?: https://www.energy.gov/cmei/systems/how-do-wind-turbines-work
+DOE storm protection: https://www.energy.gov/cmei/wind/articles/how-do-wind-turbines-survive-severe-weather-and-storms

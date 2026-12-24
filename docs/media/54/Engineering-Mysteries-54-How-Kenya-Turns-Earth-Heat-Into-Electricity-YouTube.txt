@@ -1,0 +1,32 @@
+How Kenya Turns Earth Heat Into Electricity | Engineering Mysteries #54
+
+Kenya harnesses volcanic heat to produce electricity. Volcanic heat beneath the Great Rift Valley. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Kenya #Olkaria #GeothermalEnergy
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 54
+How Kenya Turns Earth Heat Into Electricity
+
+Scientific/engineering references:
+https://www.kengen.co.ke/our-business/energy-generation/geothermal/
+https://www.kengen.co.ke/our-business/geothermal-development/reservoir-steamfield/
+https://www.kengen.co.ke/geothermal-drilling-services/
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• field.webm: Stockholm Environment Institute (cinematography: Oliver Johnson, Mbeo Ogeya, Elvine Kwamboka; produced by Oliver Johnson) — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Geothermal_landscapes_-_powering_Kenya%E2%80%99s_future.webm
+• land.jpg: Alexandra Cadet — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Geothermy_infrastructures_in_Hell%27s_Gate_National_Park.jpg
+• pipes.jpg: Alexandra Cadet — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Steam_pipes_in_Hell%27s_Gate_National_Park.jpg
+• plant.jpg: Macabe5387 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Olkaria_V_Geothermal_Power_Station.jpg
+SEI documentary visual excerpts only; lower original subtitle strip cropped to avoid conflicting captions. Original documentary narration and score not used. Credits confirmed on source film: Oliver Johnson (producer and cinematography), Mbeo Ogeya and Elvine Kwamboka (cinematography).
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

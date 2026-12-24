@@ -1,0 +1,25 @@
+Wind Turbines Under the Sea? | Engineering Mysteries #50
+
+Tidal stream turbines harness naturally moving seawater. See actual tidal currents, real tidal turbine designs and a marine-energy research facility, together with original explanatory animation. Tidal stream power is predictable, though generation varies through the tide.
+
+#EngineeringMysteries #Engineering #HowItWorks #Science #Shorts
+
+Engineering Mysteries episode 50 — Wind Turbines Under the Sea?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Saltstraumen – Gestumblindi, CC0: https://commons.wikimedia.org/wiki/File:Saltstraumen.ogv ; https://creativecommons.org/publicdomain/zero/1.0/ (real tidal current footage in Norway, excerpts, caption overlays, original audio removed).
+TGL DeepGen IV at Hatston Pier – Drnoble, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:TGL_DeepGen_IV_at_Hatston_Pier.jpg ; https://creativecommons.org/licenses/by-sa/4.0/ (actual tidal turbine on land, 1280px public preview, crop and thumbnail).
+Evopod July 2009 – Mindlessworker / Alistair Mackie, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Evopod_July_2009.JPG ; https://creativecommons.org/licenses/by-sa/3.0/ (actual prototype photographed in operation; public preview, crop, captions).
+TheoRem, Testing facilities for Hydrodynamics and Marine Renewable Energy – Ifremer / Centrale Nantes institutional research video, CC BY 4.0: https://commons.wikimedia.org/wiki/File:TheoRem,_Testing_facilities_for_Hydrodynamics_and_Marine_Renewable_Energy_(Ifremer_00702-81400).webm ; https://creativecommons.org/licenses/by/4.0/ (real marine wave/current research facility, labelled; public 480p transcode excerpt; original audio removed).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+US DOE marine energy basics: https://www.energy.gov/cmei/water/marine-energy-basics
+DOE Assessment of Energy Production Potential from Tidal Streams, 2011: https://www.energy.gov/sites/prod/files/2013/12/f5/1023527.pdf#page=4
+DOE kinetic turbines and distinction from head-dependent systems: https://www.energy.gov/cmei/water/types-hydropower-turbines

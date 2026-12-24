@@ -1,0 +1,24 @@
+How Are Electricity Cables Laid Under the Sea? | Engineering Mysteries #52
+
+Discover how electrical connections cross open water. Real cable installation footage and a specialist cable-laying vessel meet original conceptual diagrams of offshore connections, cable descent and sediment settlement. The Nexans Aurora footage is a separate example of a specialist ship, not footage of the Block Island installation.
+
+#EngineeringMysteries #Engineering #HowItWorks #Science #Shorts
+
+Engineering Mysteries episode 52 — How Are Electricity Cables Laid Under the Sea?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Cable Installation (video) — Bureau of Ocean Energy Management, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Cable_Installation_(video).webm ; https://creativecommons.org/licenses/by-sa/2.0/ (edited excerpts, overlay, thumbnail, original audio removed).
+Nexans Aurora Cable Ship East Haven — Alex M Shepherd, CC0: https://commons.wikimedia.org/wiki/File:Nexans_Aurora_Cable_Ship_East_Haven_21_2_2022_1a_UHD.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (public 480p video transcode excerpts, edited layout, original audio removed).
+Cable Installation — BOEM-OPA, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Cable_Installation_-_52990761520.jpg ; https://creativecommons.org/licenses/by-sa/2.0/ (actual installation photo, edited layout).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+BOEM, Observing cable laying and particle settlement during construction of Block Island Wind Farm: https://www.boem.gov/environment/observing-cable-laying-and-particle-settlement-during-construction-block-island-wind
+BOEM research report (installation description): https://www.boem.gov/sites/default/files/environmental-stewardship/Environmental-Studies/Renewable-Energy/Observing-Cable-Laying-and-Particle-Settlement-During-the-Construction-of-the-Block-Island-Wind-Farm.pdf
+BOEM Real-Time Opportunity for Development Environmental Observations: https://www.boem.gov/renewable-energy/studies/rodeo

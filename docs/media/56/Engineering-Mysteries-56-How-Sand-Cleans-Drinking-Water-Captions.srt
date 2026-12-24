@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,690
+This water treatment plant uses grains of sand to catch particles that your eyes can barely see.
+
+2
+00:00:05,120 --> 00:00:09,380
+A granular filter is more than a sieve. Particles can attach to the surfaces of its grains.
+
+3
+00:00:10,120 --> 00:00:14,710
+Before filtration, conventional plants often use coagulation and flocculation to gather tiny particles into larger clumps.
+
+4
+00:00:15,120 --> 00:00:19,630
+Many plants then settle the larger clumps, leaving less suspended matter for the filters to remove.
+
+5
+00:00:20,120 --> 00:00:24,580
+The water flows down through a bed of sand, or through layers of different granular materials.
+
+6
+00:00:25,120 --> 00:00:29,440
+As the water passes through, particles become trapped between grains or attach to their surfaces.
+
+7
+00:00:30,120 --> 00:00:34,410
+Eventually, captured particles build up in the bed, increasing resistance to the flow of water.
+
+8
+00:00:35,120 --> 00:00:39,530
+To clean a rapid filter, the plant reverses the flow, lifting and loosening the dirty media.
+
+9
+00:00:40,120 --> 00:00:44,480
+This real test column shows backwashing in action, as water moves through the filter in reverse.
+
+10
+00:00:45,120 --> 00:00:49,310
+Once the captured material has been washed away and the bed settles, filtration can resume.
+
+11
+00:00:50,120 --> 00:00:54,697
+Sand filtration cannot guarantee safe drinking water on its own. Disinfection and other treatment steps matter too.
+
+12
+00:00:55,120 --> 00:00:59,691
+A simple layer of tiny grains, carefully managed by engineers, helps deliver cleaner water to cities.
+

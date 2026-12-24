@@ -1,0 +1,29 @@
+ENGINEERING MYSTERIES • EPISODE 57
+The Bacteria That Clean Sewage
+
+Scientific/engineering references:
+https://www.epa.gov/system/files/documents/2021-07/owm0244.pdf
+https://www.epa.gov/sites/default/files/2016-01/documents/ttbd.pdf
+https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9100WEPH.TXT
+https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100Q5PL.TXT
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• aeration.png: Marcos von Sperling — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Activated_sludge_sewage_treatment_plant_aeration_tank.png
+• aeration2.jpg: 90.5 WESA — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+  https://commons.wikimedia.org/wiki/File:ALCOSAN_Secondary_Treatment_(6926401145).jpg
+• clarifier.jpg: Annabel — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Secondary_clarifier.jpg
+• digester.webm: Z22 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Anaerobic_digesters_in_a_sewer_treatment_plant.webm
+• micrograph.jpg: BJMWW — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  https://commons.wikimedia.org/wiki/File:Cluster_of_PAOs.jpg
+• oxygen.webm: Z22 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Dissolved_oxygen_sensor_in_a_sewer_treatment_plant.webm
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

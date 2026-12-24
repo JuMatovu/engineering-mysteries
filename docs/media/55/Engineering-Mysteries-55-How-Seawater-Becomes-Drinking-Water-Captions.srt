@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,560
+How do engineers turn salty seawater into water people can drink? The secret is a membrane.
+
+2
+00:00:05,120 --> 00:00:09,320
+An ordinary cloth or sand filter traps particles, but dissolved salt passes right through it.
+
+3
+00:00:10,120 --> 00:00:14,710
+Seawater enters the plant through an intake, then passes through a carefully designed pretreatment system.
+
+4
+00:00:15,120 --> 00:00:19,711
+Pretreatment removes particles and reduces fouling, helping keep the membrane surfaces working properly.
+
+5
+00:00:20,120 --> 00:00:24,580
+The pump applies high pressure, reversing the natural tendency of water to move through the membrane.
+
+6
+00:00:25,120 --> 00:00:29,760
+Water can pass through the membrane much more readily than dissolved salt ions and other contaminants.
+
+7
+00:00:30,120 --> 00:00:34,691
+The membrane system creates two streams. One is low-salt product water. The other is concentrated brine.
+
+8
+00:00:35,120 --> 00:00:39,710
+Large plants use many membrane modules, often housed inside rows of long pressure vessels.
+
+9
+00:00:40,120 --> 00:00:44,800
+An energy recovery device can transfer some remaining pressure from the brine to incoming seawater.
+
+10
+00:00:45,120 --> 00:00:49,580
+The low-salt water may then be remineralised and disinfected to meet drinking water standards.
+
+11
+00:00:50,120 --> 00:00:54,696
+The concentrated brine needs careful management. Desalination also requires energy, so it is not impact-free.
+
+12
+00:00:55,120 --> 00:00:59,692
+The sea contains enormous amounts of water. Engineering can separate dissolved salts and make freshwater.
+

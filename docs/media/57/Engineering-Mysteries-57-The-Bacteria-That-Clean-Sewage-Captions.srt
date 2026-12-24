@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,711
+This bubbling wastewater tank is full of invisible workers. Microorganisms help remove organic pollution from sewage.
+
+2
+00:00:05,120 --> 00:00:09,710
+First, sewage is screened to remove large debris, then settleable solids are removed in primary treatment.
+
+3
+00:00:10,120 --> 00:00:14,730
+The next stage is called activated sludge, where wastewater and a community of microbes are mixed.
+
+4
+00:00:15,120 --> 00:00:19,670
+Air is pumped into the tank, or surface aerators mix air into the water, supplying oxygen.
+
+5
+00:00:20,120 --> 00:00:24,692
+This real oxygen sensor measures dissolved oxygen and helps operators regulate the aeration equipment.
+
+6
+00:00:25,120 --> 00:00:29,712
+The microorganisms use biodegradable organic material as food and energy, producing new cells and other products.
+
+7
+00:00:30,120 --> 00:00:34,610
+The organisms and other particles form clumps called flocs, which can be separated by settling.
+
+8
+00:00:35,120 --> 00:00:39,697
+The mixture moves into a secondary clarifier, where the microbial flocs settle, leaving clearer water above.
+
+9
+00:00:40,120 --> 00:00:44,760
+Part of the settled sludge is returned to the aeration tank, keeping the microbial population active.
+
+10
+00:00:45,120 --> 00:00:49,712
+Excess sludge must be removed and treated. Some plants use separate anaerobic digesters for this step.
+
+11
+00:00:50,120 --> 00:00:54,697
+The clearer water may undergo additional treatment and disinfection before discharge or approved reuse.
+
+12
+00:00:55,120 --> 00:00:59,640
+Wastewater treatment is not just pipes and pumps. Much of the cleaning work comes from living microbes.
+

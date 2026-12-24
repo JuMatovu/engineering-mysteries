@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,710
+How can electricity travel across mountains where even a road would be difficult to build?
+
+2
+00:00:05,120 --> 00:00:09,694
+These steel lattice towers support the conductors that carry electrical power across long distances, over difficult terrain.
+
+3
+00:00:10,120 --> 00:00:14,698
+Instead of following every contour of the ground, conductors can span the gap between towers on different slopes.
+
+4
+00:00:15,120 --> 00:00:19,693
+Those cables do not run perfectly straight. A suspended conductor sags naturally under its own weight.
+
+5
+00:00:20,120 --> 00:00:24,696
+Towers can have very different heights because engineers must allow space between the conductors and surrounding terrain.
+
+6
+00:00:25,120 --> 00:00:29,714
+Insulators hold the energized conductors away from the metal support structure, preventing a direct electrical connection.
+
+7
+00:00:30,120 --> 00:00:34,692
+In mountainous regions, reaching the infrastructure can be challenging, even when a power line is already built.
+
+8
+00:00:35,120 --> 00:00:39,695
+Helicopters sometimes help transport construction materials and support work in places that cannot be easily reached by road.
+
+9
+00:00:40,120 --> 00:00:44,710
+This real maintenance flight shows vegetation work in Switzerland, helping maintain appropriate clearance around power lines.
+
+10
+00:00:45,120 --> 00:00:49,710
+Snow, storms and growing vegetation mean that mountain transmission systems need regular monitoring and professional maintenance.
+
+11
+00:00:50,120 --> 00:00:54,715
+Together, these towers and suspended conductors make connections possible across landscapes that once seemed practically impossible.
+
+12
+00:00:55,120 --> 00:00:59,210
+Next time you see a pylon on a mountain, remember the extraordinary engineering that put it there.
+

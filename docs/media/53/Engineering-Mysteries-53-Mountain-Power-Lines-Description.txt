@@ -1,0 +1,24 @@
+How Do Electricity Lines Cross Mountains? | Engineering Mysteries #53
+
+Discover how high-voltage transmission lines cross challenging mountain terrain. Original conceptual diagrams explain suspended conductors, sag, clearances and insulators. A real Swiss helicopter vegetation-maintenance flight reveals a side of infrastructure most viewers never see. The video shows general engineering rather than construction or operating instructions.
+
+#EngineeringMysteries #Engineering #HowItWorks #Science #Shorts
+
+Engineering Mysteries episode 53 — How Do Electricity Lines Cross Mountains?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Logging impression — Tom Baerfuss, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Logging_impression.webm ; https://creativecommons.org/licenses/by/3.0/ (actual Swiss helicopter vegetation maintenance flight, public 480p video transcode excerpts, modified layout, original audio omitted).
+Pylône électrique — 0x010C, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Pyl%C3%B4ne_%C3%A9lectrique.jpg ; https://creativecommons.org/licenses/by-sa/3.0/ (actual Vosges mountain tower photo, edited layout and thumbnail).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Gentle wind after shower accompanied by thunders — CutSomeSlackenstein, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Gentle_wind_after_shower_accompanied_by_thunders.ogg ; https://creativecommons.org/licenses/by/4.0/ (illustrative recorded weather ambience mixed beneath voice, not recorded at the depicted sites).
+No music added. All source video audio removed.
+
+Factual sources:
+Swissgrid transmission grid maintenance: https://www.swissgrid.ch/en/home/operation/power-grid/maintenance.html
+Swissgrid technologies: https://www.swissgrid.ch/en/home/operation/power-grid/technologies.html
+Swissgrid why electricity pylons differ in height: https://www.swissgrid.ch/en/home/newsroom/blog/2026/why-arent-all-electricity-pylons-the-same-height.html
+Swissgrid mountain line maintenance: https://www.swissgrid.ch/en/home/newsroom/blog/2019/20191016-01.html

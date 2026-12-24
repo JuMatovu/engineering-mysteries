@@ -1,0 +1,31 @@
+How Sand Cleans Drinking Water | Engineering Mysteries #56
+
+Water treatment works by trapping particles in a sand bed. Particles are trapped on grains throughout the filter bed. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #WaterFiltration #DrinkingWater #CivilEngineering
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 56
+How Sand Cleans Drinking Water
+
+Scientific/engineering references:
+https://tdb.epa.gov/tdb/treatmentprocess?treatmentProcessId=1934681921
+https://19january2021snapshot.epa.gov/sites/static/files/2019-08/documents/npdes-dwgp-fact-sheet-2019.pdf
+https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=94007ZR8.TXT
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• backwash.webm: Z22 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Backwashing_demo_at_a_water_filtration_plant.webm
+• sand.jpg: Alain Manceau — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Sand_filter.jpg
+• tour.webm: News21 — CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+  https://commons.wikimedia.org/wiki/File:How_does_water_get_treated-.webm
+
+Deer Valley pre-sediment pool footage excerpt slowed to 70% and cropped to remove source captions; source audio removed.
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

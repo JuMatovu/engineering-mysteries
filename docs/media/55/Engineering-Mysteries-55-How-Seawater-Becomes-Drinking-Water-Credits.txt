@@ -1,0 +1,21 @@
+ENGINEERING MYSTERIES • EPISODE 55
+How Seawater Becomes Drinking Water
+
+Scientific/engineering references:
+https://www.usbr.gov/research/dwpr/reportpdfs/report226.pdf
+https://www.usbr.gov/research/dwpr/
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• malta.webm: Frank Vincentz — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Malta_-_Siggiewi_-_Triq_Lapsi_-_Ghar_Lapsi_-_Lapsi_Reverse_Osmosis_Plant_01_(0)_ies.webm
+• modules.jpg: Blueye — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Reverse_Osmosis_Plant.JPG
+• plant.jpg: James Grellier — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Reverse_osmosis_desalination_plant.JPG
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

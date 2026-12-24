@@ -117,5 +117,27 @@
       48,
       49
     ]
+  },
+  {
+    "number": 6,
+    "repo": "engineering-mysteries-archive-06",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-06.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-Archive-06.zip",
+    "zip_sha256": "e9889526410cb5a3fc8881022c72cbe12601b774aac474468e77ddffce94ebad",
+    "zip_bytes": 78733613,
+    "source_bytes": 78702506,
+    "release_bytes": 153684779,
+    "files": 40,
+    "episodes": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ]
   }
 ]

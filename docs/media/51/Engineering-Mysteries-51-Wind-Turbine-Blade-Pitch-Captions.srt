@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,640
+These enormous wind turbine blades do more than spin. Many can twist around their own axes.
+
+2
+00:00:05,120 --> 00:00:09,699
+A wind turbine blade behaves like a giant wing, creating aerodynamic lift as air flows around it.
+
+3
+00:00:10,120 --> 00:00:14,550
+Part of that lift acts to rotate the rotor, driving the generator that produces electricity.
+
+4
+00:00:15,120 --> 00:00:19,693
+Pitch control means the blades can rotate around their own long axes, changing their angle to the wind.
+
+5
+00:00:20,120 --> 00:00:24,694
+That is different from spinning the entire rotor. Each blade's orientation changes independently of that motion.
+
+6
+00:00:25,120 --> 00:00:29,692
+Changing their angle alters the forces the wind produces, which helps control how the rotor turns.
+
+7
+00:00:30,120 --> 00:00:34,702
+Wind conditions constantly change, so modern turbines adapt to generate electricity without simply accelerating forever.
+
+8
+00:00:35,120 --> 00:00:39,696
+When necessary, blades can feather, reducing the aerodynamic force that would otherwise make the rotor spin.
+
+9
+00:00:40,120 --> 00:00:44,712
+Pitch control helps limit loads in high winds, and supports protective shutdown when conditions become extreme.
+
+10
+00:00:45,120 --> 00:00:49,692
+There is another motion called yaw, where the entire nacelle turns to face the wind.
+
+11
+00:00:50,120 --> 00:00:54,630
+The rotor's motion is transmitted to a generator, either directly or through a drivetrain.
+
+12
+00:00:55,120 --> 00:00:59,530
+So these giant blades are not just spinning. They are part of an adaptive machine harvesting the wind.
+

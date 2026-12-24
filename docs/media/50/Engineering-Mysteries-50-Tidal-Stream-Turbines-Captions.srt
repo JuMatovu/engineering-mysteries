@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,711
+This looks like a wind turbine, but it is designed to make electricity underwater.
+
+2
+00:00:05,120 --> 00:00:09,695
+As tides rise and fall, huge volumes of seawater rush through straits and channels.
+
+3
+00:00:10,120 --> 00:00:14,690
+A tidal stream turbine uses that naturally moving water instead of storing water behind a dam.
+
+4
+00:00:15,120 --> 00:00:19,691
+Like a wind turbine, its shaped rotor blades extract energy from the flowing water.
+
+5
+00:00:20,120 --> 00:00:24,750
+This is the DeepGen tidal stream turbine photographed at Hatston Pier, in Scotland's Orkney Islands.
+
+6
+00:00:25,120 --> 00:00:29,690
+The spinning rotor drives machinery connected to a generator, converting movement into electrical power.
+
+7
+00:00:30,120 --> 00:00:34,697
+Tidal systems vary. This floating Evopod prototype was photographed during operation in Northern Ireland.
+
+8
+00:00:35,120 --> 00:00:39,711
+As tidal currents change direction, suitable devices are designed to harvest energy from the moving water.
+
+9
+00:00:40,120 --> 00:00:44,691
+The tides are highly predictable, unlike many forms of changing weather. But their power output still varies.
+
+10
+00:00:45,120 --> 00:00:49,698
+Unlike a tidal barrage that exploits differences in water levels, stream turbines use the current itself.
+
+11
+00:00:50,120 --> 00:00:54,691
+Researchers use test facilities to study how marine renewable energy devices behave in moving water.
+
+12
+00:00:55,120 --> 00:00:59,710
+The ocean's tides carry enormous energy. Engineers are learning to capture part of it below the surface.
+
