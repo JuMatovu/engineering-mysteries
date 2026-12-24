@@ -1,0 +1,23 @@
+ENGINEERING MYSTERIES / 104
+Title: How Can the Sun Turn Seawater Into Salt?
+License for adaptation: CC BY-SA 4.0 (entire edited video and thumbnail; individual original media retain their licenses)
+Visuals: real source clips and photographs (cropped/reframed; source audio muted); new diagrams are marked as explanatory.
+English narration: Kokoro ONNX bm_george, synthetic speech (user-approved fallback when Sound unavailable). No music.
+Original editorial diagrams, captions, and video assembly.
+All source authors and references:
+
+Salin d’Aigues Mortes — Damien-VICART (CC BY 3.0; aerial footage, audio excluded) | https://commons.wikimedia.org/wiki/File:Salin_d%27Aigues_Mortes.webm | https://creativecommons.org/licenses/by/3.0/
+
+SaltFarm.jpg — Mukunda.ms (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:SaltFarm.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Salt Pans of Marakkanam — Sandip Dey (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Salt_Pans_of_Marakkanam.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Salt crystals macro — Nate Steiner (CC0) | https://commons.wikimedia.org/wiki/File:Salt-crystals.jpg
+
+Salt shaker photograph — Dubravko Sorić (CC BY 2.0) | https://commons.wikimedia.org/wiki/File:Salt_shaker_on_white_background.jpg | https://creativecommons.org/licenses/by/2.0/
+
+Technical reference: The Salt Association, How do you make salt? | https://saltassociation.co.uk/education/make-salt/
+
+NASA Earth Observatory, Salin Aigues-Mortes: pink microbes, solar salt | https://science.nasa.gov/earth/earth-observatory/salin-aigues-mortes-144777/
+
+USGS, conventional solar salt extraction | https://pubs.usgs.gov/usbmic/ic-9343/ic9343.pdf#page=14

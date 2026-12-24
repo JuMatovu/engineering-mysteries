@@ -1,0 +1,23 @@
+Engineering-Mysteries-111 — How Does Your Bicycle Change Gears?
+Original edition; source footage retains original licenses.
+
+Visual sources:
+- Fanny Schertzer: Derailleur.ogv
+  https://commons.wikimedia.org/wiki/File:Derailleur.ogv
+  CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ ; excerpted, cropped, muted
+- Pavel Danilyuk: Red Racing Bicycle With Close-Up View On Wheel
+  https://www.pexels.com/video/red-racing-bicycle-with-close-up-view-on-wheel-4650106/
+  Pexels License https://www.pexels.com/license/
+- Mohamed Faisal: Close Up Shot of Bicycle Handle Bar
+  https://www.pexels.com/video/close-up-shot-of-bicycle-handle-bar-5166775/
+  Pexels License https://www.pexels.com/license/
+
+Primary sources used for narration (not footage):
+https://bike.shimano.com/en-NZ/stories/article/shimano-shifting-explained.html
+https://bike.shimano.com/technologies/details/sis-rear-index-shifting-system.html
+https://bike.shimano.com/en-NA/technologies/mtb.html
+https://www.trekbikes.com/us/en_US/how-to-shift-gears/
+https://bike.shimano.com/en-UK/stories/article/a-guide-to-shimano-1x-and-2x-gearing-setups-for-gravel.html
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.
+
+The filmed handlebar shifter is a mechanical example; electronic actuation is explained in narration, not shown as that mechanism. Rear and front demonstrations use the genuine Fanny Schertzer recording.

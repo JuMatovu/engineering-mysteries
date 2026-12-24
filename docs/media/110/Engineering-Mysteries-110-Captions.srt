@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,341
+That familiar pressure cooker hiss is hot steam
+
+2
+00:00:03,341 --> 00:00:05,757
+escaping through a carefully controlled opening.
+
+3
+00:00:06,080 --> 00:00:08,439
+Why does a sealed pot cook food faster
+
+4
+00:00:08,439 --> 00:00:11,092
+than a saucepan? It starts with the boiling point.
+
+5
+00:00:11,415 --> 00:00:13,927
+In an open pot at sea level,
+
+6
+00:00:13,927 --> 00:00:17,516
+water boils at about one hundred degrees Celsius. Steam escapes.
+
+7
+00:00:17,839 --> 00:00:21,118
+A pressure cooker holds most steam inside the
+
+8
+00:00:21,118 --> 00:00:23,987
+sealed vessel, raising pressure above atmospheric pressure.
+
+9
+00:00:24,310 --> 00:00:27,738
+Under greater pressure, water boils at a higher temperature,
+
+10
+00:00:27,738 --> 00:00:31,165
+allowing hotter water and steam to cook food faster.
+
+11
+00:00:31,488 --> 00:00:34,024
+But the cooker must regulate pressure.
+
+12
+00:00:34,024 --> 00:00:38,251
+Traditional designs use a regulator to let excess steam escape.
+
+13
+00:00:38,574 --> 00:00:41,037
+In a weighted regulator, steam pressure can lift
+
+14
+00:00:41,037 --> 00:00:43,500
+the weight enough to let steam flow out.
+
+15
+00:00:43,823 --> 00:00:47,021
+As steam escapes, pressure falls and the regulator
+
+16
+00:00:47,021 --> 00:00:50,218
+settles back, keeping pressure within its designed range.
+
+17
+00:00:50,541 --> 00:00:54,813
+Some traditional cookers hiss or rock during normal cooking.
+
+18
+00:00:54,813 --> 00:00:57,660
+Others maintain pressure quietly and automatically.
+
+19
+00:00:57,983 --> 00:01:01,005
+The regulator is not the only safeguard.
+
+20
+00:01:01,005 --> 00:01:04,891
+Many cookers have separate safety features and pressure indicators.
+
+21
+00:01:05,214 --> 00:01:07,928
+Electric cookers may regulate heat electronically,
+
+22
+00:01:07,928 --> 00:01:12,451
+while their lids contain mechanisms that retain or release steam.
+
+23
+00:01:12,774 --> 00:01:16,795
+Many models resist opening while the inside remains pressurised,
+
+24
+00:01:16,795 --> 00:01:18,582
+even after heating stops.
+
+25
+00:01:18,905 --> 00:01:21,576
+The pressure and heat are dangerous. Never block,
+
+26
+00:01:21,576 --> 00:01:24,582
+modify, or put your hand over a steam outlet.
+
+27
+00:01:24,905 --> 00:01:27,462
+Never force a sealed lid open.
+
+28
+00:01:27,462 --> 00:01:31,724
+Follow your specific model's instructions for pressure release or opening.
+
+29
+00:01:32,047 --> 00:01:35,668
+Cooking faster requires a carefully engineered vessel that
+
+30
+00:01:35,668 --> 00:01:38,384
+can maintain a higher boiling temperature.
+
+31
+00:01:38,707 --> 00:01:41,876
+That familiar kitchen sound reminds us that heat,
+
+32
+00:01:41,876 --> 00:01:44,650
+pressure and safety are being engineered together.
+

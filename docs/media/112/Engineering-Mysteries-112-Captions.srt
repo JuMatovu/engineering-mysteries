@@ -1,0 +1,136 @@
+1
+00:00:00,120 --> 00:00:03,021
+Why does a shattered car side window sometimes
+
+2
+00:00:03,021 --> 00:00:06,648
+look like thousands of tiny cubes instead of sharp shards?
+
+3
+00:00:06,969 --> 00:00:09,742
+When a glass jar breaks, as shown here,
+
+4
+00:00:09,742 --> 00:00:12,861
+pieces can fly apart and leave irregular pointed edges.
+
+5
+00:00:13,183 --> 00:00:15,117
+This is actual tempered glass.
+
+6
+00:00:15,117 --> 00:00:19,761
+A dense network of cracks divides it into small, roughly cubical fragments.
+
+7
+00:00:20,082 --> 00:00:23,071
+Those fragments reveal engineering that was built into
+
+8
+00:00:23,071 --> 00:00:25,313
+the glass before it ever broke.
+
+9
+00:00:25,634 --> 00:00:29,135
+During thermal tempering, a manufacturer heats the prepared
+
+10
+00:00:29,135 --> 00:00:31,323
+sheet until stresses can relax.
+
+11
+00:00:31,644 --> 00:00:34,077
+Then the surfaces cool rapidly with air.
+
+12
+00:00:34,077 --> 00:00:36,510
+The outside cools faster than the middle.
+
+13
+00:00:36,831 --> 00:00:39,060
+As the middle cools and contracts,
+
+14
+00:00:39,060 --> 00:00:41,288
+the outside is left in compression,
+
+15
+00:00:41,288 --> 00:00:43,516
+balanced by tension inside the glass.
+
+16
+00:00:43,838 --> 00:00:46,868
+A surface crack must overcome that compression to
+
+17
+00:00:46,868 --> 00:00:50,277
+open and grow. The sheet resists many loads better.
+
+18
+00:00:50,598 --> 00:00:54,088
+Fully tempered architectural glass is typically several times
+
+19
+00:00:54,088 --> 00:00:57,578
+stronger than untreated glass of the same thickness.
+
+20
+00:00:57,900 --> 00:01:00,748
+But if a crack reaches the tension zone,
+
+21
+00:01:00,748 --> 00:01:04,309
+stored elastic energy can drive rapid cracking across the glass.
+
+22
+00:01:04,631 --> 00:01:07,784
+The branching cracks produce many small fragments instead
+
+23
+00:01:07,784 --> 00:01:10,938
+of the long shards typical of untreated glass.
+
+24
+00:01:11,260 --> 00:01:13,728
+Sometimes fragments stay interlocked in clusters.
+
+25
+00:01:13,728 --> 00:01:16,196
+They can also fall out completely,
+
+26
+00:01:16,196 --> 00:01:18,664
+so broken glass is still dangerous.
+
+27
+00:01:18,986 --> 00:01:22,310
+Tempered glass is not the only safety glazing.
+
+28
+00:01:22,310 --> 00:01:26,049
+Laminated glass uses an interlayer between sheets of glass.
+
+29
+00:01:26,370 --> 00:01:29,341
+The interlayer helps retain fragments after a break,
+
+30
+00:01:29,341 --> 00:01:32,312
+unlike fully tempered glass that may fall away.
+
+31
+00:01:32,634 --> 00:01:35,519
+Neither is unbreakable. Engineers choose glazing based on
+
+32
+00:01:35,519 --> 00:01:38,765
+where it goes and what happens if it breaks.
+
+33
+00:01:39,086 --> 00:01:41,868
+With tempered glass, how it fails is engineered
+
+34
+00:01:41,868 --> 00:01:44,650
+almost as carefully as how it stays intact.
+

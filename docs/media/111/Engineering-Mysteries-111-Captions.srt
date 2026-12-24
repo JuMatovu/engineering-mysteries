@@ -1,0 +1,132 @@
+1
+00:00:00,120 --> 00:00:02,647
+One click on a bicycle shifter can make
+
+2
+00:00:02,647 --> 00:00:05,490
+a steep hill easier. How does the chain move?
+
+3
+00:00:05,812 --> 00:00:08,549
+On a derailleur bicycle, the chain changes which
+
+4
+00:00:08,549 --> 00:00:11,287
+toothed wheel it runs on while you pedal.
+
+5
+00:00:11,609 --> 00:00:14,228
+By the back wheel is a stack of
+
+6
+00:00:14,228 --> 00:00:16,519
+different sized sprockets, often called the cassette.
+
+7
+00:00:16,841 --> 00:00:19,250
+Below them is the rear derailleur,
+
+8
+00:00:19,250 --> 00:00:23,666
+a moving mechanism guiding the return chain through two small pulleys.
+
+9
+00:00:23,988 --> 00:00:25,998
+The upper guide pulley moves sideways,
+
+10
+00:00:25,998 --> 00:00:28,678
+lining the chain up with a different sprocket.
+
+11
+00:00:29,000 --> 00:00:31,792
+A mechanical shifter changes cable tension.
+
+12
+00:00:31,792 --> 00:00:36,445
+On an electronic system, a motor moves the mechanism instead.
+
+13
+00:00:36,767 --> 00:00:39,711
+As you pedal, the moving chain can climb
+
+14
+00:00:39,711 --> 00:00:43,022
+onto the adjacent sprocket, helped by specially shaped teeth.
+
+15
+00:00:43,344 --> 00:00:46,866
+Indexed shifters are designed so one click corresponds
+
+16
+00:00:46,866 --> 00:00:49,508
+to a predictable guide pulley movement.
+
+17
+00:00:49,830 --> 00:00:53,071
+Different sprocket sizes need different amounts of chain.
+
+18
+00:00:53,071 --> 00:00:56,313
+A sprung derailleur cage takes up the slack.
+
+19
+00:00:56,635 --> 00:00:59,912
+The selected gear changes how far the wheel
+
+20
+00:00:59,912 --> 00:01:03,600
+turns for each pedal revolution, changing leverage and speed.
+
+21
+00:01:03,922 --> 00:01:07,415
+A larger rear sprocket provides more mechanical advantage,
+
+22
+00:01:07,415 --> 00:01:11,781
+making it easier to pedal against resistance, such as uphill.
+
+23
+00:01:12,104 --> 00:01:15,246
+A smaller rear sprocket turns the wheel farther
+
+24
+00:01:15,246 --> 00:01:17,995
+per pedal revolution, useful for higher speeds.
+
+25
+00:01:18,317 --> 00:01:20,768
+Some bicycles also have front derailleurs,
+
+26
+00:01:20,768 --> 00:01:24,851
+which guide the chain between the chainrings near your pedals.
+
+27
+00:01:25,174 --> 00:01:28,467
+Watch the moving chain. The derailleur positions it;
+
+28
+00:01:28,467 --> 00:01:30,936
+the rotating sprockets complete the shift.
+
+29
+00:01:31,259 --> 00:01:34,359
+The click under your thumb is a signal.
+
+30
+00:01:34,359 --> 00:01:37,072
+Behind it is a coordinated mechanical system.
+
+31
+00:01:37,395 --> 00:01:40,449
+This little mechanism lets the same human legs
+
+32
+00:01:40,449 --> 00:01:42,359
+adapt to different riding conditions,
+
+33
+00:01:42,359 --> 00:01:44,650
+one gear change at a time.
+
