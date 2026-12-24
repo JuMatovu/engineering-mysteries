@@ -1,0 +1,14 @@
+ENGINEERING MYSTERIES #70 — HOW GIANT BUCKET WHEELS MOVE MOUNTAINS
+Actual moving bucket-wheel material handling machinery (exact site, manufacturer and machine model not independently identified; footage visually shows large piles and wheel operation). Stock footage pages label this bucket-wheel excavation; the video distinguishes mining excavators from similar bulk-material stockyard reclaimers and does not assert that filmed units are any specific model or Hambach mine.
+Real video (all Pexels License https://www.pexels.com/license/; original clips trimmed, cropped, muted, resized, text overlay):
+- K, “Birds Eye View of a Bucket Wheel Excavator in Action,” https://www.pexels.com/video/birds-eye-view-of-a-bucket-wheel-excavator-in-action-6618024/
+- K, “Video of a Bucket Wheel Excavator,” https://www.pexels.com/video/video-of-a-bucket-wheel-excavator-6618028/
+- K, “Drone Footage of a Bucket Wheel Excavator in Action,” https://www.pexels.com/video/drone-footage-of-a-bucket-wheel-excavator-in-action-6618029/ (also thumbnail source frame, cropped and overlaid)
+- K, “Video of a Bucket Wheel Excavator,” https://www.pexels.com/video/video-of-a-bucket-wheel-excavator-6618334/
+Source media remain under original licenses. No endorsement implied. Original conceptual load-path and wheel/conveyor animations are not to scale or operating instructions.
+Technical references:
+- TAKRAF bucket-wheel excavators https://www.takraf.com/portfolio/detail/bucket-wheel-excavators/
+- TAKRAF bucket-wheel reclaimers https://www.takraf.com/portfolio/detail/bucket-wheel-reclaimer/
+- thyssenkrupp bucket wheel stacker reclaimers https://www.thyssenkrupp-industrial-solutions.com/en/products-and-services/materials-handling/stockyard-systems/bucket-wheel-reclaimers
+- RWE Hambach mine https://www.rwe.com/en/the-group/countries-and-locations/hambach-mine-site/ — examples of giant German mining excavators with up to 240,000 solid m³ per day extraction capacity (not a rating of the equipment shown).
+Audio: locally synthesized generic British English documentary narrator (Kokoro v1.0 ONNX bm_george, Apache 2.0); illustrative CC0 field-recorded construction sound, csnmedia, https://freesound.org/people/csnmedia/sounds/381383/ — looped, mixed low, not recorded at the specific site. No added music.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,330
+These heavy metal circles are everywhere. But their round shape hides a clever safety advantage.
+
+2
+00:00:05,120 --> 00:00:09,695
+A manhole cover closes an access opening, helping protect people and keep debris outside.
+
+3
+00:00:10,120 --> 00:00:14,710
+A circle has the same diameter in every direction, no matter how you rotate it.
+
+4
+00:00:15,120 --> 00:00:19,701
+The circular cover rests on a recessed rim, making it wider than the opening beneath.
+
+5
+00:00:20,120 --> 00:00:24,800
+Because its width never changes, a properly sized circular cover cannot pass through that smaller round opening.
+
+6
+00:00:25,120 --> 00:00:29,691
+A square has a longer diagonal than its side, creating a different geometric situation.
+
+7
+00:00:30,120 --> 00:00:34,691
+A square opening’s longer diagonal can allow a poorly supported square cover to pass through sideways.
+
+8
+00:00:35,120 --> 00:00:39,711
+A round cover can be seated on its circular support without matching specific corners.
+
+9
+00:00:40,120 --> 00:00:44,712
+Many covers are made from cast iron, which is strong and can be extremely heavy.
+
+10
+00:00:45,120 --> 00:00:49,695
+Their circular shape can make moving the heavy covers easier for trained workers.
+
+11
+00:00:50,120 --> 00:00:54,250
+There are other shapes and designs too, depending on the installation and its supporting structure.
+
+12
+00:00:55,120 --> 00:00:59,711
+A common everyday shape becomes a simple engineering advantage, thanks to the geometry of a circle.
+

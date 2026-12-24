@@ -1,0 +1,33 @@
+Why Drink Cartons Hide So Many Layers | Engineering Mysteries #75
+
+An aseptic drink carton is a layered structure. Traditional aseptic cartons combine paperboard, polymers and thin foil. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Packaging #FoodScience #Aseptic
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 75
+Why Drink Cartons Hide So Many Layers
+
+Scientific/engineering references:
+https://www.tetrapak.com/en-us/solutions/packaging/packages/aseptic-packages/faq-aseptic-packaging
+https://www.tetrapak.com/en-gb/solutions/packaging/packaging-material
+https://www.tetrapak.com/en-ph/insights/cases-articles/keeping-food-safe-and-nutritious
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• carton.jpg: Herrick — CC BY-SA 3.0 de https://creativecommons.org/licenses/by-sa/3.0/de/deed.en
+  https://commons.wikimedia.org/wiki/File:Getr%C3%A4nkekarton_SIG_Combibloc_Klein_Retusche_2.Dateiendung.jpg
+• line.jpg: Biso — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+  https://commons.wikimedia.org/wiki/File:Cappy_Juice_Beverage_Processing_Line.jpg
+• machine.jpg: Nalandadairy — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Tetra_pak_@_nalanda_dairy.jpg
+• pour.jpg: StromBer — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:TetraAusguss.JPG
+• process.jpg: tetrapak — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+  https://commons.wikimedia.org/wiki/File:Tetra_Pak_processing_equipment_Tetra_Lactenso_Aseptic.jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded machinery ambience: Work With Sounds / Technical Museum of Slovenia; Boštjan Troha, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

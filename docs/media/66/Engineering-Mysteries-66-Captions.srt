@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,500
+Gondola cabins rush along a cable. Yet passengers can board slowly. How is that possible?
+
+2
+00:00:05,120 --> 00:00:09,692
+The haul rope moves continuously around the system, carrying cabins between stations.
+
+3
+00:00:10,120 --> 00:00:14,705
+If every cabin stayed attached, the station would have to operate at the same speed.
+
+4
+00:00:15,120 --> 00:00:19,310
+Many modern gondolas use a detachable grip to separate the cabin from the moving rope.
+
+5
+00:00:20,120 --> 00:00:24,693
+Inside the station, the cabin travels along a separate rail while the rope continues moving.
+
+6
+00:00:25,120 --> 00:00:29,570
+The cabin slows to a crawl for comfortable boarding and unloading.
+
+7
+00:00:30,120 --> 00:00:34,580
+Other cabins can continue moving rapidly along the mountain, even while one cabin boards.
+
+8
+00:00:35,120 --> 00:00:39,696
+The station machinery brings the departing cabin back towards the speed of the rope.
+
+9
+00:00:40,120 --> 00:00:44,694
+The grip reconnects under controlled conditions, and the cabin leaves the station.
+
+10
+00:00:45,120 --> 00:00:49,692
+The same principle works for ski resorts and urban cable transport.
+
+11
+00:00:50,120 --> 00:00:54,711
+This approach keeps passengers moving without stopping the entire line for each cabin.
+
+12
+00:00:55,120 --> 00:00:59,715
+Fast travel and slow boarding can coexist, because the cabins can detach.
+

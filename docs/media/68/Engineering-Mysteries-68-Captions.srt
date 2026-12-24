@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,692
+In the eighteen fifties, Elisha Otis demonstrated an invention that helped make elevators trustworthy.
+
+2
+00:00:05,120 --> 00:00:09,694
+Hoists moved freight long before Otis. The problem was what happened if the rope failed.
+
+3
+00:00:10,120 --> 00:00:14,390
+Otis developed a safety device designed to arrest a platform if its hoisting rope broke.
+
+4
+00:00:15,120 --> 00:00:19,660
+In eighteen fifty-four, he publicly demonstrated the device at New York’s Crystal Palace exhibition.
+
+5
+00:00:20,120 --> 00:00:24,698
+The concept was that the platform could be arrested against fixed parts of the shaft.
+
+6
+00:00:25,120 --> 00:00:29,710
+The demonstration made the idea clear: the platform did not simply depend on the rope.
+
+7
+00:00:30,120 --> 00:00:34,080
+A more reliable way to move people upwards helped transform the way buildings could be used.
+
+8
+00:00:35,120 --> 00:00:39,695
+Modern elevators use far more advanced systems than the nineteenth century original.
+
+9
+00:00:40,120 --> 00:00:44,694
+Modern systems can include machine brakes, overspeed monitoring, car safeties and buffers.
+
+10
+00:00:45,120 --> 00:00:49,711
+These protective devices have different roles and are designed as parts of a complete system.
+
+11
+00:00:50,120 --> 00:00:54,702
+The technology evolved over generations, making vertical transportation an everyday part of city life.
+
+12
+00:00:55,120 --> 00:00:59,694
+Otis helped show that a lift could have protection beyond the lifting rope itself.
+

@@ -1,0 +1,24 @@
+How Roller Coasters Brake Without Touching | Engineering Mysteries #67
+
+Some roller coasters slow down using magnetism, without two braking surfaces rubbing together. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Wind in Swedish pine forest at 25 mps.ogg — W.carter; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Wind_in_Swedish_pine_forest_at_25_mps.ogg
+
+Magneticbrakes.jpg — WillMcC; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Magneticbrakes.jpg
+
+Shambhala first drop and first camelback.webm — Sotti; CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Shambhala_first_drop_and_first_camelback.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+University of Southern California, Eddy Current: https://dornsife.usc.edu/lecture-support-lab/eddy-current/
+Colorado State University, Magnetic Braking: https://www.lsop.colostate.edu/2015/02/20/1160/
+Purdue University, Roller Coaster STEM Content: https://www.purdue.edu/hardware-store-science/wp-content/uploads/2021/06/8.0-Backyard-Roller-Coaster_STEM-Content.pdf

@@ -1,0 +1,32 @@
+Why the Tab on a Drink Can Stays Attached | Engineering Mysteries #74
+
+This tiny metal tab opens a drink can without removing a separate piece of metal. Here is the hidden mechanism. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Opening a can.ogg — stephan; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded can-opening sound, excerpt mixed once beneath narration (illustrative).
+https://commons.wikimedia.org/wiki/File:Opening_a_can.ogg
+
+Stay-on-tab closed.jpg — Rhododendrites; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Stay-on-tab_closed.jpg
+
+Beverage can pull-tab and stay-on-tab.JPG — 三塚; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Beverage_can_pull-tab_and_stay-on-tab.JPG
+
+Beverage can lid--open--viewed from inside..png — Jnychka; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Beverage_can_lid--open--viewed_from_inside..png
+
+Stay-on-tab open.jpg — Rhododendrites; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Stay-on-tab_open.jpg
+
+The Ingenious Design of the Aluminum Beverage Can.webm — Bill Hammack / engineerguy; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:The_Ingenious_Design_of_the_Aluminum_Beverage_Can.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+US patent US8127588B1, stay-on-tab mechanism: https://patents.google.com/patent/US8127588B1/en
+US patent US9884701B2, ecology can end: https://patents.google.com/patent/US9884701B2/en

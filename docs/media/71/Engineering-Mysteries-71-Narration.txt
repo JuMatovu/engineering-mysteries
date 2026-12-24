@@ -1,0 +1,12 @@
+000–005s: This escalator does something most escalators cannot. It turns a corner while carrying people upward.
+005–010s: Ordinary escalators have a straight path with steps travelling along parallel tracks.
+010–015s: A spiral escalator has to rise vertically and turn horizontally at the same time.
+015–020s: The outside edge of a curved path is longer than its inside edge.
+020–025s: Curved escalators need specially shaped steps and grooves suited to the turning path.
+025–030s: Mitsubishi developed a centralized motion method where the center shifts through the transition.
+030–035s: This helps the steps travel smoothly from the level entry into the rising curved section.
+035–040s: The curved configuration generates forces that must be managed by the supporting mechanisms.
+040–045s: Special horizontal rollers are one way the design handles the inward force.
+045–050s: Curved trusses and specially shaped components help the machine fit its unusual three dimensional route.
+050–055s: The result can be a striking, open escalator that follows the building’s curved design.
+055–060s: So a spiral escalator is not simply a bent staircase. It is a completely different engineering challenge.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,610
+This escalator does something most escalators cannot. It turns a corner while carrying people upward.
+
+2
+00:00:05,120 --> 00:00:09,712
+Ordinary escalators have a straight path with steps travelling along parallel tracks.
+
+3
+00:00:10,120 --> 00:00:14,690
+A spiral escalator has to rise vertically and turn horizontally at the same time.
+
+4
+00:00:15,120 --> 00:00:19,693
+The outside edge of a curved path is longer than its inside edge.
+
+5
+00:00:20,120 --> 00:00:24,691
+Curved escalators need specially shaped steps and grooves suited to the turning path.
+
+6
+00:00:25,120 --> 00:00:29,695
+Mitsubishi developed a centralized motion method where the center shifts through the transition.
+
+7
+00:00:30,120 --> 00:00:34,693
+This helps the steps travel smoothly from the level entry into the rising curved section.
+
+8
+00:00:35,120 --> 00:00:39,480
+The curved configuration generates forces that must be managed by the supporting mechanisms.
+
+9
+00:00:40,120 --> 00:00:44,714
+Special horizontal rollers are one way the design handles the inward force.
+
+10
+00:00:45,120 --> 00:00:49,710
+Curved trusses and specially shaped components help the machine fit its unusual three dimensional route.
+
+11
+00:00:50,120 --> 00:00:54,690
+The result can be a striking, open escalator that follows the building’s curved design.
+
+12
+00:00:55,120 --> 00:00:59,698
+So a spiral escalator is not simply a bent staircase. It is a completely different engineering challenge.
+

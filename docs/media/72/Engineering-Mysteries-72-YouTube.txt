@@ -1,0 +1,30 @@
+The Hidden Wear Bars Inside Your Tyres | Engineering Mysteries #72
+
+Have you noticed these tiny rubber bars hidden inside a tyre’s tread grooves? Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Gentle wind after shower accompanied by thunders.ogg — CutSomeSlackenstein; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Gentle_wind_after_shower_accompanied_by_thunders.ogg
+
+Treadwear indicators.jpg — Schumi4ever; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Treadwear_indicators.jpg
+
+TyreDepthGauge.JPG — Simon Speed; CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:TyreDepthGauge.JPG
+
+Localizar indicadores de desgaste.jpg — Carlider; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Localizar_indicadores_de_desgaste.jpg
+
+Tire tread.jpg — Ambiguous @ Flickr; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Tire_tread.jpg
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Michelin, How to interpret tyre wear indicator: https://africa.michelin.com/en/auto/advice/change-tyres/tyre-wear-indicator
+Michelin, tread depth and wear: https://africa.michelin.com/en/auto/advice/change-tyres/check-tyre-tread
+Michelin, uneven wear: https://africa.michelin.com/en/auto/advice/change-tyres/tyre-wear

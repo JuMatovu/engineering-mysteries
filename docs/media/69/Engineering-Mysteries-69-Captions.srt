@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,690
+Some modern elevator banks ask where you are going before you even step inside.
+
+2
+00:00:05,120 --> 00:00:09,691
+This is a real destination control terminal, where riders select their floors.
+
+3
+00:00:10,120 --> 00:00:14,690
+In a busy elevator bank, riders heading to many different floors may share the same car.
+
+4
+00:00:15,120 --> 00:00:19,714
+The first available car can fill with people, then stop at many different floors.
+
+5
+00:00:20,120 --> 00:00:24,695
+Destination dispatch uses the locations and requested destinations to allocate passengers to cars.
+
+6
+00:00:25,120 --> 00:00:29,691
+Riders going to similar floors may be assigned to the same elevator.
+
+7
+00:00:30,120 --> 00:00:34,698
+The terminal tells each rider which elevator to use. It is a planned route.
+
+8
+00:00:35,120 --> 00:00:39,698
+By grouping passengers intelligently, cars may skip floors that other cars serve.
+
+9
+00:00:40,120 --> 00:00:44,770
+The goal is less waiting, shorter average trips and more efficient use of the elevator bank.
+
+10
+00:00:45,120 --> 00:00:49,691
+The actual assignments depend on traffic, car availability and other building needs.
+
+11
+00:00:50,120 --> 00:00:54,710
+Even without making the motor faster, the routing can improve how the building moves people.
+
+12
+00:00:55,120 --> 00:00:59,691
+The real innovation is deciding who rides together before the elevator journey begins.
+

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,520
+This ordinary looking drink carton hides a clever sandwich of materials, each with a different job.
+
+2
+00:00:05,120 --> 00:00:09,690
+In a traditional aseptic carton, paperboard, plastic coatings and a thin metal barrier work together.
+
+3
+00:00:10,120 --> 00:00:14,370
+The thick paperboard provides the carton with enough stiffness to stand up and protect the contents.
+
+4
+00:00:15,120 --> 00:00:19,720
+Thin polymer layers resist moisture, and also let the package seams be joined using heat.
+
+5
+00:00:20,120 --> 00:00:24,430
+A very thin aluminium barrier blocks light and oxygen, helping preserve the food quality.
+
+6
+00:00:25,120 --> 00:00:29,700
+Some newer designs replace that aluminium with alternative barriers. Refrigerated cartons can use different layers.
+
+7
+00:00:30,120 --> 00:00:34,697
+For aseptic filling, the product is treated to achieve commercial sterility, then handled in sterile equipment.
+
+8
+00:00:35,120 --> 00:00:39,800
+The package itself is sterilised as part of the aseptic filling process, not merely washed.
+
+9
+00:00:40,120 --> 00:00:44,710
+The machine forms or opens a package, fills it in sterile conditions, and seals it.
+
+10
+00:00:45,120 --> 00:00:49,693
+This is why certain unopened aseptic packs can stay safe without refrigeration for extended periods.
+
+11
+00:00:50,120 --> 00:00:54,723
+After opening, the protective barrier has been breached. Always follow the storage instructions on that pack.
+
+12
+00:00:55,120 --> 00:00:59,697
+In one humble box, engineers combine structural strength, moisture resistance and an invisible protective barrier.
+

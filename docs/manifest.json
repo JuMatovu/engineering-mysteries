@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 65,
+  "count": 77,
   "episodes": [
     {
       "number": 1,
@@ -4299,6 +4299,858 @@
       "sha256": "97f57ad814b0b22c37562655dcf11d42cb717607cfffde950a3de057ec76d4ca",
       "bytes": 10268713,
       "thumbnail": "media/65/Engineering-Mysteries-65-Thumbnail.jpg"
+    },
+    {
+      "number": 66,
+      "title": "Why Gondolas Slow Down Without Stopping the Cable",
+      "description": "Gondola cabins rush along a cable. Yet passengers can board slowly. How is that possible? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6930636,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-66-Captions.srt",
+          "role": "captions",
+          "size": 1394,
+          "sha256": "d6b52c0f6abf1a287ad1d6382119262f9cc71d205dae5ecad5fb962d111dc081",
+          "episode": 66,
+          "zip_path": "66/Engineering-Mysteries-66-Captions.srt",
+          "url": "media/66/Engineering-Mysteries-66-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-66-Credits.txt",
+          "role": "credits",
+          "size": 1721,
+          "sha256": "22af2a1fb654773eca1fdbd066342630920bbf66dbaeb249dec4876f59ae739d",
+          "episode": 66,
+          "zip_path": "66/Engineering-Mysteries-66-Credits.txt",
+          "url": "media/66/Engineering-Mysteries-66-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-66-Narration.txt",
+          "role": "narration",
+          "size": 1138,
+          "sha256": "d76742caaf6c0c7880788a99656d8458badc5b925fb514a65261001cad2f81aa",
+          "episode": 66,
+          "zip_path": "66/Engineering-Mysteries-66-Narration.txt",
+          "url": "media/66/Engineering-Mysteries-66-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-66-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 381478,
+          "sha256": "8d86f0065041fc405e87b88784d0734c4b352dfeabd8a3200fac140672bcc2de",
+          "episode": 66,
+          "zip_path": "66/Engineering-Mysteries-66-Thumbnail.jpg",
+          "url": "media/66/Engineering-Mysteries-66-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-66-Why-Gondolas-Slow-Down-Without-Stopping-the-Cable.mp4",
+          "role": "video",
+          "size": 6542806,
+          "sha256": "b3683f90f3894d40ee5e40c54cddcbb9666f09abc67949cba72b2181290fd090",
+          "episode": 66,
+          "zip_path": "66/Engineering-Mysteries-66-Why-Gondolas-Slow-Down-Without-Stopping-the-Cable.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-66-Why-Gondolas-Slow-Down-Without-Stopping-the-Cable.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-66-YouTube.txt",
+          "role": "youtube",
+          "size": 2099,
+          "sha256": "fa2ba476fac303199322091761188301d97795ef5402fc73cdbd36374f22f39e",
+          "episode": 66,
+          "zip_path": "66/Engineering-Mysteries-66-YouTube.txt",
+          "url": "media/66/Engineering-Mysteries-66-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/66/Engineering-Mysteries-66-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-66-Why-Gondolas-Slow-Down-Without-Stopping-the-Cable.mp4",
+      "sha256": "b3683f90f3894d40ee5e40c54cddcbb9666f09abc67949cba72b2181290fd090",
+      "bytes": 6542806
+    },
+    {
+      "number": 67,
+      "title": "How Roller Coasters Brake Without Touching",
+      "description": "Some roller coasters slow down using magnetism, without two braking surfaces rubbing together. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7439986,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-67-Captions.srt",
+          "role": "captions",
+          "size": 1445,
+          "sha256": "93a5eb72bd519b8b0f224f58dbfd2f14ba81fbe55d331e7fc5aaa85cebe7b6ec",
+          "episode": 67,
+          "zip_path": "67/Engineering-Mysteries-67-Captions.srt",
+          "url": "media/67/Engineering-Mysteries-67-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-67-Credits.txt",
+          "role": "credits",
+          "size": 1669,
+          "sha256": "69bd9951b65fa593c85307350fce1fa863f6eb47fb0690d3c3b92d4ee308e666",
+          "episode": 67,
+          "zip_path": "67/Engineering-Mysteries-67-Credits.txt",
+          "url": "media/67/Engineering-Mysteries-67-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-67-How-Roller-Coasters-Brake-Without-Touching.mp4",
+          "role": "video",
+          "size": 7196396,
+          "sha256": "2fdae25c5c4daade41498e0b14ff03e302c8e1508241dd83f916f99e7352752b",
+          "episode": 67,
+          "zip_path": "67/Engineering-Mysteries-67-How-Roller-Coasters-Brake-Without-Touching.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-67-How-Roller-Coasters-Brake-Without-Touching.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-67-Narration.txt",
+          "role": "narration",
+          "size": 1189,
+          "sha256": "70b60b48ad6a5dd73123ed9c675384551b57fb30ecb26dd6b4cad980da6755ee",
+          "episode": 67,
+          "zip_path": "67/Engineering-Mysteries-67-Narration.txt",
+          "url": "media/67/Engineering-Mysteries-67-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-67-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 237242,
+          "sha256": "ee7b23903867d4a287b9915fd32c8b43f781e4711aac07cf1dc1b0d25f2602c6",
+          "episode": 67,
+          "zip_path": "67/Engineering-Mysteries-67-Thumbnail.jpg",
+          "url": "media/67/Engineering-Mysteries-67-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-67-YouTube.txt",
+          "role": "youtube",
+          "size": 2045,
+          "sha256": "81f980cf00fcfdf240b6ddd0c9f5c4e751d00c4f3b44245fe0dd145e43a9a42f",
+          "episode": 67,
+          "zip_path": "67/Engineering-Mysteries-67-YouTube.txt",
+          "url": "media/67/Engineering-Mysteries-67-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-67-How-Roller-Coasters-Brake-Without-Touching.mp4",
+      "sha256": "2fdae25c5c4daade41498e0b14ff03e302c8e1508241dd83f916f99e7352752b",
+      "bytes": 7196396,
+      "thumbnail": "media/67/Engineering-Mysteries-67-Thumbnail.jpg"
+    },
+    {
+      "number": 68,
+      "title": "The Elevator Invention That Changed Cities",
+      "description": "In the eighteen fifties, Elisha Otis demonstrated an invention that helped make elevators trustworthy. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6740608,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-68-Captions.srt",
+          "role": "captions",
+          "size": 1505,
+          "sha256": "cad7eefde9049db22ec6284990e5ce1fbf8443182e2ac9bfe9f8a01f3a527bd6",
+          "episode": 68,
+          "zip_path": "68/Engineering-Mysteries-68-Captions.srt",
+          "url": "media/68/Engineering-Mysteries-68-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-68-Credits.txt",
+          "role": "credits",
+          "size": 1974,
+          "sha256": "641ba48e2b65caf4f3255bf4bfb2c39701547c6597079af55d0186443e705085",
+          "episode": 68,
+          "zip_path": "68/Engineering-Mysteries-68-Credits.txt",
+          "url": "media/68/Engineering-Mysteries-68-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-68-Narration.txt",
+          "role": "narration",
+          "size": 1249,
+          "sha256": "daba1dffff8961c5a0b1f6c31b142e195ae92bff5151d08c01d765754a969e34",
+          "episode": 68,
+          "zip_path": "68/Engineering-Mysteries-68-Narration.txt",
+          "url": "media/68/Engineering-Mysteries-68-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-68-The-Elevator-Invention-That-Changed-Cities.mp4",
+          "role": "video",
+          "size": 6088991,
+          "sha256": "22b86cab98ac47bae8b05f2656f18658331e9c95966e4194ea9cd5321d1658be",
+          "episode": 68,
+          "zip_path": "68/Engineering-Mysteries-68-The-Elevator-Invention-That-Changed-Cities.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-68-The-Elevator-Invention-That-Changed-Cities.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-68-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 644531,
+          "sha256": "70cd342060ee11a801a0073e77aa5bb47730be4fdd0d98f9a10fee2d05322e11",
+          "episode": 68,
+          "zip_path": "68/Engineering-Mysteries-68-Thumbnail.jpg",
+          "url": "media/68/Engineering-Mysteries-68-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-68-YouTube.txt",
+          "role": "youtube",
+          "size": 2358,
+          "sha256": "01f94897e51842c9971cf15530dd3d3a14203ac09a3c70bc64b45bca5bd9a038",
+          "episode": 68,
+          "zip_path": "68/Engineering-Mysteries-68-YouTube.txt",
+          "url": "media/68/Engineering-Mysteries-68-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-68-The-Elevator-Invention-That-Changed-Cities.mp4",
+      "sha256": "22b86cab98ac47bae8b05f2656f18658331e9c95966e4194ea9cd5321d1658be",
+      "bytes": 6088991,
+      "thumbnail": "media/68/Engineering-Mysteries-68-Thumbnail.jpg"
+    },
+    {
+      "number": 69,
+      "title": "Why Some Elevators Have No Floor Buttons",
+      "description": "Some modern elevator banks ask where you are going before you even step inside. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 5220242,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-69-Captions.srt",
+          "role": "captions",
+          "size": 1413,
+          "sha256": "56264f750b611e8b598fc3b7931b3952cde47f9f35a03fb49fa5db9d28ec99bb",
+          "episode": 69,
+          "zip_path": "69/Engineering-Mysteries-69-Captions.srt",
+          "url": "media/69/Engineering-Mysteries-69-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-69-Credits.txt",
+          "role": "credits",
+          "size": 1960,
+          "sha256": "2f564e300c1243fc24da026ad954704aad1e55f778cab7dd8c92a14ad244bc74",
+          "episode": 69,
+          "zip_path": "69/Engineering-Mysteries-69-Credits.txt",
+          "url": "media/69/Engineering-Mysteries-69-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-69-Narration.txt",
+          "role": "narration",
+          "size": 1157,
+          "sha256": "4885117c6a189c2dc5bad62dcbd546b9dc5b654cb5618eb07fcbfa2e1461af79",
+          "episode": 69,
+          "zip_path": "69/Engineering-Mysteries-69-Narration.txt",
+          "url": "media/69/Engineering-Mysteries-69-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-69-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 414827,
+          "sha256": "a0af573ff34d39dfa23045f67b624e51b5992d5d42e369ac63970c105071a2f2",
+          "episode": 69,
+          "zip_path": "69/Engineering-Mysteries-69-Thumbnail.jpg",
+          "url": "media/69/Engineering-Mysteries-69-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-69-Why-Some-Elevators-Have-No-Floor-Buttons.mp4",
+          "role": "video",
+          "size": 4798566,
+          "sha256": "e8d5230215a02e130c730ce199a6bd9d45ac7f5d92517b73c9999553aa178e20",
+          "episode": 69,
+          "zip_path": "69/Engineering-Mysteries-69-Why-Some-Elevators-Have-No-Floor-Buttons.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-69-Why-Some-Elevators-Have-No-Floor-Buttons.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-69-YouTube.txt",
+          "role": "youtube",
+          "size": 2319,
+          "sha256": "0918db508a3820e7f39d47c152159cb63cca1ed5eff026315fdae63745b72f45",
+          "episode": 69,
+          "zip_path": "69/Engineering-Mysteries-69-YouTube.txt",
+          "url": "media/69/Engineering-Mysteries-69-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/69/Engineering-Mysteries-69-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-69-Why-Some-Elevators-Have-No-Floor-Buttons.mp4",
+      "sha256": "e8d5230215a02e130c730ce199a6bd9d45ac7f5d92517b73c9999553aa178e20",
+      "bytes": 4798566
+    },
+    {
+      "number": 70,
+      "title": "This Giant Wheel Moves Mountains of Material!",
+      "description": "A rotating bucket wheel moves bulk material continuously. Learn why the huge wheel is covered with buckets, how material transfers to conveyor belts, and the difference between open-pit bucket-wheel excavators and stockyard reclaimers. With authentic drone footage and animated engineering diagrams, learn how these systems move vast volumes. Germany's Hambach mine reports capacity of up to 240,000 solid cubic metres a day for giant excavators; this is a separate example, not a rating or location claim for the filmed machine.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9981457,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-70-Captions.srt",
+          "role": "captions",
+          "size": 1415,
+          "sha256": "e96197adf8b4d283f56a66c6f79287567e4f582271c3637b5237a46fa46a37b2",
+          "episode": 70,
+          "zip_path": "70/Engineering-Mysteries-70-Captions.srt",
+          "url": "media/70/Engineering-Mysteries-70-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-70-Credits.txt",
+          "role": "credits",
+          "size": 2319,
+          "sha256": "af10ec9bde88d35948fd452537c9db60931c875062c8fe9d228989076eb596a5",
+          "episode": 70,
+          "zip_path": "70/Engineering-Mysteries-70-Credits.txt",
+          "url": "media/70/Engineering-Mysteries-70-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-70-How-Giant-Bucket-Wheels-Move-Mountains.mp4",
+          "role": "video",
+          "size": 9590566,
+          "sha256": "f699c8af14dc04c7e66bce8a93493d7eada64821121fb839f513147d765623a7",
+          "episode": 70,
+          "zip_path": "70/Engineering-Mysteries-70-How-Giant-Bucket-Wheels-Move-Mountains.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-70-How-Giant-Bucket-Wheels-Move-Mountains.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-70-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 386194,
+          "sha256": "490421839c3f0b71b924a8adac9743602059fe14848940b73eda7c655480fb61",
+          "episode": 70,
+          "zip_path": "70/Engineering-Mysteries-70-Thumbnail.jpg",
+          "url": "media/70/Engineering-Mysteries-70-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-70-YouTube.txt",
+          "role": "youtube",
+          "size": 963,
+          "sha256": "aa28ba48c719a57032f97a94b2c62618c7325a2cf08dfa08b6234b11d9efec63",
+          "episode": 70,
+          "zip_path": "70/Engineering-Mysteries-70-YouTube.txt",
+          "url": "media/70/Engineering-Mysteries-70-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-70-How-Giant-Bucket-Wheels-Move-Mountains.mp4",
+      "sha256": "f699c8af14dc04c7e66bce8a93493d7eada64821121fb839f513147d765623a7",
+      "bytes": 9590566,
+      "thumbnail": "media/70/Engineering-Mysteries-70-Thumbnail.jpg"
+    },
+    {
+      "number": 71,
+      "title": "How Can an Escalator Turn a Corner?",
+      "description": "This escalator does something most escalators cannot. It turns a corner while carrying people upward. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 5516459,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-71-Captions.srt",
+          "role": "captions",
+          "size": 1478,
+          "sha256": "50b047e59ebfab2a4bfaf33d1517be8a670a1aa85fecda8f1685dd754e426922",
+          "episode": 71,
+          "zip_path": "71/Engineering-Mysteries-71-Captions.srt",
+          "url": "media/71/Engineering-Mysteries-71-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-71-Credits.txt",
+          "role": "credits",
+          "size": 1892,
+          "sha256": "e745efaf215a4a3d3be384adbf5c70629980a1cc0fe3c12702037012ccab89c5",
+          "episode": 71,
+          "zip_path": "71/Engineering-Mysteries-71-Credits.txt",
+          "url": "media/71/Engineering-Mysteries-71-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-71-How-Spiral-Escalators-Turn.mp4",
+          "role": "video",
+          "size": 4922426,
+          "sha256": "84d849680d09eef8a2e4914ef1c773a58d5092b0d193a24a51e6c658934da42f",
+          "episode": 71,
+          "zip_path": "71/Engineering-Mysteries-71-How-Spiral-Escalators-Turn.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-71-How-Spiral-Escalators-Turn.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-71-Narration.txt",
+          "role": "narration",
+          "size": 1222,
+          "sha256": "500a17da5c91459f6af704c6ceaa7c60bfe1fddb45f02c962ad715160284d374",
+          "episode": 71,
+          "zip_path": "71/Engineering-Mysteries-71-Narration.txt",
+          "url": "media/71/Engineering-Mysteries-71-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-71-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 587170,
+          "sha256": "5a05303a027d23cc1c63d50ee95ce42bd93a37bd3bf9a6663f0287fe14024ca6",
+          "episode": 71,
+          "zip_path": "71/Engineering-Mysteries-71-Thumbnail.jpg",
+          "url": "media/71/Engineering-Mysteries-71-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-71-YouTube.txt",
+          "role": "youtube",
+          "size": 2271,
+          "sha256": "8d7bdc703d1b1cc35b6d399faf3fce5e4b85e7e86382b01a19444acff866ee31",
+          "episode": 71,
+          "zip_path": "71/Engineering-Mysteries-71-YouTube.txt",
+          "url": "media/71/Engineering-Mysteries-71-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-71-How-Spiral-Escalators-Turn.mp4",
+      "sha256": "84d849680d09eef8a2e4914ef1c773a58d5092b0d193a24a51e6c658934da42f",
+      "bytes": 4922426,
+      "thumbnail": "media/71/Engineering-Mysteries-71-Thumbnail.jpg"
+    },
+    {
+      "number": 72,
+      "title": "The Hidden Wear Bars Inside Your Tyres",
+      "description": "Have you noticed these tiny rubber bars hidden inside a tyre’s tread grooves? Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 3776217,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-72-Captions.srt",
+          "role": "captions",
+          "size": 1505,
+          "sha256": "b91ea06645ab302a76f440caaef697e85e54519f225f2f32bf4bac502fca44d3",
+          "episode": 72,
+          "zip_path": "72/Engineering-Mysteries-72-Captions.srt",
+          "url": "media/72/Engineering-Mysteries-72-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-72-Credits.txt",
+          "role": "credits",
+          "size": 2169,
+          "sha256": "4ad0100e9f1eadcb830cec53408b80bff303cc521f38ce1cd7b3f4d031bb0e70",
+          "episode": 72,
+          "zip_path": "72/Engineering-Mysteries-72-Credits.txt",
+          "url": "media/72/Engineering-Mysteries-72-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-72-Hidden-Tyre-Wear-Bars.mp4",
+          "role": "video",
+          "size": 3383119,
+          "sha256": "8b3d0be0b2bf358c6ee3db9da57e4116c511523902e1a82a25813e734d843e78",
+          "episode": 72,
+          "zip_path": "72/Engineering-Mysteries-72-Hidden-Tyre-Wear-Bars.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-72-Hidden-Tyre-Wear-Bars.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-72-Narration.txt",
+          "role": "narration",
+          "size": 1249,
+          "sha256": "b0c8d5dd5401d77f5ae7105f6fdd25f0d8241e529135d1af393f14619786e686",
+          "episode": 72,
+          "zip_path": "72/Engineering-Mysteries-72-Narration.txt",
+          "url": "media/72/Engineering-Mysteries-72-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-72-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 385646,
+          "sha256": "3502ff52f699ca8e30c989806a2715139bfe89442acab474164b0b648451e5ef",
+          "episode": 72,
+          "zip_path": "72/Engineering-Mysteries-72-Thumbnail.jpg",
+          "url": "media/72/Engineering-Mysteries-72-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-72-YouTube.txt",
+          "role": "youtube",
+          "size": 2529,
+          "sha256": "c2a09fc1c0b179804a99bf2329469b544026a3c1264b4d53bbcdfb07d3dbf654",
+          "episode": 72,
+          "zip_path": "72/Engineering-Mysteries-72-YouTube.txt",
+          "url": "media/72/Engineering-Mysteries-72-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-72-Hidden-Tyre-Wear-Bars.mp4",
+      "sha256": "8b3d0be0b2bf358c6ee3db9da57e4116c511523902e1a82a25813e734d843e78",
+      "bytes": 3383119,
+      "thumbnail": "media/72/Engineering-Mysteries-72-Thumbnail.jpg"
+    },
+    {
+      "number": 73,
+      "title": "Why Manhole Covers Are Round",
+      "description": "These heavy metal circles are everywhere. But their round shape hides a clever safety advantage. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 5646033,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-73-Captions.srt",
+          "role": "captions",
+          "size": 1508,
+          "sha256": "48d3b83f634900f7f41b41f3f8e5bfa6bb5ab3605182bafcb12fd7159d3d30d1",
+          "episode": 73,
+          "zip_path": "73/Engineering-Mysteries-73-Captions.srt",
+          "url": "media/73/Engineering-Mysteries-73-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-73-Credits.txt",
+          "role": "credits",
+          "size": 2180,
+          "sha256": "e7f83c5014ea305128e012e8b19b73768d783ca248e1fa189f4ed62c426ee7c8",
+          "episode": 73,
+          "zip_path": "73/Engineering-Mysteries-73-Credits.txt",
+          "url": "media/73/Engineering-Mysteries-73-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-73-Narration.txt",
+          "role": "narration",
+          "size": 1252,
+          "sha256": "0c0de4ad54b2d347a3eb3414833b8c8358f94e665bf21e19d4bf4f6ff9ce110d",
+          "episode": 73,
+          "zip_path": "73/Engineering-Mysteries-73-Narration.txt",
+          "url": "media/73/Engineering-Mysteries-73-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-73-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 642705,
+          "sha256": "fe09d95dc0562f8aa6116e42fc89508a171d7b286dfb9ab0e6e91135e7fc0dab",
+          "episode": 73,
+          "zip_path": "73/Engineering-Mysteries-73-Thumbnail.jpg",
+          "url": "media/73/Engineering-Mysteries-73-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-73-Why-Manhole-Covers-Are-Round.mp4",
+          "role": "video",
+          "size": 4995841,
+          "sha256": "c980024f7a4b190e3f5fd807033599b705c287556b0784dece1e400c10f06158",
+          "episode": 73,
+          "zip_path": "73/Engineering-Mysteries-73-Why-Manhole-Covers-Are-Round.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-73-Why-Manhole-Covers-Are-Round.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-73-YouTube.txt",
+          "role": "youtube",
+          "size": 2547,
+          "sha256": "c413f3fee90337f337d09f0ac04bc90d27d29c12d152c302894397cfb370d792",
+          "episode": 73,
+          "zip_path": "73/Engineering-Mysteries-73-YouTube.txt",
+          "url": "media/73/Engineering-Mysteries-73-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/73/Engineering-Mysteries-73-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-73-Why-Manhole-Covers-Are-Round.mp4",
+      "sha256": "c980024f7a4b190e3f5fd807033599b705c287556b0784dece1e400c10f06158",
+      "bytes": 4995841
+    },
+    {
+      "number": 74,
+      "title": "Why the Tab on a Drink Can Stays Attached",
+      "description": "This tiny metal tab opens a drink can without removing a separate piece of metal. Here is the hidden mechanism. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 4075974,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-74-Captions.srt",
+          "role": "captions",
+          "size": 1539,
+          "sha256": "efe36f7295eb1c7a080b0244e56737e621a73be9b5f5b31224e302e9e0e01ebe",
+          "episode": 74,
+          "zip_path": "74/Engineering-Mysteries-74-Captions.srt",
+          "url": "media/74/Engineering-Mysteries-74-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-74-Credits.txt",
+          "role": "credits",
+          "size": 2365,
+          "sha256": "191c2214fa348567a208e149588d668d2b3c48e4d2d84f74e28cde708d348327",
+          "episode": 74,
+          "zip_path": "74/Engineering-Mysteries-74-Credits.txt",
+          "url": "media/74/Engineering-Mysteries-74-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-74-Drink-Can-Stay-Tab.mp4",
+          "role": "video",
+          "size": 3720849,
+          "sha256": "4770f09d0d9bcf5db9f49b96f0a9ac4f1b2d75d08e60dd814324493d4812cd87",
+          "episode": 74,
+          "zip_path": "74/Engineering-Mysteries-74-Drink-Can-Stay-Tab.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-74-Drink-Can-Stay-Tab.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-74-Narration.txt",
+          "role": "narration",
+          "size": 1283,
+          "sha256": "2b13592759e5566331082195862d1a9254768fd06bf41e4a110f90e26277c5ff",
+          "episode": 74,
+          "zip_path": "74/Engineering-Mysteries-74-Narration.txt",
+          "url": "media/74/Engineering-Mysteries-74-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-74-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 347178,
+          "sha256": "bd4ea473cb928fe19d0c66704345fc1c03faee7c700fb4dceb7f93cbcc9fe32c",
+          "episode": 74,
+          "zip_path": "74/Engineering-Mysteries-74-Thumbnail.jpg",
+          "url": "media/74/Engineering-Mysteries-74-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-74-YouTube.txt",
+          "role": "youtube",
+          "size": 2760,
+          "sha256": "dcd3218d1657a914b65a880762eb6034fc4108f8321cc4d398ad90b89b6da96e",
+          "episode": 74,
+          "zip_path": "74/Engineering-Mysteries-74-YouTube.txt",
+          "url": "media/74/Engineering-Mysteries-74-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-74-Drink-Can-Stay-Tab.mp4",
+      "sha256": "4770f09d0d9bcf5db9f49b96f0a9ac4f1b2d75d08e60dd814324493d4812cd87",
+      "bytes": 3720849,
+      "thumbnail": "media/74/Engineering-Mysteries-74-Thumbnail.jpg"
+    },
+    {
+      "number": 75,
+      "title": "Why Drink Cartons Hide So Many Layers",
+      "description": "An aseptic drink carton is a layered structure. Traditional aseptic cartons combine paperboard, polymers and thin foil. Learn the science with real footage and original animated diagrams.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7076422,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Captions.srt",
+          "role": "captions",
+          "size": 1612,
+          "sha256": "db160dc6ca761b5a057a070e5f9ae3669d5630626091ef6e9545c245032d46f6",
+          "episode": 75,
+          "zip_path": "75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Captions.srt",
+          "url": "media/75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Credits.txt",
+          "role": "credits",
+          "size": 2156,
+          "sha256": "0e00cbdbccd98fec6b1f15bb114172a592a5e5168bc3fde34d812d3d06d582e1",
+          "episode": 75,
+          "zip_path": "75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Credits.txt",
+          "url": "media/75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 357516,
+          "sha256": "3b4af4922a551ef392b884c521d4536445ebcc01f94974d128d29bc519fff96d",
+          "episode": 75,
+          "zip_path": "75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Thumbnail.jpg",
+          "url": "media/75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-YouTube.txt",
+          "role": "youtube",
+          "size": 2528,
+          "sha256": "6be0f9b0fe608e144b608d1a12d83b010ac4d86f2370362e030e9cb59c0ab34e",
+          "episode": 75,
+          "zip_path": "75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-YouTube.txt",
+          "url": "media/75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers.mp4",
+          "role": "video",
+          "size": 6712610,
+          "sha256": "824678ba35b170e5b46d09b884033fe8aa98fa9660df585673328d1df6af4f9e",
+          "episode": 75,
+          "zip_path": "75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers.mp4"
+        }
+      ],
+      "thumbnail": "media/75/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-75-Why-Drink-Cartons-Hide-So-Many-Layers.mp4",
+      "sha256": "824678ba35b170e5b46d09b884033fe8aa98fa9660df585673328d1df6af4f9e",
+      "bytes": 6712610
+    },
+    {
+      "number": 76,
+      "title": "How Flat Cardboard Becomes a Strong Box",
+      "description": "A cardboard box starts as a flat engineered sheet. Corrugated board has a wavy inner layer. Learn the science with real footage and original animated diagrams.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7207969,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Captions.srt",
+          "role": "captions",
+          "size": 1512,
+          "sha256": "61173cf7763310d14247c3a3de9c52bfaccfc844b3afd750cc1e633255399488",
+          "episode": 76,
+          "zip_path": "76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Captions.srt",
+          "url": "media/76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Credits.txt",
+          "role": "credits",
+          "size": 2140,
+          "sha256": "15268030d97dad8ed8d5766140f5f0cd2e8f72fa04d8220b232c3a42700289dc",
+          "episode": 76,
+          "zip_path": "76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Credits.txt",
+          "url": "media/76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 359624,
+          "sha256": "e83b7658d937114836413a30ae40a5ca44fa5f0f75e8ecd1b8822821b34f2cc9",
+          "episode": 76,
+          "zip_path": "76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Thumbnail.jpg",
+          "url": "media/76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-YouTube.txt",
+          "role": "youtube",
+          "size": 2490,
+          "sha256": "cb4ba5dd3c3c9390f79c345e346f2063bfdab71c08bef8aa8f2fe317cd0f8be9",
+          "episode": 76,
+          "zip_path": "76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-YouTube.txt",
+          "url": "media/76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box.mp4",
+          "role": "video",
+          "size": 6842203,
+          "sha256": "921eeecea722793a71d4e3e48de75933da28cc0c265dfe94bece8ff0b8130d2c",
+          "episode": 76,
+          "zip_path": "76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box.mp4"
+        }
+      ],
+      "thumbnail": "media/76/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-76-How-Flat-Cardboard-Becomes-a-Strong-Box.mp4",
+      "sha256": "921eeecea722793a71d4e3e48de75933da28cc0c265dfe94bece8ff0b8130d2c",
+      "bytes": 6842203
+    },
+    {
+      "number": 77,
+      "title": "How Clay Becomes Ceramic Tiles",
+      "description": "Ceramic tiles begin as a blend of natural minerals. Clay, feldspar and other ingredients are ground and blended. Learn the science with real footage and original animated diagrams.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9171561,
+      "archive": "engineering-mysteries-archive-08",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Captions.srt",
+          "role": "captions",
+          "size": 1634,
+          "sha256": "f80af3b08e7a4afe8f0211c8d0864f3fc2ea5707c839533bb57a9061ea705043",
+          "episode": 77,
+          "zip_path": "77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Captions.srt",
+          "url": "media/77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Credits.txt",
+          "role": "credits",
+          "size": 1896,
+          "sha256": "fc1a969d24be9c77f5f7d518c2349641492031c2172ed095a0a23d04808af3e7",
+          "episode": 77,
+          "zip_path": "77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Credits.txt",
+          "url": "media/77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 445759,
+          "sha256": "c866cade15ccffd422ea467950847f16521416c67f78df4e55ca7f3c8b63c8a3",
+          "episode": 77,
+          "zip_path": "77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Thumbnail.jpg",
+          "url": "media/77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-YouTube.txt",
+          "role": "youtube",
+          "size": 2253,
+          "sha256": "5cb084225bc55769314a73a22cf74798dcb01b6c58fdcb49b7090ed3246f8c94",
+          "episode": 77,
+          "zip_path": "77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-YouTube.txt",
+          "url": "media/77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles.mp4",
+          "role": "video",
+          "size": 8720019,
+          "sha256": "ec7ae9cb1f4e4105d5b268c99b41069247172f1abda57eaf7f12a08215d4d788",
+          "episode": 77,
+          "zip_path": "77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles.mp4"
+        }
+      ],
+      "thumbnail": "media/77/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles.mp4",
+      "sha256": "ec7ae9cb1f4e4105d5b268c99b41069247172f1abda57eaf7f12a08215d4d788",
+      "bytes": 8720019
     }
   ],
   "archives": [
@@ -4463,6 +5315,32 @@
         63,
         64,
         65
+      ]
+    },
+    {
+      "number": 8,
+      "repo": "engineering-mysteries-archive-08",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-08.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-Archive-08.zip",
+      "zip_sha256": "669c37b73ec92728367a1e9e5c718963e82ec30665deefffe6b51747f4552f5e",
+      "zip_bytes": 78829246,
+      "source_bytes": 78783564,
+      "release_bytes": 152343638,
+      "files": 68,
+      "episodes": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77
       ]
     }
   ]

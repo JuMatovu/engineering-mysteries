@@ -1,0 +1,25 @@
+Why Gondolas Slow Down Without Stopping the Cable | Engineering Mysteries #66
+
+Gondola cabins rush along a cable. Yet passengers can board slowly. How is that possible? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+WWS Escalator.ogg — Work With Sounds / La Fonderie; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:WWS_Escalator.ogg
+
+Cable Car Singapore - August 2023.webm — Anass Sedrati; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Cable_Car_Singapore_-_August_2023.webm
+
+Brauneck-Bergbahn-04.jpg — AHert; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Brauneck-Bergbahn-04.jpg
+
+Video Talfahrt Seilbahn Koblenz 2011.webm — Holger Weinandt; CC BY-SA 3.0 DE (https://creativecommons.org/licenses/by-sa/3.0/de/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Video_Talfahrt_Seilbahn_Koblenz_2011.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Doppelmayr, Detachable Gondola Lifts: https://www.doppelmayr.com/wp-content/uploads/2023/04/Detachable-Gondola-Lifts-EN.pdf

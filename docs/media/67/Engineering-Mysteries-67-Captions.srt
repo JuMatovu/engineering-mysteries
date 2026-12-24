@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,760
+Some roller coasters slow down using magnetism, without two braking surfaces rubbing together.
+
+2
+00:00:05,120 --> 00:00:09,712
+A fast train carries kinetic energy. Slowing it down means removing that energy.
+
+3
+00:00:10,120 --> 00:00:14,694
+Here is a real magnetic braking assembly on a steel roller coaster.
+
+4
+00:00:15,120 --> 00:00:19,300
+When a conductor moves through a magnetic field, electrical currents can form inside the metal.
+
+5
+00:00:20,120 --> 00:00:24,710
+These looping electrical currents are called eddy currents. They create their own magnetic field.
+
+6
+00:00:25,120 --> 00:00:29,711
+That magnetic interaction opposes the relative motion, slowing the moving conductor.
+
+7
+00:00:30,120 --> 00:00:34,510
+Electrical resistance converts some of the train’s kinetic energy into heat in the conductor.
+
+8
+00:00:35,120 --> 00:00:39,630
+The braking force comes from electromagnetic interaction, not a friction pad pressing against a wheel.
+
+9
+00:00:40,120 --> 00:00:44,697
+In many designs, the magnetic drag is stronger at higher speeds and fades near rest.
+
+10
+00:00:45,120 --> 00:00:49,690
+Additional brakes may be used for stopping fully or holding the train stationary.
+
+11
+00:00:50,120 --> 00:00:54,711
+Eddy current braking is a practical application of electromagnetic induction.
+
+12
+00:00:55,120 --> 00:00:59,714
+The forces are invisible, but the disappearing motion becomes measurable heat.
+

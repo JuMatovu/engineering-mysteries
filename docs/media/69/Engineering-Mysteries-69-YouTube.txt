@@ -1,0 +1,26 @@
+Why Some Elevators Have No Floor Buttons | Engineering Mysteries #69
+
+Some modern elevator banks ask where you are going before you even step inside. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Elevator ride.ogg — stephan / PDSounds; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Elevator_ride.ogg
+
+Destination control elevator display.jpg — Edward Orde; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Destination_control_elevator_display.jpg
+
+Wilhelminatoren elevator 112408.webm — Quahadi; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Wilhelminatoren_elevator_112408.webm
+
+1021 O Street, Sacramento Capitol Annex Swing Space elevator destination dispatch panel.jpg — Alfred Twu; CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:1021_O_Street%2C_Sacramento_Capitol_Annex_Swing_Space_elevator_destination_dispatch_panel.jpg
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Schindler PORT: https://www.schindler.com/en/elevators/destination-control/port-elevator.html
+Schindler destination dispatch modernization: https://www.schindler.com/en/media/news-press-releases/successful-elevator-modernization-in-pittsburgh.html

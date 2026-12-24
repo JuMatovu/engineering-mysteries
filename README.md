@@ -2,7 +2,7 @@
 
 [Open the public video library](https://jumatovu.github.io/engineering-mysteries/)
 
-65 narrated 60-second engineering documentaries, vertical 1080×1920 at 60 fps, real footage where available, captions and credits. The original MP4s are archived byte-for-byte.
+77 narrated 60-second engineering documentaries, vertical 1080×1920 at 60 fps, real footage where available, captions and credits. The original MP4s are archived byte-for-byte.
 
 - [Archive 01](https://github.com/JuMatovu/engineering-mysteries-archive-01) — 14 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-Archive-01.zip)
 - [Archive 02](https://github.com/JuMatovu/engineering-mysteries-archive-02) — 12 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-Archive-02.zip)
@@ -11,5 +11,6 @@
 - [Archive 05](https://github.com/JuMatovu/engineering-mysteries-archive-05) — 9 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-Archive-05.zip)
 - [Archive 06](https://github.com/JuMatovu/engineering-mysteries-archive-06) — 8 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-Archive-06.zip)
 - [Archive 07](https://github.com/JuMatovu/engineering-mysteries-archive-07) — 8 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-Archive-07.zip)
+- [Archive 08](https://github.com/JuMatovu/engineering-mysteries-archive-08) — 12 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-Archive-08.zip)
 
 Checksums and manifest: [docs/SHA256SUMS.txt](docs/SHA256SUMS.txt), [docs/manifest.json](docs/manifest.json).

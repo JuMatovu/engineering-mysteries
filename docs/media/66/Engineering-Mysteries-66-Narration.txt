@@ -1,0 +1,12 @@
+000–005s: Gondola cabins rush along a cable. Yet passengers can board slowly. How is that possible?
+005–010s: The haul rope moves continuously around the system, carrying cabins between stations.
+010–015s: If every cabin stayed attached, the station would have to operate at the same speed.
+015–020s: Many modern gondolas use a detachable grip to separate the cabin from the moving rope.
+020–025s: Inside the station, the cabin travels along a separate rail while the rope continues moving.
+025–030s: The cabin slows to a crawl for comfortable boarding and unloading.
+030–035s: Other cabins can continue moving rapidly along the mountain, even while one cabin boards.
+035–040s: The station machinery brings the departing cabin back towards the speed of the rope.
+040–045s: The grip reconnects under controlled conditions, and the cabin leaves the station.
+045–050s: The same principle works for ski resorts and urban cable transport.
+050–055s: This approach keeps passengers moving without stopping the entire line for each cabin.
+055–060s: Fast travel and slow boarding can coexist, because the cabins can detach.

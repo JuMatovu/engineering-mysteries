@@ -1,0 +1,34 @@
+How Flat Cardboard Becomes a Strong Box | Engineering Mysteries #76
+
+A cardboard box starts as a flat engineered sheet. Corrugated board has a wavy inner layer. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Cardboard #Packaging #Manufacturing
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 76
+How Flat Cardboard Becomes a Strong Box
+
+Scientific/engineering references:
+https://www.smurfitwestrock.com/products/packaging/corrugated/corrugated-boxes
+https://www.smurfitwestrock.com/uk/products/packaging/protective/fanfold
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• box.jpg: ArnoldReinhold — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Box.agr.jpg
+• conveyor.jpg: SimónK — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:American_boxes.jpg
+• factory.jpg: Ganesh Dhamodkar — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Manufacturing_of_Corrugated_Paper.jpg
+• flute.jpg: Richard Wheeler (Zephyris) — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Corrugated_Cardboard.JPG
+• fold.jpg: SimónK — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Casemaker.jpg
+• sheet.jpg: Streetsoda — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:Corrugated_cardboard_on_conveyor.jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded machinery ambience: Work With Sounds / Technical Museum of Slovenia; Boštjan Troha, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

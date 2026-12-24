@@ -1,0 +1,27 @@
+The Elevator Invention That Changed Cities | Engineering Mysteries #68
+
+In the eighteen fifties, Elisha Otis demonstrated an invention that helped make elevators trustworthy. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Elevator ride.ogg — stephan / PDSounds; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Elevator_ride.ogg
+
+Elisha OTIS 1854.jpg — Unknown historical illustrator; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Elisha_OTIS_1854.jpg
+
+Elisha Otis's Elevator Patent Drawing - NARA - 305889.jpg — Elisha Graves Otis / US National Archives; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg
+
+Going down in an elevator shaft .webm — Uwe Brodrecht; CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Going_down_in_an_elevator_shaft_.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Otis History: https://www.otis.com/en/company/about-us/history
+Otis High-Rise Elevator Safety Systems: https://www.otis.com/tools-resources/high-rise-safety-systems
+US National Archives patent drawing: https://commons.wikimedia.org/wiki/File:Elisha_Otis%27s_Elevator_Patent_Drawing_-_NARA_-_305889.jpg
