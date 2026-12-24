@@ -1,0 +1,27 @@
+Your electronics depend on an intricate network of copper paths. Those paths exist before any electronic component is attached.
+
+A printed circuit board starts as an insulating base with sheets of conductive copper. Its structure supports and connects components.
+
+Engineers design each connection on a computer. Their digital layout becomes the pattern for the copper tracks.
+
+A photosensitive layer can define which areas of copper are protected during processing. The exact technologies vary between factories.
+
+An industrial etching stage removes the unwanted copper, revealing a conductive network of thin traces and connection pads.
+
+These real etched tracks demonstrate how the conductive pattern remains on a supporting substrate, without a bundle of wires.
+
+Multilayer boards contain additional copper networks separated by insulating layers, bonded together into a single panel.
+
+Manufacturing equipment creates precisely positioned holes, some of which connect different conductive layers.
+
+Copper plating can make designated holes conductive. This actual factory equipment performs a stage of that copper plating process.
+
+A protective solder mask covers most of the tracks while leaving connection areas available. It often appears green, but other colors exist.
+
+A printed legend helps identify component locations. The board is then profiled to the shape required by the design.
+
+Electrical testing can detect unintended connections or broken copper paths before boards leave the fabrication plant.
+
+Only after bare-board fabrication does a separate assembly process populate the board with components, as shown in this photograph.
+
+Behind the finished device lies an engineered road network. Every copper path is there to carry signals or electrical power.

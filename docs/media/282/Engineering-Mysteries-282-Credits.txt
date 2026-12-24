@@ -1,0 +1,24 @@
+Engineering Mysteries 282 — How Silicon Wafers Get a Mirror Finish
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL SOURCES
+Silicon wafer.jpg — Inductiveload. Public domain.
+https://commons.wikimedia.org/wiki/File:Silicon_wafer.jpg
+Monocrystalline silicon ingot.jpg — ArticCynda. CC0 https://creativecommons.org/publicdomain/zero/1.0/.
+https://commons.wikimedia.org/wiki/File:Monocrystalline_silicon_ingot.jpg
+NIST research chemical mechanical polisher — NIST. Public domain U.S. government work; no endorsement.
+https://www.nist.gov/image/cmpjpg-0
+Silicon wafer with mirror finish.jpg — NASA Glenn Research Center. Public domain.
+https://commons.wikimedia.org/wiki/File:Silicon_wafer_with_mirror_finish.jpg
+Post-CMP wafer cleaner — NIST. Public domain U.S. government work; no endorsement.
+https://www.nist.gov/image/post-cmp-wafer-cleanerjpg
+Boulder MicroFab wafer inspection — NIST. Public domain U.S. government work; no endorsement.
+https://www.nist.gov/image/cleanroom-schmidtjpg
+12-inch silicon wafer.jpg — Peellden. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:12-inch_silicon_wafer.jpg
+
+FACT SOURCES
+SUMCO production processes: https://www.sumcosi.com/english/products/process/
+NIST research polisher: https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-ipec-472-chemical-mechanical-polisher-cmp
+NIST post-CMP cleaning: https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-gnp-412s-post-cmp-wafer-cleaner

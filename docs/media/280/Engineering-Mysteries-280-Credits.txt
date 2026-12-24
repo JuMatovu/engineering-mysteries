@@ -1,0 +1,24 @@
+Engineering Mysteries 280 — How Printed Circuit Boards Become Copper Road Networks
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+
+VISUAL SOURCES
+Aupcb.jpg — Ulfbastel. Public domain.
+https://commons.wikimedia.org/wiki/File:Aupcb.jpg
+Actual circuit board close-up factory footage, source audio muted — Video Kickstarter. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/close-up-shot-of-a-circuit-board-2376984/
+Circuit board successfully etched.jpg — Filip Dominec. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:Circuit_board_successfully_etched.jpg
+Circuit board drilling.jpg — Filip Dominec. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:Circuit_board_drilling.jpg
+PCB copper layer electroplating machine.jpg — Swoolverton. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:PCB_copper_layer_electroplating_machine.jpg
+Machine places components on a circuit board during manufacturing in a factory environment.jpg — Shixart1985. CC BY 2.0 https://creativecommons.org/licenses/by/2.0/.
+https://commons.wikimedia.org/wiki/File:Machine_places_components_on_a_circuit_board_during_manufacturing_in_a_factory_environment.jpg
+
+FACT SOURCES
+Eurocircuits bare board manufacturing sequence: https://www.eurocircuits.com/technical-guidelines/pcb-manufacturing-technology/making-a-pcb-pcb-manufacture-step-by-step/
+Eurocircuits verification during production: https://www.eurocircuits.com/technical-guidelines/quality/during-production/
+Eurocircuits distinction between bare boards and assembly: https://www.eurocircuits.com/technical-guidelines/assembly-manufacturing-technology/

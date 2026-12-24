@@ -1,0 +1,132 @@
+1
+00:00:00,120 --> 00:00:02,809
+Why do modern cars sometimes crumple dramatically in
+
+2
+00:00:02,809 --> 00:00:06,170
+a crash, even though engineers try to make them safer?
+
+3
+00:00:06,490 --> 00:00:08,845
+This is genuine laboratory crash test footage.
+
+4
+00:00:08,845 --> 00:00:12,545
+Watch how the front of the vehicle deforms against a barrier.
+
+5
+00:00:12,866 --> 00:00:16,182
+The deformation is not entirely accidental.
+
+6
+00:00:16,182 --> 00:00:20,052
+Many vehicles incorporate deliberately designed energy-absorbing regions.
+
+7
+00:00:20,372 --> 00:00:23,854
+A moving car possesses kinetic energy. During an impact,
+
+8
+00:00:23,854 --> 00:00:26,561
+that energy must be transferred or transformed.
+
+9
+00:00:26,882 --> 00:00:30,253
+If a vehicle stops over an extremely short distance,
+
+10
+00:00:30,253 --> 00:00:32,126
+deceleration can be especially severe.
+
+11
+00:00:32,446 --> 00:00:35,488
+Controlled deformation can increase the stopping distance and
+
+12
+00:00:35,488 --> 00:00:38,530
+change the time over which the vehicle slows.
+
+13
+00:00:38,850 --> 00:00:42,038
+Some structural components are designed to fold and
+
+14
+00:00:42,038 --> 00:00:45,226
+deform progressively, absorbing part of the impact energy.
+
+15
+00:00:45,546 --> 00:00:47,603
+These regions are often called crumple zones,
+
+16
+00:00:47,603 --> 00:00:50,542
+and they may be built into the front and rear.
+
+17
+00:00:50,863 --> 00:00:54,204
+Engineers aim to keep the passenger compartment structurally
+
+18
+00:00:54,204 --> 00:00:56,709
+stable while the surrounding regions deform.
+
+19
+00:00:57,030 --> 00:01:00,036
+That compartment is sometimes called a safety cage.
+
+20
+00:01:00,036 --> 00:01:03,042
+Its purpose is to help preserve survival space.
+
+21
+00:01:03,362 --> 00:01:06,199
+Seat belts and airbags manage the motion of
+
+22
+00:01:06,199 --> 00:01:09,036
+occupants inside that space during a severe crash.
+
+23
+00:01:09,357 --> 00:01:12,258
+The way a vehicle deforms depends on the
+
+24
+00:01:12,258 --> 00:01:15,158
+impact direction, speed, vehicle structure and object struck.
+
+25
+00:01:15,479 --> 00:01:19,922
+Actual laboratory crash tests allow engineers to measure deformation,
+
+26
+00:01:19,922 --> 00:01:23,378
+acceleration and dummy response under controlled conditions.
+
+27
+00:01:23,698 --> 00:01:26,586
+The damaged metal of a test vehicle can
+
+28
+00:01:26,586 --> 00:01:29,474
+reveal how energy absorption and structural design performed.
+
+29
+00:01:29,795 --> 00:01:33,296
+No crumple zone guarantees safety in every crash.
+
+30
+00:01:33,296 --> 00:01:36,796
+Real conditions may exceed the system's design capabilities.
+
+31
+00:01:37,117 --> 00:01:40,130
+The central design challenge is not to make
+
+32
+00:01:40,130 --> 00:01:43,143
+the entire car indestructible, but to manage deformation
+
+33
+00:01:43,143 --> 00:01:44,650
+while protecting its occupants.
+

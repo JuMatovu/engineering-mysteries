@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 279,
+  "count": 284,
   "episodes": [
     {
       "number": 1,
@@ -18839,6 +18839,358 @@
       "sha256": "1ead6b976abe296212a424d350364f2434c4cbcd779394bf743e9a74d9f727dc",
       "bytes": 23894368,
       "thumbnail": "media/279/Engineering-Mysteries-279-Thumbnail.jpg"
+    },
+    {
+      "number": 280,
+      "title": "How Printed Circuit Boards Become Copper Road Networks",
+      "description": "Bare printed circuit board fabrication explained through genuine copper electroplating factory imagery, actual etched boards, circuit board footage and clearly labeled original illustrations. Industrial overview, not a DIY chemical process.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19264200,
+      "archive": "engineering-mysteries-archive-30",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-280-Captions.srt",
+          "role": "captions",
+          "size": 3076,
+          "sha256": "c9340966d9172c2916db78bdb3201ac53074090a2125b5326502dc8d8b9507d2",
+          "episode": 280,
+          "zip_path": "280/Engineering-Mysteries-280-Captions.srt",
+          "url": "media/280/Engineering-Mysteries-280-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-280-Credits.txt",
+          "role": "credits",
+          "size": 2295,
+          "sha256": "ad34b4b6e5e983e308170e7a5b2c635d11cb71539e5ceedcdd52913a05c53c47",
+          "episode": 280,
+          "zip_path": "280/Engineering-Mysteries-280-Credits.txt",
+          "url": "media/280/Engineering-Mysteries-280-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-280-How-Printed-Circuit-Boards-Are-Fabricated.mp4",
+          "role": "video",
+          "size": 18663013,
+          "sha256": "45d99524cfc663d0000748238f5cb49bd3ff9c25a5e959ffc62a4f401d670e6f",
+          "episode": 280,
+          "zip_path": "280/Engineering-Mysteries-280-How-Printed-Circuit-Boards-Are-Fabricated.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-280-How-Printed-Circuit-Boards-Are-Fabricated.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-280-Narration.txt",
+          "role": "narration",
+          "size": 1773,
+          "sha256": "ac688f3d1359a2cf3556bcb318c85cdb40534668682fb01629d5ded9ade27862",
+          "episode": 280,
+          "zip_path": "280/Engineering-Mysteries-280-Narration.txt",
+          "url": "media/280/Engineering-Mysteries-280-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-280-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 591741,
+          "sha256": "f25d5dfa8b66c8d0064eb7483e94eab77054f1bca9b6b42e79ec0fd96e0465fa",
+          "episode": 280,
+          "zip_path": "280/Engineering-Mysteries-280-Thumbnail.jpg",
+          "url": "media/280/Engineering-Mysteries-280-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-280-YouTube.txt",
+          "role": "youtube",
+          "size": 2302,
+          "sha256": "73c652104c54368afd50a20b3ee428a90bb39838b27b84dd5ee295e1dcfd7db5",
+          "episode": 280,
+          "zip_path": "280/Engineering-Mysteries-280-YouTube.txt",
+          "url": "media/280/Engineering-Mysteries-280-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-280-How-Printed-Circuit-Boards-Are-Fabricated.mp4",
+      "sha256": "45d99524cfc663d0000748238f5cb49bd3ff9c25a5e959ffc62a4f401d670e6f",
+      "bytes": 18663013,
+      "thumbnail": "media/280/Engineering-Mysteries-280-Thumbnail.jpg"
+    },
+    {
+      "number": 281,
+      "title": "Why Is a Car Headrest More Than a Pillow?",
+      "description": "Real head restraints including an authentic active Saab head restraint and actual car interior footage accompany non-graphic conceptual diagrams of rear impact and head-to-restraint geometry. No crash reconstruction or modification instructions.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28641890,
+      "archive": "engineering-mysteries-archive-30",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-281-Captions.srt",
+          "role": "captions",
+          "size": 2760,
+          "sha256": "f174a1ea291604bcbfb3b33751206d7c2ddb13ee4673c1e536c34a6066035ac9",
+          "episode": 281,
+          "zip_path": "281/Engineering-Mysteries-281-Captions.srt",
+          "url": "media/281/Engineering-Mysteries-281-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-281-Credits.txt",
+          "role": "credits",
+          "size": 1966,
+          "sha256": "60a0b784498ebaae5b59ca9cf3c909552da9035512bae51f2f7ed9a5b2033f13",
+          "episode": 281,
+          "zip_path": "281/Engineering-Mysteries-281-Credits.txt",
+          "url": "media/281/Engineering-Mysteries-281-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-281-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 483206,
+          "sha256": "54ea3672809448d28d80524dde2a4d71fcf7ff43567e1756956606df16f6e36a",
+          "episode": 281,
+          "zip_path": "281/Engineering-Mysteries-281-Thumbnail.jpg",
+          "url": "media/281/Engineering-Mysteries-281-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-281-Why-Car-Headrests-Are-Safety-Restraints.mp4",
+          "role": "video",
+          "size": 28151609,
+          "sha256": "3c400dac97fac4930bfa1cdb42ffda29f28ad426aab9511dd9ea6d21237768d9",
+          "episode": 281,
+          "zip_path": "281/Engineering-Mysteries-281-Why-Car-Headrests-Are-Safety-Restraints.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-281-Why-Car-Headrests-Are-Safety-Restraints.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-281-YouTube.txt",
+          "role": "youtube",
+          "size": 2349,
+          "sha256": "4ee392c6d185651e11a94f1efca25ef83f2204980fff9e108a58de255753991a",
+          "episode": 281,
+          "zip_path": "281/Engineering-Mysteries-281-YouTube.txt",
+          "url": "media/281/Engineering-Mysteries-281-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-281-Why-Car-Headrests-Are-Safety-Restraints.mp4",
+      "sha256": "3c400dac97fac4930bfa1cdb42ffda29f28ad426aab9511dd9ea6d21237768d9",
+      "bytes": 28151609,
+      "thumbnail": "media/281/Engineering-Mysteries-281-Thumbnail.jpg"
+    },
+    {
+      "number": 282,
+      "title": "How Silicon Wafers Get a Mirror Finish",
+      "description": "The manufacture of a polished silicon wafer: ingot, slicing, flattening, controlled mechano-chemical polishing, cleaning and inspection. Real ingot and wafer photographs, genuine NIST research equipment where available and conceptual diagrams, not a processing recipe.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20719282,
+      "archive": "engineering-mysteries-archive-30",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-282-Captions.srt",
+          "role": "captions",
+          "size": 3170,
+          "sha256": "6a0ec8ba9f6942067e008a9dc858c752112f340f564bc18e2db336a3ccf6040c",
+          "episode": 282,
+          "zip_path": "282/Engineering-Mysteries-282-Captions.srt",
+          "url": "media/282/Engineering-Mysteries-282-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-282-Credits.txt",
+          "role": "credits",
+          "size": 1848,
+          "sha256": "9a045585e10fb8ed6797101b727b09ee224993a0fb4cabb6cd900f2a8103f761",
+          "episode": 282,
+          "zip_path": "282/Engineering-Mysteries-282-Credits.txt",
+          "url": "media/282/Engineering-Mysteries-282-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-282-How-Silicon-Wafers-Are-Polished.mp4",
+          "role": "video",
+          "size": 20218319,
+          "sha256": "0a18be2d1e62be9c55a05155517d114a654db4331fe502b43c0425983683e96b",
+          "episode": 282,
+          "zip_path": "282/Engineering-Mysteries-282-How-Silicon-Wafers-Are-Polished.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-282-How-Silicon-Wafers-Are-Polished.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-282-Narration.txt",
+          "role": "narration",
+          "size": 1867,
+          "sha256": "2c3a653f62f7860b60f260c944318cb768f82535988ea5fba9d7063815040ec3",
+          "episode": 282,
+          "zip_path": "282/Engineering-Mysteries-282-Narration.txt",
+          "url": "media/282/Engineering-Mysteries-282-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-282-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 492195,
+          "sha256": "6fdc529929c48ff009b68487e72e3edd34a83fe83efb728fcc0667351bd79f76",
+          "episode": 282,
+          "zip_path": "282/Engineering-Mysteries-282-Thumbnail.jpg",
+          "url": "media/282/Engineering-Mysteries-282-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-282-YouTube.txt",
+          "role": "youtube",
+          "size": 1883,
+          "sha256": "d6bfe50abd57622280c7d28a8a9c8fe7af19d2eea3c4a30962a3b5dabfea7483",
+          "episode": 282,
+          "zip_path": "282/Engineering-Mysteries-282-YouTube.txt",
+          "url": "media/282/Engineering-Mysteries-282-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-282-How-Silicon-Wafers-Are-Polished.mp4",
+      "sha256": "0a18be2d1e62be9c55a05155517d114a654db4331fe502b43c0425983683e96b",
+      "bytes": 20218319,
+      "thumbnail": "media/282/Engineering-Mysteries-282-Thumbnail.jpg"
+    },
+    {
+      "number": 283,
+      "title": "Why Does Saffron Need So Many Flowers?",
+      "description": "Real saffron crocuses, corm, authentic hand harvest images from Iran and Kashmir, real separation of stigma strands, exact dried saffron photos and infused drink. The flower count is an approximate range reported by a scientific review. No medicinal claims and no unrelated turmeric footage.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21739097,
+      "archive": "engineering-mysteries-archive-30",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-283-Captions.srt",
+          "role": "captions",
+          "size": 2645,
+          "sha256": "9b0fc59241cd21e5d481cab7453a6daa54b5ab6d207dda06ce5467164413d058",
+          "episode": 283,
+          "zip_path": "283/Engineering-Mysteries-283-Captions.srt",
+          "url": "media/283/Engineering-Mysteries-283-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-283-Credits.txt",
+          "role": "credits",
+          "size": 3004,
+          "sha256": "6fb3865cca474ef19142346f967d1e86e7a4d712211627fa0ddaea0bafa20017",
+          "episode": 283,
+          "zip_path": "283/Engineering-Mysteries-283-Credits.txt",
+          "url": "media/283/Engineering-Mysteries-283-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-283-Narration.txt",
+          "role": "narration",
+          "size": 1758,
+          "sha256": "4786bd85eb11e61db1fde6ea9b09ad7cbbe8ca62916096a34fd1362f724d237d",
+          "episode": 283,
+          "zip_path": "283/Engineering-Mysteries-283-Narration.txt",
+          "url": "media/283/Engineering-Mysteries-283-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-283-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 484488,
+          "sha256": "56fa8bd90cc9fedf02d680dc579df4e690e0fd34575be9d64604724f58a64d55",
+          "episode": 283,
+          "zip_path": "283/Engineering-Mysteries-283-Thumbnail.jpg",
+          "url": "media/283/Engineering-Mysteries-283-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-283-Why-Saffron-Needs-So-Many-Flowers.mp4",
+          "role": "video",
+          "size": 21244276,
+          "sha256": "63e8406c948ae8e29f8e213555fbd8108787ca097b9c8d7575fc320f6a2c2b19",
+          "episode": 283,
+          "zip_path": "283/Engineering-Mysteries-283-Why-Saffron-Needs-So-Many-Flowers.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-283-Why-Saffron-Needs-So-Many-Flowers.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-283-YouTube.txt",
+          "role": "youtube",
+          "size": 2926,
+          "sha256": "dfa7fc4c5980bf3dfe950a952bbd575f6893c69206faf0bde2213ceab1dad7ab",
+          "episode": 283,
+          "zip_path": "283/Engineering-Mysteries-283-YouTube.txt",
+          "url": "media/283/Engineering-Mysteries-283-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-283-Why-Saffron-Needs-So-Many-Flowers.mp4",
+      "sha256": "63e8406c948ae8e29f8e213555fbd8108787ca097b9c8d7575fc320f6a2c2b19",
+      "bytes": 21244276,
+      "thumbnail": "media/283/Engineering-Mysteries-283-Thumbnail.jpg"
+    },
+    {
+      "number": 284,
+      "title": "Why Are Cars Designed to Crumple in a Crash?",
+      "description": "Authentic public-domain NHTSA controlled laboratory crash tests and post-test vehicles, with instrumented dummies only. Original non-graphic conceptual diagrams explain deformation and occupant space. No modification instructions.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 27376098,
+      "archive": "engineering-mysteries-archive-30",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-284-Captions.srt",
+          "role": "captions",
+          "size": 2838,
+          "sha256": "8382a830082b8d765044c42250d378f2cd50df7465ce0276261e67784d4229a0",
+          "episode": 284,
+          "zip_path": "284/Engineering-Mysteries-284-Captions.srt",
+          "url": "media/284/Engineering-Mysteries-284-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-284-Credits.txt",
+          "role": "credits",
+          "size": 2005,
+          "sha256": "e306cba95e81084e571983df48b1e908ba0dc7506ba9269e5e552d389ca37901",
+          "episode": 284,
+          "zip_path": "284/Engineering-Mysteries-284-Credits.txt",
+          "url": "media/284/Engineering-Mysteries-284-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-284-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 405778,
+          "sha256": "2736d3828589361994e87f9e6afd0a6f2ab7211ab1dde6c6f1e13b9a666944dc",
+          "episode": 284,
+          "zip_path": "284/Engineering-Mysteries-284-Thumbnail.jpg",
+          "url": "media/284/Engineering-Mysteries-284-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-284-Why-Cars-Are-Designed-to-Crumple.mp4",
+          "role": "video",
+          "size": 26963101,
+          "sha256": "08b73d928d03bc8e5bf102e5b70f7243c3df679811af1e359ac7a8176be3ca20",
+          "episode": 284,
+          "zip_path": "284/Engineering-Mysteries-284-Why-Cars-Are-Designed-to-Crumple.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-284-Why-Cars-Are-Designed-to-Crumple.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-284-YouTube.txt",
+          "role": "youtube",
+          "size": 2376,
+          "sha256": "3f20b66e7ad277c155e74a5c55504718e6d2d4804b5f946604018795494efbff",
+          "episode": 284,
+          "zip_path": "284/Engineering-Mysteries-284-YouTube.txt",
+          "url": "media/284/Engineering-Mysteries-284-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-284-Why-Cars-Are-Designed-to-Crumple.mp4",
+      "sha256": "08b73d928d03bc8e5bf102e5b70f7243c3df679811af1e359ac7a8176be3ca20",
+      "bytes": 26963101,
+      "thumbnail": "media/284/Engineering-Mysteries-284-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -19525,6 +19877,25 @@
         277,
         278,
         279
+      ]
+    },
+    {
+      "number": 30,
+      "repo": "engineering-mysteries-archive-30",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-30.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-30/releases/download/archive-v1/Engineering-Mysteries-Archive-30.zip",
+      "zip_sha256": "7713aaefb4441184052e3e610f29818783438978c76e3e8d3fcbd983ce8cebac",
+      "zip_bytes": 117765399,
+      "source_bytes": 117740567,
+      "release_bytes": 233005717,
+      "files": 28,
+      "episodes": [
+        280,
+        281,
+        282,
+        283,
+        284
       ]
     }
   ]

@@ -1,0 +1,27 @@
+Before microscopic circuits are printed on silicon, the surface of the wafer must be extraordinarily flat and clean.
+
+A silicon wafer begins with a carefully grown single crystal, often in the shape of a large cylindrical ingot.
+
+Industrial equipment slices the ingot into thin disks. These thin pieces are still a long way from the finished wafer.
+
+Sawing can leave surface irregularities and a damaged surface layer. Subsequent processing improves thickness and surface quality.
+
+Lapping or grinding helps produce the required geometry, including appropriate thickness and parallel surfaces.
+
+Manufacturers use additional surface treatments to remove damage from earlier mechanical stages. The precise route depends on wafer specifications.
+
+This research instrument demonstrates chemical mechanical polishing technology. A carrier supports a wafer while a polishing pad acts on its surface.
+
+A controlled combination of chemical and mechanical action removes a very thin surface layer, producing an exceptionally smooth surface.
+
+This historical NASA photograph shows the mirror-like result. Surface quality matters far beyond its reflective appearance.
+
+Specialized cleaning equipment removes residues and particles from the polished surface. Even tiny contaminants can interfere with later processes.
+
+Wafers are processed and inspected under carefully controlled conditions. Clean environments reduce unwanted particles landing on their surfaces.
+
+Manufacturers measure surface characteristics and geometry, screening the finished wafers against the required specifications.
+
+The polished disk is the starting platform for subsequent semiconductor fabrication. This wafer already carries the later patterned circuits.
+
+Crystal growth provides the material. Precision surface processing makes that crystal suitable for the tiny structures of modern electronics.

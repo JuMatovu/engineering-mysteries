@@ -1,0 +1,204 @@
+1
+00:00:00,120 --> 00:00:02,865
+Before microscopic circuits
+are printed on silicon,
+
+2
+00:00:02,865 --> 00:00:04,426
+the surface of the wafer
+must
+
+3
+00:00:04,426 --> 00:00:06,255
+be extraordinarily flat and
+clean.
+
+4
+00:00:06,576 --> 00:00:08,822
+A silicon wafer begins with a
+carefully
+
+5
+00:00:08,822 --> 00:00:11,126
+grown single crystal, often in
+the shape
+
+6
+00:00:11,126 --> 00:00:12,797
+of a large cylindrical ingot.
+
+7
+00:00:13,117 --> 00:00:15,716
+Industrial equipment slices
+the ingot into thin
+
+8
+00:00:15,716 --> 00:00:17,707
+disks. These thin pieces are
+still a
+
+9
+00:00:17,707 --> 00:00:19,531
+long way from the finished
+wafer.
+
+10
+00:00:19,852 --> 00:00:22,339
+Sawing can leave surface
+irregularities and a
+
+11
+00:00:22,339 --> 00:00:25,269
+damaged surface layer.
+Subsequent processing
+improves
+
+12
+00:00:25,269 --> 00:00:26,927
+thickness and surface
+quality.
+
+13
+00:00:27,247 --> 00:00:29,789
+Lapping or grinding helps
+produce the required
+
+14
+00:00:29,789 --> 00:00:33,326
+geometry, including
+appropriate thickness and
+parallel surfaces.
+
+15
+00:00:33,646 --> 00:00:37,023
+Manufacturers use additional
+surface treatments to
+remove
+
+16
+00:00:37,023 --> 00:00:39,985
+damage from earlier
+mechanical stages. The
+precise
+
+17
+00:00:39,985 --> 00:00:42,236
+route depends on wafer
+specifications.
+
+18
+00:00:42,557 --> 00:00:46,104
+This research instrument
+demonstrates chemical
+mechanical polishing
+
+19
+00:00:46,104 --> 00:00:48,433
+technology. A carrier
+supports a wafer while
+
+20
+00:00:48,433 --> 00:00:50,339
+a polishing pad acts on its
+surface.
+
+21
+00:00:50,660 --> 00:00:53,387
+A controlled combination of
+chemical and mechanical
+
+22
+00:00:53,387 --> 00:00:55,580
+action removes a very thin
+surface layer,
+
+23
+00:00:55,580 --> 00:00:57,826
+producing an exceptionally
+smooth surface.
+
+24
+00:00:58,146 --> 00:01:01,080
+This historical NASA
+photograph shows the
+mirror-like
+
+25
+00:01:01,080 --> 00:01:04,899
+result. Surface quality
+matters far beyond its
+reflective appearance.
+
+26
+00:01:05,220 --> 00:01:08,605
+Specialized cleaning
+equipment removes residues
+and particles
+
+27
+00:01:08,605 --> 00:01:11,325
+from the polished surface.
+Even tiny contaminants
+
+28
+00:01:11,325 --> 00:01:13,267
+can interfere with later
+processes.
+
+29
+00:01:13,588 --> 00:01:16,434
+Wafers are processed and
+inspected under carefully
+
+30
+00:01:16,434 --> 00:01:19,679
+controlled conditions. Clean
+environments reduce
+unwanted
+
+31
+00:01:19,679 --> 00:01:21,728
+particles landing on their
+surfaces.
+
+32
+00:01:22,049 --> 00:01:25,813
+Manufacturers measure
+surface characteristics and
+geometry, screening
+
+33
+00:01:25,813 --> 00:01:28,868
+the finished wafers against
+the required specifications.
+
+34
+00:01:29,189 --> 00:01:31,441
+The polished disk is the
+starting platform
+
+35
+00:01:31,441 --> 00:01:34,659
+for subsequent
+semiconductor fabrication.
+This wafer already
+
+36
+00:01:34,659 --> 00:01:36,643
+carries the later patterned
+circuits.
+
+37
+00:01:36,964 --> 00:01:40,005
+Crystal growth provides the
+material. Precision surface
+
+38
+00:01:40,005 --> 00:01:42,549
+processing makes that
+crystal suitable for the
+
+39
+00:01:42,549 --> 00:01:44,650
+tiny structures of modern
+electronics.

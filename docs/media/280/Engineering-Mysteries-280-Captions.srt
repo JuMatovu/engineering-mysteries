@@ -1,0 +1,195 @@
+1
+00:00:00,120 --> 00:00:02,917
+Your electronics depend on
+an intricate network
+
+2
+00:00:02,917 --> 00:00:05,356
+of copper paths. Those paths
+exist before
+
+3
+00:00:05,356 --> 00:00:07,558
+any electronic component is
+attached.
+
+4
+00:00:07,879 --> 00:00:09,920
+A printed circuit board starts
+as an
+
+5
+00:00:09,920 --> 00:00:12,700
+insulating base with sheets
+of conductive copper.
+
+6
+00:00:12,700 --> 00:00:15,366
+Its structure supports and
+connects components.
+
+7
+00:00:15,686 --> 00:00:18,340
+Engineers design each
+connection on a computer.
+
+8
+00:00:18,340 --> 00:00:20,598
+Their digital layout becomes
+the pattern
+
+9
+00:00:20,598 --> 00:00:21,841
+for the copper tracks.
+
+10
+00:00:22,161 --> 00:00:24,914
+A photosensitive layer can
+define which areas
+
+11
+00:00:24,914 --> 00:00:27,728
+of copper are protected
+during processing. The
+
+12
+00:00:27,728 --> 00:00:30,298
+exact technologies vary
+between factories.
+
+13
+00:00:30,618 --> 00:00:33,488
+An industrial etching stage
+removes the unwanted
+
+14
+00:00:33,488 --> 00:00:35,939
+copper, revealing a
+conductive network of
+
+15
+00:00:35,939 --> 00:00:37,853
+thin traces and connection
+pads.
+
+16
+00:00:38,173 --> 00:00:40,584
+These real etched tracks
+demonstrate how the
+
+17
+00:00:40,584 --> 00:00:43,488
+conductive pattern remains
+on a supporting substrate,
+
+18
+00:00:43,488 --> 00:00:44,913
+without a bundle of wires.
+
+19
+00:00:45,233 --> 00:00:48,885
+Multilayer boards contain
+additional copper networks
+separated
+
+20
+00:00:48,885 --> 00:00:52,300
+by insulating layers, bonded
+together into a single panel.
+
+21
+00:00:52,621 --> 00:00:56,269
+Manufacturing equipment
+creates precisely positioned
+holes, some
+
+22
+00:00:56,269 --> 00:00:58,835
+of which connect different
+conductive layers.
+
+23
+00:00:59,155 --> 00:01:02,252
+Copper plating can make
+designated holes conductive.
+
+24
+00:01:02,252 --> 00:01:04,992
+This actual factory
+equipment performs a stage
+
+25
+00:01:04,992 --> 00:01:06,838
+of that copper plating
+process.
+
+26
+00:01:07,159 --> 00:01:09,338
+A protective solder mask
+covers most of
+
+27
+00:01:09,338 --> 00:01:12,243
+the tracks while leaving
+connection areas available.
+
+28
+00:01:12,243 --> 00:01:14,869
+It often appears green, but
+other colors exist.
+
+29
+00:01:15,190 --> 00:01:18,454
+A printed legend helps
+identify component
+locations.
+
+30
+00:01:18,454 --> 00:01:20,525
+The board is then profiled to
+the
+
+31
+00:01:20,525 --> 00:01:22,345
+shape required by the
+design.
+
+32
+00:01:22,666 --> 00:01:25,869
+Electrical testing can detect
+unintended connections or
+
+33
+00:01:25,869 --> 00:01:29,480
+broken copper paths before
+boards leave the fabrication
+plant.
+
+34
+00:01:29,800 --> 00:01:32,588
+Only after bare-board
+fabrication does a separate
+
+35
+00:01:32,588 --> 00:01:35,546
+assembly process populate
+the board with components,
+
+36
+00:01:35,546 --> 00:01:37,139
+as shown in this photograph.
+
+37
+00:01:37,460 --> 00:01:40,112
+Behind the finished device
+lies an engineered
+
+38
+00:01:40,112 --> 00:01:42,469
+road network. Every copper
+path is there
+
+39
+00:01:42,469 --> 00:01:44,650
+to carry signals or electrical
+power.
