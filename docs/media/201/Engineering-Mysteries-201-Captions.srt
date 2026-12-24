@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,250
+A kettle turns escaping steam into a remarkably
+
+2
+00:00:03,250 --> 00:00:06,381
+loud tone without a speaker or electronic alarm.
+
+3
+00:00:06,701 --> 00:00:09,563
+Here is a real stovetop kettle producing steam.
+
+4
+00:00:09,563 --> 00:00:13,498
+The sound originates at the little whistle attached to its spout.
+
+5
+00:00:13,818 --> 00:00:17,260
+Boiling water produces vapor that flows toward the outlet.
+
+6
+00:00:17,260 --> 00:00:19,937
+Flow alone cannot make a clear whistle.
+
+7
+00:00:20,257 --> 00:00:23,252
+A typical whistle has two holed plates separated
+
+8
+00:00:23,252 --> 00:00:26,247
+by a small chamber inside the spout attachment.
+
+9
+00:00:26,567 --> 00:00:29,593
+Steam flows through the first opening in a
+
+10
+00:00:29,593 --> 00:00:33,376
+concentrated jet. That moving jet interacts with the second opening.
+
+11
+00:00:33,696 --> 00:00:37,303
+Cambridge researchers investigated how the shape creates the
+
+12
+00:00:37,303 --> 00:00:40,459
+regular vibrations we recognize as a whistle.
+
+13
+00:00:40,779 --> 00:00:43,648
+They found different behaviors at low and high
+
+14
+00:00:43,648 --> 00:00:46,159
+flow rates, not simply random rushing noise.
+
+15
+00:00:46,479 --> 00:00:49,761
+At low flow, cavity resonance can select a
+
+16
+00:00:49,761 --> 00:00:51,402
+nearly constant sound frequency.
+
+17
+00:00:51,722 --> 00:00:54,522
+At higher flow, the steam jet is unstable.
+
+18
+00:00:54,522 --> 00:00:57,322
+Small disturbances grow as it moves from one
+
+19
+00:00:57,322 --> 00:00:58,722
+opening to the other.
+
+20
+00:00:59,043 --> 00:01:02,696
+The interaction generates vortices and pressure fluctuations.
+
+21
+00:01:02,696 --> 00:01:07,394
+Those repeated disturbances can link with acoustic resonance upstream.
+
+22
+00:01:07,714 --> 00:01:12,110
+Repeating pressure variations travel through the air as a sustained sound.
+
+23
+00:01:12,430 --> 00:01:16,062
+The kettle and whistle dimensions influence the characteristic sound,
+
+24
+00:01:16,062 --> 00:01:19,693
+which is why different designs can have different pitches.
+
+25
+00:01:20,013 --> 00:01:23,066
+The signal becomes noticeable during vigorous boiling,
+
+26
+00:01:23,066 --> 00:01:25,247
+without using an electronic alarm.
+
+27
+00:01:25,567 --> 00:01:29,218
+Not every kettle whistles. Some electric kettles use
+
+28
+00:01:29,218 --> 00:01:31,956
+temperature sensing and automatic shutoff instead.
+
+29
+00:01:32,276 --> 00:01:35,327
+A whistle is a signal, not a pressure-locking mechanism.
+
+30
+00:01:35,327 --> 00:01:38,378
+The spout is designed to let the steam escape.
+
+31
+00:01:38,698 --> 00:01:41,445
+That kitchen sound is fluid mechanics:
+
+32
+00:01:41,445 --> 00:01:44,650
+flowing steam creates an organized acoustic vibration.
+

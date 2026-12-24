@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 191,
+  "count": 204,
   "episodes": [
     {
       "number": 1,
@@ -12867,6 +12867,905 @@
       "sha256": "aa621d26d379c8a1d53237acb64f10a5167232892af30258a68ac30c6e9da9d2",
       "bytes": 33871383,
       "thumbnail": "media/191/Engineering-Mysteries-191-Thumbnail.jpg"
+    },
+    {
+      "number": 192,
+      "title": "How Plastic Packaging Straps Are Made",
+      "description": "Real PET strap factory video stills and diagrams explain the transformation of recycled plastic flakes into tensioned packaging straps.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14063168,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-192-Captions.srt",
+          "role": "captions",
+          "size": 3104,
+          "sha256": "ecdfd15db442fdb76e2748171cbea4f2a9c4f902dbc7e4bfdb896730e4c3efe8",
+          "episode": 192,
+          "zip_path": "192/Engineering-Mysteries-192-Captions.srt",
+          "url": "media/192/Engineering-Mysteries-192-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-192-Credits.txt",
+          "role": "credits",
+          "size": 2602,
+          "sha256": "00cf0ac17b0c92b833f4f57d95d49adde45de12350fec3e56ba05838006e111a",
+          "episode": 192,
+          "zip_path": "192/Engineering-Mysteries-192-Credits.txt",
+          "url": "media/192/Engineering-Mysteries-192-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-192-How-PET-Packaging-Straps-Are-Made.mp4",
+          "role": "video",
+          "size": 13801841,
+          "sha256": "90f2aa550f96c42015939741a11ccefded6591df891674b3426aae8a9778925a",
+          "episode": 192,
+          "zip_path": "192/Engineering-Mysteries-192-How-PET-Packaging-Straps-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-192-How-PET-Packaging-Straps-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-192-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 253870,
+          "sha256": "43e683d90101fb4ea81c84757fc85434a2bf2f148a741a8d1fc1dead495c800a",
+          "episode": 192,
+          "zip_path": "192/Engineering-Mysteries-192-Thumbnail.jpg",
+          "url": "media/192/Engineering-Mysteries-192-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-192-YouTube.txt",
+          "role": "youtube",
+          "size": 1751,
+          "sha256": "d5ad0c3a62ad4bcf75add5f5a15dbd74fa3217c3018757b1168455be60f5c957",
+          "episode": 192,
+          "zip_path": "192/Engineering-Mysteries-192-YouTube.txt",
+          "url": "media/192/Engineering-Mysteries-192-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-192-How-PET-Packaging-Straps-Are-Made.mp4",
+      "sha256": "90f2aa550f96c42015939741a11ccefded6591df891674b3426aae8a9778925a",
+      "bytes": 13801841,
+      "thumbnail": "media/192/Engineering-Mysteries-192-Thumbnail.jpg"
+    },
+    {
+      "number": 193,
+      "title": "How an Aerosol Valve Controls the Spray Inside a Can",
+      "description": "Why some consumer aerosol products spray continuously while others give one measured burst. Real product-use footage and simplified educational diagrams explain the factory-sealed valve, actuator, dip tube and dosing, without any disassembly or pressurization instructions.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 29754003,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-193-Captions.srt",
+          "role": "captions",
+          "size": 2850,
+          "sha256": "7af77f2d168a4b1cc13f1580fc67897c829c6e18d3c8765e5ccc90d59d698ae4",
+          "episode": 193,
+          "zip_path": "193/Engineering-Mysteries-193-Captions.srt",
+          "url": "media/193/Engineering-Mysteries-193-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-193-Credits.txt",
+          "role": "credits",
+          "size": 2589,
+          "sha256": "f2867cc18d5edda023b139bfa5f7c66870a9222cce7ae00132b5f54c1b490bde",
+          "episode": 193,
+          "zip_path": "193/Engineering-Mysteries-193-Credits.txt",
+          "url": "media/193/Engineering-Mysteries-193-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-193-How-an-Aerosol-Valve-Controls-Spray.mp4",
+          "role": "video",
+          "size": 29431234,
+          "sha256": "73c5354ac3507b961ac29c9bdb4875c2a6fd22d1eadec5edeb84a1052ec269f8",
+          "episode": 193,
+          "zip_path": "193/Engineering-Mysteries-193-How-an-Aerosol-Valve-Controls-Spray.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-193-How-an-Aerosol-Valve-Controls-Spray.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-193-Narration.txt",
+          "role": "narration",
+          "size": 1581,
+          "sha256": "61487f09b40f67960ebe4f01897b7109cd83d0c56403a3eac5bd7473a9b8de69",
+          "episode": 193,
+          "zip_path": "193/Engineering-Mysteries-193-Narration.txt",
+          "url": "media/193/Engineering-Mysteries-193-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-193-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 313120,
+          "sha256": "7a16abfb10678830d5274425c90ba28a250039a8ee86c1f699fb6078c20e22c6",
+          "episode": 193,
+          "zip_path": "193/Engineering-Mysteries-193-Thumbnail.jpg",
+          "url": "media/193/Engineering-Mysteries-193-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-193-YouTube.txt",
+          "role": "youtube",
+          "size": 2629,
+          "sha256": "0d204a834f066c6327f60d3e9015ba8b820309f928981c7de84914226d73a0df",
+          "episode": 193,
+          "zip_path": "193/Engineering-Mysteries-193-YouTube.txt",
+          "url": "media/193/Engineering-Mysteries-193-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-193-How-an-Aerosol-Valve-Controls-Spray.mp4",
+      "sha256": "73c5354ac3507b961ac29c9bdb4875c2a6fd22d1eadec5edeb84a1052ec269f8",
+      "bytes": 29431234,
+      "thumbnail": "media/193/Engineering-Mysteries-193-Thumbnail.jpg"
+    },
+    {
+      "number": 194,
+      "title": "How Windshield Wiper Blades Are Made to Clear Rain",
+      "description": "Windshield wiper blades combine engineered rubber profiles, flexible necks and pressure-distributing supports. Real wiper footage, macro photographs, generic rubber-processing footage accurately labeled and original diagrams illustrate how blades are designed and made.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 76587387,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-194-Captions.srt",
+          "role": "captions",
+          "size": 2893,
+          "sha256": "fd7905ea00193dd4def12851db945d81b1973004b695067c1b9e4061f585104c",
+          "episode": 194,
+          "zip_path": "194/Engineering-Mysteries-194-Captions.srt",
+          "url": "media/194/Engineering-Mysteries-194-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-194-Credits.txt",
+          "role": "credits",
+          "size": 3622,
+          "sha256": "d7f95df0689786c65fb3dce5e03210361d11638dc4b13b73777b8557aa60da93",
+          "episode": 194,
+          "zip_path": "194/Engineering-Mysteries-194-Credits.txt",
+          "url": "media/194/Engineering-Mysteries-194-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-194-How-Windshield-Wiper-Blades-Are-Made.mp4",
+          "role": "video",
+          "size": 76011801,
+          "sha256": "1fa359c24e321621df8ea27083b64502056b7180b5f1125a3350a036675c8bb8",
+          "episode": 194,
+          "zip_path": "194/Engineering-Mysteries-194-How-Windshield-Wiper-Blades-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-194-How-Windshield-Wiper-Blades-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-194-Narration.txt",
+          "role": "narration",
+          "size": 1590,
+          "sha256": "9922d748627b160e5190fb48a0207fe7dd63611582dc4dc1c4d44b945ea74800",
+          "episode": 194,
+          "zip_path": "194/Engineering-Mysteries-194-Narration.txt",
+          "url": "media/194/Engineering-Mysteries-194-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-194-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 563823,
+          "sha256": "f04afc14da9dffbaba81a8a513163e587f313c3e3200219be8765381f0ba41f4",
+          "episode": 194,
+          "zip_path": "194/Engineering-Mysteries-194-Thumbnail.jpg",
+          "url": "media/194/Engineering-Mysteries-194-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-194-YouTube.txt",
+          "role": "youtube",
+          "size": 3658,
+          "sha256": "8c534ad125b1ea2bcdbed8fa2571c52c2dcb9e1f04dcfbf243846050f01b5013",
+          "episode": 194,
+          "zip_path": "194/Engineering-Mysteries-194-YouTube.txt",
+          "url": "media/194/Engineering-Mysteries-194-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-194-How-Windshield-Wiper-Blades-Are-Made.mp4",
+      "sha256": "1fa359c24e321621df8ea27083b64502056b7180b5f1125a3350a036675c8bb8",
+      "bytes": 76011801,
+      "thumbnail": "media/194/Engineering-Mysteries-194-Thumbnail.jpg"
+    },
+    {
+      "number": 195,
+      "title": "How Natural Graphite Becomes Battery Anode Material",
+      "description": "Discover how natural flake graphite is mined, concentrated, shaped, purified and coated for battery anodes, with genuine mineral, historical production, microscopy and research visuals.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28480084,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-195-Captions.srt",
+          "role": "captions",
+          "size": 2812,
+          "sha256": "64b56c70d02f8ca48015be1767d0e9ac61f60ce26a8c9e158264995d09c41642",
+          "episode": 195,
+          "zip_path": "195/Engineering-Mysteries-195-Captions.srt",
+          "url": "media/195/Engineering-Mysteries-195-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-195-Credits.txt",
+          "role": "credits",
+          "size": 4793,
+          "sha256": "269dbbea9737d71f38d27090e38c878ee503f9334bf0556ba7800b14fb0d408a",
+          "episode": 195,
+          "zip_path": "195/Engineering-Mysteries-195-Credits.txt",
+          "url": "media/195/Engineering-Mysteries-195-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-195-How-Graphite-Becomes-Battery-Anode-Material.mp4",
+          "role": "video",
+          "size": 28084489,
+          "sha256": "90366a1678ec7bb24e2565f84f3addc1a0a79e1bf4d6709927f94d56ca78e025",
+          "episode": 195,
+          "zip_path": "195/Engineering-Mysteries-195-How-Graphite-Becomes-Battery-Anode-Material.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-195-How-Graphite-Becomes-Battery-Anode-Material.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-195-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 383424,
+          "sha256": "bbc8c4fdb03c234c4eb9224c25d02f2635101d2eb3a67a8c5dcaeedcf9f6103f",
+          "episode": 195,
+          "zip_path": "195/Engineering-Mysteries-195-Thumbnail.jpg",
+          "url": "media/195/Engineering-Mysteries-195-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-195-YouTube.txt",
+          "role": "youtube",
+          "size": 4566,
+          "sha256": "90172df3685064fc272d899f552a9cf9cb1de712b0db948ca919b032dc785b12",
+          "episode": 195,
+          "zip_path": "195/Engineering-Mysteries-195-YouTube.txt",
+          "url": "media/195/Engineering-Mysteries-195-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-195-How-Graphite-Becomes-Battery-Anode-Material.mp4",
+      "sha256": "90366a1678ec7bb24e2565f84f3addc1a0a79e1bf4d6709927f94d56ca78e025",
+      "bytes": 28084489,
+      "thumbnail": "media/195/Engineering-Mysteries-195-Thumbnail.jpg"
+    },
+    {
+      "number": 196,
+      "title": "How Shoe Soles Are Molded and Bonded to the Upper",
+      "description": "Shoes have a surprising range of sole materials and attachment techniques. Genuine footwear manufacturing and craft footage, industrial shoe last photographs, and original diagrams explain separate molded soles, cementing, and direct soling.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 34953676,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-196-Captions.srt",
+          "role": "captions",
+          "size": 3016,
+          "sha256": "f810f30d78f4dbf07f1ecdfab9eb82d979b116a179e3644b99dfede1c8e24717",
+          "episode": 196,
+          "zip_path": "196/Engineering-Mysteries-196-Captions.srt",
+          "url": "media/196/Engineering-Mysteries-196-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-196-Credits.txt",
+          "role": "credits",
+          "size": 2628,
+          "sha256": "e782c160c50b657d437221e6f55fceb979ff0eb2472495f739e30e0b9b6098af",
+          "episode": 196,
+          "zip_path": "196/Engineering-Mysteries-196-Credits.txt",
+          "url": "media/196/Engineering-Mysteries-196-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-196-How-Shoe-Soles-Are-Molded-and-Bonded.mp4",
+          "role": "video",
+          "size": 34470717,
+          "sha256": "86c6517653ff70411f65a799d9fbb70d45103340059b3700498fc58f14cf6c69",
+          "episode": 196,
+          "zip_path": "196/Engineering-Mysteries-196-How-Shoe-Soles-Are-Molded-and-Bonded.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-196-How-Shoe-Soles-Are-Molded-and-Bonded.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-196-Narration.txt",
+          "role": "narration",
+          "size": 1645,
+          "sha256": "a44e1560d1a11699f064eb9de005637e502b655347d2cac6adc1bbb8b08f2dec",
+          "episode": 196,
+          "zip_path": "196/Engineering-Mysteries-196-Narration.txt",
+          "url": "media/196/Engineering-Mysteries-196-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-196-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 473034,
+          "sha256": "11acf475d900eb8dd97b7f330324a59864daa924b1f979dc57b583a875d69844",
+          "episode": 196,
+          "zip_path": "196/Engineering-Mysteries-196-Thumbnail.jpg",
+          "url": "media/196/Engineering-Mysteries-196-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-196-YouTube.txt",
+          "role": "youtube",
+          "size": 2636,
+          "sha256": "1cc9b2d5d8cbc5ba14ebb8f445a55f0204fc55f2d3e265a21a24e93eae6d1127",
+          "episode": 196,
+          "zip_path": "196/Engineering-Mysteries-196-YouTube.txt",
+          "url": "media/196/Engineering-Mysteries-196-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-196-How-Shoe-Soles-Are-Molded-and-Bonded.mp4",
+      "sha256": "86c6517653ff70411f65a799d9fbb70d45103340059b3700498fc58f14cf6c69",
+      "bytes": 34470717,
+      "thumbnail": "media/196/Engineering-Mysteries-196-Thumbnail.jpg"
+    },
+    {
+      "number": 197,
+      "title": "How Does a Bendy Straw Curve Without Kinking?",
+      "description": "Actual corrugated straw photographs and a real drinking straw usage clip reveal how flexible bellows distribute deformation while preserving an open passage.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23442681,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-197-Captions.srt",
+          "role": "captions",
+          "size": 2713,
+          "sha256": "20212d7d421ea4b3a3e034136f4ee70e8b7dd862e2e11c6845315c36022d25a7",
+          "episode": 197,
+          "zip_path": "197/Engineering-Mysteries-197-Captions.srt",
+          "url": "media/197/Engineering-Mysteries-197-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-197-Credits.txt",
+          "role": "credits",
+          "size": 1831,
+          "sha256": "cd7f958e2f7450d21ceff2c1fac24baa89220c2bdf9b95932d353208a734b34a",
+          "episode": 197,
+          "zip_path": "197/Engineering-Mysteries-197-Credits.txt",
+          "url": "media/197/Engineering-Mysteries-197-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-197-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 365019,
+          "sha256": "d4170199d574b97e39897d265f2d0982376e11c7d4e288c686da39478ad5d05d",
+          "episode": 197,
+          "zip_path": "197/Engineering-Mysteries-197-Thumbnail.jpg",
+          "url": "media/197/Engineering-Mysteries-197-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-197-Why-Bendy-Straws-Dont-Kink.mp4",
+          "role": "video",
+          "size": 23070988,
+          "sha256": "6285f8c33e94588acb5b2f2f74a6dcc01eaa89d6d376d8dea826ef49d78f5ebf",
+          "episode": 197,
+          "zip_path": "197/Engineering-Mysteries-197-Why-Bendy-Straws-Dont-Kink.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-197-Why-Bendy-Straws-Dont-Kink.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-197-YouTube.txt",
+          "role": "youtube",
+          "size": 2130,
+          "sha256": "72927aef0371ae1af62729a56227a96a4e8f89a14cbad147a9d9d904942bf6e4",
+          "episode": 197,
+          "zip_path": "197/Engineering-Mysteries-197-YouTube.txt",
+          "url": "media/197/Engineering-Mysteries-197-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-197-Why-Bendy-Straws-Dont-Kink.mp4",
+      "sha256": "6285f8c33e94588acb5b2f2f74a6dcc01eaa89d6d376d8dea826ef49d78f5ebf",
+      "bytes": 23070988,
+      "thumbnail": "media/197/Engineering-Mysteries-197-Thumbnail.jpg"
+    },
+    {
+      "number": 198,
+      "title": "How Does Recycled Glass Make Road Lines Shine?",
+      "description": "Silica-based glass, often recycled cullet, becomes tiny reflective glass beads through industrial preparation, rounding and classification. Authentic cullet, beads, bead application and road marking micrograph show materials and applications; real night-driving time lapse added as an illustrative setting, with factory steps illustrated honestly using original diagrams. No verified bead-making footage cleared.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22657818,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-198-Captions.srt",
+          "role": "captions",
+          "size": 2797,
+          "sha256": "03747848431a6e51d64df65f7dbe65801d099bdf4f3b478c77ded50fb87c8898",
+          "episode": 198,
+          "zip_path": "198/Engineering-Mysteries-198-Captions.srt",
+          "url": "media/198/Engineering-Mysteries-198-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-198-Credits.txt",
+          "role": "credits",
+          "size": 2692,
+          "sha256": "b6c116f9a668318ac1f3bb1caa3a2401a8c5686c7465f96b26a86887350878af",
+          "episode": 198,
+          "zip_path": "198/Engineering-Mysteries-198-Credits.txt",
+          "url": "media/198/Engineering-Mysteries-198-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-198-How-Recycled-Glass-Makes-Road-Lines-Shine.mp4",
+          "role": "video",
+          "size": 22117131,
+          "sha256": "1d8cfffd44731a0f747d7431f759618a7a9af2a58004107589038a2c7fc7c318",
+          "episode": 198,
+          "zip_path": "198/Engineering-Mysteries-198-How-Recycled-Glass-Makes-Road-Lines-Shine.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-198-How-Recycled-Glass-Makes-Road-Lines-Shine.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-198-Narration.txt",
+          "role": "narration",
+          "size": 1876,
+          "sha256": "61b6f51c2e0b57f1d4e09c8c450cacc9f4e149518928da3ad684d34e29c5691a",
+          "episode": 198,
+          "zip_path": "198/Engineering-Mysteries-198-Narration.txt",
+          "url": "media/198/Engineering-Mysteries-198-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-198-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 530520,
+          "sha256": "45abbfe8f2d987de8c7e5881e7556875287e38643b58ac1a799ef20b1737d22b",
+          "episode": 198,
+          "zip_path": "198/Engineering-Mysteries-198-Thumbnail.jpg",
+          "url": "media/198/Engineering-Mysteries-198-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-198-YouTube.txt",
+          "role": "youtube",
+          "size": 2802,
+          "sha256": "c86cb144f737098f12eab307f82686fe7e3b4cdabd6930139163c479ea1ceba0",
+          "episode": 198,
+          "zip_path": "198/Engineering-Mysteries-198-YouTube.txt",
+          "url": "media/198/Engineering-Mysteries-198-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-198-How-Recycled-Glass-Makes-Road-Lines-Shine.mp4",
+      "sha256": "1d8cfffd44731a0f747d7431f759618a7a9af2a58004107589038a2c7fc7c318",
+      "bytes": 22117131,
+      "thumbnail": "media/198/Engineering-Mysteries-198-Thumbnail.jpg"
+    },
+    {
+      "number": 199,
+      "title": "How Foam Beads Cushion Your Running Shoes",
+      "description": "Discover how expanded thermoplastic polyurethane (E-TPU) foam granules are transformed into a lightweight, resilient midsole. Real Boost particle-foam and running shoe photographs and explanatory diagrams show steam fusion and closed cells; other foam types are also used.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17128202,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Captions.srt",
+          "role": "captions",
+          "size": 3178,
+          "sha256": "8a177109cc9ad1ec66076c17a4fa640017c97f6d0b0629810b1ec357f57ee9d7",
+          "episode": 199,
+          "zip_path": "199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Captions.srt",
+          "url": "media/199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Credits.txt",
+          "role": "credits",
+          "size": 1747,
+          "sha256": "73c5334cd35a743728f531b6bf11fd9dd7ecd978da801c42618bdd9426eb9e25",
+          "episode": 199,
+          "zip_path": "199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Credits.txt",
+          "url": "media/199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 477347,
+          "sha256": "c0fd91f5a3974c13eb0bf07e475fc9bb83522a6b2c3d10b6f435ea423a7fc113",
+          "episode": 199,
+          "zip_path": "199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Thumbnail.jpg",
+          "url": "media/199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-YouTube.txt",
+          "role": "youtube",
+          "size": 2149,
+          "sha256": "7dd7ac6463f05d95b8c6dfeb6b83b9cb2807bcc8a7e5ae1fc659a9f990a2b288",
+          "episode": 199,
+          "zip_path": "199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-YouTube.txt",
+          "url": "media/199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes.mp4",
+          "role": "video",
+          "size": 16643781,
+          "sha256": "72ae921b18a3fc74a3436c483acf3b4dcc1d3971294b1166d669b49e7a4e16b7",
+          "episode": 199,
+          "zip_path": "199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes.mp4",
+      "sha256": "72ae921b18a3fc74a3436c483acf3b4dcc1d3971294b1166d669b49e7a4e16b7",
+      "bytes": 16643781,
+      "thumbnail": "media/199/Engineering-Mysteries-199-How-Foam-Beads-Cushion-Your-Running-Shoes-Thumbnail.jpg"
+    },
+    {
+      "number": 200,
+      "title": "How Does a Rare Earth Mineral Become a Powerful Magnet?",
+      "description": "Follow real bastnaesite mineral, rare-earth mine, refined neodymium oxide and metal to engineered NdFeB magnets for civilian electronics. Real 1080p laboratory toothpick-repulsion footage, actual hard-drive magnet and scooter rotor photo; manufacture shown in conceptual, non-operational diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23348647,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-200-Captions.srt",
+          "role": "captions",
+          "size": 2879,
+          "sha256": "244299653050a0318047d87f2ba4eb0ef19fad8ddcb8550aaae59f9e033d3858",
+          "episode": 200,
+          "zip_path": "200/Engineering-Mysteries-200-Captions.srt",
+          "url": "media/200/Engineering-Mysteries-200-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-200-Credits.txt",
+          "role": "credits",
+          "size": 2456,
+          "sha256": "1af4c53a18704d82f280ddab5287f58328fe356ea8d22d05849e2e721e53bb62",
+          "episode": 200,
+          "zip_path": "200/Engineering-Mysteries-200-Credits.txt",
+          "url": "media/200/Engineering-Mysteries-200-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-200-How-Rare-Earth-Mineral-Becomes-Powerful-Magnet.mp4",
+          "role": "video",
+          "size": 22864361,
+          "sha256": "6f7a6801f378559a2296d3e80a67260cc6fc6c14d14cb8eb5d206e37fe5777ef",
+          "episode": 200,
+          "zip_path": "200/Engineering-Mysteries-200-How-Rare-Earth-Mineral-Becomes-Powerful-Magnet.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-200-How-Rare-Earth-Mineral-Becomes-Powerful-Magnet.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-200-Narration.txt",
+          "role": "narration",
+          "size": 1958,
+          "sha256": "a0c5156526a228061cd826cbb2c406dfc4b1f7cbd50bf61c0c95bf1301d87fb8",
+          "episode": 200,
+          "zip_path": "200/Engineering-Mysteries-200-Narration.txt",
+          "url": "media/200/Engineering-Mysteries-200-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-200-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 474541,
+          "sha256": "c805c00d012b0f57d8f8ea0b097c00e783054ee9c94d9e7b1d9d53dd694ae3d2",
+          "episode": 200,
+          "zip_path": "200/Engineering-Mysteries-200-Thumbnail.jpg",
+          "url": "media/200/Engineering-Mysteries-200-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-200-YouTube.txt",
+          "role": "youtube",
+          "size": 2452,
+          "sha256": "d439f918118a5837b90d5c32fd818a35bf40c2b698eb8d736c70dcc938ce7e53",
+          "episode": 200,
+          "zip_path": "200/Engineering-Mysteries-200-YouTube.txt",
+          "url": "media/200/Engineering-Mysteries-200-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-200-How-Rare-Earth-Mineral-Becomes-Powerful-Magnet.mp4",
+      "sha256": "6f7a6801f378559a2296d3e80a67260cc6fc6c14d14cb8eb5d206e37fe5777ef",
+      "bytes": 22864361,
+      "thumbnail": "media/200/Engineering-Mysteries-200-Thumbnail.jpg"
+    },
+    {
+      "number": 201,
+      "title": "How Does a Kettle Make a Whistle Without a Speaker?",
+      "description": "A real kettle spout and illustrative authentic whistle recording accompany an explanation of the two-stage hole-tone and resonance mechanism studied by University of Cambridge researchers.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28022851,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-201-Captions.srt",
+          "role": "captions",
+          "size": 2712,
+          "sha256": "b6e80a3e8f8cfde9181cf31222ddae1170d61d8fef8aa443bd6c51c40dfbcc2e",
+          "episode": 201,
+          "zip_path": "201/Engineering-Mysteries-201-Captions.srt",
+          "url": "media/201/Engineering-Mysteries-201-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-201-Credits.txt",
+          "role": "credits",
+          "size": 1575,
+          "sha256": "09ffdccc485ffdb0278d0be1fb310697408ebd2d21b5d22e0f4e6db5640d9519",
+          "episode": 201,
+          "zip_path": "201/Engineering-Mysteries-201-Credits.txt",
+          "url": "media/201/Engineering-Mysteries-201-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-201-How-a-Kettle-Makes-a-Whistle.mp4",
+          "role": "video",
+          "size": 27802401,
+          "sha256": "e231d344b878da677fb6ba7fbbc2f9fd79b471f712474577e93658a67a9f3736",
+          "episode": 201,
+          "zip_path": "201/Engineering-Mysteries-201-How-a-Kettle-Makes-a-Whistle.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-201-How-a-Kettle-Makes-a-Whistle.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-201-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 214252,
+          "sha256": "c3d43b65996b43724952be71d859199dc1660a96ea4429235e50ade3250d8391",
+          "episode": 201,
+          "zip_path": "201/Engineering-Mysteries-201-Thumbnail.jpg",
+          "url": "media/201/Engineering-Mysteries-201-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-201-YouTube.txt",
+          "role": "youtube",
+          "size": 1911,
+          "sha256": "e2a3d6e58a23c4e2dcecea86213cbf64aa39cc3e5fc43d76025ef9638cd9d677",
+          "episode": 201,
+          "zip_path": "201/Engineering-Mysteries-201-YouTube.txt",
+          "url": "media/201/Engineering-Mysteries-201-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-201-How-a-Kettle-Makes-a-Whistle.mp4",
+      "sha256": "e231d344b878da677fb6ba7fbbc2f9fd79b471f712474577e93658a67a9f3736",
+      "bytes": 27802401,
+      "thumbnail": "media/201/Engineering-Mysteries-201-Thumbnail.jpg"
+    },
+    {
+      "number": 202,
+      "title": "How Leather Shoes Are Shaped on a Last",
+      "description": "How does a flat piece of leather become a three-dimensional fitted shoe? Real historical shoemaking film from the LVR museum, real shoe lasts and diagrams show how the upper is formed around a last and fixed to its insole.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 25775801,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Captions.srt",
+          "role": "captions",
+          "size": 2743,
+          "sha256": "fd506ecde9f8db2a53994b23d1e0b0819f3f22040c679ab70495c33ed5e74c00",
+          "episode": 202,
+          "zip_path": "202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Captions.srt",
+          "url": "media/202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Credits.txt",
+          "role": "credits",
+          "size": 1809,
+          "sha256": "9dfe8145777607d7304137d2ee17221c01e70b060a8f6046371a2cff7df03ad3",
+          "episode": 202,
+          "zip_path": "202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Credits.txt",
+          "url": "media/202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 246315,
+          "sha256": "cb5dca9b8b223c7a4c9fb94aa706c6e7f9603bacb1b7f5b41ebeef63aef376f6",
+          "episode": 202,
+          "zip_path": "202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Thumbnail.jpg",
+          "url": "media/202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-YouTube.txt",
+          "role": "youtube",
+          "size": 2158,
+          "sha256": "2faa77c98a28ca29a250c5209d2157204c4ff9fdb4c1eab6b76d7a1dfdd914f9",
+          "episode": 202,
+          "zip_path": "202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-YouTube.txt",
+          "url": "media/202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last.mp4",
+          "role": "video",
+          "size": 25522776,
+          "sha256": "5f2c719c1ac6165fa8d5e9e18fb80b8cbfff194ba1158837459af9edbc8b5165",
+          "episode": 202,
+          "zip_path": "202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last.mp4",
+      "sha256": "5f2c719c1ac6165fa8d5e9e18fb80b8cbfff194ba1158837459af9edbc8b5165",
+      "bytes": 25522776,
+      "thumbnail": "media/202/Engineering-Mysteries-202-How-Leather-Shoes-Are-Shaped-on-a-Last-Thumbnail.jpg"
+    },
+    {
+      "number": 203,
+      "title": "How Do Rock Crystals Become Thin Electrical Insulation?",
+      "description": "Mica crystals have natural cleavage planes that yield remarkably thin sheets. Actual pegmatitic mica, natural flexible mica footage, translucent muscovite sheets, and real electrical insulating components; original diagrams explain splitting and built-up sheets.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 27940231,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-203-Captions.srt",
+          "role": "captions",
+          "size": 2854,
+          "sha256": "580d3607c17400eb8ca85882411a613ca799b1d48d23e09b44dc3f95d837e769",
+          "episode": 203,
+          "zip_path": "203/Engineering-Mysteries-203-Captions.srt",
+          "url": "media/203/Engineering-Mysteries-203-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-203-Credits.txt",
+          "role": "credits",
+          "size": 2512,
+          "sha256": "12d6c2f65b6b60e826bb9175e163e173c8c8f79d9a9ffe3ed28902dbbf792efa",
+          "episode": 203,
+          "zip_path": "203/Engineering-Mysteries-203-Credits.txt",
+          "url": "media/203/Engineering-Mysteries-203-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-203-How-Mica-Crystals-Become-Electrical-Insulation.mp4",
+          "role": "video",
+          "size": 27172025,
+          "sha256": "049ef75e1b0e5304bd9e3359b5d90638de4944386302094a72cf5b534594b3f2",
+          "episode": 203,
+          "zip_path": "203/Engineering-Mysteries-203-How-Mica-Crystals-Become-Electrical-Insulation.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-203-How-Mica-Crystals-Become-Electrical-Insulation.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-203-Narration.txt",
+          "role": "narration",
+          "size": 1933,
+          "sha256": "d5258c90606de4850bc802be64bdccea5c09021218a614c6bb60fddf395ab525",
+          "episode": 203,
+          "zip_path": "203/Engineering-Mysteries-203-Narration.txt",
+          "url": "media/203/Engineering-Mysteries-203-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-203-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 758434,
+          "sha256": "e4277451f739955639575ef25e579925dd22b61230d809c9d8fb5f35f39cc541",
+          "episode": 203,
+          "zip_path": "203/Engineering-Mysteries-203-Thumbnail.jpg",
+          "url": "media/203/Engineering-Mysteries-203-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-203-YouTube.txt",
+          "role": "youtube",
+          "size": 2473,
+          "sha256": "e34646cb163d97d278bb0325e5e326187f237cfa8923e61ac9125cd1a3bc7c91",
+          "episode": 203,
+          "zip_path": "203/Engineering-Mysteries-203-YouTube.txt",
+          "url": "media/203/Engineering-Mysteries-203-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-203-How-Mica-Crystals-Become-Electrical-Insulation.mp4",
+      "sha256": "049ef75e1b0e5304bd9e3359b5d90638de4944386302094a72cf5b534594b3f2",
+      "bytes": 27172025,
+      "thumbnail": "media/203/Engineering-Mysteries-203-Thumbnail.jpg"
+    },
+    {
+      "number": 204,
+      "title": "How Football Panels Make a Perfect Sphere",
+      "description": "A football is an engineered sphere. Real football photographs and genuine in-use footage plus original diagrams explain bladder and casing, stitched and bonded panels, moulding, inflation and rebound tests. Production steps are illustrated, not factory footage.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13677751,
+      "archive": "engineering-mysteries-archive-18",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Captions.srt",
+          "role": "captions",
+          "size": 3356,
+          "sha256": "5a523a1853d027bdfeab0f4c6721b23ee2b3e1e56961dc0023a92f1e67ebfc6e",
+          "episode": 204,
+          "zip_path": "204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Captions.srt",
+          "url": "media/204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Credits.txt",
+          "role": "credits",
+          "size": 2114,
+          "sha256": "8fde7d464721bee38d54c27b9e019bd730366e003f9224454e4bee2f77720793",
+          "episode": 204,
+          "zip_path": "204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Credits.txt",
+          "url": "media/204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 390504,
+          "sha256": "16c5aa10cfdd95d52871a1b62e348bbc6290b3fea599aa56b19ae7161c8a4966",
+          "episode": 204,
+          "zip_path": "204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Thumbnail.jpg",
+          "url": "media/204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-YouTube.txt",
+          "role": "youtube",
+          "size": 2505,
+          "sha256": "c96758cd7c8daf68c2894889cb6bf293d727c1bf5bfcae05d3cddb09529d7cf7",
+          "episode": 204,
+          "zip_path": "204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-YouTube.txt",
+          "url": "media/204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere.mp4",
+          "role": "video",
+          "size": 13279272,
+          "sha256": "7f2f01972cd5c18c70c775bab75042c682fb88438ab6d7afa61c03a840fef4bc",
+          "episode": 204,
+          "zip_path": "204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere.mp4",
+      "sha256": "7f2f01972cd5c18c70c775bab75042c682fb88438ab6d7afa61c03a840fef4bc",
+      "bytes": 13279272,
+      "thumbnail": "media/204/Engineering-Mysteries-204-How-Football-Panels-Make-a-Perfect-Sphere-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -13297,6 +14196,33 @@
         189,
         190,
         191
+      ]
+    },
+    {
+      "number": 18,
+      "repo": "engineering-mysteries-archive-18",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-18.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-18/releases/download/archive-v1/Engineering-Mysteries-Archive-18.zip",
+      "zip_sha256": "22ed1a98a1b874ce27e59ab1d8672452955e1d3b551e0a87a21c5d4dc39ec2de",
+      "zip_bytes": 365898469,
+      "source_bytes": 365832300,
+      "release_bytes": 726171286,
+      "files": 71,
+      "episodes": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204
       ]
     }
   ]

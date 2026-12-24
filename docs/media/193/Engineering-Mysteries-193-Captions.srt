@@ -1,0 +1,188 @@
+1
+00:00:00,120 --> 00:00:02,223
+A tiny button on an aerosol
+can
+
+2
+00:00:02,223 --> 00:00:05,479
+controls a surprisingly
+precise flow of product.
+
+3
+00:00:05,479 --> 00:00:07,582
+What happens when you
+press it?
+
+4
+00:00:07,903 --> 00:00:11,178
+A conventional aerosol
+package is a factory-sealed
+
+5
+00:00:11,178 --> 00:00:14,781
+container holding the
+product and a pressurized
+system.
+
+6
+00:00:15,101 --> 00:00:17,812
+The visible button is called
+the actuator.
+
+7
+00:00:17,812 --> 00:00:20,071
+A valve below it keeps the
+contents
+
+8
+00:00:20,071 --> 00:00:22,200
+sealed until the product is
+used.
+
+9
+00:00:22,521 --> 00:00:25,488
+Press the actuator, and the
+valve temporarily
+
+10
+00:00:25,488 --> 00:00:27,795
+opens a path to the nozzle.
+Release
+
+11
+00:00:27,795 --> 00:00:29,311
+it and the path closes.
+
+12
+00:00:29,632 --> 00:00:32,221
+In a common upright design,
+pressure pushes
+
+13
+00:00:32,221 --> 00:00:35,051
+the liquid through a dip tube
+toward the valve.
+
+14
+00:00:35,372 --> 00:00:38,483
+The actuator and product
+formulation affect the
+
+15
+00:00:38,483 --> 00:00:41,395
+spray pattern. Different
+designs can produce
+
+16
+00:00:41,395 --> 00:00:43,183
+mist, foam, or other forms.
+
+17
+00:00:43,503 --> 00:00:46,266
+A continuous valve allows
+product to flow
+
+18
+00:00:46,266 --> 00:00:49,029
+while the actuator is held
+down, provided
+
+19
+00:00:49,029 --> 00:00:51,388
+the container can operate
+normally.
+
+20
+00:00:51,709 --> 00:00:54,094
+A metered valve is different.
+It is
+
+21
+00:00:54,094 --> 00:00:57,161
+designed to dispense a
+specified small volume
+
+22
+00:00:57,161 --> 00:00:58,865
+each time it is actuated.
+
+23
+00:00:59,186 --> 00:01:01,220
+That can be useful in some
+air
+
+24
+00:01:01,220 --> 00:01:05,018
+fresheners and other
+applications requiring a
+consistent
+
+25
+00:01:05,018 --> 00:01:07,459
+portion rather than
+continuous flow.
+
+26
+00:01:07,779 --> 00:01:10,597
+An automatic dispenser may
+use a mechanism
+
+27
+00:01:10,597 --> 00:01:14,153
+to press the product actuator
+at scheduled intervals.
+
+28
+00:01:14,473 --> 00:01:16,916
+These valves vary depending
+on what the
+
+29
+00:01:16,916 --> 00:01:19,735
+product needs. You cannot
+determine the exact
+
+30
+00:01:19,735 --> 00:01:21,802
+valve type from appearance
+alone.
+
+31
+00:01:22,123 --> 00:01:24,780
+The valve seals the product
+between uses.
+
+32
+00:01:24,780 --> 00:01:27,372
+This differs from the
+mechanical pump in
+
+33
+00:01:27,372 --> 00:01:29,770
+a typical hand-operated
+spray bottle.
+
+34
+00:01:30,091 --> 00:01:33,306
+Aerosol containers are under
+pressure. Respect the
+
+35
+00:01:33,306 --> 00:01:36,714
+product instructions and
+never heat or puncture them.
+
+36
+00:01:37,034 --> 00:01:39,377
+The button is only the visible
+part.
+
+37
+00:01:39,377 --> 00:01:42,371
+Behind it, a factory-made
+valve regulates when
+
+38
+00:01:42,371 --> 00:01:44,650
+and how product leaves the
+package.

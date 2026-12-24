@@ -1,0 +1,29 @@
+Engineering Mysteries 194 — How Windshield Wiper Blades Are Made to Clear Rain
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+Actual wiper operation and macro/assembly photos are shown. No exact rights-cleared modern wiper plant footage verified; rubber mixing footage and historical hose extrusion are explicitly identified as analogous process examples.
+
+VISUAL SOURCES
+Slow Motion Video of Raindrops Falling on a Windshield — Armaghan. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/slow-motion-video-of-raindrops-falling-on-a-windshield-13594317/
+Used Michelin 8019 windshield wiper blade tip.jpg (focus crop) — Jacek Rużyczka. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:Used_Michelin_8019_windshield_wiper_blade_tip.jpg
+Rubber mixing with industrial roller in factory for initial rubber processing (generic rubber example, not wiper manufacturing) — Syed Shahzaib. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/rubber-mixing-with-industrial-roller-in-factory-for-initial-rubber-processing-27999064/
+Extrusion of a half-inch diameter hose on tuber (1949 photo, generic rubber extrusion example) — Naval Air Experimental Station; United States Navy / Science History Institute / DPLA. US Government work, public domain.
+https://commons.wikimedia.org/wiki/File:Extrusion_of_a_half-inch_diameter_hose_on_tuber_-_DPLA_-_be988fbb282e78a8a9d65eed014ec638.jpg
+2008-04-24 Windshield wiper parts.jpg — Ildar Sagdejev (Specious). CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:2008-04-24_Windshield_wiper_parts.jpg
+Man Fixing the Wiper of a Car — Sergey Meshkov. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/man-fixing-the-wiper-of-a-car-8478215/
+Close-Up Video of Car Wipers — Klaus. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/close-up-video-of-car-wipers-5378927/
+
+FACT SOURCES
+Bosch Aftermarket, Bosch Aerotwin wipers — extrusion of different rubber regions, wear-resistant lip and flexible back: https://www.boschaftermarket.com/afr/en/news/tips-and-technology/bosch-aerotwin-wipers/
+Bosch, Invented for Life wiper blades — curved spring strips, lab/field tests: https://www.boschaftermarket.com/xrm/media/images/services/news_3/25_5_influencer/bosch_editorial_wiper-blades_en.pdf
+Bosch Tips & Technology 2018 — rubber mixture quality, manufacturing/aging and wiping tests: https://www.boschaftermarket.com/xrm/media/images/services/tips_t/xx_pdf_6/sms-eu_tips_technology_2018-2_en_79594.pdf
+EP0240897 A1, Wiper blade for a window wiper with built-in backing strip — continuous extrusion and cutting to length: https://patents.google.com/patent/EP0240897A1/en
+US Patent 20100276845 A1, Process for producing linear profiles — curing/extrusion: https://patents.google.com/patent/US20100276845A1/en
+EP1767416 A2, Rubber elastic wiper strip — tilting rearward and flipping at sweep reversal: https://patents.google.com/patent/EP1767416A2/en

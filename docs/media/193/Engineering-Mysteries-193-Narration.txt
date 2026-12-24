@@ -1,0 +1,27 @@
+A tiny button on an aerosol can controls a surprisingly precise flow of product. What happens when you press it?
+
+A conventional aerosol package is a factory-sealed container holding the product and a pressurized system.
+
+The visible button is called the actuator. A valve below it keeps the contents sealed until the product is used.
+
+Press the actuator, and the valve temporarily opens a path to the nozzle. Release it and the path closes.
+
+In a common upright design, pressure pushes the liquid through a dip tube toward the valve.
+
+The actuator and product formulation affect the spray pattern. Different designs can produce mist, foam, or other forms.
+
+A continuous valve allows product to flow while the actuator is held down, provided the container can operate normally.
+
+A metered valve is different. It is designed to dispense a specified small volume each time it is actuated.
+
+That can be useful in some air fresheners and other applications requiring a consistent portion rather than continuous flow.
+
+An automatic dispenser may use a mechanism to press the product actuator at scheduled intervals.
+
+These valves vary depending on what the product needs. You cannot determine the exact valve type from appearance alone.
+
+The valve seals the product between uses. This differs from the mechanical pump in a typical hand-operated spray bottle.
+
+Aerosol containers are under pressure. Respect the product instructions and never heat or puncture them.
+
+The button is only the visible part. Behind it, a factory-made valve regulates when and how product leaves the package.
