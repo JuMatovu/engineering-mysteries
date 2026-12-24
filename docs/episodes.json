@@ -18176,5 +18176,135 @@
     "sha256": "7ec9f51edbf11443d8f115a2fe745ec407df411e2bc48574d06a1ed0540efa6a",
     "bytes": 30538445,
     "thumbnail": "media/269/Engineering-Mysteries-269-Thumbnail.jpg"
+  },
+  {
+    "number": 270,
+    "title": "How Latex Gloves Are Made",
+    "description": "Explore how natural rubber tree latex is converted into seamless examination gloves by dipping, curing and inspection.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13681668,
+    "archive": "engineering-mysteries-archive-28",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-270-Captions.srt",
+        "role": "captions",
+        "size": 3278,
+        "sha256": "9431d5282b2e30529243f61870a28d3b99f5bc94a0069aef681c877ae5dc98fe",
+        "episode": 270,
+        "zip_path": "270/Engineering-Mysteries-270-Captions.srt",
+        "url": "media/270/Engineering-Mysteries-270-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-270-Credits.txt",
+        "role": "credits",
+        "size": 2956,
+        "sha256": "ddc203448838f5f38fbbbe753d7dc949fd81c28ebb34db34ef85fdcf0c6aa16e",
+        "episode": 270,
+        "zip_path": "270/Engineering-Mysteries-270-Credits.txt",
+        "url": "media/270/Engineering-Mysteries-270-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-270-How-Latex-Gloves-Are-Made.mp4",
+        "role": "video",
+        "size": 13338252,
+        "sha256": "7acb6d999245be3b7ca7d945950fe357df16c516da637f786816fc38fde8fc6d",
+        "episode": 270,
+        "zip_path": "270/Engineering-Mysteries-270-How-Latex-Gloves-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-28/releases/download/archive-v1/Engineering-Mysteries-270-How-Latex-Gloves-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-270-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 335657,
+        "sha256": "7f366b9d804d4ff70d47abe9058e61c966152e23d74dc08cc7d789ce71346fb1",
+        "episode": 270,
+        "zip_path": "270/Engineering-Mysteries-270-Thumbnail.jpg",
+        "url": "media/270/Engineering-Mysteries-270-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-270-YouTube.txt",
+        "role": "youtube",
+        "size": 1525,
+        "sha256": "3b6261d490e6d6fcdb00534eb55092ca6b05bd0604299d9f5963411db1969f2d",
+        "episode": 270,
+        "zip_path": "270/Engineering-Mysteries-270-YouTube.txt",
+        "url": "media/270/Engineering-Mysteries-270-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-28/releases/download/archive-v1/Engineering-Mysteries-270-How-Latex-Gloves-Are-Made.mp4",
+    "sha256": "7acb6d999245be3b7ca7d945950fe357df16c516da637f786816fc38fde8fc6d",
+    "bytes": 13338252,
+    "thumbnail": "media/270/Engineering-Mysteries-270-Thumbnail.jpg"
+  },
+  {
+    "number": 271,
+    "title": "How Green Tea Leaves Become Black Tea",
+    "description": "Discover black tea from western Uganda cultivation and genuine Asian harvesting footage through withering, orthodox and CTC machinery, oxidation, drying and grading.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 45380517,
+    "archive": "engineering-mysteries-archive-28",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-271-Captions.srt",
+        "role": "captions",
+        "size": 2631,
+        "sha256": "9db978869e115a8658d0450bc71157123699b66641a78805785713bf8ea16919",
+        "episode": 271,
+        "zip_path": "271/Engineering-Mysteries-271-Captions.srt",
+        "url": "media/271/Engineering-Mysteries-271-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-271-Credits.txt",
+        "role": "credits",
+        "size": 6234,
+        "sha256": "924b044c29e7da2990204120aa99e76f486c9b40da5486c127d5b14bcec031d3",
+        "episode": 271,
+        "zip_path": "271/Engineering-Mysteries-271-Credits.txt",
+        "url": "media/271/Engineering-Mysteries-271-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-271-How-Green-Leaves-Become-Black-Tea.mp4",
+        "role": "video",
+        "size": 44875572,
+        "sha256": "c0179a411465731ae6dc012d296ca4a7d666f7af4bad27937bce4ec53e415956",
+        "episode": 271,
+        "zip_path": "271/Engineering-Mysteries-271-How-Green-Leaves-Become-Black-Tea.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-28/releases/download/archive-v1/Engineering-Mysteries-271-How-Green-Leaves-Become-Black-Tea.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-271-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 490093,
+        "sha256": "08924c3f40ef561cefd86c6f585081f1284e3ae8dd50b5e19cfe8056777dd29c",
+        "episode": 271,
+        "zip_path": "271/Engineering-Mysteries-271-Thumbnail.jpg",
+        "url": "media/271/Engineering-Mysteries-271-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-271-YouTube.txt",
+        "role": "youtube",
+        "size": 5987,
+        "sha256": "fbb5960bd578a8b7cc92e81c946d6addda87d6bd31432f09f017523a7220582c",
+        "episode": 271,
+        "zip_path": "271/Engineering-Mysteries-271-YouTube.txt",
+        "url": "media/271/Engineering-Mysteries-271-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-28/releases/download/archive-v1/Engineering-Mysteries-271-How-Green-Leaves-Become-Black-Tea.mp4",
+    "sha256": "c0179a411465731ae6dc012d296ca4a7d666f7af4bad27937bce4ec53e415956",
+    "bytes": 44875572,
+    "thumbnail": "media/271/Engineering-Mysteries-271-Thumbnail.jpg"
   }
 ]
