@@ -1,0 +1,24 @@
+Engineering-Mysteries-239 — How Does a Bagless Vacuum Separate Dust From Air?
+Edited video and thumbnail CC BY-SA 4.0 where adapted from share-alike media; Pexels sources separately retain Pexels License.
+
+Visual sources:
+- Best Tech Nick 25 / ICEBE TU-Wien project: Kaffeemaschine 2.0 Zyklon ICEBE B25.webm
+  https://commons.wikimedia.org/wiki/File:Kaffeemaschine_2.0_Zyklon_ICEBE_B25.webm
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; cropped or excerpted ; real coffee material separation, labeled comparison; muted
+- Fritzs: Monozyklonstaubsauger.jpg
+  https://commons.wikimedia.org/wiki/File:Monozyklonstaubsauger.jpg
+  CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ ; cropped
+- Fritzs: Monozyklon leeren.jpg
+  https://commons.wikimedia.org/wiki/File:Monozyklon_leeren.jpg
+  CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ ; cropped
+- Chris.urs-o: Cyclonic.separator.jpg
+  https://commons.wikimedia.org/wiki/File:Cyclonic.separator.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; cropped or excerpted
+- Gustavo Fring: Close-Up View of a Vacuum Cleaner
+  https://www.pexels.com/video/close-up-view-of-a-vacuum-cleaner-7423526/
+  Pexels License https://www.pexels.com/license/ ; excerpted or cropped ; general vacuum use
+
+Primary sources used for narration (not footage):
+https://encyclopedia.che.engin.umich.edu/cyclones-hydrocyclones/
+https://www.itas.kit.edu/pub/v/2002/acri02b.pdf
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.

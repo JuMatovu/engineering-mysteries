@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 234,
+  "count": 241,
   "episodes": [
     {
       "number": 1,
@@ -15797,6 +15797,488 @@
       "sha256": "9c3862e9ca177a66b97d5fefd72c3478dd208c8652b7a88c358faa5a2560be77",
       "bytes": 18192734,
       "thumbnail": "media/234/Engineering-Mysteries-234-Thumbnail.jpg"
+    },
+    {
+      "number": 235,
+      "title": "Why a Front-Load Washing Machine Locks Its Door",
+      "description": "The lock on a front-loading washing machine helps protect users from moving parts, hot water and leaks. Genuine appliance-use footage and abstract system-state illustrations explain the purpose of the door interlock, without disassembly, forced opening, repair or bypass advice.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 48591708,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-235-Captions.srt",
+          "role": "captions",
+          "size": 2768,
+          "sha256": "cb52fc46867ea75a03d83ac73f3d10c5a17e6c56408c5a906fb33fb4d0cc383e",
+          "episode": 235,
+          "zip_path": "235/Engineering-Mysteries-235-Captions.srt",
+          "url": "media/235/Engineering-Mysteries-235-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-235-Credits.txt",
+          "role": "credits",
+          "size": 2369,
+          "sha256": "fe83cb127d63c11a43329b325d6f50a6d723501e91ec80b6ae837b58e5073edc",
+          "episode": 235,
+          "zip_path": "235/Engineering-Mysteries-235-Credits.txt",
+          "url": "media/235/Engineering-Mysteries-235-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-235-Narration.txt",
+          "role": "narration",
+          "size": 1533,
+          "sha256": "51bb1243db3cb9a4aa38aa8baa4ce04b41b41ac22f86d4120854510e3275d302",
+          "episode": 235,
+          "zip_path": "235/Engineering-Mysteries-235-Narration.txt",
+          "url": "media/235/Engineering-Mysteries-235-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-235-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 446627,
+          "sha256": "e5de1f78b7e96a553e2e29ee33fa418189f0bd5c1d1d7a7b6f8f7ad9789e3eb1",
+          "episode": 235,
+          "zip_path": "235/Engineering-Mysteries-235-Thumbnail.jpg",
+          "url": "media/235/Engineering-Mysteries-235-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-235-Why-Front-Load-Washing-Machines-Lock-Their-Doors.mp4",
+          "role": "video",
+          "size": 48135997,
+          "sha256": "9dd71153b1606a0e3315bd3d063314e76b1c434fea6418b51fc64c4f9119ddc3",
+          "episode": 235,
+          "zip_path": "235/Engineering-Mysteries-235-Why-Front-Load-Washing-Machines-Lock-Their-Doors.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-235-Why-Front-Load-Washing-Machines-Lock-Their-Doors.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-235-YouTube.txt",
+          "role": "youtube",
+          "size": 2414,
+          "sha256": "7529c57be71a4acc4006f714535d854038ee65ebb74c1a2414d38f85778c1327",
+          "episode": 235,
+          "zip_path": "235/Engineering-Mysteries-235-YouTube.txt",
+          "url": "media/235/Engineering-Mysteries-235-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-235-Why-Front-Load-Washing-Machines-Lock-Their-Doors.mp4",
+      "sha256": "9dd71153b1606a0e3315bd3d063314e76b1c434fea6418b51fc64c4f9119ddc3",
+      "bytes": 48135997,
+      "thumbnail": "media/235/Engineering-Mysteries-235-Thumbnail.jpg"
+    },
+    {
+      "number": 236,
+      "title": "How Shaving Razors Are Manufactured",
+      "description": "A safe, high-level look at manufacturing ordinary consumer shaving cartridges, materials and quality control.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13947961,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-236-Captions.srt",
+          "role": "captions",
+          "size": 3118,
+          "sha256": "3c6c5ff5b03fac629071c4e9c3d71d515eba7a93a97fd41cb8cfbe9dd548c495",
+          "episode": 236,
+          "zip_path": "236/Engineering-Mysteries-236-Captions.srt",
+          "url": "media/236/Engineering-Mysteries-236-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-236-Credits.txt",
+          "role": "credits",
+          "size": 3250,
+          "sha256": "5ef6d3d0b021255e7a921c26b36cf0fa2b1c4daa127ab771a2290643d100a5a6",
+          "episode": 236,
+          "zip_path": "236/Engineering-Mysteries-236-Credits.txt",
+          "url": "media/236/Engineering-Mysteries-236-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-236-How-Shaving-Razors-Are-Made.mp4",
+          "role": "video",
+          "size": 13454548,
+          "sha256": "8022644bbd93ff69fc8074407ac35ed2394bfe9b41c2df0889169b8c08f3cd06",
+          "episode": 236,
+          "zip_path": "236/Engineering-Mysteries-236-How-Shaving-Razors-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-236-How-Shaving-Razors-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-236-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 484741,
+          "sha256": "df09bc128fbbfd68b13b7a8b42fd78c50fe1b745b0059187ebdb709cb03f9c56",
+          "episode": 236,
+          "zip_path": "236/Engineering-Mysteries-236-Thumbnail.jpg",
+          "url": "media/236/Engineering-Mysteries-236-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-236-YouTube.txt",
+          "role": "youtube",
+          "size": 2304,
+          "sha256": "7eb90897068a1eec3edad86c3fa301892b6e11d4fa1486db5b9380cc2c38f266",
+          "episode": 236,
+          "zip_path": "236/Engineering-Mysteries-236-YouTube.txt",
+          "url": "media/236/Engineering-Mysteries-236-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-236-How-Shaving-Razors-Are-Made.mp4",
+      "sha256": "8022644bbd93ff69fc8074407ac35ed2394bfe9b41c2df0889169b8c08f3cd06",
+      "bytes": 13454548,
+      "thumbnail": "media/236/Engineering-Mysteries-236-Thumbnail.jpg"
+    },
+    {
+      "number": 237,
+      "title": "How Do Spiky Agave Leaves Become Sisal Rope?",
+      "description": "Actual Kenyan sisal plants and harvesting, authentic East African processing photos showing leaves, decortication, wet fibre and drying, archived sisal bales loaded at Tanga, authentic finished products and a Burundi sisal/papyrus mat. No synthetic footage; brushing and twisting explained by original diagrams. No commercially licensed continuous manufacturing clip cleared.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 26941551,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-237-Captions.srt",
+          "role": "captions",
+          "size": 2704,
+          "sha256": "ae261b54ba2d8566014bc9e71ac84354c98c5f269a706fa9bf9130db1fe0326e",
+          "episode": 237,
+          "zip_path": "237/Engineering-Mysteries-237-Captions.srt",
+          "url": "media/237/Engineering-Mysteries-237-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-237-Credits.txt",
+          "role": "credits",
+          "size": 3266,
+          "sha256": "ccd7c2dda6694254375603d1c186c8c908174dcde1abda468d8c29f819c5e44b",
+          "episode": 237,
+          "zip_path": "237/Engineering-Mysteries-237-Credits.txt",
+          "url": "media/237/Engineering-Mysteries-237-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-237-How-Agave-Leaves-Become-Sisal-Rope.mp4",
+          "role": "video",
+          "size": 26356997,
+          "sha256": "d8a2fb9d680a9f45d5eec903306ce5a6c16d8bc0d24b47488d04a8a2671f1480",
+          "episode": 237,
+          "zip_path": "237/Engineering-Mysteries-237-How-Agave-Leaves-Become-Sisal-Rope.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-237-How-Agave-Leaves-Become-Sisal-Rope.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-237-Narration.txt",
+          "role": "narration",
+          "size": 1783,
+          "sha256": "ff95b5720cf572af40d5027767096b2c2bce0bb101d77ec86fb8bddd766c29d1",
+          "episode": 237,
+          "zip_path": "237/Engineering-Mysteries-237-Narration.txt",
+          "url": "media/237/Engineering-Mysteries-237-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-237-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 573529,
+          "sha256": "6729a99eac6a3cc8adabb8b3163a198b9c6e1edd0f8e55ec97b6d458c4808c0f",
+          "episode": 237,
+          "zip_path": "237/Engineering-Mysteries-237-Thumbnail.jpg",
+          "url": "media/237/Engineering-Mysteries-237-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-237-YouTube.txt",
+          "role": "youtube",
+          "size": 3272,
+          "sha256": "68503453d26ee7a3bff43db2700820d8adb03003ea544e77e1fd304e9ae06b89",
+          "episode": 237,
+          "zip_path": "237/Engineering-Mysteries-237-YouTube.txt",
+          "url": "media/237/Engineering-Mysteries-237-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-237-How-Agave-Leaves-Become-Sisal-Rope.mp4",
+      "sha256": "d8a2fb9d680a9f45d5eec903306ce5a6c16d8bc0d24b47488d04a8a2671f1480",
+      "bytes": 26356997,
+      "thumbnail": "media/237/Engineering-Mysteries-237-Thumbnail.jpg"
+    },
+    {
+      "number": 238,
+      "title": "How Metal Construction Nails Are Made",
+      "description": "From traditional forging and cut nails to wire feeding, automatic forming and modern rotary production.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18715891,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-238-Captions.srt",
+          "role": "captions",
+          "size": 3044,
+          "sha256": "6b0645de641182e848872aeed0932b9f960a3299c019e12ff96988f616eef75f",
+          "episode": 238,
+          "zip_path": "238/Engineering-Mysteries-238-Captions.srt",
+          "url": "media/238/Engineering-Mysteries-238-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-238-Credits.txt",
+          "role": "credits",
+          "size": 3442,
+          "sha256": "e0638f598f4cb3be1a4d4171a5a3c3a9f6bbf67038298adc41bf4664d009d097",
+          "episode": 238,
+          "zip_path": "238/Engineering-Mysteries-238-Credits.txt",
+          "url": "media/238/Engineering-Mysteries-238-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-238-How-Metal-Nails-Are-Made.mp4",
+          "role": "video",
+          "size": 18492681,
+          "sha256": "6a5f11fd8fe36cd0b477721a4322b0494bdd305a1db7d264111ed04e3b47ecdf",
+          "episode": 238,
+          "zip_path": "238/Engineering-Mysteries-238-How-Metal-Nails-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-238-How-Metal-Nails-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-238-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 214308,
+          "sha256": "10a2c1454131ef104ce5dca0841186c17544c3e145a35e37b960cb3972eab7e1",
+          "episode": 238,
+          "zip_path": "238/Engineering-Mysteries-238-Thumbnail.jpg",
+          "url": "media/238/Engineering-Mysteries-238-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-238-YouTube.txt",
+          "role": "youtube",
+          "size": 2416,
+          "sha256": "ebbd897494cd9b20c8a1458a028aa0bb64b1788403dda6ac38c29e9006295861",
+          "episode": 238,
+          "zip_path": "238/Engineering-Mysteries-238-YouTube.txt",
+          "url": "media/238/Engineering-Mysteries-238-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-238-How-Metal-Nails-Are-Made.mp4",
+      "sha256": "6a5f11fd8fe36cd0b477721a4322b0494bdd305a1db7d264111ed04e3b47ecdf",
+      "bytes": 18492681,
+      "thumbnail": "media/238/Engineering-Mysteries-238-Thumbnail.jpg"
+    },
+    {
+      "number": 239,
+      "title": "How Does a Bagless Vacuum Separate Dust From Air?",
+      "description": "Actual cyclonic separator demonstration from a coffee engineering project is used as a clearly labeled comparison alongside real bagless vacuum and industrial cyclone photos, with original diagrams about particle inertia.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 32002201,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-239-Captions.srt",
+          "role": "captions",
+          "size": 2740,
+          "sha256": "85637e5561e2620298732c4eba12df5073af8ce0539bbd5a939b4a49bde00e2d",
+          "episode": 239,
+          "zip_path": "239/Engineering-Mysteries-239-Captions.srt",
+          "url": "media/239/Engineering-Mysteries-239-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-239-Credits.txt",
+          "role": "credits",
+          "size": 1682,
+          "sha256": "b03007c4fada0b207726759af34945994700d793ea8afde968041a82cb84f84a",
+          "episode": 239,
+          "zip_path": "239/Engineering-Mysteries-239-Credits.txt",
+          "url": "media/239/Engineering-Mysteries-239-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-239-How-Cyclones-Separate-Dust-From-Air.mp4",
+          "role": "video",
+          "size": 31631178,
+          "sha256": "fd22bf47c2a07ab6b919591c38a0debb3a5d6c330a6fdd33f29429bfe2d83a32",
+          "episode": 239,
+          "zip_path": "239/Engineering-Mysteries-239-How-Cyclones-Separate-Dust-From-Air.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-239-How-Cyclones-Separate-Dust-From-Air.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-239-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 364552,
+          "sha256": "94a82fd5ad3d3b4fee42feeb79be4701f6dd7c53cfa751bdf1d589fc3f38c7f8",
+          "episode": 239,
+          "zip_path": "239/Engineering-Mysteries-239-Thumbnail.jpg",
+          "url": "media/239/Engineering-Mysteries-239-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-239-YouTube.txt",
+          "role": "youtube",
+          "size": 2049,
+          "sha256": "0940a083b29452a9870f4ec9c1f50f51eca95fb3a1335a5a18bd70bef8595831",
+          "episode": 239,
+          "zip_path": "239/Engineering-Mysteries-239-YouTube.txt",
+          "url": "media/239/Engineering-Mysteries-239-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-239-How-Cyclones-Separate-Dust-From-Air.mp4",
+      "sha256": "fd22bf47c2a07ab6b919591c38a0debb3a5d6c330a6fdd33f29429bfe2d83a32",
+      "bytes": 31631178,
+      "thumbnail": "media/239/Engineering-Mysteries-239-Thumbnail.jpg"
+    },
+    {
+      "number": 240,
+      "title": "How Does a Flax Stem Become Fine Linen Fabric?",
+      "description": "Real flax harvest and dew-retted stems, genuine traditional breaking and hackling footage recorded in an open-air museum, historical industrial scutching photo, actual spinning photo and verified linen textile samples. Distinguishes flax stem fibre from cotton seed fibre.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 34809551,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-240-Captions.srt",
+          "role": "captions",
+          "size": 2778,
+          "sha256": "072e9c405b9bb9869b940ad3bafcf015eff670d936af4b10c28eb2196b11ed60",
+          "episode": 240,
+          "zip_path": "240/Engineering-Mysteries-240-Captions.srt",
+          "url": "media/240/Engineering-Mysteries-240-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-240-Credits.txt",
+          "role": "credits",
+          "size": 2884,
+          "sha256": "e24e965febdd1b3bf36cbc852b14ad3ae31c0c2574c5f0026da7ceb3ac7900a2",
+          "episode": 240,
+          "zip_path": "240/Engineering-Mysteries-240-Credits.txt",
+          "url": "media/240/Engineering-Mysteries-240-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-240-How-Flax-Stems-Become-Linen-Fabric.mp4",
+          "role": "video",
+          "size": 34090640,
+          "sha256": "19334fa38754fbff21dadd11af37007d7d8d6b4a46b23484eb61a7192f13e2ef",
+          "episode": 240,
+          "zip_path": "240/Engineering-Mysteries-240-How-Flax-Stems-Become-Linen-Fabric.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-240-How-Flax-Stems-Become-Linen-Fabric.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-240-Narration.txt",
+          "role": "narration",
+          "size": 1823,
+          "sha256": "8540a4cb4523b467ead32c4bc17c4ef6cbf75d1558c4d16eb03226f6f4b6a8cd",
+          "episode": 240,
+          "zip_path": "240/Engineering-Mysteries-240-Narration.txt",
+          "url": "media/240/Engineering-Mysteries-240-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-240-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 708572,
+          "sha256": "667b77754a582448974d7ca7ecede26d0c76570e3c9dd73daa3e2a34df4ca79e",
+          "episode": 240,
+          "zip_path": "240/Engineering-Mysteries-240-Thumbnail.jpg",
+          "url": "media/240/Engineering-Mysteries-240-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-240-YouTube.txt",
+          "role": "youtube",
+          "size": 2854,
+          "sha256": "ce0658b53de72988d8e320789ffb36bce82a13648cc78acec6b62e27576d15b0",
+          "episode": 240,
+          "zip_path": "240/Engineering-Mysteries-240-YouTube.txt",
+          "url": "media/240/Engineering-Mysteries-240-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-240-How-Flax-Stems-Become-Linen-Fabric.mp4",
+      "sha256": "19334fa38754fbff21dadd11af37007d7d8d6b4a46b23484eb61a7192f13e2ef",
+      "bytes": 34090640,
+      "thumbnail": "media/240/Engineering-Mysteries-240-Thumbnail.jpg"
+    },
+    {
+      "number": 241,
+      "title": "How Industrial Steel Chain Links Are Made",
+      "description": "Authentic photographs from the Swedish Ramnäs factory and real historical chain-making and butt-welding machine footage reveal industrial link shaping, welding and finishing. Original diagrams show the testing and general material treatment steps.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17885174,
+      "archive": "engineering-mysteries-archive-23",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Captions.srt",
+          "role": "captions",
+          "size": 2955,
+          "sha256": "b98cb460b28b071b5897753259abb8aeb700efc210b5578c0e256b8d91aa7b1f",
+          "episode": 241,
+          "zip_path": "241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Captions.srt",
+          "url": "media/241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Credits.txt",
+          "role": "credits",
+          "size": 2284,
+          "sha256": "1c90b3a6ee1100b110b4e44d9d96b5acf7482ff50e001d088fb9c51973049343",
+          "episode": 241,
+          "zip_path": "241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Credits.txt",
+          "url": "media/241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 574380,
+          "sha256": "86a2ec40ea039c8dc2bcba6e4bc415ee23897f6271966aab2c3f07eb6043ab95",
+          "episode": 241,
+          "zip_path": "241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Thumbnail.jpg",
+          "url": "media/241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-YouTube.txt",
+          "role": "youtube",
+          "size": 2662,
+          "sha256": "af9bd70d331dffde0f43410795a88ea40c6bb0e7f61836643b83e5c12d528051",
+          "episode": 241,
+          "zip_path": "241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-YouTube.txt",
+          "url": "media/241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made.mp4",
+          "role": "video",
+          "size": 17302893,
+          "sha256": "a49fd4d7d87cf9c219485331f84add1e4000bc0cc90ebfd5930a6ddcad65b717",
+          "episode": 241,
+          "zip_path": "241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made.mp4",
+      "sha256": "a49fd4d7d87cf9c219485331f84add1e4000bc0cc90ebfd5930a6ddcad65b717",
+      "bytes": 17302893,
+      "thumbnail": "media/241/Engineering-Mysteries-241-How-Industrial-Steel-Chain-Links-Are-Made-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -16340,6 +16822,27 @@
         232,
         233,
         234
+      ]
+    },
+    {
+      "number": 23,
+      "repo": "engineering-mysteries-archive-23",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-23.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-23/releases/download/archive-v1/Engineering-Mysteries-Archive-23.zip",
+      "zip_sha256": "0ca0df6eaa3fd0c8e7cc49bf27d29ac5173981400729e62dadfe3e534f60bf7a",
+      "zip_bytes": 192928750,
+      "source_bytes": 192894037,
+      "release_bytes": 382393684,
+      "files": 38,
+      "episodes": [
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241
       ]
     }
   ]

@@ -1,0 +1,132 @@
+1
+00:00:00,120 --> 00:00:03,191
+A vacuum cleaner can collect dust without making
+
+2
+00:00:03,191 --> 00:00:06,262
+dirty air pass directly into a disposable bag.
+
+3
+00:00:06,584 --> 00:00:09,000
+Many bagless machines use a cyclone,
+
+4
+00:00:09,000 --> 00:00:11,818
+giving incoming air a strong spinning motion.
+
+5
+00:00:12,140 --> 00:00:15,746
+Here is an authentic engineering demonstration of a
+
+6
+00:00:15,746 --> 00:00:20,255
+cyclone separating coffee material. Watch the swirling particles move inside.
+
+7
+00:00:20,577 --> 00:00:23,278
+A common cyclone has a wide upper chamber,
+
+8
+00:00:23,278 --> 00:00:25,641
+narrow bottom, and outlet near its center.
+
+9
+00:00:25,964 --> 00:00:28,744
+Dust-laden air enters tangentially from the side,
+
+10
+00:00:28,744 --> 00:00:31,128
+setting it spinning around the chamber.
+
+11
+00:00:31,450 --> 00:00:34,003
+The curved airflow keeps changing direction.
+
+12
+00:00:34,003 --> 00:00:37,832
+Particles with more inertia follow these paths less closely.
+
+13
+00:00:38,155 --> 00:00:41,096
+Larger particles migrate outward toward the wall,
+
+14
+00:00:41,096 --> 00:00:43,617
+traveling down toward the collection region.
+
+15
+00:00:43,939 --> 00:00:47,032
+Meanwhile gas turns inward, moving upward through the
+
+16
+00:00:47,032 --> 00:00:49,739
+inner rotating region to the central outlet.
+
+17
+00:00:50,062 --> 00:00:54,923
+Chamber shape, airflow speed and particle properties influence the separation.
+
+18
+00:00:55,246 --> 00:00:57,834
+Very fine particles can escape with the airflow,
+
+19
+00:00:57,834 --> 00:01:00,423
+so a cyclone is not a perfect filter.
+
+20
+00:01:00,745 --> 00:01:03,831
+Many vacuum cleaners use additional filter stages downstream
+
+21
+00:01:03,831 --> 00:01:06,917
+to capture some of the finer material that
+
+22
+00:01:06,917 --> 00:01:08,460
+remains in the air.
+
+23
+00:01:08,782 --> 00:01:11,925
+This authentic photo shows a cyclone vacuum dust
+
+24
+00:01:11,925 --> 00:01:15,068
+container being emptied. The dust is collected separately
+
+25
+00:01:15,068 --> 00:01:17,032
+from much of the airflow.
+
+26
+00:01:17,354 --> 00:01:20,760
+Much larger industrial cyclones separate wood dust and
+
+27
+00:01:20,760 --> 00:01:22,889
+other particles from gas streams.
+
+28
+00:01:23,211 --> 00:01:26,766
+Some designs use multiple smaller cyclones and different
+
+29
+00:01:26,766 --> 00:01:31,209
+airflow patterns to improve separation for the intended particle sizes.
+
+30
+00:01:31,531 --> 00:01:35,075
+The basic cyclone has no moving separator blades.
+
+31
+00:01:35,075 --> 00:01:37,733
+The swirling fluid itself separates particles.
+
+32
+00:01:38,055 --> 00:01:41,352
+Spinning flow turns differences in particle inertia into
+
+33
+00:01:41,352 --> 00:01:44,650
+a practical way of separating solids from air.
+
