@@ -16683,5 +16683,348 @@
     "sha256": "9e372bf8267e293fab5f920b4a75d6d70dbc2ef4d64f473cf14c52b81d1d10d5",
     "bytes": 38544627,
     "thumbnail": "media/247/Engineering-Mysteries-247-Thumbnail.jpg"
+  },
+  {
+    "number": 248,
+    "title": "How Umbrellas Get Their Folding Fabric Canopy",
+    "description": "A folding canopy is a shaped textile supported by a precisely moving frame. Real rain footage, umbrella photographs and a clearly labelled general textile stitching demonstration accompany diagrams of cutting, panel assembly, frame fitting and folding.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18491661,
+    "archive": "engineering-mysteries-archive-25",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Captions.srt",
+        "role": "captions",
+        "size": 3098,
+        "sha256": "4714101f92b4016a114f4c8530671a50087280ca203dd5ab28112a3fe193d109",
+        "episode": 248,
+        "zip_path": "248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Captions.srt",
+        "url": "media/248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Credits.txt",
+        "role": "credits",
+        "size": 2010,
+        "sha256": "dc10a004652ac00e9038ea033b54b43e977ccad264ea8ec80de13cf0da803654",
+        "episode": 248,
+        "zip_path": "248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Credits.txt",
+        "url": "media/248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 527614,
+        "sha256": "556ab496a50e470134066ffd3048fa15bc60ee433db17e17b319034228395a63",
+        "episode": 248,
+        "zip_path": "248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Thumbnail.jpg",
+        "url": "media/248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-YouTube.txt",
+        "role": "youtube",
+        "size": 2396,
+        "sha256": "0e1b9374248ca1936a49ea8c73a7a0cf50dffba5279643a8fabd4ccc0f75551a",
+        "episode": 248,
+        "zip_path": "248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-YouTube.txt",
+        "url": "media/248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy.mp4",
+        "role": "video",
+        "size": 17956543,
+        "sha256": "42183e07a33c535b8128e7492fca7223c9ebfd8c91c0a312b6b701924451ffbb",
+        "episode": 248,
+        "zip_path": "248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy.mp4",
+    "sha256": "42183e07a33c535b8128e7492fca7223c9ebfd8c91c0a312b6b701924451ffbb",
+    "bytes": 17956543,
+    "thumbnail": "media/248/Engineering-Mysteries-248-How-Umbrellas-Get-Their-Folding-Fabric-Canopy-Thumbnail.jpg"
+  },
+  {
+    "number": 249,
+    "title": "How Does Animal Skin Become Durable Leather?",
+    "description": "Real leather shoes, real leather workshops and tanning drums in Egypt and India, authentic wet-blue stock, Moroccan colour vats, real drying and finished hide photos, and labelled diagrams of collagen stabilisation. This is the high-level process, not an operational chemical procedure.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 21457929,
+    "archive": "engineering-mysteries-archive-25",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-249-Captions.srt",
+        "role": "captions",
+        "size": 2700,
+        "sha256": "b0b454a18f698fc44cffcc8308bc738e9cd6fec4b53b774ff2adbc28dc9d5d01",
+        "episode": 249,
+        "zip_path": "249/Engineering-Mysteries-249-Captions.srt",
+        "url": "media/249/Engineering-Mysteries-249-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-249-Credits.txt",
+        "role": "credits",
+        "size": 2604,
+        "sha256": "0102a1576b9924c935808fcc65e83a1c0b236aa9a4a9ae7cfe9e97355659e167",
+        "episode": 249,
+        "zip_path": "249/Engineering-Mysteries-249-Credits.txt",
+        "url": "media/249/Engineering-Mysteries-249-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-249-How-Animal-Skin-Becomes-Durable-Leather.mp4",
+        "role": "video",
+        "size": 20969768,
+        "sha256": "de303163ff5d533c275adc808f6f29b9c5b299f523a5478042d52306fb9671cf",
+        "episode": 249,
+        "zip_path": "249/Engineering-Mysteries-249-How-Animal-Skin-Becomes-Durable-Leather.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-249-How-Animal-Skin-Becomes-Durable-Leather.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-249-Narration.txt",
+        "role": "narration",
+        "size": 1847,
+        "sha256": "70442da0b24a7c401180b2f70e1d2aa488e33464840cc5daaf9aaa5074e1a083",
+        "episode": 249,
+        "zip_path": "249/Engineering-Mysteries-249-Narration.txt",
+        "url": "media/249/Engineering-Mysteries-249-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-249-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 478487,
+        "sha256": "f14bfed3c165438086a76982734a6818650718a1e58000e5b7a84f25749acfca",
+        "episode": 249,
+        "zip_path": "249/Engineering-Mysteries-249-Thumbnail.jpg",
+        "url": "media/249/Engineering-Mysteries-249-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-249-YouTube.txt",
+        "role": "youtube",
+        "size": 2523,
+        "sha256": "d8cbe0d7243cabcf3f21b344f88f2842a6572a8eee9e886bd9603c631c2e4e9c",
+        "episode": 249,
+        "zip_path": "249/Engineering-Mysteries-249-YouTube.txt",
+        "url": "media/249/Engineering-Mysteries-249-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-249-How-Animal-Skin-Becomes-Durable-Leather.mp4",
+    "sha256": "de303163ff5d533c275adc808f6f29b9c5b299f523a5478042d52306fb9671cf",
+    "bytes": 20969768,
+    "thumbnail": "media/249/Engineering-Mysteries-249-Thumbnail.jpg"
+  },
+  {
+    "number": 250,
+    "title": "How Raincoats Seal Their Stitched Seams",
+    "description": "A waterproof garment can leak at needle holes unless the seam is sealed. Actual rainwear and water-repellent fabric photographs, genuine related dry suit seam tape details and clearly labelled general textile sewing footage complement explanatory diagrams of seam sealing and inspection.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15582290,
+    "archive": "engineering-mysteries-archive-25",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Captions.srt",
+        "role": "captions",
+        "size": 3167,
+        "sha256": "7e9b0ad5d4bc22cdffc22fa2240758227cf80470a677ba0d7a81072b0dc07f91",
+        "episode": 250,
+        "zip_path": "250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Captions.srt",
+        "url": "media/250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Credits.txt",
+        "role": "credits",
+        "size": 2045,
+        "sha256": "19bb986c5f9c9a43b0e965d90f115512c1a797c4c6c2cd543105030125a269f5",
+        "episode": 250,
+        "zip_path": "250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Credits.txt",
+        "url": "media/250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 341107,
+        "sha256": "a5bde6a069c2def7f8515e96dccd3b67504d144751433d0aa9fb188568264b4b",
+        "episode": 250,
+        "zip_path": "250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Thumbnail.jpg",
+        "url": "media/250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-YouTube.txt",
+        "role": "youtube",
+        "size": 2460,
+        "sha256": "d232b88d39efa1158049bc421a33c0db0198a4a5d8b49b2942eb1754568fb37c",
+        "episode": 250,
+        "zip_path": "250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-YouTube.txt",
+        "url": "media/250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams.mp4",
+        "role": "video",
+        "size": 15233511,
+        "sha256": "7345beefc8f61a27fd18b539a1e2d4f94c0c2b86f61c2c02d68a569824b6403a",
+        "episode": 250,
+        "zip_path": "250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams.mp4",
+    "sha256": "7345beefc8f61a27fd18b539a1e2d4f94c0c2b86f61c2c02d68a569824b6403a",
+    "bytes": 15233511,
+    "thumbnail": "media/250/Engineering-Mysteries-250-How-Raincoats-Seal-Their-Stitched-Seams-Thumbnail.jpg"
+  },
+  {
+    "number": 251,
+    "title": "How Does a Showerhead Turn One Flow Into Many Jets?",
+    "description": "Real spray and different shower configurations accompany explanatory nozzle, pressure, jet and droplet diagrams, with EPA performance information.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 40265333,
+    "archive": "engineering-mysteries-archive-25",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-251-Captions.srt",
+        "role": "captions",
+        "size": 2645,
+        "sha256": "f7637c73174172b9449d98d41f051f37dfb09d2196e756d07531a4523da0cf51",
+        "episode": 251,
+        "zip_path": "251/Engineering-Mysteries-251-Captions.srt",
+        "url": "media/251/Engineering-Mysteries-251-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-251-Credits.txt",
+        "role": "credits",
+        "size": 1225,
+        "sha256": "f43a5c7bc88e5897e895acf9beb19c2b9547f7ac9230da94d46cd57fe0fe6e4e",
+        "episode": 251,
+        "zip_path": "251/Engineering-Mysteries-251-Credits.txt",
+        "url": "media/251/Engineering-Mysteries-251-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-251-How-a-Showerhead-Splits-Water-Into-Jets.mp4",
+        "role": "video",
+        "size": 40023547,
+        "sha256": "dda85afab0e88289e5149cfa730e56f9becba947998be6bc3c761a58cf812225",
+        "episode": 251,
+        "zip_path": "251/Engineering-Mysteries-251-How-a-Showerhead-Splits-Water-Into-Jets.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-251-How-a-Showerhead-Splits-Water-Into-Jets.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-251-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 236397,
+        "sha256": "f05cc499ba336c08a91501559d6615e5a256117c8c4b4e66676caaad9b4796c1",
+        "episode": 251,
+        "zip_path": "251/Engineering-Mysteries-251-Thumbnail.jpg",
+        "url": "media/251/Engineering-Mysteries-251-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-251-YouTube.txt",
+        "role": "youtube",
+        "size": 1519,
+        "sha256": "a38ce12a4b47ef9efa1e803415cedd8e66d367996d7605e5b6f0bf0fdafae2cc",
+        "episode": 251,
+        "zip_path": "251/Engineering-Mysteries-251-YouTube.txt",
+        "url": "media/251/Engineering-Mysteries-251-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-251-How-a-Showerhead-Splits-Water-Into-Jets.mp4",
+    "sha256": "dda85afab0e88289e5149cfa730e56f9becba947998be6bc3c761a58cf812225",
+    "bytes": 40023547,
+    "thumbnail": "media/251/Engineering-Mysteries-251-Thumbnail.jpg"
+  },
+  {
+    "number": 252,
+    "title": "Why Does Down Fill Keep Winter Jackets Warm?",
+    "description": "Genuine down-filled jackets, actual down macro photographs, real eider nest and cleaned feather photograph, and clearly labelled schematic illustrations of trapped air, sorting, fill power, baffles and loft. No commercially licensed production footage cleared; no company-specific claims or blanket welfare claims.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 20288379,
+    "archive": "engineering-mysteries-archive-25",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-252-Captions.srt",
+        "role": "captions",
+        "size": 2668,
+        "sha256": "66ff37a4ed18c529998edffe79d99f4d41e1b75ebb0a9a73d08b03c2562db07c",
+        "episode": 252,
+        "zip_path": "252/Engineering-Mysteries-252-Captions.srt",
+        "url": "media/252/Engineering-Mysteries-252-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-252-Credits.txt",
+        "role": "credits",
+        "size": 2402,
+        "sha256": "74a735abd87213e6fdca0ea168b19a0565322a3227f5b0db24f984f76460553a",
+        "episode": 252,
+        "zip_path": "252/Engineering-Mysteries-252-Credits.txt",
+        "url": "media/252/Engineering-Mysteries-252-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-252-How-Down-Feathers-Insulate-Winter-Jackets.mp4",
+        "role": "video",
+        "size": 19877586,
+        "sha256": "d14a235561e8915f0531542583e5ca8d52e2399cac4460511cf089a79fa10503",
+        "episode": 252,
+        "zip_path": "252/Engineering-Mysteries-252-How-Down-Feathers-Insulate-Winter-Jackets.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-252-How-Down-Feathers-Insulate-Winter-Jackets.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-252-Narration.txt",
+        "role": "narration",
+        "size": 1815,
+        "sha256": "cacb16e881164507242fec9f3a1eb7b9b62dcc130b08c70aa4a5b92f7477ada0",
+        "episode": 252,
+        "zip_path": "252/Engineering-Mysteries-252-Narration.txt",
+        "url": "media/252/Engineering-Mysteries-252-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-252-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 401559,
+        "sha256": "47255c0b1a249b1758b44a028f8f75540bd427318576452aa2161918c10143cf",
+        "episode": 252,
+        "zip_path": "252/Engineering-Mysteries-252-Thumbnail.jpg",
+        "url": "media/252/Engineering-Mysteries-252-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-252-YouTube.txt",
+        "role": "youtube",
+        "size": 2349,
+        "sha256": "f34552f23d953cad6fb18de5bd42d5d939bfa2eea9a0bdd63586f77474aa75da",
+        "episode": 252,
+        "zip_path": "252/Engineering-Mysteries-252-YouTube.txt",
+        "url": "media/252/Engineering-Mysteries-252-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-25/releases/download/archive-v1/Engineering-Mysteries-252-How-Down-Feathers-Insulate-Winter-Jackets.mp4",
+    "sha256": "d14a235561e8915f0531542583e5ca8d52e2399cac4460511cf089a79fa10503",
+    "bytes": 19877586,
+    "thumbnail": "media/252/Engineering-Mysteries-252-Thumbnail.jpg"
   }
 ]

@@ -1,0 +1,29 @@
+ENGINEERING MYSTERIES / 252
+Title: Why Does Down Fill Keep Winter Jackets Warm?
+License for adaptation: CC BY-SA 4.0 (entire edited video and thumbnail; individual sources retain original licenses)
+Visuals: authentic licensed photographs and source research images (cropped/reframed) plus new explanatory diagrams. No actual moving footage could be cleared for the manufacturing stage.
+English narration: Kokoro ONNX bm_george, synthetic speech (user-approved fallback when Sound unavailable). No music.
+Original editorial diagrams, captions, and video assembly.
+All source authors and references:
+
+Actual Helionic down jacket — Adenosine Triphosphate (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Adidas_Helionic_Down_Jacket.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Actual down feather macro — Yoky (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Daune_down_feather.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Actual common eider nest and down — USFWS Alaska (public domain) | https://commons.wikimedia.org/wiki/File:Common_eider_nest_%286728250085%29.jpg
+
+Cleaned feathers without dust — Betten-24 (CC BY-SA 4.0; not a particular factory) | https://commons.wikimedia.org/wiki/File:Gereinigte_Federn_ohne_Bruch_und_Staub.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Actual down cluster, photographed after finding in grass — Wouter Hagens (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Donsvlokje.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Actual Mountain Light Triclimate down jackets — Adenosine Triphosphate (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:6x_The_North_Face_Mountain_Light_Gore-tex_Triclimate_Down_Jacket.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Technical reference: Feather Industries Canada processing sequence | https://featherind.com/down-information/the-process/
+
+Technical reference: IDFL fill power | https://idfl.com/info/fill-power-questions-and-answers/
+
+Technical reference: IDFL brief explanation of tests | https://idfl.com/info/brief-explanation-of-testing-options/
+
+Technical reference: IDFL cleanliness | https://idfl.com/info/cleanliness-of-down-and-feather-products/
+
+Technical reference: International Down and Feather Bureau recycled down and airflow sorting | https://idfb.net/blog/news/expanding-the-scope-including-recycled-down-in-the-updated-lca
