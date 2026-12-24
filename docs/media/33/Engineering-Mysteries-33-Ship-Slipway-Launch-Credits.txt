@@ -1,0 +1,17 @@
+Engineering Mysteries episode 33 — How Do You Launch a 3,000-Tonne Ship?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+240409h MV Glen Rosa launch – dave souza, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:240409h_MV_Glen_Rosa_launch.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (actual launch footage, excerpts, cropping, captions, thumbnail frame; original audio muted). All animated scenes are original explanatory diagrams.
+240409i MV Glen Rosa launch, from Newark Castle seawall — dave souza, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:240409i_MV_Glen_Rosa_launch,_from_Newark_Castle_seawall.jpg ; https://creativecommons.org/licenses/by-sa/4.0/ (actual newly afloat ferry, crop and captions).
+240810 609 MV Glen Rosa at Ferguson Marine Port Glasgow — dave souza, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:240810_609_MV_Glen_Rosa_at_Ferguson_Marine_Port_Glasgow.jpg ; https://creativecommons.org/licenses/by-sa/4.0/ (actual vessel at Newark Quay, August 2024; crop and captions).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+Ferguson Marine launch press release, April 9, 2024, including launch mass, ferry name and fitting-out: https://www.fergusonmarine.com/news/mv-glen-rosa-launched-and-officially-named/
+Eyres and Bruce, Ship Construction (7th ed.), launching theory: https://www.sciencedirect.com/topics/engineering/sliding-way

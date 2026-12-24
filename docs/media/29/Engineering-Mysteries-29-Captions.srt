@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,651
+A mountain railway can climb slopes that would defeat most ordinary trains.
+
+2
+00:00:05,120 --> 00:00:09,652
+Ordinary trains rely on friction between smooth wheels and steel rails.
+
+3
+00:00:10,120 --> 00:00:14,390
+Rack railways add a special toothed rail in the centre of the track.
+
+4
+00:00:15,120 --> 00:00:19,637
+A toothed wheel called a pinion engages with this rack beneath the locomotive.
+
+5
+00:00:20,120 --> 00:00:24,652
+As the pinion turns, its teeth push against the rack, creating positive engagement.
+
+6
+00:00:25,120 --> 00:00:29,653
+The driving force no longer depends solely on friction between smooth wheels and rails.
+
+7
+00:00:30,120 --> 00:00:34,460
+Look carefully at the centre of the tracks on this Swiss mountain railway.
+
+8
+00:00:35,120 --> 00:00:39,640
+Rack railways also use appropriate braking systems to control the train's descent.
+
+9
+00:00:40,120 --> 00:00:44,659
+Over the years, engineers developed several different rack systems for mountain railways.
+
+10
+00:00:45,120 --> 00:00:49,637
+Switzerland's Vitznau to Rigi mountain railway opened in eighteen seventy-one.
+
+11
+00:00:50,120 --> 00:00:54,652
+Today, travellers can still ride cogwheel railways up the mountainside of Mount Rigi.
+
+12
+00:00:55,120 --> 00:00:59,634
+The secret is a railway with teeth. A clever twist on the ordinary train.
+

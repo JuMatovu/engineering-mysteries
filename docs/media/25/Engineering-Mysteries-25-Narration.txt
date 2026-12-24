@@ -1,0 +1,12 @@
+000–005s: When a typical traction lift rises, a heavy counterweight moves in the opposite direction.
+005–010s: It is called a counterweight. You normally cannot see it from inside the car.
+010–015s: The lift car and counterweight are connected by belts or ropes over a drive sheave.
+015–020s: As one side rises, the other side descends through its own guide rails.
+020–025s: The falling counterweight helps balance the force needed to lift the car.
+025–030s: An electric motor turns the sheave, controlling acceleration, direction and speed.
+030–035s: In many designs the weight balances the empty car plus part of its rated load.
+035–040s: The motor mainly deals with the difference between the loads and the system losses.
+040–045s: Even some inclined lifts use this principle. Watch this California lift climbing its track.
+045–050s: Hydraulic lifts may instead raise the car using a piston and pressurised fluid.
+050–055s: Modern traction lifts also include brakes and other independent protective systems.
+055–060s: The clever idea is still simple: use one heavy object to help move another.

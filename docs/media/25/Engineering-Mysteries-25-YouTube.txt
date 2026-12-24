@@ -1,0 +1,23 @@
+Why Elevators Have Counterweights | Engineering Mysteries #25
+
+When a typical traction lift rises, a heavy counterweight moves in the opposite direction. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Elevator ride.ogg — stephan / PDSounds; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Elevator_ride.ogg
+
+ElevatorCounterweight.jpg — Simiprof; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:ElevatorCounterweight.jpg
+
+Inclined elevator at Shadowbrook Restaurant ascending.gk.webm — Grendelkhan; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Inclined_elevator_at_Shadowbrook_Restaurant_ascending.gk.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Otis UK, The basic workings of a lift: https://www.otis.com/en/uk/w/the-basic-workings-of-a-lift
+Otis USA, High-Rise Elevator Safety Systems: https://www.otis.com/tools-resources/high-rise-safety-systems

@@ -1,0 +1,32 @@
+How Trains Climb Mountains Without Slipping | Engineering Mysteries #29
+
+A mountain railway can climb slopes that would defeat most ordinary trains. Ordinary trains rely on friction between smooth wheels and steel rails. Rack railways add a special toothed rail in the centre of the track.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — How Trains Climb Mountains Without Slipping
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+Recorded railway ambience extracted from the credited View from a Rigi Railways cogwheel train clip by Ddayzzz (CC BY-SA 4.0), edited beneath narration.
+File:Appenzell Mountain Railway in Switzerland.webm — Kecko — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+Source: https://commons.wikimedia.org/wiki/File:Appenzell_Mountain_Railway_in_Switzerland.webm
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+File:Rack Railway Rack and Pinion Gear - panoramio.jpg — Lobster1 — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+Source: https://commons.wikimedia.org/wiki/File:Rack_Railway_Rack_and_Pinion_Gear_-_panoramio.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+File:View from a Rigi Railways cogwheel train between Rigi Kulm and Rigi Staffel, 2026.webm — Ddayzzz — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+Source: https://commons.wikimedia.org/wiki/File:View_from_a_Rigi_Railways_cogwheel_train_between_Rigi_Kulm_and_Rigi_Staffel,_2026.webm
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+File:Alpine cogwheel train.jpg — Ragesoss — CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+Source: https://commons.wikimedia.org/wiki/File:Alpine_cogwheel_train.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+File:Rack railway.jpg — Rynacher — Public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+Source: https://commons.wikimedia.org/wiki/File:Rack_railway.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Adapted original video and thumbnail licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source assets retain their own licenses.
+Factual sources:
+https://www.rigi.ch/en/about-us/history/history-of-the-first-mountain-railway-of-europe
+https://www.rigi.ch/en/about-us/company/facts
+https://www.rigi.ch/en/experience/mountain-railways
+https://snowdonrailway.co.uk/discover/trains/
+https://www.thecog.com/old-peppersass

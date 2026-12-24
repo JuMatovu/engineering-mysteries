@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,692
+Watch this tugboat spin through icy water. Its secret is hidden underneath the hull.
+
+2
+00:00:05,120 --> 00:00:09,760
+Ajax works in Finland's icy harbours, helping commercial shipping. It uses azimuth propulsion.
+
+3
+00:00:10,120 --> 00:00:14,727
+Traditional propellers push water along a fixed shaft, while a separate rudder turns the ship.
+
+4
+00:00:15,120 --> 00:00:19,710
+An azimuth thruster combines propulsion and steering in an underwater unit that can swivel.
+
+5
+00:00:20,120 --> 00:00:24,760
+This unit can rotate through a full circle, directing thrust at virtually any angle.
+
+6
+00:00:25,120 --> 00:00:29,650
+Instead of relying on a rudder to redirect moving water, the propulsion itself changes direction.
+
+7
+00:00:30,120 --> 00:00:34,713
+Now look at Ajax changing direction as it works in Helsinki's South Harbour.
+
+8
+00:00:35,120 --> 00:00:39,693
+Two steerable units can work together to drive the vessel straight ahead, or astern.
+
+9
+00:00:40,120 --> 00:00:44,660
+By redirecting the thrust, a suitably designed vessel can generate force sideways at low speed.
+
+10
+00:00:45,120 --> 00:00:49,692
+Different directions of thrust can create a turning moment, useful in crowded harbours.
+
+11
+00:00:50,120 --> 00:00:54,800
+This tug helps keep the harbour fairways open during freezing conditions, manoeuvring among broken ice.
+
+12
+00:00:55,120 --> 00:00:59,693
+So the next time a tug spins in its own length, remember the swivelling propellers beneath it.
+

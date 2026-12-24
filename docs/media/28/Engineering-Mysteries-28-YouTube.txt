@@ -1,0 +1,27 @@
+Why This Train Hangs Under Its Track | Engineering Mysteries #28
+
+This train is not flying. Its railway is above its roof. Wuppertal's extraordinary suspension railway has carried passengers since nineteen oh one. Instead of sitting on two rails, the carriages hang below one rail.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — Why This Train Hangs Under Its Track
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+Actual River Wupper field sound extracted from the credited Oberbarmen reversal, 2016 clip by Bahnfrend, CC BY-SA 4.0. Looped and edited quietly beneath narration.
+File:Wuppertal Schwebebahn 2026-7.webm — Nesnad — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+Source: https://commons.wikimedia.org/wiki/File:Wuppertal_Schwebebahn_2026-7.webm
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+File:Wuppertal Schwebebahn Einfahrt Hauptbahnhof.ogv — Medvedev — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+Source: https://commons.wikimedia.org/wiki/File:Wuppertal_Schwebebahn_Einfahrt_Hauptbahnhof.ogv
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+2016-05 Wuppertaler Schwebebahn.jpg — 0x010C — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+Source: https://commons.wikimedia.org/wiki/File:2016-05_Wuppertaler_Schwebebahn.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+File:Oberbarmen reversal, 2016.webm — Bahnfrend — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+Source: https://commons.wikimedia.org/wiki/File:Oberbarmen_reversal,_2016.webm
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Adapted original video and thumbnail licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source assets retain their own licenses.
+Factual sources:
+https://schwebebahn.de/en
+https://schwebebahn.de/en/fahrzeuge
+https://ocw.tudelft.nl/course-readings/6-2-1-special-systems/

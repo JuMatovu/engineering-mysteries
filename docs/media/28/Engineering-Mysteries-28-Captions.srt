@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,190
+This train is not flying. Its railway is above its roof.
+
+2
+00:00:05,120 --> 00:00:09,645
+Wuppertal's extraordinary suspension railway has carried passengers since nineteen oh one.
+
+3
+00:00:10,120 --> 00:00:14,570
+Instead of sitting on two rails, the carriages hang below one rail.
+
+4
+00:00:15,120 --> 00:00:19,639
+Double-flanged steel wheels roll along the elevated rail and guide the vehicle.
+
+5
+00:00:20,120 --> 00:00:24,638
+Electric motors turn the wheels. The passenger cabin hangs underneath the running gear.
+
+6
+00:00:25,120 --> 00:00:29,700
+Much of its thirteen point three kilometre route follows the River Wupper.
+
+7
+00:00:30,120 --> 00:00:34,642
+Using the river corridor leaves valuable street space available beneath the railway.
+
+8
+00:00:35,120 --> 00:00:39,635
+Steel supports carry the railway, transferring its weight into foundations below.
+
+9
+00:00:40,120 --> 00:00:44,637
+The suspended carriages can swing a little as they follow the curved rail.
+
+10
+00:00:45,120 --> 00:00:49,653
+Passengers board from elevated stations, just as they would on ordinary railways.
+
+11
+00:00:50,120 --> 00:00:54,652
+A century after it opened, this unusual railway is still part of everyday transport.
+
+12
+00:00:55,120 --> 00:00:59,632
+The secret is simple. Move the railway above the vehicle instead of below.
+

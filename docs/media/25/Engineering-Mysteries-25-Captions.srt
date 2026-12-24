@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,711
+When a typical traction lift rises, a heavy counterweight moves in the opposite direction.
+
+2
+00:00:05,120 --> 00:00:09,640
+It is called a counterweight. You normally cannot see it from inside the car.
+
+3
+00:00:10,120 --> 00:00:14,692
+The lift car and counterweight are connected by belts or ropes over a drive sheave.
+
+4
+00:00:15,120 --> 00:00:19,691
+As one side rises, the other side descends through its own guide rails.
+
+5
+00:00:20,120 --> 00:00:24,740
+The falling counterweight helps balance the force needed to lift the car.
+
+6
+00:00:25,120 --> 00:00:29,712
+An electric motor turns the sheave, controlling acceleration, direction and speed.
+
+7
+00:00:30,120 --> 00:00:34,730
+In many designs the weight balances the empty car plus part of its rated load.
+
+8
+00:00:35,120 --> 00:00:39,717
+The motor mainly deals with the difference between the loads and the system losses.
+
+9
+00:00:40,120 --> 00:00:44,583
+Even some inclined lifts use this principle. Watch this California lift climbing its track.
+
+10
+00:00:45,120 --> 00:00:49,691
+Hydraulic lifts may instead raise the car using a piston and pressurised fluid.
+
+11
+00:00:50,120 --> 00:00:54,694
+Modern traction lifts also include brakes and other independent protective systems.
+
+12
+00:00:55,120 --> 00:00:59,691
+The clever idea is still simple: use one heavy object to help move another.
+

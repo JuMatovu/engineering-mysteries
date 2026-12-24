@@ -1,0 +1,18 @@
+Engineering Mysteries episode 32 — Why This Tug Can Turn Like a Dancer
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Ajax South Harbour Helsinki 20260214 01 – Estormiz, CC0: https://commons.wikimedia.org/wiki/File:Ajax_South_Harbour_Helsinki_20260214_01.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (actual tug footage, crops, captions, audio removed).
+Ajax South Harbour Helsinki 20260214 02 – Estormiz, CC0: https://commons.wikimedia.org/wiki/File:Ajax_South_Harbour_Helsinki_20260214_02.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (actual footage, crop, thumbnail frame, original audio removed).
+DRYDOCK1 – Bengineer2020, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:DRYDOCK1.jpg ; https://creativecommons.org/licenses/by-sa/4.0/ (actual example of an azimuth-drive tug in dry dock; not Ajax; layout and captions added).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+Alfons Håkans operator Ajax specifications (azimuth propulsion): https://alfonshakans.com/fleet/tugs/ajax/
+Alfons Håkans on Ajax's civilian towing and icebreaking duties: https://alfonshakans.com/alfons-hakans-strengthens-fleet-with-advanced-low-emission-tugboat-ajax/
+SCHOTTEL rudder propeller principles: https://www.schottel.de/en/portfolio/products/product-details/srp-schottel-rudderpropeller
