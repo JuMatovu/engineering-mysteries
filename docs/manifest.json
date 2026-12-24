@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 187,
+  "count": 191,
   "episodes": [
     {
       "number": 1,
@@ -12598,6 +12598,275 @@
       "sha256": "44c59c3d19eb8e62e5520bb847b878945797d83045f34f675dbb0a7ed550d228",
       "bytes": 13983698,
       "thumbnail": "media/187/Engineering-Mysteries-187-Thumbnail.jpg"
+    },
+    {
+      "number": 188,
+      "title": "How Platinum Is Separated From Other Metals",
+      "description": "Follow platinum-group metal ore through concentration, commercial refinery separation and recovery. Discover platinum’s hidden role in vehicle emissions catalysts and other products.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 32090203,
+      "archive": "engineering-mysteries-archive-17",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-188-Captions.srt",
+          "role": "captions",
+          "size": 2883,
+          "sha256": "3999e1a513921c036525d6c689974ca9398b0dacd6c28567fa183987efefd6ad",
+          "episode": 188,
+          "zip_path": "188/Engineering-Mysteries-188-Captions.srt",
+          "url": "media/188/Engineering-Mysteries-188-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-188-Credits.txt",
+          "role": "credits",
+          "size": 5624,
+          "sha256": "514cea3e070815412b0ab3faa3b5261a1f4b5f72ee2d1add8a70e86eac0041e8",
+          "episode": 188,
+          "zip_path": "188/Engineering-Mysteries-188-Credits.txt",
+          "url": "media/188/Engineering-Mysteries-188-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-188-How-Platinum-Is-Separated-From-Other-Metals.mp4",
+          "role": "video",
+          "size": 31619456,
+          "sha256": "e81b17d9fde0d0a63b1a326ed07dbe8f5049ca84a768bc76fbe915ce22ea7a19",
+          "episode": 188,
+          "zip_path": "188/Engineering-Mysteries-188-How-Platinum-Is-Separated-From-Other-Metals.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-188-How-Platinum-Is-Separated-From-Other-Metals.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-188-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 456844,
+          "sha256": "1e2cc9c0aff48f247749e2d603be0e457559479f1cce626db68832ea4d492aea",
+          "episode": 188,
+          "zip_path": "188/Engineering-Mysteries-188-Thumbnail.jpg",
+          "url": "media/188/Engineering-Mysteries-188-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-188-YouTube.txt",
+          "role": "youtube",
+          "size": 5396,
+          "sha256": "6fcf31771810cfd027fb42352d14013f8d649a16d63a1448f2cdf78ed037688b",
+          "episode": 188,
+          "zip_path": "188/Engineering-Mysteries-188-YouTube.txt",
+          "url": "media/188/Engineering-Mysteries-188-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-188-How-Platinum-Is-Separated-From-Other-Metals.mp4",
+      "sha256": "e81b17d9fde0d0a63b1a326ed07dbe8f5049ca84a768bc76fbe915ce22ea7a19",
+      "bytes": 31619456,
+      "thumbnail": "media/188/Engineering-Mysteries-188-Thumbnail.jpg"
+    },
+    {
+      "number": 189,
+      "title": "Why a Spray Bottle Turns Water Into Tiny Droplets",
+      "description": "A hand-powered trigger sprayer contains a pump, directional valves and a nozzle that breaks liquid into droplets. Genuine close-up stock footage and original animations show how an ordinary spray bottle works.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 24197864,
+      "archive": "engineering-mysteries-archive-17",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-189-Captions.srt",
+          "role": "captions",
+          "size": 2883,
+          "sha256": "786d9f4382639244a57f360690f2421bf4c1c49144e17aab1ae361ea935d3ba4",
+          "episode": 189,
+          "zip_path": "189/Engineering-Mysteries-189-Captions.srt",
+          "url": "media/189/Engineering-Mysteries-189-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-189-Credits.txt",
+          "role": "credits",
+          "size": 1760,
+          "sha256": "f90c07a9d8a9333bc2dd1d334dc3bb4c2a4c0189c5933d2b67942865c949279c",
+          "episode": 189,
+          "zip_path": "189/Engineering-Mysteries-189-Credits.txt",
+          "url": "media/189/Engineering-Mysteries-189-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-189-How-a-Trigger-Spray-Bottle-Makes-Mist.mp4",
+          "role": "video",
+          "size": 23821555,
+          "sha256": "1e169ecec10f4e7843ab8b9fc843f00820da87f24192ecf317b2377d0eca59de",
+          "episode": 189,
+          "zip_path": "189/Engineering-Mysteries-189-How-a-Trigger-Spray-Bottle-Makes-Mist.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-189-How-a-Trigger-Spray-Bottle-Makes-Mist.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-189-Narration.txt",
+          "role": "narration",
+          "size": 1512,
+          "sha256": "79b4d2219d1a9f8768c36b7aae665d7ca7c6751249ab43f411754b3c2d8c5980",
+          "episode": 189,
+          "zip_path": "189/Engineering-Mysteries-189-Narration.txt",
+          "url": "media/189/Engineering-Mysteries-189-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-189-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 368418,
+          "sha256": "0d1360137e7608d969529db0f89ebc592780c47a234687c3ad4ca400c3a62063",
+          "episode": 189,
+          "zip_path": "189/Engineering-Mysteries-189-Thumbnail.jpg",
+          "url": "media/189/Engineering-Mysteries-189-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-189-YouTube.txt",
+          "role": "youtube",
+          "size": 1736,
+          "sha256": "e799a43bd1140eea8df35c5c785f804040f4d8b396840ae2ddc021edb2739828",
+          "episode": 189,
+          "zip_path": "189/Engineering-Mysteries-189-YouTube.txt",
+          "url": "media/189/Engineering-Mysteries-189-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-189-How-a-Trigger-Spray-Bottle-Makes-Mist.mp4",
+      "sha256": "1e169ecec10f4e7843ab8b9fc843f00820da87f24192ecf317b2377d0eca59de",
+      "bytes": 23821555,
+      "thumbnail": "media/189/Engineering-Mysteries-189-Thumbnail.jpg"
+    },
+    {
+      "number": 190,
+      "title": "How Car Windscreens Are Laminated",
+      "description": "Discover why a windscreen is a layered sandwich and how the sheets are shaped, assembled and bonded.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14021113,
+      "archive": "engineering-mysteries-archive-17",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-190-Captions.srt",
+          "role": "captions",
+          "size": 3160,
+          "sha256": "8775bca51ca602b7518d6939e43d95866631a8276a6673b13ae90634c7ee3552",
+          "episode": 190,
+          "zip_path": "190/Engineering-Mysteries-190-Captions.srt",
+          "url": "media/190/Engineering-Mysteries-190-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-190-Credits.txt",
+          "role": "credits",
+          "size": 2850,
+          "sha256": "75d059b01931e1f83797cab57e08eac7a29d9d7e6a86737107aabfb71b3b54f3",
+          "episode": 190,
+          "zip_path": "190/Engineering-Mysteries-190-Credits.txt",
+          "url": "media/190/Engineering-Mysteries-190-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-190-How-Car-Windscreens-Are-Made.mp4",
+          "role": "video",
+          "size": 13580513,
+          "sha256": "2d76222426f4b7458152fdedf54e5f2361faeb5ddfa9e4b7da4043ab084efa64",
+          "episode": 190,
+          "zip_path": "190/Engineering-Mysteries-190-How-Car-Windscreens-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-190-How-Car-Windscreens-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-190-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 432762,
+          "sha256": "9ea402dfc5094572910794e66b60a1556a2ded3903c6ee9a2f6b2347bb1cea56",
+          "episode": 190,
+          "zip_path": "190/Engineering-Mysteries-190-Thumbnail.jpg",
+          "url": "media/190/Engineering-Mysteries-190-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-190-YouTube.txt",
+          "role": "youtube",
+          "size": 1828,
+          "sha256": "bfd0b9b68f5b4379a80868149bfeb19e838e0e032ee6a5195fb947413c7a88da",
+          "episode": 190,
+          "zip_path": "190/Engineering-Mysteries-190-YouTube.txt",
+          "url": "media/190/Engineering-Mysteries-190-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-190-How-Car-Windscreens-Are-Made.mp4",
+      "sha256": "2d76222426f4b7458152fdedf54e5f2361faeb5ddfa9e4b7da4043ab084efa64",
+      "bytes": 13580513,
+      "thumbnail": "media/190/Engineering-Mysteries-190-Thumbnail.jpg"
+    },
+    {
+      "number": 191,
+      "title": "How Salty Water Becomes Lithium Battery Material",
+      "description": "See actual NASA satellite imagery and time-lapse of lithium ponds, and learn how industrial brine processing creates lithium compounds used by rechargeable battery manufacturers.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 34195809,
+      "archive": "engineering-mysteries-archive-17",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-191-Captions.srt",
+          "role": "captions",
+          "size": 2861,
+          "sha256": "be6f64f14132b6c1e28ca3a58c3fe9d445f340688bb8874235949491c4872d84",
+          "episode": 191,
+          "zip_path": "191/Engineering-Mysteries-191-Captions.srt",
+          "url": "media/191/Engineering-Mysteries-191-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-191-Credits.txt",
+          "role": "credits",
+          "size": 5137,
+          "sha256": "1af61665a9e022ec784324b52f43d178fcbefa5b6cca27f248fe6a74afb78c53",
+          "episode": 191,
+          "zip_path": "191/Engineering-Mysteries-191-Credits.txt",
+          "url": "media/191/Engineering-Mysteries-191-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-191-How-Brine-Becomes-Lithium-Battery-Material.mp4",
+          "role": "video",
+          "size": 33871383,
+          "sha256": "aa621d26d379c8a1d53237acb64f10a5167232892af30258a68ac30c6e9da9d2",
+          "episode": 191,
+          "zip_path": "191/Engineering-Mysteries-191-How-Brine-Becomes-Lithium-Battery-Material.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-191-How-Brine-Becomes-Lithium-Battery-Material.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-191-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 311525,
+          "sha256": "d4e875836a4e54772f0c569a2c76df489406f456817c4317ac46a5ae9b871c76",
+          "episode": 191,
+          "zip_path": "191/Engineering-Mysteries-191-Thumbnail.jpg",
+          "url": "media/191/Engineering-Mysteries-191-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-191-YouTube.txt",
+          "role": "youtube",
+          "size": 4903,
+          "sha256": "fe66e1f8a5469f215a9f5bda59ad86599dc6ef8960eb377ca18ae739af16037d",
+          "episode": 191,
+          "zip_path": "191/Engineering-Mysteries-191-YouTube.txt",
+          "url": "media/191/Engineering-Mysteries-191-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-191-How-Brine-Becomes-Lithium-Battery-Material.mp4",
+      "sha256": "aa621d26d379c8a1d53237acb64f10a5167232892af30258a68ac30c6e9da9d2",
+      "bytes": 33871383,
+      "thumbnail": "media/191/Engineering-Mysteries-191-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -13010,6 +13279,24 @@
         185,
         186,
         187
+      ]
+    },
+    {
+      "number": 17,
+      "repo": "engineering-mysteries-archive-17",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-17.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-17/releases/download/archive-v1/Engineering-Mysteries-Archive-17.zip",
+      "zip_sha256": "3064865447df89ca1c64d1bc34d7934d13c442fe630b0d632eb1fe4a5b615f59",
+      "zip_bytes": 104523698,
+      "source_bytes": 104504989,
+      "release_bytes": 207416605,
+      "files": 21,
+      "episodes": [
+        188,
+        189,
+        190,
+        191
       ]
     }
   ]
