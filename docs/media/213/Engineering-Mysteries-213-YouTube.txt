@@ -1,0 +1,30 @@
+How an Electric Kettle Knows When Water Has Boiled
+
+An electric kettle can detect boiling without a person watching it. Genuine footage shows the light extinguishing as boiling settles; original diagrams and documented switch photographs explain common steam-responsive controls and separate overheat protection.
+
+#EngineeringMysteries #HowItsMade #Engineering #Shorts
+
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+Genuine automatic kettle shutoff footage; common thermal switch principles only. The documented component photos do not establish the exact model in the footage. No repair or bypass guidance.
+
+VISUAL SOURCES
+Boiling water in an electric kettle; two muted excerpts — Magda Ehlers. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/4107189/
+Real water boiling — ArtHouse Studio. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/4584732/
+Strix kettle switch detail 1.jpg — Syced. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:Strix_kettle_switch_detail_1.jpg
+Strix kettle switch detail 2.jpg — Syced. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:Strix_kettle_switch_detail_2.jpg
+Temperatureinstellung wasserkocher.jpg — Delphinator~dewiki. CC BY-SA 3.0 DE https://creativecommons.org/licenses/by-sa/3.0/de/deed.en.
+https://commons.wikimedia.org/wiki/File:Temperatureinstellung_wasserkocher.jpg
+Condensation on an eletric kettle closeup.jpg — Shixart1985. CC BY 2.0 https://creativecommons.org/licenses/by/2.0/.
+https://commons.wikimedia.org/wiki/File:Condensation_on_an_eletric_kettle_closeup.jpg
+
+FACT SOURCES
+GB2350232A, steam-sensitive control of liquid heating appliances: https://patents.google.com/patent/GB2350232A/en
+GB2382225A, steam-responsive thermal switch: https://patents.google.com/patent/GB2382225A/en
+WO2011130911A1, kettle steam sensing: https://patents.google.com/patent/WO2011130911A1/en
+EP0630550B1, steam and overheat cutout distinction: https://patents.google.com/patent/EP0630550B1/en
+Electrical Safety First, consumer kettle safety: https://www.electricalsafetyfirst.org.uk/safety-advice/products-and-appliances/kitchen-gadgets/kettles/

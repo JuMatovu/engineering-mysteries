@@ -454,5 +454,30 @@
       203,
       204
     ]
+  },
+  {
+    "number": 19,
+    "repo": "engineering-mysteries-archive-19",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-19.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-19/releases/download/archive-v1/Engineering-Mysteries-Archive-19.zip",
+    "zip_sha256": "5c3136012f00fbeda2c6b43aeab4c7acb32a61cfd9617ccaa16f5d4114b8dbd3",
+    "zip_bytes": 310895210,
+    "source_bytes": 310844056,
+    "release_bytes": 617072620,
+    "files": 57,
+    "episodes": [
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215
+    ]
   }
 ]

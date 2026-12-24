@@ -1,0 +1,27 @@
+Watch this electric kettle. The water comes to a rolling boil, then the light goes off and the bubbling settles.
+
+Many automatic kettles need no fixed countdown. Their control responds to what is happening inside.
+
+A heating element transfers energy to the water. As it warms, water molecules escape as vapor.
+
+At boiling, steam is produced vigorously. In a common mechanical design, that steam provides the signal to switch off.
+
+A passage directs steam toward a heat-responsive part of the control, away from the main body of water.
+
+Many controls use a bimetallic element: two bonded metals that expand by different amounts as they become warmer.
+
+That difference makes the element change shape. A snap-action mechanism translates the movement into an electrical switch opening.
+
+This actual kettle control contains a bimetallic element designed to respond to boiling steam.
+
+When the power supply to the heating element is interrupted, the kettle stops adding heat and the vigorous boiling slows.
+
+Many kettles also have separate overheat protection, intended to help prevent dangerous temperatures when there is insufficient water.
+
+Some modern kettles use electronic temperature sensors and controls instead, allowing selected temperature settings or keep-warm features.
+
+The kettle's lid and internal flow paths are part of its intended design. Follow the manufacturer's instructions and keep safety controls intact.
+
+A tiny thermal response can control a powerful heater without you having to watch the boiling water constantly.
+
+The next time your kettle switches itself off, remember that it is responding to heat rather than a simple clock.

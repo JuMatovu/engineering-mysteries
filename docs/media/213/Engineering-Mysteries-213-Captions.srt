@@ -1,0 +1,196 @@
+1
+00:00:00,120 --> 00:00:02,673
+Watch this electric kettle.
+The water comes
+
+2
+00:00:02,673 --> 00:00:04,632
+to a rolling boil, then the
+light
+
+3
+00:00:04,632 --> 00:00:06,651
+goes off and the bubbling
+settles.
+
+4
+00:00:06,973 --> 00:00:10,077
+Many automatic kettles need
+no fixed countdown.
+
+5
+00:00:10,077 --> 00:00:13,446
+Their control responds to
+what is happening inside.
+
+6
+00:00:13,767 --> 00:00:16,635
+A heating element transfers
+energy to the
+
+7
+00:00:16,635 --> 00:00:20,271
+water. As it warms, water
+molecules escape as vapor.
+
+8
+00:00:20,593 --> 00:00:23,314
+At boiling, steam is produced
+vigorously. In
+
+9
+00:00:23,314 --> 00:00:26,221
+a common mechanical
+design, that steam provides
+
+10
+00:00:26,221 --> 00:00:27,767
+the signal to switch off.
+
+11
+00:00:28,089 --> 00:00:31,175
+A passage directs steam
+toward a heat-responsive
+
+12
+00:00:31,175 --> 00:00:33,103
+part of the control, away
+from
+
+13
+00:00:33,103 --> 00:00:34,581
+the main body of water.
+
+14
+00:00:34,903 --> 00:00:37,765
+Many controls use a
+bimetallic element: two
+
+15
+00:00:37,765 --> 00:00:40,293
+bonded metals that expand
+by different
+
+16
+00:00:40,293 --> 00:00:42,290
+amounts as they become
+warmer.
+
+17
+00:00:42,612 --> 00:00:45,365
+That difference makes the
+element change shape.
+
+18
+00:00:45,365 --> 00:00:48,118
+A snap-action mechanism
+translates the movement
+
+19
+00:00:48,118 --> 00:00:50,110
+into an electrical switch
+opening.
+
+20
+00:00:50,432 --> 00:00:53,646
+This actual kettle control
+contains a bimetallic
+
+21
+00:00:53,646 --> 00:00:56,659
+element designed to respond
+to boiling steam.
+
+22
+00:00:56,981 --> 00:00:59,043
+When the power supply to
+the heating
+
+23
+00:00:59,043 --> 00:01:01,735
+element is interrupted, the
+kettle stops adding
+
+24
+00:01:01,735 --> 00:01:03,796
+heat and the vigorous boiling
+slows.
+
+25
+00:01:04,118 --> 00:01:07,341
+Many kettles also have
+separate overheat
+protection,
+
+26
+00:01:07,341 --> 00:01:10,254
+intended to help prevent
+dangerous temperatures
+
+27
+00:01:10,254 --> 00:01:12,300
+when there is insufficient
+water.
+
+28
+00:01:12,622 --> 00:01:16,100
+Some modern kettles use
+electronic temperature
+sensors
+
+29
+00:01:16,100 --> 00:01:19,385
+and controls instead,
+allowing selected
+temperature
+
+30
+00:01:19,385 --> 00:01:21,382
+settings or keep-warm
+features.
+
+31
+00:01:21,703 --> 00:01:24,300
+The kettle's lid and internal
+flow paths
+
+32
+00:01:24,300 --> 00:01:26,831
+are part of its intended
+design. Follow
+
+33
+00:01:26,831 --> 00:01:30,985
+the manufacturer's
+instructions and keep safety
+controls intact.
+
+34
+00:01:31,307 --> 00:01:33,583
+A tiny thermal response can
+control a
+
+35
+00:01:33,583 --> 00:01:35,858
+powerful heater without you
+having to
+
+36
+00:01:35,858 --> 00:01:38,011
+watch the boiling water
+constantly.
+
+37
+00:01:38,333 --> 00:01:40,666
+The next time your kettle
+switches itself
+
+38
+00:01:40,666 --> 00:01:42,829
+off, remember that it is
+responding to
+
+39
+00:01:42,829 --> 00:01:44,650
+heat rather than a simple
+clock.

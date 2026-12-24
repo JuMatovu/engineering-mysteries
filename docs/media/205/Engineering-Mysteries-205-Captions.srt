@@ -1,0 +1,144 @@
+1
+00:00:00,120 --> 00:00:03,074
+Toast pops up automatically, often when you are
+
+2
+00:00:03,074 --> 00:00:06,398
+looking elsewhere. What holds the bread down until then?
+
+3
+00:00:06,719 --> 00:00:09,761
+Watch a real toaster release its finished slices.
+
+4
+00:00:09,761 --> 00:00:12,803
+Hidden inside, a spring and a latch change
+
+5
+00:00:12,803 --> 00:00:14,324
+position in an instant.
+
+6
+00:00:14,644 --> 00:00:17,912
+In many designs, bread rests on a movable
+
+7
+00:00:17,912 --> 00:00:20,362
+carriage guided inside the toasting chamber.
+
+8
+00:00:20,683 --> 00:00:23,275
+The external lever lowers the carriage,
+
+9
+00:00:23,275 --> 00:00:26,300
+deforming a spring and storing elastic energy.
+
+10
+00:00:26,620 --> 00:00:29,503
+A catch holds the carriage against the spring
+
+11
+00:00:29,503 --> 00:00:30,944
+during the toasting cycle.
+
+12
+00:00:31,265 --> 00:00:34,816
+In many modern models the latch uses an electromagnet,
+
+13
+00:00:34,816 --> 00:00:38,762
+which can hold a metal part while electrical current flows.
+
+14
+00:00:39,083 --> 00:00:42,129
+Heating elements convert electrical energy to heat,
+
+15
+00:00:42,129 --> 00:00:44,305
+radiating it toward the bread.
+
+16
+00:00:44,625 --> 00:00:47,418
+As the exterior loses moisture and browns,
+
+17
+00:00:47,418 --> 00:00:50,610
+a timer or other control determines when the
+
+18
+00:00:50,610 --> 00:00:52,206
+heating cycle should end.
+
+19
+00:00:52,527 --> 00:00:56,092
+The browning setting often changes cycle duration,
+
+20
+00:00:56,092 --> 00:00:58,639
+but implementation varies between models.
+
+21
+00:00:58,959 --> 00:01:02,522
+The control can stop current to the electromagnet,
+
+22
+00:01:02,522 --> 00:01:04,304
+releasing the spring-loaded carriage.
+
+23
+00:01:04,624 --> 00:01:06,914
+The spring pushes the carriage upwards.
+
+24
+00:01:06,914 --> 00:01:10,348
+It is this stored mechanical energy, not sudden heat,
+
+25
+00:01:10,348 --> 00:01:11,875
+that moves the toast.
+
+26
+00:01:12,195 --> 00:01:14,122
+Watch the slices pop again.
+
+27
+00:01:14,122 --> 00:01:16,820
+The bread rises to an accessible position.
+
+28
+00:01:17,141 --> 00:01:20,937
+Older designs sometimes used a thermal timing mechanism
+
+29
+00:01:20,937 --> 00:01:23,784
+rather than a modern electronic timer,
+
+30
+00:01:23,784 --> 00:01:26,156
+but still produced automatic release.
+
+31
+00:01:26,477 --> 00:01:30,448
+Different designs use different latches and controls,
+
+32
+00:01:30,448 --> 00:01:33,284
+coordinating electrical and mechanical components.
+
+33
+00:01:33,604 --> 00:01:36,149
+Heaters and moving parts are enclosed.
+
+34
+00:01:36,149 --> 00:01:39,542
+This explains their principle, not a repair procedure.
+
+35
+00:01:39,862 --> 00:01:41,914
+The jump is a timed release,
+
+36
+00:01:41,914 --> 00:01:44,650
+powered by energy stored earlier in the spring.
+
