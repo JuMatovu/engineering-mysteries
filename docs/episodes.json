@@ -14495,5 +14495,422 @@
     "sha256": "c83480c8db974602b30df7fa5ff8748f488806a115e32af7c32cced127144313",
     "bytes": 46265835,
     "thumbnail": "media/215/Engineering-Mysteries-215-Thumbnail.jpg"
+  },
+  {
+    "number": 216,
+    "title": "How Skateboard Decks Are Made",
+    "description": "Seven layers of maple veneer, adhesive and controlled pressure form a curved board with load-bearing properties.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12886994,
+    "archive": "engineering-mysteries-archive-20",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-216-Captions.srt",
+        "role": "captions",
+        "size": 2951,
+        "sha256": "7f7eb53e1f355a00ba6e3b338b1f8a3085bd9d48f89376ba1c295f193fbad9fb",
+        "episode": 216,
+        "zip_path": "216/Engineering-Mysteries-216-Captions.srt",
+        "url": "media/216/Engineering-Mysteries-216-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-216-Credits.txt",
+        "role": "credits",
+        "size": 3008,
+        "sha256": "ccc8c5206ba5371d082c1de66a80ab6309f1dab0cc6463d410f6c497959cac7e",
+        "episode": 216,
+        "zip_path": "216/Engineering-Mysteries-216-Credits.txt",
+        "url": "media/216/Engineering-Mysteries-216-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-216-How-Skateboard-Decks-Are-Made.mp4",
+        "role": "video",
+        "size": 12632261,
+        "sha256": "42e7485b725afed0c4e06544264db6ba8f810a2a522851122a7167f564c9a779",
+        "episode": 216,
+        "zip_path": "216/Engineering-Mysteries-216-How-Skateboard-Decks-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-216-How-Skateboard-Decks-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-216-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 246832,
+        "sha256": "e73d57fc46603a9036eb740b2140ca11ce0e0414aab4001551a1501882218ae2",
+        "episode": 216,
+        "zip_path": "216/Engineering-Mysteries-216-Thumbnail.jpg",
+        "url": "media/216/Engineering-Mysteries-216-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-216-YouTube.txt",
+        "role": "youtube",
+        "size": 1942,
+        "sha256": "7ecc7723ccf2938ff1013ad4e67590451ee9e7c48374ef9fdfa5662fb93b1bae",
+        "episode": 216,
+        "zip_path": "216/Engineering-Mysteries-216-YouTube.txt",
+        "url": "media/216/Engineering-Mysteries-216-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-216-How-Skateboard-Decks-Are-Made.mp4",
+    "sha256": "42e7485b725afed0c4e06544264db6ba8f810a2a522851122a7167f564c9a779",
+    "bytes": 12632261,
+    "thumbnail": "media/216/Engineering-Mysteries-216-Thumbnail.jpg"
+  },
+  {
+    "number": 217,
+    "title": "How a Tree Log Is Peeled Into Plywood",
+    "description": "Explore a real plywood factory from log preparation and veneer peeling through drying, adhesive application and pressing, with authentic photos and woodworking footage.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 31611827,
+    "archive": "engineering-mysteries-archive-20",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-217-Captions.srt",
+        "role": "captions",
+        "size": 2658,
+        "sha256": "579c5fdc053dd9127fe58c53b0c832e6afbcff6307dbf262c79302d0ab54ab10",
+        "episode": 217,
+        "zip_path": "217/Engineering-Mysteries-217-Captions.srt",
+        "url": "media/217/Engineering-Mysteries-217-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-217-Credits.txt",
+        "role": "credits",
+        "size": 5035,
+        "sha256": "ac899aa5ba00120f54dfc99e4dceefb1035fc1844e8d3be9331f37152ac63bd7",
+        "episode": 217,
+        "zip_path": "217/Engineering-Mysteries-217-Credits.txt",
+        "url": "media/217/Engineering-Mysteries-217-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-217-How-a-Log-Is-Peeled-Into-Plywood.mp4",
+        "role": "video",
+        "size": 31024457,
+        "sha256": "8cfd45f7468ca39a5853373bcd2f32d6efcc1a0aea5bbc43b15603cb15d69cee",
+        "episode": 217,
+        "zip_path": "217/Engineering-Mysteries-217-How-a-Log-Is-Peeled-Into-Plywood.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-217-How-a-Log-Is-Peeled-Into-Plywood.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-217-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 574886,
+        "sha256": "98bbaa2005270ec36e39f2ce66a7cf0f240c485826f0b72be171f2a219ee5857",
+        "episode": 217,
+        "zip_path": "217/Engineering-Mysteries-217-Thumbnail.jpg",
+        "url": "media/217/Engineering-Mysteries-217-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-217-YouTube.txt",
+        "role": "youtube",
+        "size": 4791,
+        "sha256": "c92f8deae043c3cd61ce781b990d9e30cdf7861f7aabd3bbc20e028e4349499d",
+        "episode": 217,
+        "zip_path": "217/Engineering-Mysteries-217-YouTube.txt",
+        "url": "media/217/Engineering-Mysteries-217-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-217-How-a-Log-Is-Peeled-Into-Plywood.mp4",
+    "sha256": "8cfd45f7468ca39a5853373bcd2f32d6efcc1a0aea5bbc43b15603cb15d69cee",
+    "bytes": 31024457,
+    "thumbnail": "media/217/Engineering-Mysteries-217-Thumbnail.jpg"
+  },
+  {
+    "number": 218,
+    "title": "Why Some Gas Stove Knobs Need Two Separate Movements",
+    "description": "An everyday cooking control is designed to help prevent accidental activation. Real stovetop and knob footage, plus abstract consumer-level diagrams explain two-action activation, model differences and separate flame-failure protection. No repair, ignition tutorial or bypass instructions.",
+    "category": "Everyday Engineering Secrets",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 30929816,
+    "archive": "engineering-mysteries-archive-20",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-218-Captions.srt",
+        "role": "captions",
+        "size": 3082,
+        "sha256": "6bbf9ffb58cdb8a2797808c8885dc12c3bb30304d926b5247c3324a661915c9e",
+        "episode": 218,
+        "zip_path": "218/Engineering-Mysteries-218-Captions.srt",
+        "url": "media/218/Engineering-Mysteries-218-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-218-Credits.txt",
+        "role": "credits",
+        "size": 2081,
+        "sha256": "d11bb790652de3f67fc3bef124ab8f2dcb86a75ed34ec158d9fbe58dc75c27f3",
+        "episode": 218,
+        "zip_path": "218/Engineering-Mysteries-218-Credits.txt",
+        "url": "media/218/Engineering-Mysteries-218-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-218-Narration.txt",
+        "role": "narration",
+        "size": 1711,
+        "sha256": "04b9ae485b352a41ec0b52ee8fd895151ea6ff84a67c25be363cdee185a1b5fe",
+        "episode": 218,
+        "zip_path": "218/Engineering-Mysteries-218-Narration.txt",
+        "url": "media/218/Engineering-Mysteries-218-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-218-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 320615,
+        "sha256": "14fdb4aecc145ea9b58c307c0b6858cc2592a2bf21f395e6ef1108f82399797a",
+        "episode": 218,
+        "zip_path": "218/Engineering-Mysteries-218-Thumbnail.jpg",
+        "url": "media/218/Engineering-Mysteries-218-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-218-Why-Gas-Stove-Knobs-Have-Push-Turn-Safety.mp4",
+        "role": "video",
+        "size": 30600190,
+        "sha256": "95ff9e268bd8c3aa62c7b99de743cf5741ea7b460d6375b3cdc3bd3fbf696558",
+        "episode": 218,
+        "zip_path": "218/Engineering-Mysteries-218-Why-Gas-Stove-Knobs-Have-Push-Turn-Safety.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-218-Why-Gas-Stove-Knobs-Have-Push-Turn-Safety.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-218-YouTube.txt",
+        "role": "youtube",
+        "size": 2137,
+        "sha256": "bcebfa1260a3a271923e539ed432d7a7b12cace936fae8c51215f12f96669e7a",
+        "episode": 218,
+        "zip_path": "218/Engineering-Mysteries-218-YouTube.txt",
+        "url": "media/218/Engineering-Mysteries-218-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-218-Why-Gas-Stove-Knobs-Have-Push-Turn-Safety.mp4",
+    "sha256": "95ff9e268bd8c3aa62c7b99de743cf5741ea7b460d6375b3cdc3bd3fbf696558",
+    "bytes": 30600190,
+    "thumbnail": "media/218/Engineering-Mysteries-218-Thumbnail.jpg"
+  },
+  {
+    "number": 219,
+    "title": "How Flat Wood Becomes the Curved Sides of a Guitar",
+    "description": "Flat wood strips become the graceful curves of an acoustic guitar. Real photographs from Martin, Taylor and other instrument workshops, plus original diagrams and animation, explain bending, rim assembly, lining and joining. No rights-cleared exact live side-bending footage was identified; no performance or source music.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 21021687,
+    "archive": "engineering-mysteries-archive-20",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-219-Captions.srt",
+        "role": "captions",
+        "size": 2617,
+        "sha256": "bdd32474b59dfb2ef319c2248ba81032a853498d7d4499f8f7348ab998f7b5fe",
+        "episode": 219,
+        "zip_path": "219/Engineering-Mysteries-219-Captions.srt",
+        "url": "media/219/Engineering-Mysteries-219-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-219-Credits.txt",
+        "role": "credits",
+        "size": 3095,
+        "sha256": "886dfccddbb5acb77e9aaf0d3edf5ee566a4f2275080bed885d1eac5bced0a03",
+        "episode": 219,
+        "zip_path": "219/Engineering-Mysteries-219-Credits.txt",
+        "url": "media/219/Engineering-Mysteries-219-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-219-How-Wooden-Guitar-Sides-Are-Bent.mp4",
+        "role": "video",
+        "size": 20334927,
+        "sha256": "29a3ac5eaa7abcf5cc81031daca8a524b3a4d3722476df9d62f60c1954fc540d",
+        "episode": 219,
+        "zip_path": "219/Engineering-Mysteries-219-How-Wooden-Guitar-Sides-Are-Bent.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-219-How-Wooden-Guitar-Sides-Are-Bent.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-219-Narration.txt",
+        "role": "narration",
+        "size": 1450,
+        "sha256": "b001f2524b5d6a50ca34c1c114e4130cda054ea2a08680364e8ee53ae4aca8fd",
+        "episode": 219,
+        "zip_path": "219/Engineering-Mysteries-219-Narration.txt",
+        "url": "media/219/Engineering-Mysteries-219-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-219-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 676414,
+        "sha256": "81849467d0d61e3119865b21aecc4e255f3b28d7ae3a5470f61a39eaca414589",
+        "episode": 219,
+        "zip_path": "219/Engineering-Mysteries-219-Thumbnail.jpg",
+        "url": "media/219/Engineering-Mysteries-219-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-219-YouTube.txt",
+        "role": "youtube",
+        "size": 3184,
+        "sha256": "6b9069a1280a3829e3755d18da6487633a6b7cedd6da8516874b59ce89bfae46",
+        "episode": 219,
+        "zip_path": "219/Engineering-Mysteries-219-YouTube.txt",
+        "url": "media/219/Engineering-Mysteries-219-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-219-How-Wooden-Guitar-Sides-Are-Bent.mp4",
+    "sha256": "29a3ac5eaa7abcf5cc81031daca8a524b3a4d3722476df9d62f60c1954fc540d",
+    "bytes": 20334927,
+    "thumbnail": "media/219/Engineering-Mysteries-219-Thumbnail.jpg"
+  },
+  {
+    "number": 220,
+    "title": "How Wood Chips Become Smooth MDF Boards",
+    "description": "Medium-density fibreboard is formed from separated wood fibres, not layers of veneer or coarse chips. Genuine MDF former and mat-trimming photographs, real wood processing footage and original diagrams explain refining, drying, forming, pressing and finishing.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 36054400,
+    "archive": "engineering-mysteries-archive-20",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-220-Captions.srt",
+        "role": "captions",
+        "size": 3071,
+        "sha256": "cd9625d916c14bc215e8aa5dcbae85b7d8c77356bd5344e920cac142d556095d",
+        "episode": 220,
+        "zip_path": "220/Engineering-Mysteries-220-Captions.srt",
+        "url": "media/220/Engineering-Mysteries-220-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-220-Credits.txt",
+        "role": "credits",
+        "size": 2607,
+        "sha256": "08258960a6dcb5b30294a657eee3ea860360aa0cdbe371f9ab9a0cd7682b5bf8",
+        "episode": 220,
+        "zip_path": "220/Engineering-Mysteries-220-Credits.txt",
+        "url": "media/220/Engineering-Mysteries-220-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-220-How-Wood-Chips-Become-MDF-Boards.mp4",
+        "role": "video",
+        "size": 35266356,
+        "sha256": "f91e02adb272fb0eed48d7b63b7a0d0ba8c208d4a4f3cd4d6eaf00805632045e",
+        "episode": 220,
+        "zip_path": "220/Engineering-Mysteries-220-How-Wood-Chips-Become-MDF-Boards.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-220-How-Wood-Chips-Become-MDF-Boards.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-220-Narration.txt",
+        "role": "narration",
+        "size": 1734,
+        "sha256": "9cb8a36f89a4e48bfa459ca584f11d78e51fcb9a42b29557152a404865ce7ab4",
+        "episode": 220,
+        "zip_path": "220/Engineering-Mysteries-220-Narration.txt",
+        "url": "media/220/Engineering-Mysteries-220-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-220-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 777998,
+        "sha256": "fb56c183aea40db52ce837e5c5a7cc030a0f6c975dd8c15928ad1535e21ee39d",
+        "episode": 220,
+        "zip_path": "220/Engineering-Mysteries-220-Thumbnail.jpg",
+        "url": "media/220/Engineering-Mysteries-220-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-220-YouTube.txt",
+        "role": "youtube",
+        "size": 2634,
+        "sha256": "a5c7882600a161aae0327e3af9aee6124619132ffec0c1bcbe32451e45dfe0c5",
+        "episode": 220,
+        "zip_path": "220/Engineering-Mysteries-220-YouTube.txt",
+        "url": "media/220/Engineering-Mysteries-220-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-220-How-Wood-Chips-Become-MDF-Boards.mp4",
+    "sha256": "f91e02adb272fb0eed48d7b63b7a0d0ba8c208d4a4f3cd4d6eaf00805632045e",
+    "bytes": 35266356,
+    "thumbnail": "media/220/Engineering-Mysteries-220-Thumbnail.jpg"
+  },
+  {
+    "number": 221,
+    "title": "How Violin Strings Are Wound from Multiple Materials",
+    "description": "A violin string can have a metal wrapping around a flexible core. Authentic violin and string photographs plus original, clearly labelled cutaways explain a documented traditional winding process for gut-core strings. No performance audio or music is included.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9824782,
+    "archive": "engineering-mysteries-archive-20",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Captions.srt",
+        "role": "captions",
+        "size": 2957,
+        "sha256": "b8abef55e4f56a5fa549c1cf4272055b272f992bec25b7b09ef22f36ab6462d0",
+        "episode": 221,
+        "zip_path": "221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Captions.srt",
+        "url": "media/221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Credits.txt",
+        "role": "credits",
+        "size": 1416,
+        "sha256": "0becd9ea48bb4bc17ad16b44ecb1b55e946716a95e7f6ad79e39dbaafd7d0c46",
+        "episode": 221,
+        "zip_path": "221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Credits.txt",
+        "url": "media/221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 449621,
+        "sha256": "4705865081961b0b1c562aa87b13227ac637fd730ef9d3b47e56f3efb45c5561",
+        "episode": 221,
+        "zip_path": "221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Thumbnail.jpg",
+        "url": "media/221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-YouTube.txt",
+        "role": "youtube",
+        "size": 1817,
+        "sha256": "4aa746483235faafb6069dbb86e8ac707cc6903a3e643a2c6dcae007cf15956a",
+        "episode": 221,
+        "zip_path": "221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-YouTube.txt",
+        "url": "media/221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials.mp4",
+        "role": "video",
+        "size": 9368971,
+        "sha256": "145b19b4bede87005c18250a450e6bb15cb14e21fd5b61bb541b57332ea7db7b",
+        "episode": 221,
+        "zip_path": "221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials.mp4",
+    "sha256": "145b19b4bede87005c18250a450e6bb15cb14e21fd5b61bb541b57332ea7db7b",
+    "bytes": 9368971,
+    "thumbnail": "media/221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Thumbnail.jpg"
   }
 ]

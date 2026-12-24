@@ -479,5 +479,25 @@
       214,
       215
     ]
+  },
+  {
+    "number": 20,
+    "repo": "engineering-mysteries-archive-20",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-20.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-20/releases/download/archive-v1/Engineering-Mysteries-Archive-20.zip",
+    "zip_sha256": "ba1afd7bf6c4043e5ca9d42974c9f92c5c1d2fbc06991b0a62357e0f1916727b",
+    "zip_bytes": 142360093,
+    "source_bytes": 142329506,
+    "release_bytes": 281587255,
+    "files": 33,
+    "episodes": [
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ]
   }
 ]

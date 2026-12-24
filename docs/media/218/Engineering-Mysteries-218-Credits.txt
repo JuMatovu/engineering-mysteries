@@ -1,0 +1,24 @@
+Engineering Mysteries 218 — Why Some Gas Stove Knobs Need Two Separate Movements
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+High-level consumer safety concepts. No operating sequence, adjustment, repair, internal construction or bypass instructions. The illustrative footage does not establish model-specific safety features.
+
+VISUAL SOURCES
+Gas stove control video — Pexels contributor. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/41599028/
+Hand on gas stove knob — Kindel Media. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/8172864/
+Hand adjusting stove knob — Teona Swift. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/6874244/
+A cooking pot on a lit gas stove burner — Erkan Avanoğlu. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/5758048/
+A black pot heating on a gas stove — Antonius Ferret. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/6222561/
+Vintage gas stove knob — Nothing Ahead. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/7538295/
+
+FACT SOURCES
+US20260126179A1, accidental turn prevention and consumer control interlock: https://patents.google.com/patent/US20260126179A1/en
+US20240167581A1, two-action gas stove control interlock: https://patents.google.com/patent/US20240167581A1/en
+Whirlpool gas cooktop product guidance, model-specific two-action controls: https://producthelp.whirlpool.com/Cooking/Cooktops/Gas_Cooktop/Operation/Lighting_the_Burners_-_Electronic_Ignition
+Bosch consumer appliance manual, separate flame failure safety: https://media3.bosch-home.com/Documents/9001285749_D.pdf
+These sources support general design and safety concepts only; no instructions for ignition, repair, adjustment or modification are reproduced.
