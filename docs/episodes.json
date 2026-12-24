@@ -7707,5 +7707,617 @@
     "sha256": "36e6181bbdabd4657c852a49cca0386955abe841f0addf8a440384a12f80deba",
     "bytes": 23404494,
     "thumbnail": "media/115/Engineering-Mysteries-115-Thumbnail.jpg"
+  },
+  {
+    "number": 116,
+    "title": "What Really Happens to Wool After Shearing?",
+    "description": "See real sheep shearing and the overlooked stages that turn a dirty fleece into useful yarn: grading, scouring, grease recovery, drying, carding and spinning.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 75994742,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-116-Captions.srt",
+        "role": "captions",
+        "size": 2593,
+        "sha256": "cd8258017c1031080bff10655d37c22d2a32ad73e223227bf7027aa9a8731b35",
+        "episode": 116,
+        "zip_path": "116/Engineering-Mysteries-116-Captions.srt",
+        "url": "media/116/Engineering-Mysteries-116-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-116-Credits.txt",
+        "role": "credits",
+        "size": 3556,
+        "sha256": "62f4dd51591571ef65eeb1a391a745c196fe06352c4a72edbc218fe81d725a68",
+        "episode": 116,
+        "zip_path": "116/Engineering-Mysteries-116-Credits.txt",
+        "url": "media/116/Engineering-Mysteries-116-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-116-How-Sheep-Fleece-Becomes-Wool-Yarn.mp4",
+        "role": "video",
+        "size": 75371791,
+        "sha256": "2c7641074ae3719cfa4f7b3406e8be1f3de87253e3492ff2be8fd1575aea0ea7",
+        "episode": 116,
+        "zip_path": "116/Engineering-Mysteries-116-How-Sheep-Fleece-Becomes-Wool-Yarn.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-116-How-Sheep-Fleece-Becomes-Wool-Yarn.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-116-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 613398,
+        "sha256": "7e0139629645180981df61db87c37b21469bc86094ebb7fcf76ad756f72f8c9d",
+        "episode": 116,
+        "zip_path": "116/Engineering-Mysteries-116-Thumbnail.jpg",
+        "url": "media/116/Engineering-Mysteries-116-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-116-YouTube.txt",
+        "role": "youtube",
+        "size": 3404,
+        "sha256": "2793796ce7e189c485ae00826fe1de087adc3ac682c03e4016964c91d420cbcb",
+        "episode": 116,
+        "zip_path": "116/Engineering-Mysteries-116-YouTube.txt",
+        "url": "media/116/Engineering-Mysteries-116-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-116-How-Sheep-Fleece-Becomes-Wool-Yarn.mp4",
+    "sha256": "2c7641074ae3719cfa4f7b3406e8be1f3de87253e3492ff2be8fd1575aea0ea7",
+    "bytes": 75371791,
+    "thumbnail": "media/116/Engineering-Mysteries-116-Thumbnail.jpg"
+  },
+  {
+    "number": 117,
+    "title": "Why Chocolate Snaps",
+    "description": "How tempering gives chocolate its glossy surface and crisp snap, with actual chocolate production footage and original explanations.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16684089,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-117-Captions.srt",
+        "role": "captions",
+        "size": 3489,
+        "sha256": "c99f4d1b6dc4b7d4ee13728c94c76a3e8768f265614134603108210adea6e5b2",
+        "episode": 117,
+        "zip_path": "117/Engineering-Mysteries-117-Captions.srt",
+        "url": "media/117/Engineering-Mysteries-117-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-117-Chocolate-Tempering.mp4",
+        "role": "video",
+        "size": 16462174,
+        "sha256": "4bdcaba568513cce33958422af00310779f0cc79f86495c0364d6ee3b1583339",
+        "episode": 117,
+        "zip_path": "117/Engineering-Mysteries-117-Chocolate-Tempering.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-117-Chocolate-Tempering.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-117-Credits.txt",
+        "role": "credits",
+        "size": 2997,
+        "sha256": "d76a35c6eb29fb191b065471bfe9b7a7c1b16a8fc1e788baee89439fca16e97d",
+        "episode": 117,
+        "zip_path": "117/Engineering-Mysteries-117-Credits.txt",
+        "url": "media/117/Engineering-Mysteries-117-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-117-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 213406,
+        "sha256": "457167f3232d35d75fa7a2688991fa649e324c6b3d9dfc6ee0eaf28980093871",
+        "episode": 117,
+        "zip_path": "117/Engineering-Mysteries-117-Thumbnail.jpg",
+        "url": "media/117/Engineering-Mysteries-117-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-117-YouTube.txt",
+        "role": "youtube",
+        "size": 2023,
+        "sha256": "e93ebf60f30295cd9dd8ca8a67271ab329c96d73a8de6b71fcdd13dbbe74a922",
+        "episode": 117,
+        "zip_path": "117/Engineering-Mysteries-117-YouTube.txt",
+        "url": "media/117/Engineering-Mysteries-117-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-117-Chocolate-Tempering.mp4",
+    "sha256": "4bdcaba568513cce33958422af00310779f0cc79f86495c0364d6ee3b1583339",
+    "bytes": 16462174,
+    "thumbnail": "media/117/Engineering-Mysteries-117-Thumbnail.jpg"
+  },
+  {
+    "number": 118,
+    "title": "How Key Cutting Machines Copy a Shape",
+    "description": "How an ordinary professional key copying machine transfers a shape into a metal blank using controlled machining.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 20899928,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-118-Captions.srt",
+        "role": "captions",
+        "size": 3265,
+        "sha256": "c4ce43b01b7f96f6f912da12a7271538d8ae26a02312e269ed8306b7ceed6085",
+        "episode": 118,
+        "zip_path": "118/Engineering-Mysteries-118-Captions.srt",
+        "url": "media/118/Engineering-Mysteries-118-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-118-Credits.txt",
+        "role": "credits",
+        "size": 2797,
+        "sha256": "cfa870148762532d8607197bb2c26b0c22887997512d04c64e0adf2b44164039",
+        "episode": 118,
+        "zip_path": "118/Engineering-Mysteries-118-Credits.txt",
+        "url": "media/118/Engineering-Mysteries-118-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-118-How-Key-Cutting-Machines-Work.mp4",
+        "role": "video",
+        "size": 20582123,
+        "sha256": "9cd26c6abe4bd337ca279c47b6d00ca921d884d23d9a9a6b3da745af067ced4d",
+        "episode": 118,
+        "zip_path": "118/Engineering-Mysteries-118-How-Key-Cutting-Machines-Work.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-118-How-Key-Cutting-Machines-Work.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-118-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 309903,
+        "sha256": "89b4309b8a89a0c02516e0aef85d2f0b5c2290abe5b42941f05b413c583e4651",
+        "episode": 118,
+        "zip_path": "118/Engineering-Mysteries-118-Thumbnail.jpg",
+        "url": "media/118/Engineering-Mysteries-118-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-118-YouTube.txt",
+        "role": "youtube",
+        "size": 1840,
+        "sha256": "aacc1d4419879ee40bc0c1ef39873751e9760f0f18579613d95f80e3a9f5d159",
+        "episode": 118,
+        "zip_path": "118/Engineering-Mysteries-118-YouTube.txt",
+        "url": "media/118/Engineering-Mysteries-118-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-118-How-Key-Cutting-Machines-Work.mp4",
+    "sha256": "9cd26c6abe4bd337ca279c47b6d00ca921d884d23d9a9a6b3da745af067ced4d",
+    "bytes": 20582123,
+    "thumbnail": "media/118/Engineering-Mysteries-118-Thumbnail.jpg"
+  },
+  {
+    "number": 119,
+    "title": "How Toothpaste Gets Its Stripes",
+    "description": "Discover two approaches to creating distinct coloured toothpaste streams, with real macro photography, product demonstration footage and labelled technical diagrams.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10793400,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-119-Captions.srt",
+        "role": "captions",
+        "size": 3038,
+        "sha256": "ce23f6dd43fcf9259c68943609539b4649a09c4de834ede319239a94107306cb",
+        "episode": 119,
+        "zip_path": "119/Engineering-Mysteries-119-Captions.srt",
+        "url": "media/119/Engineering-Mysteries-119-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-119-Credits.txt",
+        "role": "credits",
+        "size": 2059,
+        "sha256": "1bee23a4c17bf1d85d466281cbd056835f5194aaafa660251edd37347dd0d11f",
+        "episode": 119,
+        "zip_path": "119/Engineering-Mysteries-119-Credits.txt",
+        "url": "media/119/Engineering-Mysteries-119-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-119-How-Toothpaste-Gets-Stripes.mp4",
+        "role": "video",
+        "size": 10517794,
+        "sha256": "a713e7d34c4cb590193a76fc74e52397b0b0cf6099c5e35a53aab77fe88f2da4",
+        "episode": 119,
+        "zip_path": "119/Engineering-Mysteries-119-How-Toothpaste-Gets-Stripes.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-119-How-Toothpaste-Gets-Stripes.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-119-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 269338,
+        "sha256": "d63503ecca0ca5b7cb1f4327593fe4b7de640d074d7c515c7a6496871abe5e6f",
+        "episode": 119,
+        "zip_path": "119/Engineering-Mysteries-119-Thumbnail.jpg",
+        "url": "media/119/Engineering-Mysteries-119-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-119-YouTube.txt",
+        "role": "youtube",
+        "size": 1171,
+        "sha256": "41cfbed4c77987aafc53ba7f94d69a3eeee60a8232bb59e20381d8d7ff480299",
+        "episode": 119,
+        "zip_path": "119/Engineering-Mysteries-119-YouTube.txt",
+        "url": "media/119/Engineering-Mysteries-119-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-119-How-Toothpaste-Gets-Stripes.mp4",
+    "sha256": "a713e7d34c4cb590193a76fc74e52397b0b0cf6099c5e35a53aab77fe88f2da4",
+    "bytes": 10517794,
+    "thumbnail": "media/119/Engineering-Mysteries-119-Thumbnail.jpg"
+  },
+  {
+    "number": 120,
+    "title": "How Molten Glass Becomes a Bottle",
+    "description": "From glowing glass gobs to hollow bottles via two moulds and carefully controlled cooling, with genuine glass bottle factory photos from Tanzania.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15722912,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-120-Captions.srt",
+        "role": "captions",
+        "size": 3230,
+        "sha256": "721c0b1a53b1430a97f327ca6a611a8ac9b2bb4428bae8fa8aa54a324572bd2e",
+        "episode": 120,
+        "zip_path": "120/Engineering-Mysteries-120-Captions.srt",
+        "url": "media/120/Engineering-Mysteries-120-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-120-Credits.txt",
+        "role": "credits",
+        "size": 3590,
+        "sha256": "a751c738ae5f507fc3d41742b61d9f4be1592d3b8c9f9be8d6103d99ac5cc18a",
+        "episode": 120,
+        "zip_path": "120/Engineering-Mysteries-120-Credits.txt",
+        "url": "media/120/Engineering-Mysteries-120-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-120-How-Glass-Bottles-Are-Made.mp4",
+        "role": "video",
+        "size": 15382284,
+        "sha256": "df839ee8417ab3d34a4acf92103b915145f000ac1424063a7c9610f9d1b5bf12",
+        "episode": 120,
+        "zip_path": "120/Engineering-Mysteries-120-How-Glass-Bottles-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-120-How-Glass-Bottles-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-120-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 331006,
+        "sha256": "f016dde884087da2faa3e82be8c3bbac08928e85ca2453de2c193a0b203035d4",
+        "episode": 120,
+        "zip_path": "120/Engineering-Mysteries-120-Thumbnail.jpg",
+        "url": "media/120/Engineering-Mysteries-120-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-120-YouTube.txt",
+        "role": "youtube",
+        "size": 2802,
+        "sha256": "f172264227950c8d5e1b924b13b5e27ed3fc18c9c799cfd4526757f0f39b82d2",
+        "episode": 120,
+        "zip_path": "120/Engineering-Mysteries-120-YouTube.txt",
+        "url": "media/120/Engineering-Mysteries-120-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-120-How-Glass-Bottles-Are-Made.mp4",
+    "sha256": "df839ee8417ab3d34a4acf92103b915145f000ac1424063a7c9610f9d1b5bf12",
+    "bytes": 15382284,
+    "thumbnail": "media/120/Engineering-Mysteries-120-Thumbnail.jpg"
+  },
+  {
+    "number": 121,
+    "title": "Why Does Popcorn Really Pop?",
+    "description": "Real popping footage, an authentic sequential photograph and clear original animations reveal how a tiny maize kernel holds steam pressure, suddenly expands its starch and even jumps.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14933868,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-121-Captions.srt",
+        "role": "captions",
+        "size": 2914,
+        "sha256": "d85152e549662de24f1936826af181648eeb84875069310350da962293b96787",
+        "episode": 121,
+        "zip_path": "121/Engineering-Mysteries-121-Captions.srt",
+        "url": "media/121/Engineering-Mysteries-121-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-121-Credits.txt",
+        "role": "credits",
+        "size": 3141,
+        "sha256": "ddaf41302f8b77ecb9d2684186a38322d7b75941168b2f5c5228606ed68ec4f0",
+        "episode": 121,
+        "zip_path": "121/Engineering-Mysteries-121-Credits.txt",
+        "url": "media/121/Engineering-Mysteries-121-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-121-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 244929,
+        "sha256": "46ec57f9ac261e69bb9f6404b9f8bbab364b11d134710bfffc3181d5ad377c5e",
+        "episode": 121,
+        "zip_path": "121/Engineering-Mysteries-121-Thumbnail.jpg",
+        "url": "media/121/Engineering-Mysteries-121-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-121-Why-Popcorn-Pops.mp4",
+        "role": "video",
+        "size": 14681883,
+        "sha256": "e743e4b34337e225a440d53c59475d098d5b412c593876316d5d4c08de957bf0",
+        "episode": 121,
+        "zip_path": "121/Engineering-Mysteries-121-Why-Popcorn-Pops.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-121-Why-Popcorn-Pops.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-121-YouTube.txt",
+        "role": "youtube",
+        "size": 1001,
+        "sha256": "153564bf456f318bfa6cfc4957baa15f381673a95f18a3d511803ef0ccddad48",
+        "episode": 121,
+        "zip_path": "121/Engineering-Mysteries-121-YouTube.txt",
+        "url": "media/121/Engineering-Mysteries-121-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-121-Why-Popcorn-Pops.mp4",
+    "sha256": "e743e4b34337e225a440d53c59475d098d5b412c593876316d5d4c08de957bf0",
+    "bytes": 14681883,
+    "thumbnail": "media/121/Engineering-Mysteries-121-Thumbnail.jpg"
+  },
+  {
+    "number": 122,
+    "title": "How a Potato Becomes a Perfect Crispy Chip",
+    "description": "From washing and rotary slicing to the hot-oil conveyor, discover the surprising machinery behind an ordinary packet of potato crisps. An actual potato-factory sorting photograph, genuine frying footage, and original diagrams illustrate the continuous process.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 32520279,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-122-Captions.srt",
+        "role": "captions",
+        "size": 2765,
+        "sha256": "1a93d149236b85fc8dfd9450cefca5acd6502a81e3723ca916fd093247a4accc",
+        "episode": 122,
+        "zip_path": "122/Engineering-Mysteries-122-Captions.srt",
+        "url": "media/122/Engineering-Mysteries-122-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-122-Credits.txt",
+        "role": "credits",
+        "size": 1915,
+        "sha256": "b3379196b3e4f83fe05ed01a427808d585f6ef00579d932aee9b75ad0d0649bb",
+        "episode": 122,
+        "zip_path": "122/Engineering-Mysteries-122-Credits.txt",
+        "url": "media/122/Engineering-Mysteries-122-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-122-How-Potatoes-Become-Crispy-Chips.mp4",
+        "role": "video",
+        "size": 31701400,
+        "sha256": "fad66329ad97c7255be7cf074fddf448d2b37e610ecad48988a2f0e622435e02",
+        "episode": 122,
+        "zip_path": "122/Engineering-Mysteries-122-How-Potatoes-Become-Crispy-Chips.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-122-How-Potatoes-Become-Crispy-Chips.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-122-Narration.txt",
+        "role": "narration",
+        "size": 1564,
+        "sha256": "2caad4e9ba2709dc47af040143a97f75883701dec401b6bae65294a356028126",
+        "episode": 122,
+        "zip_path": "122/Engineering-Mysteries-122-Narration.txt",
+        "url": "media/122/Engineering-Mysteries-122-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-122-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 810693,
+        "sha256": "945b9c17a27636a041e8dddc23526eac7402afd3ddc69a219b2ecc04a5f7fc7d",
+        "episode": 122,
+        "zip_path": "122/Engineering-Mysteries-122-Thumbnail.jpg",
+        "url": "media/122/Engineering-Mysteries-122-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-122-YouTube.txt",
+        "role": "youtube",
+        "size": 1942,
+        "sha256": "0847afd1fb8767e96bf820aa8c15517ad8370986f0d94e96d2d735f337119439",
+        "episode": 122,
+        "zip_path": "122/Engineering-Mysteries-122-YouTube.txt",
+        "url": "media/122/Engineering-Mysteries-122-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-122-How-Potatoes-Become-Crispy-Chips.mp4",
+    "sha256": "fad66329ad97c7255be7cf074fddf448d2b37e610ecad48988a2f0e622435e02",
+    "bytes": 31701400,
+    "thumbnail": "media/122/Engineering-Mysteries-122-Thumbnail.jpg"
+  },
+  {
+    "number": 123,
+    "title": "How Plastic Bottles Become Polyester Fibres",
+    "description": "A plastic bottle and polyester fibre can share the same polymer. Follow recycled PET through flake preparation, drying, melt extrusion, spinnerets, cooling and drawing. Real recycling footage, laboratory micrographs and original diagrams make the transformation visible.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 23460164,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-123-Captions.srt",
+        "role": "captions",
+        "size": 2758,
+        "sha256": "c091aff7e755a89d5da4951683a2efe7a86a236994e222e523f21ffdb918ecde",
+        "episode": 123,
+        "zip_path": "123/Engineering-Mysteries-123-Captions.srt",
+        "url": "media/123/Engineering-Mysteries-123-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-123-Credits.txt",
+        "role": "credits",
+        "size": 2336,
+        "sha256": "9dca2cb89c125a4d8797afb277fa62f5a9eec61721b138eb1679541bfd17cf5f",
+        "episode": 123,
+        "zip_path": "123/Engineering-Mysteries-123-Credits.txt",
+        "url": "media/123/Engineering-Mysteries-123-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-123-How-Bottles-Become-Polyester-Fibres.mp4",
+        "role": "video",
+        "size": 22559419,
+        "sha256": "e62a8325ca023dbe4cda6402fa3cd83dd10224627d2d31995ff856f2c71c83d0",
+        "episode": 123,
+        "zip_path": "123/Engineering-Mysteries-123-How-Bottles-Become-Polyester-Fibres.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-123-How-Bottles-Become-Polyester-Fibres.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-123-Narration.txt",
+        "role": "narration",
+        "size": 1595,
+        "sha256": "18202c3a8b05f206c4e74da5314b23f345e80aa32cf2bc69220b5db5a6bf7b43",
+        "episode": 123,
+        "zip_path": "123/Engineering-Mysteries-123-Narration.txt",
+        "url": "media/123/Engineering-Mysteries-123-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-123-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 891683,
+        "sha256": "2268029b4a12f773fa087e8702a3f317ca59fade50ef1507a8914084fb48723a",
+        "episode": 123,
+        "zip_path": "123/Engineering-Mysteries-123-Thumbnail.jpg",
+        "url": "media/123/Engineering-Mysteries-123-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-123-YouTube.txt",
+        "role": "youtube",
+        "size": 2373,
+        "sha256": "bbcb52252d46035ede73124d3b23e11bb6830541877bb1a208ad5acaf20ee125",
+        "episode": 123,
+        "zip_path": "123/Engineering-Mysteries-123-YouTube.txt",
+        "url": "media/123/Engineering-Mysteries-123-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-123-How-Bottles-Become-Polyester-Fibres.mp4",
+    "sha256": "e62a8325ca023dbe4cda6402fa3cd83dd10224627d2d31995ff856f2c71c83d0",
+    "bytes": 22559419,
+    "thumbnail": "media/123/Engineering-Mysteries-123-Thumbnail.jpg"
+  },
+  {
+    "number": 124,
+    "title": "How Wax Becomes a Box of Colourful Crayons",
+    "description": "What makes a wax crayon draw on paper? Discover colour pigments, melted wax, commercial casting, cooling, finishing, and how old broken crayons can be recast. Genuine crayon footage and original explanatory diagrams. A crayon-recycling organisation demonstrates the recasting principle.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 22996320,
+    "archive": "engineering-mysteries-archive-12",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-124-Captions.srt",
+        "role": "captions",
+        "size": 2637,
+        "sha256": "31d618845ef455ae27502e27b4033c4debb0e578ee5f894abf74f6317d831e3a",
+        "episode": 124,
+        "zip_path": "124/Engineering-Mysteries-124-Captions.srt",
+        "url": "media/124/Engineering-Mysteries-124-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-124-Credits.txt",
+        "role": "credits",
+        "size": 1689,
+        "sha256": "74ea4cc038a34ec31b0e2b42dfd0514c1f0608e2c487013d4ba0cf2591ac73d8",
+        "episode": 124,
+        "zip_path": "124/Engineering-Mysteries-124-Credits.txt",
+        "url": "media/124/Engineering-Mysteries-124-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-124-How-Wax-Becomes-Crayons.mp4",
+        "role": "video",
+        "size": 22499190,
+        "sha256": "5e347622b7dde62d6f5ca03b9fdc41f83b7b31725a8a63cf254ca5bb28c073fb",
+        "episode": 124,
+        "zip_path": "124/Engineering-Mysteries-124-How-Wax-Becomes-Crayons.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-124-How-Wax-Becomes-Crayons.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-124-Narration.txt",
+        "role": "narration",
+        "size": 1470,
+        "sha256": "b60e2bb453b53e08a9d5945eb1a42a6be2fde66569fc9ece06fdb9d88cc50ddd",
+        "episode": 124,
+        "zip_path": "124/Engineering-Mysteries-124-Narration.txt",
+        "url": "media/124/Engineering-Mysteries-124-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-124-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 489592,
+        "sha256": "b61160566f38323c74b9bef499078db9d44d996b9e6dd3a96086e1d6fca37d14",
+        "episode": 124,
+        "zip_path": "124/Engineering-Mysteries-124-Thumbnail.jpg",
+        "url": "media/124/Engineering-Mysteries-124-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-124-YouTube.txt",
+        "role": "youtube",
+        "size": 1742,
+        "sha256": "d29ab65183e3ea3c2fd74781b67eb324e69446bbc36fe30751a3b303e55b3054",
+        "episode": 124,
+        "zip_path": "124/Engineering-Mysteries-124-YouTube.txt",
+        "url": "media/124/Engineering-Mysteries-124-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-124-How-Wax-Becomes-Crayons.mp4",
+    "sha256": "5e347622b7dde62d6f5ca03b9fdc41f83b7b31725a8a63cf254ca5bb28c073fb",
+    "bytes": 22499190,
+    "thumbnail": "media/124/Engineering-Mysteries-124-Thumbnail.jpg"
   }
 ]
