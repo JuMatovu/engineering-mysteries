@@ -1,0 +1,140 @@
+1
+00:00:00,120 --> 00:00:03,319
+Touch clear tape to paper and it sticks instantly.
+
+2
+00:00:03,319 --> 00:00:06,163
+No water, no heat and no drying time.
+
+3
+00:00:06,487 --> 00:00:08,605
+Watch this: two sheets join instantly.
+
+4
+00:00:08,605 --> 00:00:10,369
+What makes them hold together?
+
+5
+00:00:10,694 --> 00:00:14,543
+Pressure-sensitive tape has flexible backing and adhesive that
+
+6
+00:00:14,543 --> 00:00:16,948
+stays tacky at ordinary temperatures.
+
+7
+00:00:17,273 --> 00:00:21,027
+The sticky layer must deform enough to make contact,
+
+8
+00:00:21,027 --> 00:00:24,363
+but resist flowing away. Two seemingly contradictory properties.
+
+9
+00:00:24,688 --> 00:00:28,117
+Even paper that looks smooth has a rough
+
+10
+00:00:28,117 --> 00:00:31,546
+surface under magnification. Adhesive can progressively conform to
+
+11
+00:00:31,546 --> 00:00:33,689
+some of its tiny irregularities.
+
+12
+00:00:34,013 --> 00:00:37,988
+Pressing increases intimate contact between the adhesive and surface,
+
+13
+00:00:37,988 --> 00:00:42,405
+bringing more of their molecules close enough for intermolecular attraction.
+
+14
+00:00:42,730 --> 00:00:45,188
+Engineers call this wetting, although the adhesive does
+
+15
+00:00:45,188 --> 00:00:47,645
+not have to be a liquid like water
+
+16
+00:00:47,645 --> 00:00:48,874
+when you apply it.
+
+17
+00:00:49,199 --> 00:00:51,061
+The adhesive also needs cohesion,
+
+18
+00:00:51,061 --> 00:00:54,039
+meaning that its own material resists being pulled
+
+19
+00:00:54,039 --> 00:00:56,645
+apart while it holds onto the surface.
+
+20
+00:00:56,970 --> 00:00:59,593
+Watch the tape stretched across the carton.
+
+21
+00:00:59,593 --> 00:01:02,590
+The backing distributes force while the adhesive helps
+
+22
+00:01:02,590 --> 00:01:04,464
+maintain the contact underneath it.
+
+23
+00:01:04,789 --> 00:01:07,077
+But why can you sometimes pull tape back
+
+24
+00:01:07,077 --> 00:01:09,366
+off without tearing it? The angle of the
+
+25
+00:01:09,366 --> 00:01:10,511
+force makes a difference.
+
+26
+00:01:10,835 --> 00:01:13,898
+Pulling along the surface loads a large bonded
+
+27
+00:01:13,898 --> 00:01:16,578
+area in shear. Good tape resists sliding.
+
+28
+00:01:16,903 --> 00:01:22,600
+Peeling raises one edge and advances a separation front, releasing adhesive progressively.
+
+29
+00:01:22,924 --> 00:01:25,304
+Some adhesives are deliberately removable.
+
+30
+00:01:25,304 --> 00:01:28,635
+Others leave residue or damage the surface.
+
+31
+00:01:28,959 --> 00:01:32,504
+Temperature, peeling speed and the material being bonded
+
+32
+00:01:32,504 --> 00:01:36,492
+can change the force required, because adhesives are viscoelastic.
+
+33
+00:01:36,816 --> 00:01:41,037
+Tape balances contact, internal strength and support in a thin strip.
+
+34
+00:01:41,361 --> 00:01:42,879
+It is not waiting to dry.
+
+35
+00:01:42,879 --> 00:01:44,650
+It works the moment you press it.
+

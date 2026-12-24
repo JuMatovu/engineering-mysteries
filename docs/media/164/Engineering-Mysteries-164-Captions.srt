@@ -1,0 +1,152 @@
+1
+00:00:00,120 --> 00:00:03,428
+An ordinary safety pin looks like bent wire.
+
+2
+00:00:03,428 --> 00:00:06,323
+But its shape solves two problems simultaneously.
+
+3
+00:00:06,650 --> 00:00:09,615
+It holds material together, while protecting the sharp
+
+4
+00:00:09,615 --> 00:00:11,098
+point inside a cover.
+
+5
+00:00:11,424 --> 00:00:13,545
+Here is an actual open pin.
+
+6
+00:00:13,545 --> 00:00:16,725
+Its pointed arm is part of a continuous wire.
+
+7
+00:00:17,052 --> 00:00:19,945
+At the opposite end, the wire loops around,
+
+8
+00:00:19,945 --> 00:00:21,392
+creating an elastic spring.
+
+9
+00:00:21,719 --> 00:00:24,733
+When the arm moves, the wire bends slightly
+
+10
+00:00:24,733 --> 00:00:27,747
+and stores elastic energy. It tends to return
+
+11
+00:00:27,747 --> 00:00:29,632
+toward its original shape afterward.
+
+12
+00:00:29,958 --> 00:00:32,232
+This simplified drawing shows the geometry.
+
+13
+00:00:32,232 --> 00:00:34,886
+The movable arm extends from the loop,
+
+14
+00:00:34,886 --> 00:00:37,918
+with the sharp point facing the protective clasp.
+
+15
+00:00:38,244 --> 00:00:40,750
+The spring action creates a force that tends
+
+16
+00:00:40,750 --> 00:00:43,255
+to press the movable arm against part of
+
+17
+00:00:43,255 --> 00:00:45,134
+the clasp when it is engaged.
+
+18
+00:00:45,461 --> 00:00:47,470
+Look at the actual closed pin.
+
+19
+00:00:47,470 --> 00:00:50,149
+The point is no longer exposed because it
+
+20
+00:00:50,149 --> 00:00:52,158
+sits inside a shaped metal guard.
+
+21
+00:00:52,485 --> 00:00:55,319
+The shape of that guard helps constrain the point,
+
+22
+00:00:55,319 --> 00:00:58,469
+making it less likely to come out during normal handling.
+
+23
+00:00:58,796 --> 00:01:01,574
+The pin's wire can pass through layers of fabric,
+
+24
+00:01:01,574 --> 00:01:04,969
+allowing them to be held together while the point is covered.
+
+25
+00:01:05,296 --> 00:01:08,217
+The design is reusable, because releasing the catch
+
+26
+00:01:08,217 --> 00:01:11,137
+allows the elastic arm to move out of
+
+27
+00:01:11,137 --> 00:01:12,598
+the protected position again.
+
+28
+00:01:12,924 --> 00:01:16,559
+This historical document is Walter Hunt's eighteen forty-nine
+
+29
+00:01:16,559 --> 00:01:20,193
+United States patent. His design used flexible wire
+
+30
+00:01:20,193 --> 00:01:22,010
+and a shielded clasp.
+
+31
+00:01:22,337 --> 00:01:25,977
+Earlier pin designs existed; Hunt patented this combination
+
+32
+00:01:25,977 --> 00:01:28,252
+of spring and guarded point.
+
+33
+00:01:28,579 --> 00:01:32,177
+Modern safety pins vary in size, wire thickness,
+
+34
+00:01:32,177 --> 00:01:33,977
+material and guard design.
+
+35
+00:01:34,303 --> 00:01:36,555
+No separate hinge or electronics:
+
+36
+00:01:36,555 --> 00:01:39,708
+the wire itself supplies the elastic force.
+
+37
+00:01:40,035 --> 00:01:43,111
+One shaped wire becomes both a fastener and
+
+38
+00:01:43,111 --> 00:01:44,650
+a tiny spring mechanism.
+

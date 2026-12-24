@@ -1,0 +1,27 @@
+ENGINEERING MYSTERIES / 157
+Title: Why Are Expanded Clay Pebbles So Light?
+License for adaptation: CC BY-SA 4.0 (entire edited video and thumbnail; individual sources retain original licenses)
+Visuals: authentic licensed photographs and source research images (cropped/reframed) plus new explanatory diagrams. No actual moving footage could be cleared for the manufacturing stage.
+English narration: Kokoro ONNX bm_george, synthetic speech (user-approved fallback when Sound unavailable). No music.
+Original editorial diagrams, captions, and video assembly.
+All source authors and references:
+
+Hydroton expanded clay granules — Lucis (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:Hydroton.jpg | https://creativecommons.org/licenses/by-sa/3.0/
+
+LECA pellets and cutaway — Leca67 (public domain) | https://commons.wikimedia.org/wiki/File:Leca_pellets.jpg
+
+Clay pit excavation — David Anstiss (CC BY-SA 2.0; representative clay quarry, not identified LECA source) | https://commons.wikimedia.org/wiki/File:Excavation_work_in_a_clay_pit_-_geograph.org.uk_-_2269172.jpg | https://creativecommons.org/licenses/by-sa/2.0/
+
+Rotary kiln by FEECO International (CC BY-SA 3.0; generic machine example, not LECA-specific) | https://commons.wikimedia.org/wiki/File:Rotary_Kiln.jpg | https://creativecommons.org/licenses/by-sa/3.0/
+
+Actual experimental clay aggregate cross sections, Fig. 6 (c and d) — Young Min Wie, Ki Gang Lee, Materials 12, 267 (2019), CC BY 4.0 | https://doi.org/10.3390/ma12020267 | https://creativecommons.org/licenses/by/4.0/
+
+Bags of expanded clay at construction site, Moscow — Retired electrician (CC0) | https://commons.wikimedia.org/wiki/File:Moscow%2C_3cm_bags_of_expanded_clay_aggregate%2C_Aug_2026_01.jpg
+
+Expanded clay prefabricated wall installation — KrisMcS (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Prefabrykaty-montaz.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Hydroponic drip emitter on rockwool and expanded clay — Alan.ca (public domain) | https://commons.wikimedia.org/wiki/File:Drip_emitter.jpg
+
+Technical reference: Leca International production, rotary kilns and pore shell | https://www.leca.com/production
+
+Technical reference: bloating mechanism in lightweight aggregates, residual gas expansion | https://www.sciencedirect.com/science/article/pii/S0950061820305882

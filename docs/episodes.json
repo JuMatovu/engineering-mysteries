@@ -10090,5 +10090,1211 @@
     "sha256": "4ec4152db0d154d0cfdf9d1e0578a8a47441992b491ea7e257ea66d4f2421683",
     "bytes": 13881093,
     "thumbnail": "media/150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Thumbnail.jpg"
+  },
+  {
+    "number": 151,
+    "title": "Why Does Tape Stick Without Drying?",
+    "description": "Watch real tape in use and discover the viscoelastic adhesive, microscopic surface contact, shear and peel forces hidden beneath the backing.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 23542066,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-151-Captions.srt",
+        "role": "captions",
+        "size": 2845,
+        "sha256": "c2c0266096595c279f26a69eabd203aa84f81b202308d582771a19b57e3f9f68",
+        "episode": 151,
+        "zip_path": "151/Engineering-Mysteries-151-Captions.srt",
+        "url": "media/151/Engineering-Mysteries-151-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-151-Credits.txt",
+        "role": "credits",
+        "size": 1206,
+        "sha256": "ec6ddaf1ddfe906e9fc8b300fd9d85fd409d55583459544c0300b7b60f63d07b",
+        "episode": 151,
+        "zip_path": "151/Engineering-Mysteries-151-Credits.txt",
+        "url": "media/151/Engineering-Mysteries-151-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-151-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 229524,
+        "sha256": "87d113bb0f5beedc4a38b4cc0d1e3af2cc3eb07054b0709e0bf38a6bc567157c",
+        "episode": 151,
+        "zip_path": "151/Engineering-Mysteries-151-Thumbnail.jpg",
+        "url": "media/151/Engineering-Mysteries-151-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-151-Why-Tape-Sticks-Without-Drying.mp4",
+        "role": "video",
+        "size": 23307012,
+        "sha256": "9a55466a4c6cc5600dce54be6b1c1a8cf2096d56d20618bd4c3bbfbbf55163aa",
+        "episode": 151,
+        "zip_path": "151/Engineering-Mysteries-151-Why-Tape-Sticks-Without-Drying.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-151-Why-Tape-Sticks-Without-Drying.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-151-YouTube.txt",
+        "role": "youtube",
+        "size": 1479,
+        "sha256": "fd9e92dce53d12ded394d22eb4892ccfe75c08f5ad5eca1010ff572aa820f659",
+        "episode": 151,
+        "zip_path": "151/Engineering-Mysteries-151-YouTube.txt",
+        "url": "media/151/Engineering-Mysteries-151-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-151-Why-Tape-Sticks-Without-Drying.mp4",
+    "sha256": "9a55466a4c6cc5600dce54be6b1c1a8cf2096d56d20618bd4c3bbfbbf55163aa",
+    "bytes": 23307012,
+    "thumbnail": "media/151/Engineering-Mysteries-151-Thumbnail.jpg"
+  },
+  {
+    "number": 152,
+    "title": "Why Does Perlite Pop Like Mineral Popcorn?",
+    "description": "The tiny white pieces in potting soil begin as hydrated volcanic glass. Authentic raw, crushed and expanded specimens from the same Nevada mine, real mine and horticultural photos, and clearly labeled diagrams explain industrial expansion. No factory expansion video could be cleared.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 23950775,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-152-Captions.srt",
+        "role": "captions",
+        "size": 2941,
+        "sha256": "1e0b118f941c199749edb826f8adaeed26fcdf828c3a44ef2bdaba262e457df0",
+        "episode": 152,
+        "zip_path": "152/Engineering-Mysteries-152-Captions.srt",
+        "url": "media/152/Engineering-Mysteries-152-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-152-Credits.txt",
+        "role": "credits",
+        "size": 2414,
+        "sha256": "3a1fabc45739d06f0f24e400969802df95a40e0b70ecdef9f5a3c05f99a891db",
+        "episode": 152,
+        "zip_path": "152/Engineering-Mysteries-152-Credits.txt",
+        "url": "media/152/Engineering-Mysteries-152-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-152-Narration.txt",
+        "role": "narration",
+        "size": 1952,
+        "sha256": "f7c4af3c531dc3b169b1b8883a73e3844ee7e6093d0275dba991fb18bc8ddcd4",
+        "episode": 152,
+        "zip_path": "152/Engineering-Mysteries-152-Narration.txt",
+        "url": "media/152/Engineering-Mysteries-152-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-152-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 701935,
+        "sha256": "a500cb2b4dad23d9b15ac6c97497c4683d18e15015f51840c1388490e047a277",
+        "episode": 152,
+        "zip_path": "152/Engineering-Mysteries-152-Thumbnail.jpg",
+        "url": "media/152/Engineering-Mysteries-152-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-152-Why-Perlite-Pops-Like-Mineral-Popcorn.mp4",
+        "role": "video",
+        "size": 23239201,
+        "sha256": "6319ebbed3c68b0088e9aadce7600ac0972b2b265986e709690b636917984fa5",
+        "episode": 152,
+        "zip_path": "152/Engineering-Mysteries-152-Why-Perlite-Pops-Like-Mineral-Popcorn.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-152-Why-Perlite-Pops-Like-Mineral-Popcorn.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-152-YouTube.txt",
+        "role": "youtube",
+        "size": 2332,
+        "sha256": "a8b7d58e067d84a873dadeea3c386356dedfa887cd1d88b35f49192c7eca5d9b",
+        "episode": 152,
+        "zip_path": "152/Engineering-Mysteries-152-YouTube.txt",
+        "url": "media/152/Engineering-Mysteries-152-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-152-Why-Perlite-Pops-Like-Mineral-Popcorn.mp4",
+    "sha256": "6319ebbed3c68b0088e9aadce7600ac0972b2b265986e709690b636917984fa5",
+    "bytes": 23239201,
+    "thumbnail": "media/152/Engineering-Mysteries-152-Thumbnail.jpg"
+  },
+  {
+    "number": 153,
+    "title": "Why Swiss Emmental Cheese Has Holes",
+    "description": "Swiss Emmentaler AOP cheese grows its distinctive eyes during aging through bacterial fermentation. Authentic Swiss cheese and dairy photography, clearly labelled footage of related cheesemaking and original diagrams reveal the role of gas, maturation, and tiny plant particles.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13009224,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Captions.srt",
+        "role": "captions",
+        "size": 3193,
+        "sha256": "5d0218ccb5198558491bed532d1eb219c45e0eea47fda9f30ded2ca5401738fa",
+        "episode": 153,
+        "zip_path": "153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Captions.srt",
+        "url": "media/153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Credits.txt",
+        "role": "credits",
+        "size": 2131,
+        "sha256": "3c90a269a0dc1d10d2068df55c282d758ceac7569bae2299dc79950ed780f1db",
+        "episode": 153,
+        "zip_path": "153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Credits.txt",
+        "url": "media/153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 334078,
+        "sha256": "c3360c860b540cc0eb1f3b376512f7e4282f3b9b3782d94e2facb522ef3a0bdd",
+        "episode": 153,
+        "zip_path": "153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Thumbnail.jpg",
+        "url": "media/153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-YouTube.txt",
+        "role": "youtube",
+        "size": 2533,
+        "sha256": "0fa81302e8eefdcc2dfb68cd76bfccee2e5c38a32d2eb4e75b25db4dc3a01623",
+        "episode": 153,
+        "zip_path": "153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-YouTube.txt",
+        "url": "media/153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes.mp4",
+        "role": "video",
+        "size": 12667289,
+        "sha256": "2bf62a39cc59eeef7924b35ba3b614c82149d8c2fa9fa04cc7cf3353db0b941a",
+        "episode": 153,
+        "zip_path": "153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes.mp4",
+    "sha256": "2bf62a39cc59eeef7924b35ba3b614c82149d8c2fa9fa04cc7cf3353db0b941a",
+    "bytes": 12667289,
+    "thumbnail": "media/153/Engineering-Mysteries-153-Why-Swiss-Emmental-Cheese-Has-Holes-Thumbnail.jpg"
+  },
+  {
+    "number": 154,
+    "title": "How Does Sticky Clay Become Durable Red Brick?",
+    "description": "Follow genuine 1988 German ring-kiln footage: clay extraction, extrusion, wire cutting, drying, stacking, kiln firing and unloading. The familiar red colour is explained by mineral chemistry, with labeled diagrams and modern method distinction.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 25121511,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-154-Captions.srt",
+        "role": "captions",
+        "size": 2944,
+        "sha256": "d03f9ab48ab739411f3411e5d4e41abb3ac84c1458c62d090e0f9dfb973cd56c",
+        "episode": 154,
+        "zip_path": "154/Engineering-Mysteries-154-Captions.srt",
+        "url": "media/154/Engineering-Mysteries-154-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-154-Credits.txt",
+        "role": "credits",
+        "size": 1364,
+        "sha256": "a0576fd67691e71aecfa44fc76d3cf7e884c821135561291a83bc999827d7ed8",
+        "episode": 154,
+        "zip_path": "154/Engineering-Mysteries-154-Credits.txt",
+        "url": "media/154/Engineering-Mysteries-154-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-154-How-Sticky-Clay-Becomes-Red-Brick.mp4",
+        "role": "video",
+        "size": 24656265,
+        "sha256": "445be932b62ed41e0b9d2608bb056eaab9705a7f5f0ac3ec81ee93ff7c2955cf",
+        "episode": 154,
+        "zip_path": "154/Engineering-Mysteries-154-How-Sticky-Clay-Becomes-Red-Brick.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-154-How-Sticky-Clay-Becomes-Red-Brick.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-154-Narration.txt",
+        "role": "narration",
+        "size": 1955,
+        "sha256": "b854e9a9de47846a3cc33e55b2d7be76f1a5ae10b30ace5f0d94353512fb6e42",
+        "episode": 154,
+        "zip_path": "154/Engineering-Mysteries-154-Narration.txt",
+        "url": "media/154/Engineering-Mysteries-154-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-154-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 457670,
+        "sha256": "7d8ed6c7ead3dcf09636c16bea7931630d2bd7a05cfca71735cf20eb9baadeb9",
+        "episode": 154,
+        "zip_path": "154/Engineering-Mysteries-154-Thumbnail.jpg",
+        "url": "media/154/Engineering-Mysteries-154-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-154-YouTube.txt",
+        "role": "youtube",
+        "size": 1313,
+        "sha256": "d719270d97c8e7d1bf11e412dd9e24a3cb9fdf8d1e69229c766fb21d30da1a3b",
+        "episode": 154,
+        "zip_path": "154/Engineering-Mysteries-154-YouTube.txt",
+        "url": "media/154/Engineering-Mysteries-154-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-154-How-Sticky-Clay-Becomes-Red-Brick.mp4",
+    "sha256": "445be932b62ed41e0b9d2608bb056eaab9705a7f5f0ac3ec81ee93ff7c2955cf",
+    "bytes": 24656265,
+    "thumbnail": "media/154/Engineering-Mysteries-154-Thumbnail.jpg"
+  },
+  {
+    "number": 155,
+    "title": "How Bread Is Sliced and Bagged",
+    "description": "Explore how bakeries get slices of equal thickness without crushing a soft loaf. A real historic bakery slicer video, authentic commercial bakery and retail slicer photos, and diagrams explain cooling, cutting and bagging.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15694398,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Captions.srt",
+        "role": "captions",
+        "size": 2919,
+        "sha256": "0e5881416358b1ac93dcba4ac3febff0f8895a0ba775b43d3ee333a81a53c430",
+        "episode": 155,
+        "zip_path": "155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Captions.srt",
+        "url": "media/155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Credits.txt",
+        "role": "credits",
+        "size": 2831,
+        "sha256": "4a2555cdd1740d8a97dd449b428c70370bf8251b480e3d6622e325489b715c07",
+        "episode": 155,
+        "zip_path": "155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Credits.txt",
+        "url": "media/155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 442909,
+        "sha256": "fea801b72028946840ee94aff2e65c861aa2286ae30bff52f0a907fe6dd6096c",
+        "episode": 155,
+        "zip_path": "155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Thumbnail.jpg",
+        "url": "media/155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-YouTube.txt",
+        "role": "youtube",
+        "size": 3172,
+        "sha256": "d502021087799b92b4cc5ee1ca4e14370586094a300744b9091458b0b3999fcd",
+        "episode": 155,
+        "zip_path": "155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-YouTube.txt",
+        "url": "media/155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged.mp4",
+        "role": "video",
+        "size": 15242567,
+        "sha256": "fdd19649916db29292eda0fbe6a155bb7788b1fe3d6bb1f9f56f3cd5d4d4ccd0",
+        "episode": 155,
+        "zip_path": "155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged.mp4",
+    "sha256": "fdd19649916db29292eda0fbe6a155bb7788b1fe3d6bb1f9f56f3cd5d4d4ccd0",
+    "bytes": 15242567,
+    "thumbnail": "media/155/Engineering-Mysteries-155-How-Bread-Is-Sliced-and-Bagged-Thumbnail.jpg"
+  },
+  {
+    "number": 156,
+    "title": "The Fastener That Copied a Burr",
+    "description": "Real hook-and-loop demonstration, genuine magnified fibres and a natural burr reveal an ingenious reusable fastener.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 48568083,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-156-Captions.srt",
+        "role": "captions",
+        "size": 2879,
+        "sha256": "4612d55f525ee31ce9cf5be38f779727e2e848e24e4929e4c630cf35866d964f",
+        "episode": 156,
+        "zip_path": "156/Engineering-Mysteries-156-Captions.srt",
+        "url": "media/156/Engineering-Mysteries-156-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-156-Credits.txt",
+        "role": "credits",
+        "size": 1444,
+        "sha256": "8a9e841d389bf0794fccde3fb6b89b8f6eb9739b4bd94440a2a98048f2187059",
+        "episode": 156,
+        "zip_path": "156/Engineering-Mysteries-156-Credits.txt",
+        "url": "media/156/Engineering-Mysteries-156-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-156-The-Fastener-Copied-From-a-Burr.mp4",
+        "role": "video",
+        "size": 48278179,
+        "sha256": "5ab6d46a3a450c3188221450e49c4ee4c202e9611aaeef7726cfe1ede95d0f10",
+        "episode": 156,
+        "zip_path": "156/Engineering-Mysteries-156-The-Fastener-Copied-From-a-Burr.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-156-The-Fastener-Copied-From-a-Burr.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-156-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 283893,
+        "sha256": "70b71404587e94154be2cb57b1e001ae4281dbc18801bbd94155ba18a699f2cd",
+        "episode": 156,
+        "zip_path": "156/Engineering-Mysteries-156-Thumbnail.jpg",
+        "url": "media/156/Engineering-Mysteries-156-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-156-YouTube.txt",
+        "role": "youtube",
+        "size": 1688,
+        "sha256": "5eaf78109386939753e352114f08b2f12b9dc07f3bb35e1b5fe37c1c115f9d31",
+        "episode": 156,
+        "zip_path": "156/Engineering-Mysteries-156-YouTube.txt",
+        "url": "media/156/Engineering-Mysteries-156-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-156-The-Fastener-Copied-From-a-Burr.mp4",
+    "sha256": "5ab6d46a3a450c3188221450e49c4ee4c202e9611aaeef7726cfe1ede95d0f10",
+    "bytes": 48278179,
+    "thumbnail": "media/156/Engineering-Mysteries-156-Thumbnail.jpg"
+  },
+  {
+    "number": 157,
+    "title": "Why Are Expanded Clay Pebbles So Light?",
+    "description": "See how specially selected clay is prepared, fired and expanded into lightweight ceramic aggregate. Authentic pellet cutaway and research micrographs reveal pore structure; generic quarry and industrial rotary kiln imagery are explicitly identified; real construction and horticultural applications.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 20242329,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-157-Captions.srt",
+        "role": "captions",
+        "size": 2945,
+        "sha256": "468873635071574ea9bd2063aae2f9f303a846b9c23277e4201e73137a829601",
+        "episode": 157,
+        "zip_path": "157/Engineering-Mysteries-157-Captions.srt",
+        "url": "media/157/Engineering-Mysteries-157-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-157-Credits.txt",
+        "role": "credits",
+        "size": 2352,
+        "sha256": "d7e79a01af62e2e6c2cfc27fa12b8b1b8ef3a5e99d986081d81d9b00b1d051eb",
+        "episode": 157,
+        "zip_path": "157/Engineering-Mysteries-157-Credits.txt",
+        "url": "media/157/Engineering-Mysteries-157-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-157-Narration.txt",
+        "role": "narration",
+        "size": 1956,
+        "sha256": "0676514a6339727280975c4ffe4be340f29983023c51845a9db997246e90489a",
+        "episode": 157,
+        "zip_path": "157/Engineering-Mysteries-157-Narration.txt",
+        "url": "media/157/Engineering-Mysteries-157-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-157-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 553443,
+        "sha256": "ac88b9d20c384a9922985ad0bc33527c9522d16e9d6e8f16334fbf5a948a3cef",
+        "episode": 157,
+        "zip_path": "157/Engineering-Mysteries-157-Thumbnail.jpg",
+        "url": "media/157/Engineering-Mysteries-157-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-157-Why-Expanded-Clay-Pebbles-Are-So-Light.mp4",
+        "role": "video",
+        "size": 19679348,
+        "sha256": "e9935ba6c4b97653c378b4ae53fcded099a7d62a3490d2993f10c65560e31919",
+        "episode": 157,
+        "zip_path": "157/Engineering-Mysteries-157-Why-Expanded-Clay-Pebbles-Are-So-Light.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-157-Why-Expanded-Clay-Pebbles-Are-So-Light.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-157-YouTube.txt",
+        "role": "youtube",
+        "size": 2285,
+        "sha256": "3c6e82bbf06cf09a5ddd0dba2926f9aaa87ecd1a386234ea6b13af8f39b5edda",
+        "episode": 157,
+        "zip_path": "157/Engineering-Mysteries-157-YouTube.txt",
+        "url": "media/157/Engineering-Mysteries-157-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-157-Why-Expanded-Clay-Pebbles-Are-So-Light.mp4",
+    "sha256": "e9935ba6c4b97653c378b4ae53fcded099a7d62a3490d2993f10c65560e31919",
+    "bytes": 19679348,
+    "thumbnail": "media/157/Engineering-Mysteries-157-Thumbnail.jpg"
+  },
+  {
+    "number": 158,
+    "title": "How Sticky Gum Becomes Perfect Pieces",
+    "description": "Sticky, elastic chewing gum becomes precisely shaped pieces through mixing, rolling, scoring, conditioning and wrapping. Real footage and photos of an actual chewing gum factory accompany original manufacturing diagrams.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14768567,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Captions.srt",
+        "role": "captions",
+        "size": 3018,
+        "sha256": "4d042bd5407a6f30970cc0aee2768fcd6a98ac824c0f5323df6277015df4db33",
+        "episode": 158,
+        "zip_path": "158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Captions.srt",
+        "url": "media/158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Credits.txt",
+        "role": "credits",
+        "size": 2522,
+        "sha256": "be5de8f91086175d14fcd6cd5d54623d4fe37f095060531dfce08842f2a0712a",
+        "episode": 158,
+        "zip_path": "158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Credits.txt",
+        "url": "media/158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 265663,
+        "sha256": "d435aab9935a4838d8105bde741162528dc76ab063ea5e63906ae69cebd750d2",
+        "episode": 158,
+        "zip_path": "158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Thumbnail.jpg",
+        "url": "media/158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-YouTube.txt",
+        "role": "youtube",
+        "size": 2868,
+        "sha256": "1ebdced5cc666c15a0af27a7b497a9a9d8475a79cd6ce4478d72af6aceb60c72",
+        "episode": 158,
+        "zip_path": "158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-YouTube.txt",
+        "url": "media/158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces.mp4",
+        "role": "video",
+        "size": 14494496,
+        "sha256": "ac05f78b2710c931a741687013e2325606411eb9809100d5d8973100e704690e",
+        "episode": 158,
+        "zip_path": "158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces.mp4",
+    "sha256": "ac05f78b2710c931a741687013e2325606411eb9809100d5d8973100e704690e",
+    "bytes": 14494496,
+    "thumbnail": "media/158/Engineering-Mysteries-158-How-Sticky-Gum-Becomes-Perfect-Pieces-Thumbnail.jpg"
+  },
+  {
+    "number": 159,
+    "title": "Why Do Resealable Bags Snap Shut?",
+    "description": "Actual magnified rib-and-groove closure cross-sections and a real bag reveal the continuous, reversible interlock.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 25240547,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-159-Captions.srt",
+        "role": "captions",
+        "size": 2939,
+        "sha256": "a7482c97a05ba9911c0356469fc7bfabb77ddb03f17823f12450a856b383430c",
+        "episode": 159,
+        "zip_path": "159/Engineering-Mysteries-159-Captions.srt",
+        "url": "media/159/Engineering-Mysteries-159-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-159-Credits.txt",
+        "role": "credits",
+        "size": 1143,
+        "sha256": "22df13930275e7759b50b65ac9ef57c563d4410633798eb00ca5dc945a9dfc89",
+        "episode": 159,
+        "zip_path": "159/Engineering-Mysteries-159-Credits.txt",
+        "url": "media/159/Engineering-Mysteries-159-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-159-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 213993,
+        "sha256": "930fe2f4c8a8efa4de7a8262e5090d135fd4c5c16418f35db935baae1e9cb899",
+        "episode": 159,
+        "zip_path": "159/Engineering-Mysteries-159-Thumbnail.jpg",
+        "url": "media/159/Engineering-Mysteries-159-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-159-Why-Resealable-Bags-Snap-Shut.mp4",
+        "role": "video",
+        "size": 25021085,
+        "sha256": "06f16d713bdba016123fb93a5cf09d9b61a8a82c00557404d772d04d4aa99666",
+        "episode": 159,
+        "zip_path": "159/Engineering-Mysteries-159-Why-Resealable-Bags-Snap-Shut.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-159-Why-Resealable-Bags-Snap-Shut.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-159-YouTube.txt",
+        "role": "youtube",
+        "size": 1387,
+        "sha256": "83f637dac2772f8d4c6ae5740577e6a960c35c9b90f5d569befe484d95a34b69",
+        "episode": 159,
+        "zip_path": "159/Engineering-Mysteries-159-YouTube.txt",
+        "url": "media/159/Engineering-Mysteries-159-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-159-Why-Resealable-Bags-Snap-Shut.mp4",
+    "sha256": "06f16d713bdba016123fb93a5cf09d9b61a8a82c00557404d772d04d4aa99666",
+    "bytes": 25021085,
+    "thumbnail": "media/159/Engineering-Mysteries-159-Thumbnail.jpg"
+  },
+  {
+    "number": 160,
+    "title": "How Lollipops Are Made",
+    "description": "From cooked syrup to a moulded sweet on a stick: actual candy moulding demonstration, a real historic lollipop machine and original process illustrations.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12663047,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-160-Captions.srt",
+        "role": "captions",
+        "size": 3242,
+        "sha256": "45726ccb50dc5f5ebc2369e8019f5952562135e500a491171f7fe941bf0e6c9d",
+        "episode": 160,
+        "zip_path": "160/Engineering-Mysteries-160-Captions.srt",
+        "url": "media/160/Engineering-Mysteries-160-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-160-Credits.txt",
+        "role": "credits",
+        "size": 3701,
+        "sha256": "34e41975533a0320c084c18fa72f7d4801ece572e71c8794f7f37ade79b9f4e5",
+        "episode": 160,
+        "zip_path": "160/Engineering-Mysteries-160-Credits.txt",
+        "url": "media/160/Engineering-Mysteries-160-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-160-How-Lollipops-Are-Made.mp4",
+        "role": "video",
+        "size": 12339943,
+        "sha256": "72e7e1932b65f82f76b1bd35cc6e8da6fffa2d2e2928841eb1c46751cf1d1857",
+        "episode": 160,
+        "zip_path": "160/Engineering-Mysteries-160-How-Lollipops-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-160-How-Lollipops-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-160-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 313701,
+        "sha256": "6d26a623f12bc20bb71d32584336fac06f24f8e0cf258e0087911645e0a11acf",
+        "episode": 160,
+        "zip_path": "160/Engineering-Mysteries-160-Thumbnail.jpg",
+        "url": "media/160/Engineering-Mysteries-160-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-160-YouTube.txt",
+        "role": "youtube",
+        "size": 2460,
+        "sha256": "e6c0c9223adacc1a706957f35a2cf55684f1e759660969e016ec86bc160277a9",
+        "episode": 160,
+        "zip_path": "160/Engineering-Mysteries-160-YouTube.txt",
+        "url": "media/160/Engineering-Mysteries-160-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-160-How-Lollipops-Are-Made.mp4",
+    "sha256": "72e7e1932b65f82f76b1bd35cc6e8da6fffa2d2e2928841eb1c46751cf1d1857",
+    "bytes": 12339943,
+    "thumbnail": "media/160/Engineering-Mysteries-160-Thumbnail.jpg"
+  },
+  {
+    "number": 161,
+    "title": "How Limestone Becomes Quicklime",
+    "description": "An ordinary rock becomes a powerful industrial material. Explore limestone quarrying, lime manufacture, chemistry and water-treatment uses in a safe, high-level explanation.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 57257424,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-161-Captions.srt",
+        "role": "captions",
+        "size": 2943,
+        "sha256": "06046f01d304e7b2c4d02d2a1cd012c6d11e9c4741b1dd4821e5393f70dab878",
+        "episode": 161,
+        "zip_path": "161/Engineering-Mysteries-161-Captions.srt",
+        "url": "media/161/Engineering-Mysteries-161-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-161-Credits.txt",
+        "role": "credits",
+        "size": 3662,
+        "sha256": "8128961117f25e4c3460ddc6f26e903e939ae9e016fc6687304ad6c38bbea739",
+        "episode": 161,
+        "zip_path": "161/Engineering-Mysteries-161-Credits.txt",
+        "url": "media/161/Engineering-Mysteries-161-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-161-How-Limestone-Becomes-Quicklime.mp4",
+        "role": "video",
+        "size": 56696763,
+        "sha256": "b4982993466c044396f3ce92308421e645569b07ded52f6577841b5066a8fd15",
+        "episode": 161,
+        "zip_path": "161/Engineering-Mysteries-161-How-Limestone-Becomes-Quicklime.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-161-How-Limestone-Becomes-Quicklime.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-161-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 550633,
+        "sha256": "b66d037d6c6ad15d0224e57caac268379848b82651607eac25c2707a0928e0d9",
+        "episode": 161,
+        "zip_path": "161/Engineering-Mysteries-161-Thumbnail.jpg",
+        "url": "media/161/Engineering-Mysteries-161-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-161-YouTube.txt",
+        "role": "youtube",
+        "size": 3423,
+        "sha256": "ad164d307dd2b670ce526093bbb11cb19802c2d763bb2c787d59cf189c7ea596",
+        "episode": 161,
+        "zip_path": "161/Engineering-Mysteries-161-YouTube.txt",
+        "url": "media/161/Engineering-Mysteries-161-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-161-How-Limestone-Becomes-Quicklime.mp4",
+    "sha256": "b4982993466c044396f3ce92308421e645569b07ded52f6577841b5066a8fd15",
+    "bytes": 56696763,
+    "thumbnail": "media/161/Engineering-Mysteries-161-Thumbnail.jpg"
+  },
+  {
+    "number": 162,
+    "title": "How Pasta Gets Its Shape",
+    "description": "See real pasta extrusion machinery and footage, from semolina dough to different pasta shapes and controlled drying.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15911732,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-162-Captions.srt",
+        "role": "captions",
+        "size": 3025,
+        "sha256": "3c98999e94c7fc2cd99321a530bc4a107ba97ddf8063fcc895cffbd0315764bc",
+        "episode": 162,
+        "zip_path": "162/Engineering-Mysteries-162-Captions.srt",
+        "url": "media/162/Engineering-Mysteries-162-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-162-Credits.txt",
+        "role": "credits",
+        "size": 2843,
+        "sha256": "26964fe48a713fde024bb150feccbba46f6cc70f63ce767083e90ee85e941c96",
+        "episode": 162,
+        "zip_path": "162/Engineering-Mysteries-162-Credits.txt",
+        "url": "media/162/Engineering-Mysteries-162-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-162-How-Pasta-Gets-Its-Shape.mp4",
+        "role": "video",
+        "size": 15524394,
+        "sha256": "0ac2c132b0e4a700e0d9769a28bd04f674c526c702292a7b266b63bf424058fd",
+        "episode": 162,
+        "zip_path": "162/Engineering-Mysteries-162-How-Pasta-Gets-Its-Shape.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-162-How-Pasta-Gets-Its-Shape.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-162-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 379508,
+        "sha256": "190427c83f92a3199119fbcc30b414b7da38d418296bb909bb1f4679ae15137c",
+        "episode": 162,
+        "zip_path": "162/Engineering-Mysteries-162-Thumbnail.jpg",
+        "url": "media/162/Engineering-Mysteries-162-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-162-YouTube.txt",
+        "role": "youtube",
+        "size": 1962,
+        "sha256": "d4cc22195829cb4ff55c3d6ff25fc744bd96a47cb51268cafd1670df762464d4",
+        "episode": 162,
+        "zip_path": "162/Engineering-Mysteries-162-YouTube.txt",
+        "url": "media/162/Engineering-Mysteries-162-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-162-How-Pasta-Gets-Its-Shape.mp4",
+    "sha256": "0ac2c132b0e4a700e0d9769a28bd04f674c526c702292a7b266b63bf424058fd",
+    "bytes": 15524394,
+    "thumbnail": "media/162/Engineering-Mysteries-162-Thumbnail.jpg"
+  },
+  {
+    "number": 163,
+    "title": "How Iron Ore Becomes Molten Iron",
+    "description": "Follow the industrial blast furnace route from iron ore to hot metal, and see why reducing iron oxide is more than simply melting stone.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 29431584,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-163-Captions.srt",
+        "role": "captions",
+        "size": 2776,
+        "sha256": "57750a1b5dc69e6a41b06dd4a1796eb34f6f457dff60ceb98ae28e53d27ea218",
+        "episode": 163,
+        "zip_path": "163/Engineering-Mysteries-163-Captions.srt",
+        "url": "media/163/Engineering-Mysteries-163-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-163-Credits.txt",
+        "role": "credits",
+        "size": 5364,
+        "sha256": "771bf40d5cbaed247f24efb67e7d9770c599380a5916b8ccf87f57801c8ad132",
+        "episode": 163,
+        "zip_path": "163/Engineering-Mysteries-163-Credits.txt",
+        "url": "media/163/Engineering-Mysteries-163-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-163-How-Iron-Ore-Becomes-Molten-Iron.mp4",
+        "role": "video",
+        "size": 28789037,
+        "sha256": "ee3202a629254850d45d939d065f7709b228dae46c9cbc7d951bf57af06939ec",
+        "episode": 163,
+        "zip_path": "163/Engineering-Mysteries-163-How-Iron-Ore-Becomes-Molten-Iron.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-163-How-Iron-Ore-Becomes-Molten-Iron.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-163-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 629319,
+        "sha256": "3eb82b908ab1bcd55c0d6d0aca3da47760bf256ac2058d6aaf0448906c175c24",
+        "episode": 163,
+        "zip_path": "163/Engineering-Mysteries-163-Thumbnail.jpg",
+        "url": "media/163/Engineering-Mysteries-163-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-163-YouTube.txt",
+        "role": "youtube",
+        "size": 5088,
+        "sha256": "026406748bd1978c45a9df46f2fbb80f9a8c4ede8a7c54604d74552280034588",
+        "episode": 163,
+        "zip_path": "163/Engineering-Mysteries-163-YouTube.txt",
+        "url": "media/163/Engineering-Mysteries-163-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-163-How-Iron-Ore-Becomes-Molten-Iron.mp4",
+    "sha256": "ee3202a629254850d45d939d065f7709b228dae46c9cbc7d951bf57af06939ec",
+    "bytes": 28789037,
+    "thumbnail": "media/163/Engineering-Mysteries-163-Thumbnail.jpg"
+  },
+  {
+    "number": 164,
+    "title": "The Tiny Spring Hidden in a Safety Pin",
+    "description": "Authentic open and closed safety pin photography, a real garment fastening shot and Walter Hunt’s patent reveal the elastic wire and protected point.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16165654,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-164-Captions.srt",
+        "role": "captions",
+        "size": 2873,
+        "sha256": "7bed67a723a158db2bb3fc6e5ad587b3f3bbf97e06e6644d30c0ea49329c9bfd",
+        "episode": 164,
+        "zip_path": "164/Engineering-Mysteries-164-Captions.srt",
+        "url": "media/164/Engineering-Mysteries-164-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-164-Credits.txt",
+        "role": "credits",
+        "size": 1318,
+        "sha256": "7372866ce1cd6ec8f6497a8e4b2f3b15d99ff656883d5a1c49435928c63850a6",
+        "episode": 164,
+        "zip_path": "164/Engineering-Mysteries-164-Credits.txt",
+        "url": "media/164/Engineering-Mysteries-164-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-164-The-Safety-Pins-Secret-Spring.mp4",
+        "role": "video",
+        "size": 15909428,
+        "sha256": "f2aba65bce4974585024102ea374a81f34cab2b28cced12da8bda97efe682719",
+        "episode": 164,
+        "zip_path": "164/Engineering-Mysteries-164-The-Safety-Pins-Secret-Spring.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-164-The-Safety-Pins-Secret-Spring.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-164-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 250431,
+        "sha256": "da5236dc00806c191e1ff2546cc1345d077320a8b0e545d4bed9e4188885bb3d",
+        "episode": 164,
+        "zip_path": "164/Engineering-Mysteries-164-Thumbnail.jpg",
+        "url": "media/164/Engineering-Mysteries-164-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-164-YouTube.txt",
+        "role": "youtube",
+        "size": 1604,
+        "sha256": "15cada12479f6793d8e553ceaf69daa317ce60828a6ba132ee7b2f3855b861a0",
+        "episode": 164,
+        "zip_path": "164/Engineering-Mysteries-164-YouTube.txt",
+        "url": "media/164/Engineering-Mysteries-164-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-164-The-Safety-Pins-Secret-Spring.mp4",
+    "sha256": "f2aba65bce4974585024102ea374a81f34cab2b28cced12da8bda97efe682719",
+    "bytes": 15909428,
+    "thumbnail": "media/164/Engineering-Mysteries-164-Thumbnail.jpg"
+  },
+  {
+    "number": 165,
+    "title": "How Peanuts Become Peanut Butter",
+    "description": "How mechanical milling transforms roasted peanuts into a spread, with real grinders in Uganda and Zimbabwe and actual peanut processing footage.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14519740,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-165-Captions.srt",
+        "role": "captions",
+        "size": 3236,
+        "sha256": "863423d233033271f45c04f83542c34dcc2a51ee4203686f5ef183a97e141eea",
+        "episode": 165,
+        "zip_path": "165/Engineering-Mysteries-165-Captions.srt",
+        "url": "media/165/Engineering-Mysteries-165-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-165-Credits.txt",
+        "role": "credits",
+        "size": 3097,
+        "sha256": "8dde8d15ab794f54d64c45c8e7ec34b3a774c93e4fb5e54d45a1b0b646312e53",
+        "episode": 165,
+        "zip_path": "165/Engineering-Mysteries-165-Credits.txt",
+        "url": "media/165/Engineering-Mysteries-165-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-165-How-Peanut-Butter-Is-Made.mp4",
+        "role": "video",
+        "size": 14242483,
+        "sha256": "7fb2ca9399e5644210b2baaaf7f39dc720f24592de9ab81da4db36e7e71cd679",
+        "episode": 165,
+        "zip_path": "165/Engineering-Mysteries-165-How-Peanut-Butter-Is-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-165-How-Peanut-Butter-Is-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-165-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 268763,
+        "sha256": "f996386c32d932e8d217fcd0462b392343bf07fe9db615db40c281463e320c47",
+        "episode": 165,
+        "zip_path": "165/Engineering-Mysteries-165-Thumbnail.jpg",
+        "url": "media/165/Engineering-Mysteries-165-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-165-YouTube.txt",
+        "role": "youtube",
+        "size": 2161,
+        "sha256": "eeb929a15770ecb08438c3dfe969a76b62a0ad36237c08d2b25a4492c5e36008",
+        "episode": 165,
+        "zip_path": "165/Engineering-Mysteries-165-YouTube.txt",
+        "url": "media/165/Engineering-Mysteries-165-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-165-How-Peanut-Butter-Is-Made.mp4",
+    "sha256": "7fb2ca9399e5644210b2baaaf7f39dc720f24592de9ab81da4db36e7e71cd679",
+    "bytes": 14242483,
+    "thumbnail": "media/165/Engineering-Mysteries-165-Thumbnail.jpg"
+  },
+  {
+    "number": 166,
+    "title": "How Old Steel Becomes New Steel",
+    "description": "Watch real industrial steel scrap preparation and electric arc furnace footage, then explore how old steel becomes new industrial material.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 30565143,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-166-Captions.srt",
+        "role": "captions",
+        "size": 2887,
+        "sha256": "6de8e0b9a434211287d1644bf32f675ae0463ff27bc643f598c5a9caa2e2d21c",
+        "episode": 166,
+        "zip_path": "166/Engineering-Mysteries-166-Captions.srt",
+        "url": "media/166/Engineering-Mysteries-166-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-166-Credits.txt",
+        "role": "credits",
+        "size": 3944,
+        "sha256": "d3242ebbed7d0d550c49f004f679ee16c43b7e2069960e69bac27dff05b86fcc",
+        "episode": 166,
+        "zip_path": "166/Engineering-Mysteries-166-Credits.txt",
+        "url": "media/166/Engineering-Mysteries-166-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-166-How-Scrap-Steel-Becomes-New-Steel.mp4",
+        "role": "video",
+        "size": 30028582,
+        "sha256": "f599c4bcd9546836f52a9a49ea7aa19dcf0c50453436054ea1aad39c1441a48a",
+        "episode": 166,
+        "zip_path": "166/Engineering-Mysteries-166-How-Scrap-Steel-Becomes-New-Steel.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-166-How-Scrap-Steel-Becomes-New-Steel.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-166-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 525957,
+        "sha256": "3f8027d37a94586e8df76723d9465d5529efcb0c876013d322e5562b88050267",
+        "episode": 166,
+        "zip_path": "166/Engineering-Mysteries-166-Thumbnail.jpg",
+        "url": "media/166/Engineering-Mysteries-166-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-166-YouTube.txt",
+        "role": "youtube",
+        "size": 3773,
+        "sha256": "51c0e98bc551a980ad5e6b8e6738e9f1ac5cc14a38238bb14c9cd1ba771691f2",
+        "episode": 166,
+        "zip_path": "166/Engineering-Mysteries-166-YouTube.txt",
+        "url": "media/166/Engineering-Mysteries-166-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-166-How-Scrap-Steel-Becomes-New-Steel.mp4",
+    "sha256": "f599c4bcd9546836f52a9a49ea7aa19dcf0c50453436054ea1aad39c1441a48a",
+    "bytes": 30028582,
+    "thumbnail": "media/166/Engineering-Mysteries-166-Thumbnail.jpg"
+  },
+  {
+    "number": 167,
+    "title": "Why Bottle Caps Have 21 Teeth",
+    "description": "Precision forming, printing, liner moulding and crimping of typical metal crown bottle caps.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13549774,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-167-Captions.srt",
+        "role": "captions",
+        "size": 3008,
+        "sha256": "527711b00805249531c5fa46de047d60e9386a58ab61e631047a584ac57f927f",
+        "episode": 167,
+        "zip_path": "167/Engineering-Mysteries-167-Captions.srt",
+        "url": "media/167/Engineering-Mysteries-167-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-167-Credits.txt",
+        "role": "credits",
+        "size": 3041,
+        "sha256": "a08476787ac709b8a066259b7d440099dc74654b525210b0c38c6864c6c844fc",
+        "episode": 167,
+        "zip_path": "167/Engineering-Mysteries-167-Credits.txt",
+        "url": "media/167/Engineering-Mysteries-167-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-167-How-Metal-Bottle-Caps-Are-Made.mp4",
+        "role": "video",
+        "size": 13352718,
+        "sha256": "cc96ad00d1d4ec36b35e61c0c97172c6e39bc1883c06918527701aa9d155de1c",
+        "episode": 167,
+        "zip_path": "167/Engineering-Mysteries-167-How-Metal-Bottle-Caps-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-167-How-Metal-Bottle-Caps-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-167-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 189243,
+        "sha256": "5005e2040212686dae759bffff592726c5e3e060124b8665a3357dc3f95958bc",
+        "episode": 167,
+        "zip_path": "167/Engineering-Mysteries-167-Thumbnail.jpg",
+        "url": "media/167/Engineering-Mysteries-167-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-167-YouTube.txt",
+        "role": "youtube",
+        "size": 1764,
+        "sha256": "c73dec533c0a3ed213bec6665b00074a2e2269fc75188e36ebc601eb02e63d4d",
+        "episode": 167,
+        "zip_path": "167/Engineering-Mysteries-167-YouTube.txt",
+        "url": "media/167/Engineering-Mysteries-167-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-167-How-Metal-Bottle-Caps-Are-Made.mp4",
+    "sha256": "cc96ad00d1d4ec36b35e61c0c97172c6e39bc1883c06918527701aa9d155de1c",
+    "bytes": 13352718,
+    "thumbnail": "media/167/Engineering-Mysteries-167-Thumbnail.jpg"
+  },
+  {
+    "number": 168,
+    "title": "Why Plastic Bottle Caps Have a Ring That Breaks",
+    "description": "The little ring underneath a plastic screw cap is there for a surprisingly important reason. Real bottle-opening footage and original cutaways explain tamper-evident bridges, the neck bead, first-opening motion and newer tethered designs.",
+    "category": "Everyday Engineering Secrets",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 33448175,
+    "archive": "engineering-mysteries-archive-15",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-168-Captions.srt",
+        "role": "captions",
+        "size": 2693,
+        "sha256": "05c180a4a1154ad3dc74ded7d78a501c0e58c979afa921474a2a341cb515f36a",
+        "episode": 168,
+        "zip_path": "168/Engineering-Mysteries-168-Captions.srt",
+        "url": "media/168/Engineering-Mysteries-168-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-168-Credits.txt",
+        "role": "credits",
+        "size": 1777,
+        "sha256": "948093b9797a10694d546c21608638b74ae1ec1a1358c3b26fe6976d9409ac7c",
+        "episode": 168,
+        "zip_path": "168/Engineering-Mysteries-168-Credits.txt",
+        "url": "media/168/Engineering-Mysteries-168-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-168-Narration.txt",
+        "role": "narration",
+        "size": 1458,
+        "sha256": "d8ee640936caa5894814c1ce78c6eb4f55cccc64b893a6b07a3dbf4794cd7d3f",
+        "episode": 168,
+        "zip_path": "168/Engineering-Mysteries-168-Narration.txt",
+        "url": "media/168/Engineering-Mysteries-168-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-168-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 373916,
+        "sha256": "0aa81c38c8cbaea36053bff85f7c982587f198f7e7ae9e4f8c5d0016dee50116",
+        "episode": 168,
+        "zip_path": "168/Engineering-Mysteries-168-Thumbnail.jpg",
+        "url": "media/168/Engineering-Mysteries-168-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-168-Why-Bottle-Caps-Have-a-Tamper-Evident-Ring.mp4",
+        "role": "video",
+        "size": 33066549,
+        "sha256": "f329711690a6924170f44dfac19051ed71736ed3b8dac9cfd207552457dbb4e4",
+        "episode": 168,
+        "zip_path": "168/Engineering-Mysteries-168-Why-Bottle-Caps-Have-a-Tamper-Evident-Ring.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-168-Why-Bottle-Caps-Have-a-Tamper-Evident-Ring.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-168-YouTube.txt",
+        "role": "youtube",
+        "size": 1782,
+        "sha256": "4ac93e50643b4186e3833e4a4934dbd9396402bff3229592787a791e67e95b77",
+        "episode": 168,
+        "zip_path": "168/Engineering-Mysteries-168-YouTube.txt",
+        "url": "media/168/Engineering-Mysteries-168-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-15/releases/download/archive-v1/Engineering-Mysteries-168-Why-Bottle-Caps-Have-a-Tamper-Evident-Ring.mp4",
+    "sha256": "f329711690a6924170f44dfac19051ed71736ed3b8dac9cfd207552457dbb4e4",
+    "bytes": 33066549,
+    "thumbnail": "media/168/Engineering-Mysteries-168-Thumbnail.jpg"
   }
 ]
