@@ -2,7 +2,7 @@
 
 [Open the public video library](https://jumatovu.github.io/engineering-mysteries/)
 
-139 narrated engineering documentaries (60-second original episodes and 105-second new episodes), vertical 1080×1920 at 60 fps, real footage where available, captions and credits. The original MP4s are archived byte-for-byte.
+150 narrated engineering documentaries (60-second original episodes and 105-second new episodes), vertical 1080×1920 at 60 fps, real footage where available, captions and credits. The original MP4s are archived byte-for-byte.
 
 - [Archive 01](https://github.com/JuMatovu/engineering-mysteries-archive-01) — 14 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-Archive-01.zip)
 - [Archive 02](https://github.com/JuMatovu/engineering-mysteries-archive-02) — 12 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-Archive-02.zip)
@@ -17,5 +17,6 @@
 - [Archive 11](https://github.com/JuMatovu/engineering-mysteries-archive-11) — 15 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-11/releases/download/archive-v1/Engineering-Mysteries-Archive-11.zip)
 - [Archive 12](https://github.com/JuMatovu/engineering-mysteries-archive-12) — 9 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-12/releases/download/archive-v1/Engineering-Mysteries-Archive-12.zip)
 - [Archive 13](https://github.com/JuMatovu/engineering-mysteries-archive-13) — 15 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-13/releases/download/archive-v1/Engineering-Mysteries-Archive-13.zip)
+- [Archive 14](https://github.com/JuMatovu/engineering-mysteries-archive-14) — 11 episodes, [complete ZIP](https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-Archive-14.zip)
 
 Checksums and manifest: [docs/SHA256SUMS.txt](docs/SHA256SUMS.txt), [docs/manifest.json](docs/manifest.json).

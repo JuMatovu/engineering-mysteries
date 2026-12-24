@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 139,
+  "count": 150,
   "episodes": [
     {
       "number": 1,
@@ -9334,6 +9334,766 @@
       "sha256": "5f250a0ba991add72e9d92ba6280110f433f502144159552e080a740f95311ce",
       "bytes": 22391652,
       "thumbnail": "media/139/Engineering-Mysteries-139-Thumbnail.jpg"
+    },
+    {
+      "number": 140,
+      "title": "Why Rough Granite Can Shine Like Glass",
+      "description": "Granite contains interlocking minerals; see real polarized-light microscopy, a granite polishing photograph, a historical polishing machine, and the physics of smooth reflective surfaces. Commercial black granite is clearly distinguished from geologic granite.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 79720318,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-140-Captions.srt",
+          "role": "captions",
+          "size": 2714,
+          "sha256": "333256d1acde1a295024aecf7c72c1c285db95bc94a991ca6c26c3023012586a",
+          "episode": 140,
+          "zip_path": "140/Engineering-Mysteries-140-Captions.srt",
+          "url": "media/140/Engineering-Mysteries-140-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-140-Credits.txt",
+          "role": "credits",
+          "size": 4492,
+          "sha256": "c4a5cac1be95fd10c610c5c79e3a1650cf799238a93c83b4098404261854d26b",
+          "episode": 140,
+          "zip_path": "140/Engineering-Mysteries-140-Credits.txt",
+          "url": "media/140/Engineering-Mysteries-140-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-140-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 700879,
+          "sha256": "d05b43c04dfa0cdd96eaf38988847bc6647a059b9c26d43da8c0b8d259ce499c",
+          "episode": 140,
+          "zip_path": "140/Engineering-Mysteries-140-Thumbnail.jpg",
+          "url": "media/140/Engineering-Mysteries-140-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-140-Why-a-Granite-Countertop-Shines.mp4",
+          "role": "video",
+          "size": 79007893,
+          "sha256": "9a5e3c60d93136ddce3a715e536734bfb1393aa81c7d236ff2d26d42a57226a1",
+          "episode": 140,
+          "zip_path": "140/Engineering-Mysteries-140-Why-a-Granite-Countertop-Shines.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-140-Why-a-Granite-Countertop-Shines.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-140-YouTube.txt",
+          "role": "youtube",
+          "size": 4340,
+          "sha256": "a43ade465a3cc47e9ed30a9a05f0fc953fd2ae4efd08b9407067c9f6cc24f89f",
+          "episode": 140,
+          "zip_path": "140/Engineering-Mysteries-140-YouTube.txt",
+          "url": "media/140/Engineering-Mysteries-140-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-140-Why-a-Granite-Countertop-Shines.mp4",
+      "sha256": "9a5e3c60d93136ddce3a715e536734bfb1393aa81c7d236ff2d26d42a57226a1",
+      "bytes": 79007893,
+      "thumbnail": "media/140/Engineering-Mysteries-140-Thumbnail.jpg"
+    },
+    {
+      "number": 141,
+      "title": "The Powder That Locks Water Inside a Diaper",
+      "description": "How a superabsorbent polymer is manufactured and incorporated in an absorbent layer, with actual lab water demonstrations and genuine diaper cross-sections.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11599580,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-141-Captions.srt",
+          "role": "captions",
+          "size": 3298,
+          "sha256": "48ad21e9bf3e68bfb4050a2a9a12f35d5d3918498451c8af7aae115cd0ff0fcc",
+          "episode": 141,
+          "zip_path": "141/Engineering-Mysteries-141-Captions.srt",
+          "url": "media/141/Engineering-Mysteries-141-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-141-Credits.txt",
+          "role": "credits",
+          "size": 2399,
+          "sha256": "d2940863500745e26bc9ba8784abf4b8e8cb2f7ab17bcbb3cb7995c9dc37ea41",
+          "episode": 141,
+          "zip_path": "141/Engineering-Mysteries-141-Credits.txt",
+          "url": "media/141/Engineering-Mysteries-141-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-141-How-Diapers-Absorb-Liquid.mp4",
+          "role": "video",
+          "size": 11302115,
+          "sha256": "ad53855f6934208d16b0e1bd3ec948c99d44c81aecb786372fa2c1911d41956e",
+          "episode": 141,
+          "zip_path": "141/Engineering-Mysteries-141-How-Diapers-Absorb-Liquid.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-141-How-Diapers-Absorb-Liquid.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-141-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 290341,
+          "sha256": "613ef0c0851715436893e4a8a3d713445ff49cfba13d96ce8f1af389e1826dbe",
+          "episode": 141,
+          "zip_path": "141/Engineering-Mysteries-141-Thumbnail.jpg",
+          "url": "media/141/Engineering-Mysteries-141-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-141-YouTube.txt",
+          "role": "youtube",
+          "size": 1427,
+          "sha256": "38f270b0952473fd3b185509e9344a6677c798bd078b6f18f631f10f45e030de",
+          "episode": 141,
+          "zip_path": "141/Engineering-Mysteries-141-YouTube.txt",
+          "url": "media/141/Engineering-Mysteries-141-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-141-How-Diapers-Absorb-Liquid.mp4",
+      "sha256": "ad53855f6934208d16b0e1bd3ec948c99d44c81aecb786372fa2c1911d41956e",
+      "bytes": 11302115,
+      "thumbnail": "media/141/Engineering-Mysteries-141-Thumbnail.jpg"
+    },
+    {
+      "number": 142,
+      "title": "How Tea Bags Are Filled and Folded",
+      "description": "From loose tea to a folded filter bag: genuine tea preparation, an actual packaging machine photo, and clearly labelled working diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14659693,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-142-Captions.srt",
+          "role": "captions",
+          "size": 3393,
+          "sha256": "90f7d4b188c603eb03f046e9ff36b7d568fdbb49acf638ec8f2b7812f8798a12",
+          "episode": 142,
+          "zip_path": "142/Engineering-Mysteries-142-Captions.srt",
+          "url": "media/142/Engineering-Mysteries-142-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-142-Credits.txt",
+          "role": "credits",
+          "size": 2795,
+          "sha256": "3ff4c5d784a6a94100371d4afa9a113d085ee11b4bd90161f3abce1bb9bc21f2",
+          "episode": 142,
+          "zip_path": "142/Engineering-Mysteries-142-Credits.txt",
+          "url": "media/142/Engineering-Mysteries-142-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-142-How-Tea-Bags-Are-Made.mp4",
+          "role": "video",
+          "size": 14222143,
+          "sha256": "2d3b96a331bbf347eea0227b205a439c558c5e2b08690816ca56f717cc40e492",
+          "episode": 142,
+          "zip_path": "142/Engineering-Mysteries-142-How-Tea-Bags-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-142-How-Tea-Bags-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-142-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 429547,
+          "sha256": "fca77ce7625c8051aafa7c57daf1a8f1b8d0005e722fe58947babe0b94cc7407",
+          "episode": 142,
+          "zip_path": "142/Engineering-Mysteries-142-Thumbnail.jpg",
+          "url": "media/142/Engineering-Mysteries-142-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-142-YouTube.txt",
+          "role": "youtube",
+          "size": 1815,
+          "sha256": "2aebcbd743187998ac344bf515098b6838d54838ee4cf7d98864f4b8c1aedbbf",
+          "episode": 142,
+          "zip_path": "142/Engineering-Mysteries-142-YouTube.txt",
+          "url": "media/142/Engineering-Mysteries-142-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-142-How-Tea-Bags-Are-Made.mp4",
+      "sha256": "2d3b96a331bbf347eea0227b205a439c558c5e2b08690816ca56f717cc40e492",
+      "bytes": 14222143,
+      "thumbnail": "media/142/Engineering-Mysteries-142-Thumbnail.jpg"
+    },
+    {
+      "number": 143,
+      "title": "The Rock That Splits Into Thin Roof Tiles",
+      "description": "Slate can be split along cleavage planes into flat, durable roofing tiles. See real quarry photographs, a historic slate-splitting photograph and a modern slate-cutting demonstration photo, alongside diagrams of its formation and the tile overlap.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 26146368,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-143-Captions.srt",
+          "role": "captions",
+          "size": 2682,
+          "sha256": "74f589be9fc3c0505d0e7cc2e3e9d94845d0a1b44afa4d5f2e23a97692ff08aa",
+          "episode": 143,
+          "zip_path": "143/Engineering-Mysteries-143-Captions.srt",
+          "url": "media/143/Engineering-Mysteries-143-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-143-Credits.txt",
+          "role": "credits",
+          "size": 3794,
+          "sha256": "fe7be70274800ef4b78b4b1375832a7de34e7ea2ef281476329c94e2bfb04c7f",
+          "episode": 143,
+          "zip_path": "143/Engineering-Mysteries-143-Credits.txt",
+          "url": "media/143/Engineering-Mysteries-143-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-143-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 627637,
+          "sha256": "492f04c6801aeb069bb2d7bb7acefa6a7edd317a7f41b702278adfa92394a99c",
+          "episode": 143,
+          "zip_path": "143/Engineering-Mysteries-143-Thumbnail.jpg",
+          "url": "media/143/Engineering-Mysteries-143-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-143-Why-Slate-Splits-Into-Roof-Tiles.mp4",
+          "role": "video",
+          "size": 25508524,
+          "sha256": "99fcb633002ddaa00c85ffb73e004fbc38fb6d3bc66610af5753a5b02c45d4cf",
+          "episode": 143,
+          "zip_path": "143/Engineering-Mysteries-143-Why-Slate-Splits-Into-Roof-Tiles.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-143-Why-Slate-Splits-Into-Roof-Tiles.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-143-YouTube.txt",
+          "role": "youtube",
+          "size": 3731,
+          "sha256": "a8174259d20dad23356587796c2e829fb6df3ea5d807457638cdcd89f5db1a5c",
+          "episode": 143,
+          "zip_path": "143/Engineering-Mysteries-143-YouTube.txt",
+          "url": "media/143/Engineering-Mysteries-143-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-143-Why-Slate-Splits-Into-Roof-Tiles.mp4",
+      "sha256": "99fcb633002ddaa00c85ffb73e004fbc38fb6d3bc66610af5753a5b02c45d4cf",
+      "bytes": 25508524,
+      "thumbnail": "media/143/Engineering-Mysteries-143-Thumbnail.jpg"
+    },
+    {
+      "number": 144,
+      "title": "Why Left-Handed Scissors Are Not Just a Different Handle",
+      "description": "The two blades of ordinary scissors are deliberately arranged for one hand. Explore the hinge, pressure between blades, the visibility of a cutting line, and the mirrored design of true left-handed scissors.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 24815149,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-144-Captions.srt",
+          "role": "captions",
+          "size": 2928,
+          "sha256": "edeb7b7e8a0a6d367c90e7f296014ed85a2a6a4720474a4423b31665d967dcca",
+          "episode": 144,
+          "zip_path": "144/Engineering-Mysteries-144-Captions.srt",
+          "url": "media/144/Engineering-Mysteries-144-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-144-Credits.txt",
+          "role": "credits",
+          "size": 1601,
+          "sha256": "c14bcbcbbf941a34a157d602900f47c5dd393421cf3d6da952d8c797a24b81e1",
+          "episode": 144,
+          "zip_path": "144/Engineering-Mysteries-144-Credits.txt",
+          "url": "media/144/Engineering-Mysteries-144-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-144-Narration.txt",
+          "role": "narration",
+          "size": 1557,
+          "sha256": "6e3054b325e6b4e937c08583ea270c9e52119912ad34bf5d2e048c9243a76157",
+          "episode": 144,
+          "zip_path": "144/Engineering-Mysteries-144-Narration.txt",
+          "url": "media/144/Engineering-Mysteries-144-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-144-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 307888,
+          "sha256": "20c537b9db306e268f7037827dd849b6b5dd0cdef843951cfc0888b0ecd7a23e",
+          "episode": 144,
+          "zip_path": "144/Engineering-Mysteries-144-Thumbnail.jpg",
+          "url": "media/144/Engineering-Mysteries-144-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-144-Why-Left-Handed-Scissors-Are-Different.mp4",
+          "role": "video",
+          "size": 24499600,
+          "sha256": "d490e8d961cf6504c2103983fbd9a3df3a28fb5fba063f38d901cea57935ca7a",
+          "episode": 144,
+          "zip_path": "144/Engineering-Mysteries-144-Why-Left-Handed-Scissors-Are-Different.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-144-Why-Left-Handed-Scissors-Are-Different.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-144-YouTube.txt",
+          "role": "youtube",
+          "size": 1575,
+          "sha256": "6a767c16fe4bf9fdde179d34172d6b921f9ce58eea1b1b6705de93da67a9f363",
+          "episode": 144,
+          "zip_path": "144/Engineering-Mysteries-144-YouTube.txt",
+          "url": "media/144/Engineering-Mysteries-144-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-144-Why-Left-Handed-Scissors-Are-Different.mp4",
+      "sha256": "d490e8d961cf6504c2103983fbd9a3df3a28fb5fba063f38d901cea57935ca7a",
+      "bytes": 24499600,
+      "thumbnail": "media/144/Engineering-Mysteries-144-Thumbnail.jpg"
+    },
+    {
+      "number": 145,
+      "title": "How Instant Noodles Become Wavy and Cook in Minutes",
+      "description": "Real instant-noodle factory imagery shows the remarkable continuous production line. Learn how dough is rolled, cut into waves, steamed, portioned, dehydrated and packed to rehydrate quickly.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 38548099,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-145-Captions.srt",
+          "role": "captions",
+          "size": 3052,
+          "sha256": "c6a3b8b13d1d4f0f5d22d68ad0037cfef65acb71304c00f03dfa7f158d0f7663",
+          "episode": 145,
+          "zip_path": "145/Engineering-Mysteries-145-Captions.srt",
+          "url": "media/145/Engineering-Mysteries-145-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-145-Credits.txt",
+          "role": "credits",
+          "size": 1682,
+          "sha256": "f5a99a8d6d5f444b6b1815f67091230cb957b9bb898c5aeb976cb174498df3db",
+          "episode": 145,
+          "zip_path": "145/Engineering-Mysteries-145-Credits.txt",
+          "url": "media/145/Engineering-Mysteries-145-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-145-How-Instant-Noodles-Become-Wavy.mp4",
+          "role": "video",
+          "size": 37578176,
+          "sha256": "e1821cdd721c52037706cc02db5a877043dac0beb51fbcf196796a54054ca7d4",
+          "episode": 145,
+          "zip_path": "145/Engineering-Mysteries-145-How-Instant-Noodles-Become-Wavy.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-145-How-Instant-Noodles-Become-Wavy.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-145-Narration.txt",
+          "role": "narration",
+          "size": 1647,
+          "sha256": "087ce332d1c4963dd36ee4e08b2fadb07cbc8948c885d1b12e5510014472bb63",
+          "episode": 145,
+          "zip_path": "145/Engineering-Mysteries-145-Narration.txt",
+          "url": "media/145/Engineering-Mysteries-145-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-145-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 961902,
+          "sha256": "f6045f0a15d8f4b249038102dbd508b809d8609eec933a828fbef4dfb84780d7",
+          "episode": 145,
+          "zip_path": "145/Engineering-Mysteries-145-Thumbnail.jpg",
+          "url": "media/145/Engineering-Mysteries-145-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-145-YouTube.txt",
+          "role": "youtube",
+          "size": 1640,
+          "sha256": "d411830d27d97bb62837cb8d00b37e5a6b58bc046db093e1483211035e892298",
+          "episode": 145,
+          "zip_path": "145/Engineering-Mysteries-145-YouTube.txt",
+          "url": "media/145/Engineering-Mysteries-145-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-145-How-Instant-Noodles-Become-Wavy.mp4",
+      "sha256": "e1821cdd721c52037706cc02db5a877043dac0beb51fbcf196796a54054ca7d4",
+      "bytes": 37578176,
+      "thumbnail": "media/145/Engineering-Mysteries-145-Thumbnail.jpg"
+    },
+    {
+      "number": 146,
+      "title": "The Volcanic Rock That Floats on Water",
+      "description": "Pumice is volcanic rock full of bubbles. See actual Kīlauea field and fountaining footage, real float tests, NASA pumice raft imagery and authentic mining photographs, with a surprising connection to lightweight building products and Uganda.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 46592588,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-146-Captions.srt",
+          "role": "captions",
+          "size": 2726,
+          "sha256": "c96229de0e7176ea27c902615714d761f1c57ee1ff972e93fa7643067d430950",
+          "episode": 146,
+          "zip_path": "146/Engineering-Mysteries-146-Captions.srt",
+          "url": "media/146/Engineering-Mysteries-146-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-146-Credits.txt",
+          "role": "credits",
+          "size": 5148,
+          "sha256": "46c4689c40e7ab94e6f7e90c9c09bbd774427d1c55e6b0373b7efd937eee7db8",
+          "episode": 146,
+          "zip_path": "146/Engineering-Mysteries-146-Credits.txt",
+          "url": "media/146/Engineering-Mysteries-146-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-146-The-Volcanic-Rock-That-Floats.mp4",
+          "role": "video",
+          "size": 45855472,
+          "sha256": "b2073da8d0d5045c9d07a56665069450c8aa38ba611836991ed48ff76d0b8e80",
+          "episode": 146,
+          "zip_path": "146/Engineering-Mysteries-146-The-Volcanic-Rock-That-Floats.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-146-The-Volcanic-Rock-That-Floats.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-146-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 724162,
+          "sha256": "f32acffabd8ffa4a4a322122b5b8636b25a26edc657935e6175fafa18ed237c7",
+          "episode": 146,
+          "zip_path": "146/Engineering-Mysteries-146-Thumbnail.jpg",
+          "url": "media/146/Engineering-Mysteries-146-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-146-YouTube.txt",
+          "role": "youtube",
+          "size": 5080,
+          "sha256": "f97ba14f343bd4852ebd8bd328ff52add2e461e71b10cffa175e200a164250e8",
+          "episode": 146,
+          "zip_path": "146/Engineering-Mysteries-146-YouTube.txt",
+          "url": "media/146/Engineering-Mysteries-146-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-146-The-Volcanic-Rock-That-Floats.mp4",
+      "sha256": "b2073da8d0d5045c9d07a56665069450c8aa38ba611836991ed48ff76d0b8e80",
+      "bytes": 45855472,
+      "thumbnail": "media/146/Engineering-Mysteries-146-Thumbnail.jpg"
+    },
+    {
+      "number": 147,
+      "title": "Why Staplers Bend Metal Legs Inward",
+      "description": "Look beneath a desktop stapler to discover its hidden anvil, driver, feeder and the mechanism that folds metal legs under paper. Different anvil orientations can make a permanent or temporary fastening.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17252651,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-147-Captions.srt",
+          "role": "captions",
+          "size": 2936,
+          "sha256": "e95674fec80354634ecf66cfe973f14d387568e4b93c4d2029f4d9a24e2a31cb",
+          "episode": 147,
+          "zip_path": "147/Engineering-Mysteries-147-Captions.srt",
+          "url": "media/147/Engineering-Mysteries-147-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-147-Credits.txt",
+          "role": "credits",
+          "size": 1770,
+          "sha256": "d73dd78821d11d5ef21e8ee35c001cc69c11092288c9f34d3cd543e875e4e88c",
+          "episode": 147,
+          "zip_path": "147/Engineering-Mysteries-147-Credits.txt",
+          "url": "media/147/Engineering-Mysteries-147-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-147-Narration.txt",
+          "role": "narration",
+          "size": 1565,
+          "sha256": "999fa57b5974591446d17249c97d7a0a0a8277808f00c1d2d8a2b5cd7383ef10",
+          "episode": 147,
+          "zip_path": "147/Engineering-Mysteries-147-Narration.txt",
+          "url": "media/147/Engineering-Mysteries-147-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-147-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 705579,
+          "sha256": "44817c7018d85f898756758043235889e1a052c85cd0ce4ec41eb386ac989bd7",
+          "episode": 147,
+          "zip_path": "147/Engineering-Mysteries-147-Thumbnail.jpg",
+          "url": "media/147/Engineering-Mysteries-147-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-147-Why-Staplers-Bend-Metal-Legs.mp4",
+          "role": "video",
+          "size": 16539062,
+          "sha256": "504d6e7421037fa2e756c98e2f4eb76c3990de42e451dec17ddabfab68fe59dc",
+          "episode": 147,
+          "zip_path": "147/Engineering-Mysteries-147-Why-Staplers-Bend-Metal-Legs.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-147-Why-Staplers-Bend-Metal-Legs.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-147-YouTube.txt",
+          "role": "youtube",
+          "size": 1739,
+          "sha256": "b1707ea9e96ca965fe9562f620d83330e8f915aa432c5c09598157db1a4ff7e9",
+          "episode": 147,
+          "zip_path": "147/Engineering-Mysteries-147-YouTube.txt",
+          "url": "media/147/Engineering-Mysteries-147-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-147-Why-Staplers-Bend-Metal-Legs.mp4",
+      "sha256": "504d6e7421037fa2e756c98e2f4eb76c3990de42e451dec17ddabfab68fe59dc",
+      "bytes": 16539062,
+      "thumbnail": "media/147/Engineering-Mysteries-147-Thumbnail.jpg"
+    },
+    {
+      "number": 148,
+      "title": "Why Breakfast Cereal Puffs Up Like a Tiny Balloon",
+      "description": "A tiny piece of grain becomes a crunchy, airy cereal. Discover cooking, extrusion, intentional shapes, expanding steam and drying, including real puffed-corn processing and a traditional grain-puffing demonstration.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 55775994,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-148-Captions.srt",
+          "role": "captions",
+          "size": 3067,
+          "sha256": "d8968aa1a7d725aaaa7b05028f6ef38283442dfbd2aff0a2d5c4a492121ba976",
+          "episode": 148,
+          "zip_path": "148/Engineering-Mysteries-148-Captions.srt",
+          "url": "media/148/Engineering-Mysteries-148-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-148-Credits.txt",
+          "role": "credits",
+          "size": 2173,
+          "sha256": "ab5c2f5f4cd832a422a3e799c8a96520c1e5ae08f11a66b5b6551840f49600ff",
+          "episode": 148,
+          "zip_path": "148/Engineering-Mysteries-148-Credits.txt",
+          "url": "media/148/Engineering-Mysteries-148-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-148-How-Breakfast-Cereal-Puffs-Up.mp4",
+          "role": "video",
+          "size": 55377293,
+          "sha256": "f5aad282aba9e426f6f8b1e9b3231a544520c0bff1deb81aa883f9fece61cbab",
+          "episode": 148,
+          "zip_path": "148/Engineering-Mysteries-148-How-Breakfast-Cereal-Puffs-Up.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-148-How-Breakfast-Cereal-Puffs-Up.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-148-Narration.txt",
+          "role": "narration",
+          "size": 1662,
+          "sha256": "d0c537f8c0f724342f4a14136c81024a396a62455fa0ac797696f3afaf39bd08",
+          "episode": 148,
+          "zip_path": "148/Engineering-Mysteries-148-Narration.txt",
+          "url": "media/148/Engineering-Mysteries-148-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-148-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 389644,
+          "sha256": "5094e55cc8d2fd74649bec4237ff8be17023e928114990eccb0b8a5bfe15e2e3",
+          "episode": 148,
+          "zip_path": "148/Engineering-Mysteries-148-Thumbnail.jpg",
+          "url": "media/148/Engineering-Mysteries-148-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-148-YouTube.txt",
+          "role": "youtube",
+          "size": 2155,
+          "sha256": "b002908ba17065ca6c8b240555f693f7c647afcf96051735b675a39eedf3542d",
+          "episode": 148,
+          "zip_path": "148/Engineering-Mysteries-148-YouTube.txt",
+          "url": "media/148/Engineering-Mysteries-148-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-148-How-Breakfast-Cereal-Puffs-Up.mp4",
+      "sha256": "f5aad282aba9e426f6f8b1e9b3231a544520c0bff1deb81aa883f9fece61cbab",
+      "bytes": 55377293,
+      "thumbnail": "media/148/Engineering-Mysteries-148-Thumbnail.jpg"
+    },
+    {
+      "number": 149,
+      "title": "How Does Volcanic Rock Become Continuous Basalt Fibre?",
+      "description": "See actual continuous basalt fibres and woven basalt cloth, then trace their manufacture from selected volcanic rock to melt drawing, sizing and winding. Real volcanic and bulk transport footage; plant machinery explained by original diagrams, not fake factory footage.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21582870,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-149-Captions.srt",
+          "role": "captions",
+          "size": 2971,
+          "sha256": "907c63160fd37bd788e0fd04d8d1983d8abb6df3fc2a4c0242579de6ba9b318e",
+          "episode": 149,
+          "zip_path": "149/Engineering-Mysteries-149-Captions.srt",
+          "url": "media/149/Engineering-Mysteries-149-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-149-Credits.txt",
+          "role": "credits",
+          "size": 2383,
+          "sha256": "7278b9b7e8b344ccc311cefff081aed9e719de71a95b59b01518c63824cd0853",
+          "episode": 149,
+          "zip_path": "149/Engineering-Mysteries-149-Credits.txt",
+          "url": "media/149/Engineering-Mysteries-149-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-149-How-Volcanic-Rock-Becomes-Basalt-Fibre.mp4",
+          "role": "video",
+          "size": 20761302,
+          "sha256": "43cebdcd461885fd7522d9858457ad1786e7e42b5bd8ea3eaebfb9e117eb030a",
+          "episode": 149,
+          "zip_path": "149/Engineering-Mysteries-149-How-Volcanic-Rock-Becomes-Basalt-Fibre.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-149-How-Volcanic-Rock-Becomes-Basalt-Fibre.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-149-Narration.txt",
+          "role": "narration",
+          "size": 1982,
+          "sha256": "26db629695baf743a8ff98ff80e9583ab07a262888e13d5491e45711d89921e0",
+          "episode": 149,
+          "zip_path": "149/Engineering-Mysteries-149-Narration.txt",
+          "url": "media/149/Engineering-Mysteries-149-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-149-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 811879,
+          "sha256": "4e3a50e897997694cdfa3cff0c336c32b43af01bb8ecc92476d01d200d1388a2",
+          "episode": 149,
+          "zip_path": "149/Engineering-Mysteries-149-Thumbnail.jpg",
+          "url": "media/149/Engineering-Mysteries-149-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-149-YouTube.txt",
+          "role": "youtube",
+          "size": 2353,
+          "sha256": "f55af2e28577faaaefd4a1aa4dde29702db1b84a1ca9762a3ac727c1375940de",
+          "episode": 149,
+          "zip_path": "149/Engineering-Mysteries-149-YouTube.txt",
+          "url": "media/149/Engineering-Mysteries-149-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-149-How-Volcanic-Rock-Becomes-Basalt-Fibre.mp4",
+      "sha256": "43cebdcd461885fd7522d9858457ad1786e7e42b5bd8ea3eaebfb9e117eb030a",
+      "bytes": 20761302,
+      "thumbnail": "media/149/Engineering-Mysteries-149-Thumbnail.jpg"
+    },
+    {
+      "number": 150,
+      "title": "Why Ice Cream Is So Creamy",
+      "description": "Why is ice cream smooth instead of a solid block of ice? Air bubbles, tiny ice crystals, chilled scraping and quick hardening are the key. Real footage of a cashew-based frozen dessert factory illustrates analogous manufacturing stages; original diagrams explain dairy ice cream.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14204447,
+      "archive": "engineering-mysteries-archive-14",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Captions.srt",
+          "role": "captions",
+          "size": 3051,
+          "sha256": "f76e5cfa51c009b80fbfbf139fcffe96014b82f820345cafb25c51ed4cb24a22",
+          "episode": 150,
+          "zip_path": "150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Captions.srt",
+          "url": "media/150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Credits.txt",
+          "role": "credits",
+          "size": 1104,
+          "sha256": "dc0d31c34d07a20256a319b926407aa3c5452ed887b5145b43244162922ecc75",
+          "episode": 150,
+          "zip_path": "150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Credits.txt",
+          "url": "media/150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 317701,
+          "sha256": "2114af18cbc14840cce72d92ae542ac70f4dff0d78d086dd5b77708220a08b4c",
+          "episode": 150,
+          "zip_path": "150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Thumbnail.jpg",
+          "url": "media/150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-YouTube.txt",
+          "role": "youtube",
+          "size": 1498,
+          "sha256": "4f59337c177b46364fc453697146ff96caf1f9bb898d105cfd8f0b952cc1317f",
+          "episode": 150,
+          "zip_path": "150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-YouTube.txt",
+          "url": "media/150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy.mp4",
+          "role": "video",
+          "size": 13881093,
+          "sha256": "4ec4152db0d154d0cfdf9d1e0578a8a47441992b491ea7e257ea66d4f2421683",
+          "episode": 150,
+          "zip_path": "150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy.mp4",
+      "sha256": "4ec4152db0d154d0cfdf9d1e0578a8a47441992b491ea7e257ea66d4f2421683",
+      "bytes": 13881093,
+      "thumbnail": "media/150/Engineering-Mysteries-150-Why-Ice-Cream-Is-So-Creamy-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -9656,6 +10416,31 @@
         137,
         138,
         139
+      ]
+    },
+    {
+      "number": 14,
+      "repo": "engineering-mysteries-archive-14",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-14.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-Archive-14.zip",
+      "zip_sha256": "8a2aaae787c5f4ffa9c63f2209425fbe8c1d03242f265b623cbeed0f3115ee6f",
+      "zip_bytes": 350950867,
+      "source_bytes": 350897757,
+      "release_bytes": 695483540,
+      "files": 60,
+      "episodes": [
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150
       ]
     }
   ]

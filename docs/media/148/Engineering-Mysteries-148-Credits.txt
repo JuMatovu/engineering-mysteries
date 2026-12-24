@@ -1,0 +1,19 @@
+Engineering Mysteries 148 — Why Breakfast Cereal Puffs Up Like a Tiny Balloon
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+
+VISUAL SOURCES
+Caporizzi et al. 2023 Figure 3, cropped sample 1 and sample 2 micro-CT cross-section insets (experimental rice/teff breakfast cereals; labels retained, enlarged) — Rossella Caporizzi, Regine Schönlechner, Stefano D’amico, Carla Severini and Antonio Derossi. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://doi.org/10.3390/foods12030609
+Breakfast cereal stock clip — Anastasia Shuraeva. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/8508895/
+Working principle of puffed corn strip machine.webm (real puffed corn line, not verified cereal production) — 驭龙飞车手 (Yulong Feicheshou). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://commons.wikimedia.org/wiki/File:Working_principle_of_puffed_corn_strip_machine.webm
+Puffed corn strips machine in working state.webm (same analogous process) — 驭龙飞车手 (Yulong Feicheshou). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://commons.wikimedia.org/wiki/File:Puffed_corn_strips_machine_in_working_state.webm
+Puffed grain machine - 02.ogv (street demonstration Haikou, excerpt 51–59 s; muted) — Anna Frodesiak. CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/.
+https://commons.wikimedia.org/wiki/File:Puffed_grain_machine_-_02.ogv
+
+FACT SOURCES
+US EPA, AP-42 section 9.9.2 cereal breakfast food background report (1995): https://www.epa.gov/sites/default/files/2020-10/documents/b9s09-2.pdf
+Kristiawan et al., Melt growth and shrinkage at the exit of the die in the extrusion-cooking process: https://www.sciencedirect.com/science/article/abs/pii/S0260877403000396
+Impact of moisture content on microstructural, thermal, and techno-functional characteristics of extruded whole-grain-based breakfast cereal: https://pmc.ncbi.nlm.nih.gov/articles/PMC10739762/

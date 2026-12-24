@@ -1,0 +1,23 @@
+ENGINEERING MYSTERIES / 149
+Title: How Does Volcanic Rock Become Continuous Basalt Fibre?
+License for adaptation: CC BY-SA 4.0 (entire edited video and thumbnail; individual sources retain original licenses)
+Visuals: real source clips and photographs (cropped/reframed; source audio muted); new diagrams are marked as explanatory.
+English narration: Kokoro ONNX bm_george, synthetic speech (user-approved fallback when Sound unavailable). No music.
+Original editorial diagrams, captions, and video assembly.
+All source authors and references:
+
+Flowing Lava at Kilauea, Hawaii — Christoph Strässler (CC BY-SA 2.0; actual molten basalt, natural setting) | https://commons.wikimedia.org/wiki/File:Flowing_Lava_at_Kilauea%2C_Hawaii.webm | https://creativecommons.org/licenses/by-sa/2.0/
+
+Searls Station rail cars filled with Basalt by Don Ramey Logan.webm — Don Ramey Logan, from Wikimedia Commons (CC BY-SA 4.0; bulk transport example, not a fibre-factory supply chain) | https://commons.wikimedia.org/wiki/File:Searls_Station_rail_cars_filled_with_Basalt_by_D_Ramey_Logan.webm | https://creativecommons.org/licenses/by-sa/4.0/
+
+Aphanitic basalt specimen, Addi Amyuq pass — Jan Nyssen (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Rock_sample_4_Aphanitic_basalt_Addi_Amyuq_pass.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Real rock/fibre pairs and basalt cloth photos, Figs 1 and 2 (cropped as identified) — Baoming Ding, Lei Zhang, Jiaqi Liu, Materials 15, 2522 (2022), CC BY 4.0 | https://doi.org/10.3390/ma15072522 | https://creativecommons.org/licenses/by/4.0/
+
+Basalt reinforcement grid and roving cross-sections, Fig 1 — Amrita Milling, Giuseppina Amato, Su Taylor, Pedro Moreira, Daniel Braga, Polymers 17, 132 (2025), CC BY 4.0 | https://doi.org/10.3390/polym17020132 | https://creativecommons.org/licenses/by/4.0/
+
+Chopped basalt fibres — Lei Gao, Guohui Hu, Nan Xu, Junyi Fu, Chao Xiang, Chen Yang (CC BY 4.0; research photo, discontinuous downstream product) | https://commons.wikimedia.org/wiki/File:Basalt-fiber.jpg | https://creativecommons.org/licenses/by/4.0/
+
+Technical reference: Basalt continuous fibre manufacturing process | https://basaltfm.com/eng/fiber/technology.html
+
+Technical reference: Scientific Research Institute of Glassplastics and Fiber, production equipment | https://niisv.com.ua/en/labaratory/lab5/lab5_about.html

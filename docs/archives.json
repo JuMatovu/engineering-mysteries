@@ -319,5 +319,30 @@
       138,
       139
     ]
+  },
+  {
+    "number": 14,
+    "repo": "engineering-mysteries-archive-14",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-14.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-14/releases/download/archive-v1/Engineering-Mysteries-Archive-14.zip",
+    "zip_sha256": "8a2aaae787c5f4ffa9c63f2209425fbe8c1d03242f265b623cbeed0f3115ee6f",
+    "zip_bytes": 350950867,
+    "source_bytes": 350897757,
+    "release_bytes": 695483540,
+    "files": 60,
+    "episodes": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150
+    ]
   }
 ]
