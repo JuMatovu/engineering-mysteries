@@ -1,0 +1,204 @@
+1
+00:00:00,120 --> 00:00:03,268
+These small rectangular
+components are multilayer
+ceramic
+
+2
+00:00:03,268 --> 00:00:07,466
+capacitors. Some contain
+hundreds of carefully
+manufactured internal
+layers.
+
+3
+00:00:07,788 --> 00:00:10,285
+This actual cross section
+reveals the stacked
+
+4
+00:00:10,285 --> 00:00:13,225
+interior. Alternating
+conductive layers are
+separated
+
+5
+00:00:13,225 --> 00:00:15,112
+by thin insulating ceramic
+layers.
+
+6
+00:00:15,433 --> 00:00:17,888
+Factories prepare ceramic
+material and form it
+
+7
+00:00:17,888 --> 00:00:19,703
+into thin sheets, which
+become the
+
+8
+00:00:19,703 --> 00:00:21,571
+insulating layers of the
+component.
+
+9
+00:00:21,892 --> 00:00:24,146
+A conductive electrode
+pattern is printed on
+
+10
+00:00:24,146 --> 00:00:26,452
+the ceramic sheet. Each
+electrode is designed
+
+11
+00:00:26,452 --> 00:00:28,706
+to connect to one side of the
+finished chip.
+
+12
+00:00:29,027 --> 00:00:31,557
+Many patterned sheets are
+stacked. The alternating
+
+13
+00:00:31,557 --> 00:00:34,442
+offset of successive
+electrodes allows
+neighboring layers
+
+14
+00:00:34,442 --> 00:00:35,859
+to connect to opposite ends.
+
+15
+00:00:36,180 --> 00:00:38,505
+Controlled pressing bonds
+the layers into one
+
+16
+00:00:38,505 --> 00:00:40,624
+body. Precise alignment is
+essential when
+
+17
+00:00:40,624 --> 00:00:41,864
+they are extremely thin.
+
+18
+00:00:42,185 --> 00:00:44,283
+The large stack is divided
+into small
+
+19
+00:00:44,283 --> 00:00:46,835
+component bodies. Each tiny
+body contains its
+
+20
+00:00:46,835 --> 00:00:48,876
+own array of alternating
+electrodes.
+
+21
+00:00:49,197 --> 00:00:51,890
+A controlled firing process
+densifies the ceramic
+
+22
+00:00:51,890 --> 00:00:54,747
+and creates the solid
+multilayer structure. Material
+
+23
+00:00:54,747 --> 00:00:57,934
+composition determines the
+appropriate industrial
+process.
+
+24
+00:00:58,255 --> 00:01:00,900
+This genuine magnified
+section focuses on the
+
+25
+00:01:00,900 --> 00:01:03,898
+end termination, the outside
+contact connecting one
+
+26
+00:01:03,898 --> 00:01:06,544
+set of alternating internal
+electrode layers.
+
+27
+00:01:06,865 --> 00:01:09,565
+The external contacts
+receive suitable finishing
+layers
+
+28
+00:01:09,565 --> 00:01:12,657
+that make the component
+compatible with circuit-board
+assembly.
+
+29
+00:01:12,978 --> 00:01:15,881
+The internal electrodes and
+ceramic dielectric enable
+
+30
+00:01:15,881 --> 00:01:19,167
+electric charge storage.
+Additional effective
+electrode area
+
+31
+00:01:19,167 --> 00:01:21,741
+can increase capacitance
+within a compact body.
+
+32
+00:01:22,062 --> 00:01:24,741
+Finished components are
+checked against electrical
+and
+
+33
+00:01:24,741 --> 00:01:28,609
+physical specifications
+before they are supplied to
+electronics manufacturers.
+
+34
+00:01:28,930 --> 00:01:31,542
+Capacitors can help manage
+electrical energy and
+
+35
+00:01:31,542 --> 00:01:34,154
+noise in circuits. Their
+manufacturing precision
+
+36
+00:01:34,154 --> 00:01:36,384
+supports many modern
+electronic products.
+
+37
+00:01:36,706 --> 00:01:39,555
+This tiny component contains
+an extraordinary amount
+
+38
+00:01:39,555 --> 00:01:41,801
+of internal structure. It is a
+remarkable
+
+39
+00:01:41,801 --> 00:01:44,650
+example of ceramic
+manufacturing at miniature
+scale.

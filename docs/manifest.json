@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 284,
+  "count": 288,
   "episodes": [
     {
       "number": 1,
@@ -19191,6 +19191,302 @@
       "sha256": "08b73d928d03bc8e5bf102e5b70f7243c3df679811af1e359ac7a8176be3ca20",
       "bytes": 26963101,
       "thumbnail": "media/284/Engineering-Mysteries-284-Thumbnail.jpg"
+    },
+    {
+      "number": 285,
+      "title": "How Tiny Ceramic Capacitors Hide Hundreds of Layers",
+      "description": "The multilayer ceramic chip capacitor (MLCC) manufacturing process, using genuine microscope cross sections and board images, actual circuit board footage and labeled original animations. Industrial overview, no recipes or process parameters.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23144644,
+      "archive": "engineering-mysteries-archive-31",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-285-Captions.srt",
+          "role": "captions",
+          "size": 3223,
+          "sha256": "a2a617f9fa2df873dec8ecb6ce973e97154a2848be9c9cd294ae075f7290b1e6",
+          "episode": 285,
+          "zip_path": "285/Engineering-Mysteries-285-Captions.srt",
+          "url": "media/285/Engineering-Mysteries-285-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-285-Credits.txt",
+          "role": "credits",
+          "size": 1967,
+          "sha256": "af0614fe106576c33b61e23e876ffd71caab8156e4d0ec16c94713af75c9365d",
+          "episode": 285,
+          "zip_path": "285/Engineering-Mysteries-285-Credits.txt",
+          "url": "media/285/Engineering-Mysteries-285-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-285-How-Multilayer-Ceramic-Capacitors-Are-Made.mp4",
+          "role": "video",
+          "size": 22192801,
+          "sha256": "5d913665185d57925584e9d67b00408cc603808f4088bf8d9cff2ce0ba43ded7",
+          "episode": 285,
+          "zip_path": "285/Engineering-Mysteries-285-How-Multilayer-Ceramic-Capacitors-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-285-How-Multilayer-Ceramic-Capacitors-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-285-Narration.txt",
+          "role": "narration",
+          "size": 1920,
+          "sha256": "1211cb1003188d227b532c8677e9fa9c786b423cc248153fb18406343d295d93",
+          "episode": 285,
+          "zip_path": "285/Engineering-Mysteries-285-Narration.txt",
+          "url": "media/285/Engineering-Mysteries-285-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-285-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 942757,
+          "sha256": "5801797b88cfa243c1bf3491651d2d3f2a5021ee2590b5cb02a92dd5753a065b",
+          "episode": 285,
+          "zip_path": "285/Engineering-Mysteries-285-Thumbnail.jpg",
+          "url": "media/285/Engineering-Mysteries-285-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-285-YouTube.txt",
+          "role": "youtube",
+          "size": 1976,
+          "sha256": "5e4c425d31915328e4031d079492f159b9eb063e0edb704e1a4c2b1cbc10b3a4",
+          "episode": 285,
+          "zip_path": "285/Engineering-Mysteries-285-YouTube.txt",
+          "url": "media/285/Engineering-Mysteries-285-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-285-How-Multilayer-Ceramic-Capacitors-Are-Made.mp4",
+      "sha256": "5d913665185d57925584e9d67b00408cc603808f4088bf8d9cff2ce0ba43ded7",
+      "bytes": 22192801,
+      "thumbnail": "media/285/Engineering-Mysteries-285-Thumbnail.jpg"
+    },
+    {
+      "number": 286,
+      "title": "How Do Chickpeas Become Golden Gram Flour?",
+      "description": "Actual chickpea pods, authentic Ethiopia chickpea harvest by ICRISAT, whole black chickpea specimens, whole Bengal gram and split chana dal, real gram flour and dishes. Original labelled diagrams clarify sorting, dehulling, grinding and sieving. Traditional besan uses dehulled Bengal gram; different chickpea flour products may use whole seeds. No continuous licensed chickpea milling clip cleared.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22729710,
+      "archive": "engineering-mysteries-archive-31",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-286-Captions.srt",
+          "role": "captions",
+          "size": 2603,
+          "sha256": "4ad73f8246703e85723d27e0b1b16ad6a9d3d2a51c066ada39c1c19837a62d96",
+          "episode": 286,
+          "zip_path": "286/Engineering-Mysteries-286-Captions.srt",
+          "url": "media/286/Engineering-Mysteries-286-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-286-Credits.txt",
+          "role": "credits",
+          "size": 2580,
+          "sha256": "05b8512cd3289291aca55de7c386967a84db209e57145aa81e33b174ad96d37e",
+          "episode": 286,
+          "zip_path": "286/Engineering-Mysteries-286-Credits.txt",
+          "url": "media/286/Engineering-Mysteries-286-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-286-How-Chickpeas-Become-Golden-Gram-Flour.mp4",
+          "role": "video",
+          "size": 21995673,
+          "sha256": "6a7da0000996af4e2d5969ab9c8968d6b9f9ff6a566d4beb27f90ba0f49756a6",
+          "episode": 286,
+          "zip_path": "286/Engineering-Mysteries-286-How-Chickpeas-Become-Golden-Gram-Flour.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-286-How-Chickpeas-Become-Golden-Gram-Flour.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-286-Narration.txt",
+          "role": "narration",
+          "size": 1716,
+          "sha256": "c649bb966ba1b33cd13c18eaabae7f4e02a1e256e6fbeb42346b0a67533be4b8",
+          "episode": 286,
+          "zip_path": "286/Engineering-Mysteries-286-Narration.txt",
+          "url": "media/286/Engineering-Mysteries-286-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-286-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 724526,
+          "sha256": "f4dad028590737fb40e00e200f43fbcb04e192fd23529e565ca6030f12ef3020",
+          "episode": 286,
+          "zip_path": "286/Engineering-Mysteries-286-Thumbnail.jpg",
+          "url": "media/286/Engineering-Mysteries-286-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-286-YouTube.txt",
+          "role": "youtube",
+          "size": 2612,
+          "sha256": "135c5ee3501efb54000720f5b07af872833140142b63505f35003ce95f3e56c6",
+          "episode": 286,
+          "zip_path": "286/Engineering-Mysteries-286-YouTube.txt",
+          "url": "media/286/Engineering-Mysteries-286-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-286-How-Chickpeas-Become-Golden-Gram-Flour.mp4",
+      "sha256": "6a7da0000996af4e2d5969ab9c8968d6b9f9ff6a566d4beb27f90ba0f49756a6",
+      "bytes": 21995673,
+      "thumbnail": "media/286/Engineering-Mysteries-286-Thumbnail.jpg"
+    },
+    {
+      "number": 287,
+      "title": "How Ordinary AA Alkaline Batteries Are Engineered and Manufactured",
+      "description": "A high-level look at commercial alkaline AA cells: cases, isolated internal regions, sealed terminals, inspection and labeling. Real finished-cell photographs and original conceptual graphics. Not a battery assembly, disassembly, chemistry or testing tutorial.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17304021,
+      "archive": "engineering-mysteries-archive-31",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-287-Captions.srt",
+          "role": "captions",
+          "size": 3165,
+          "sha256": "1368b88712741520703de6ebd7f6ac2ec6f37008e5d03e87f082fde5aeab13ae",
+          "episode": 287,
+          "zip_path": "287/Engineering-Mysteries-287-Captions.srt",
+          "url": "media/287/Engineering-Mysteries-287-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-287-Credits.txt",
+          "role": "credits",
+          "size": 2209,
+          "sha256": "a24d70e5df04f96438d813ad34d90f9e0e8b17c9737bfc80fcf7413aee4ec787",
+          "episode": 287,
+          "zip_path": "287/Engineering-Mysteries-287-Credits.txt",
+          "url": "media/287/Engineering-Mysteries-287-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-287-How-AA-Alkaline-Batteries-Are-Made.mp4",
+          "role": "video",
+          "size": 16842023,
+          "sha256": "2de5cd0f5cec685af8ef07722ba59bc1e23e81c1cef1074c7979ad9bae83b413",
+          "episode": 287,
+          "zip_path": "287/Engineering-Mysteries-287-How-AA-Alkaline-Batteries-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-287-How-AA-Alkaline-Batteries-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-287-Narration.txt",
+          "role": "narration",
+          "size": 1862,
+          "sha256": "b16d6e9393141888842c785894afab44e1fc383b2525d079ba1e209a43b48457",
+          "episode": 287,
+          "zip_path": "287/Engineering-Mysteries-287-Narration.txt",
+          "url": "media/287/Engineering-Mysteries-287-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-287-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 452526,
+          "sha256": "2a265c74ad0838e61f7fde79da6722c517a6a600290338c737da74705a075c7d",
+          "episode": 287,
+          "zip_path": "287/Engineering-Mysteries-287-Thumbnail.jpg",
+          "url": "media/287/Engineering-Mysteries-287-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-287-YouTube.txt",
+          "role": "youtube",
+          "size": 2236,
+          "sha256": "4adc310530f22c6ad56109850377a29e58fef132cf2a55d61dcf0beb00ed9301",
+          "episode": 287,
+          "zip_path": "287/Engineering-Mysteries-287-YouTube.txt",
+          "url": "media/287/Engineering-Mysteries-287-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-287-How-AA-Alkaline-Batteries-Are-Made.mp4",
+      "sha256": "2de5cd0f5cec685af8ef07722ba59bc1e23e81c1cef1074c7979ad9bae83b413",
+      "bytes": 16842023,
+      "thumbnail": "media/287/Engineering-Mysteries-287-Thumbnail.jpg"
+    },
+    {
+      "number": 288,
+      "title": "How Does Paddy Rice Become Polished White Rice?",
+      "description": "Genuine Philippines rice harvest footage and real traditional dhenki lever demonstration, actual paddy grain and winnowing, original rubber roller and grain layer illustrations, real brown rice, actual Nigeria milled rice and bagging, authentic white rice. Distinguishes husking from bran removal, whitening and polishing.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33634619,
+      "archive": "engineering-mysteries-archive-31",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-288-Captions.srt",
+          "role": "captions",
+          "size": 2611,
+          "sha256": "6948a5e64443cd97daeb83db2132447295918753cbdf6cbda493e0eac4a8e9ad",
+          "episode": 288,
+          "zip_path": "288/Engineering-Mysteries-288-Captions.srt",
+          "url": "media/288/Engineering-Mysteries-288-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-288-Credits.txt",
+          "role": "credits",
+          "size": 3105,
+          "sha256": "29991834ac75be7d1c150f449b3056178e8fb52f1b17b5c840dd3978ad2b94ed",
+          "episode": 288,
+          "zip_path": "288/Engineering-Mysteries-288-Credits.txt",
+          "url": "media/288/Engineering-Mysteries-288-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-288-How-Paddy-Rice-Becomes-Polished-White-Rice.mp4",
+          "role": "video",
+          "size": 32665093,
+          "sha256": "d201c17ab1d48e09be967fd56ee22c09792413e0ea938594cad1b67142760e13",
+          "episode": 288,
+          "zip_path": "288/Engineering-Mysteries-288-How-Paddy-Rice-Becomes-Polished-White-Rice.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-288-How-Paddy-Rice-Becomes-Polished-White-Rice.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-288-Narration.txt",
+          "role": "narration",
+          "size": 1724,
+          "sha256": "bf03908999a702e0fc59e856f0076fcb777fffe40dbffec6f7ca385906f170a5",
+          "episode": 288,
+          "zip_path": "288/Engineering-Mysteries-288-Narration.txt",
+          "url": "media/288/Engineering-Mysteries-288-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-288-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 958963,
+          "sha256": "17ffb238b70de620f16e18e7ad71b40c88c52d22a74eb25be985d1e15ae3f42c",
+          "episode": 288,
+          "zip_path": "288/Engineering-Mysteries-288-Thumbnail.jpg",
+          "url": "media/288/Engineering-Mysteries-288-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-288-YouTube.txt",
+          "role": "youtube",
+          "size": 3123,
+          "sha256": "d9894074e43b23c9ff56070735a4af4cd622761b633c0f42a30948b91cff7c62",
+          "episode": 288,
+          "zip_path": "288/Engineering-Mysteries-288-YouTube.txt",
+          "url": "media/288/Engineering-Mysteries-288-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-288-How-Paddy-Rice-Becomes-Polished-White-Rice.mp4",
+      "sha256": "d201c17ab1d48e09be967fd56ee22c09792413e0ea938594cad1b67142760e13",
+      "bytes": 32665093,
+      "thumbnail": "media/288/Engineering-Mysteries-288-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -19896,6 +20192,24 @@
         282,
         283,
         284
+      ]
+    },
+    {
+      "number": 31,
+      "repo": "engineering-mysteries-archive-31",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-31.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-31/releases/download/archive-v1/Engineering-Mysteries-Archive-31.zip",
+      "zip_sha256": "c54f537eb2d56f2f5d5b663bb4d8abeb7e6d4d3e3c9878fce2f4f6f85032415f",
+      "zip_bytes": 96834298,
+      "source_bytes": 96812994,
+      "release_bytes": 190529888,
+      "files": 24,
+      "episodes": [
+        285,
+        286,
+        287,
+        288
       ]
     }
   ]

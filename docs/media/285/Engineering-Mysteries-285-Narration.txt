@@ -1,0 +1,27 @@
+These small rectangular components are multilayer ceramic capacitors. Some contain hundreds of carefully manufactured internal layers.
+
+This actual cross section reveals the stacked interior. Alternating conductive layers are separated by thin insulating ceramic layers.
+
+Factories prepare ceramic material and form it into thin sheets, which become the insulating layers of the component.
+
+A conductive electrode pattern is printed on the ceramic sheet. Each electrode is designed to connect to one side of the finished chip.
+
+Many patterned sheets are stacked. The alternating offset of successive electrodes allows neighboring layers to connect to opposite ends.
+
+Controlled pressing bonds the layers into one body. Precise alignment is essential when they are extremely thin.
+
+The large stack is divided into small component bodies. Each tiny body contains its own array of alternating electrodes.
+
+A controlled firing process densifies the ceramic and creates the solid multilayer structure. Material composition determines the appropriate industrial process.
+
+This genuine magnified section focuses on the end termination, the outside contact connecting one set of alternating internal electrode layers.
+
+The external contacts receive suitable finishing layers that make the component compatible with circuit-board assembly.
+
+The internal electrodes and ceramic dielectric enable electric charge storage. Additional effective electrode area can increase capacitance within a compact body.
+
+Finished components are checked against electrical and physical specifications before they are supplied to electronics manufacturers.
+
+Capacitors can help manage electrical energy and noise in circuits. Their manufacturing precision supports many modern electronic products.
+
+This tiny component contains an extraordinary amount of internal structure. It is a remarkable example of ceramic manufacturing at miniature scale.

@@ -1,0 +1,25 @@
+How Tiny Ceramic Capacitors Hide Hundreds of Layers
+
+The multilayer ceramic chip capacitor (MLCC) manufacturing process, using genuine microscope cross sections and board images, actual circuit board footage and labeled original animations. Industrial overview, no recipes or process parameters.
+
+#EngineeringMysteries #HowItsMade #Engineering #Shorts
+
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+
+VISUAL SOURCES
+Ceramic capacitors mounted on a PCB.jpg — Giovanna 27. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://commons.wikimedia.org/wiki/File:Ceramic_capacitors_mounted_on_a_PCB.jpg
+MLCC cross section.jpg — TubeTimeUS. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:MLCC_cross_section.jpg
+MLCC cross section detail.jpg — TubeTimeUS. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:MLCC_cross_section_detail.jpg
+MLCC-Construction.png — Elcap. CC0 https://creativecommons.org/publicdomain/zero/1.0/.
+https://commons.wikimedia.org/wiki/File:MLCC-Construction.png
+Actual electronic board macro, downstream application, source audio muted — Video Kickstarter. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/a-close-up-video-of-a-circuit-board-components-2376982/
+
+FACT SOURCES
+Murata commercial manufacturing sequence: https://www.murata.com/support/faqs/capacitor/ceramiccapacitor/conf/0002
+Murata manufacturing process and material structure: https://article.murata.com/en-global/article/basics-of-capacitors-3
+Murata green sheet process: https://corporate.murata.com/en-global/technology/technology-platform/production-technology/green-sheet-process

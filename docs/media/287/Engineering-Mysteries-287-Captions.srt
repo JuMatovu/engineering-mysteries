@@ -1,0 +1,198 @@
+1
+00:00:00,120 --> 00:00:02,494
+A simple alkaline battery can
+power remote
+
+2
+00:00:02,494 --> 00:00:05,265
+controls, clocks and
+countless small devices. Its
+
+3
+00:00:05,265 --> 00:00:07,752
+case hides a carefully
+engineered structure.
+
+4
+00:00:08,074 --> 00:00:10,391
+AA is a common cylindrical
+battery size.
+
+5
+00:00:10,391 --> 00:00:13,055
+Alkaline cells are one
+technology available in
+
+6
+00:00:13,055 --> 00:00:15,198
+that size, rather than the
+only type.
+
+7
+00:00:15,521 --> 00:00:18,409
+The exterior encloses active
+materials and provides
+
+8
+00:00:18,409 --> 00:00:21,015
+a reliable physical shape.
+Durable containment
+
+9
+00:00:21,015 --> 00:00:23,111
+is a major manufacturing
+requirement.
+
+10
+00:00:23,433 --> 00:00:25,872
+Within the sealed cell, two
+different electrode
+
+11
+00:00:25,872 --> 00:00:28,363
+regions take part in an
+electrochemical reaction
+
+12
+00:00:28,363 --> 00:00:30,231
+that can deliver energy to a
+device.
+
+13
+00:00:30,553 --> 00:00:33,181
+A separator helps prevent
+direct contact between
+
+14
+00:00:33,181 --> 00:00:35,370
+the electrode regions while
+allowing the
+
+15
+00:00:35,370 --> 00:00:37,341
+necessary internal
+movement of ions.
+
+16
+00:00:37,663 --> 00:00:40,740
+Automated factory
+equipment handles materials
+and cell
+
+17
+00:00:40,740 --> 00:00:45,242
+bodies under controlled
+industrial conditions. This
+illustration is conceptual.
+
+18
+00:00:45,564 --> 00:00:48,628
+The finished exterior
+provides two electrical
+terminals.
+
+19
+00:00:48,628 --> 00:00:51,637
+Their standardized
+arrangement fits compatible
+devices.
+
+20
+00:00:51,959 --> 00:00:54,370
+Containment and sealing are
+designed to keep
+
+21
+00:00:54,370 --> 00:00:57,109
+the internal materials
+enclosed during storage and
+
+22
+00:00:57,109 --> 00:00:58,643
+use of the finished battery.
+
+23
+00:00:58,966 --> 00:01:01,636
+The outer wrapper identifies
+cell type, terminal
+
+24
+00:01:01,636 --> 00:01:03,806
+polarity and other product
+information.
+
+25
+00:01:04,128 --> 00:01:07,206
+Commercial producers verify
+finished cells against their
+
+26
+00:01:07,206 --> 00:01:10,724
+specifications. Electrical
+performance, size, physical
+integrity
+
+27
+00:01:10,724 --> 00:01:12,208
+and labeling are important.
+
+28
+00:01:12,530 --> 00:01:15,190
+AA batteries are familiar
+because many devices
+
+29
+00:01:15,190 --> 00:01:17,792
+are designed around their
+common form factor.
+
+30
+00:01:17,792 --> 00:01:20,047
+The battery technology itself
+can vary.
+
+31
+00:01:20,369 --> 00:01:22,551
+The materials inside are not
+intended for
+
+32
+00:01:22,551 --> 00:01:25,583
+consumer handling. Batteries
+should remain intact; follow
+
+33
+00:01:25,583 --> 00:01:28,137
+the manufacturer's disposal
+and safety guidance.
+
+34
+00:01:28,460 --> 00:01:31,401
+Different labels identify
+different battery types and
+
+35
+00:01:31,401 --> 00:01:33,622
+sizes. A similar external
+shape does not
+
+36
+00:01:33,622 --> 00:01:35,786
+guarantee the same internal
+technology.
+
+37
+00:01:36,108 --> 00:01:39,139
+A seemingly simple cylinder
+combines energy conversion,
+
+38
+00:01:39,139 --> 00:01:42,060
+safe containment and
+precision manufacturing.
+That is
+
+39
+00:01:42,060 --> 00:01:44,650
+what portable battery
+engineering is all about.

@@ -1,0 +1,27 @@
+How Ordinary AA Alkaline Batteries Are Engineered and Manufactured
+
+A high-level look at commercial alkaline AA cells: cases, isolated internal regions, sealed terminals, inspection and labeling. Real finished-cell photographs and original conceptual graphics. Not a battery assembly, disassembly, chemistry or testing tutorial.
+
+#EngineeringMysteries #HowItsMade #Engineering #Shorts
+
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+
+VISUAL SOURCES
+Real finished AA alkaline batteries — Mohamed Abdelghaffar. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/close-up-shot-of-black-and-yellow-batteries-6015268/
+Alkaline AA batteries.jpg — Maksym Kozlenko. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:Alkaline_AA_batteries.jpg
+LR6 battery.JPG — Dmitry G. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:LR6_battery.JPG
+Varta Industrial Alkaline AA batteries.JPG — Threecharlie. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:Varta_Industrial_Alkaline_AA_batteries.JPG
+AA batteries with remote control — Terrance Barksdale. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/close-up-of-energizer-batteries-with-remote-37578596/
+Kodak AA and AAA alkaline and zinc batteries.jpg — Multicherry. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:Kodak_AA_and_AAA_alkaline_and_zinc_batteries.jpg
+
+FACT SOURCES
+Energizer common alkaline battery structure and principles: https://energizer.com/about-batteries/how-do-batteries-work/
+Energizer alkaline product engineering handbook (high-level structure only): https://data.energizer.com/pdfs/alkaline_appman.pdf
+No DIY manufacturing, chemical recipes, disassembly, cell testing instructions or process parameters; diagrams conceptual rather than footage.
