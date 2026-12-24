@@ -1,0 +1,37 @@
+ENGINEERING MYSTERIES • EPISODE 290
+How Rechargeable Vehicle Battery Packs Are Made
+105 seconds • 1080 × 1920 • 60fps
+Actual EV battery exhibit and cutaway, battery research facility photos explicitly not a commercial pack assembly line, and real charging station motion. Conceptual, non-instructional diagrams with no electrical configuration, wiring, modification, voltages, parameters or DIY steps.
+
+VISUAL SOURCES — all footage and photographs are genuine; original source audio removed. Cropping, reframing, muting, captions, and edited timing are changes. No endorsement implied.
+Real Nissan Leaf EV battery pack exhibit; thumbnail — Mariordo / Mario Roberto Duran Ortiz
+https://commons.wikimedia.org/wiki/File:Nissan_Leaf_battery_pack_DC_03_2011_1629.jpg
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+Real battery manufacturing research facility roll-to-roll equipment view, context only — Oak Ridge National Laboratory
+https://commons.wikimedia.org/wiki/File:Battery_Manufacturing_Lab_%2850954223376%29.jpg
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+Rechargeable cylindrical battery cells, example forms, not necessarily automotive-grade — SarKaLay
+https://commons.wikimedia.org/wiki/File:Battery_Cell.jpg
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+Real battery research facility, not exact pack production line — Oak Ridge National Laboratory
+https://commons.wikimedia.org/wiki/File:Battery_Manufacturing_Lab_%2850954326312%29.jpg
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+Genuine vehicle cutaway showing location of Nissan Leaf pack — Norsk Elbilforening
+https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_cutaway_%282%29.jpg
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+
+Real electric vehicle charging station footage, edited and original audio omitted — Maximilian Schönherr
+https://commons.wikimedia.org/wiki/File:Ionity_Charging_Station_For_Electric_Cars_%282024%29.webm
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+FACTUAL REFERENCES (not used as source video):
+US DOE Quadrennial Technology Review chapter, cell modules and integrated battery management and thermal systems: https://www.energy.gov/sites/default/files/2022-10/Chapter_13-Electric.pdf
+Oak Ridge National Laboratory battery manufacturing research photo source: https://www.flickr.com/photos/oakridgelabnews/50954223376
+DOE alternative fuels data center battery types and EV energy storage: https://afdc.energy.gov/vehicles/electric-batteries
+
+Original visual diagrams: labelled illustrative schematics; no synthetic images passed off as real. Narration: original English script rendered via Kokoro bm_george, user-approved synthetic voice. No music; source audio muted.
+CC BY-SA 4.0 adaptation (https://creativecommons.org/licenses/by-sa/4.0/) where original CC BY-SA media is adapted; original source media retain their individual licence terms, Pexels media remain under Pexels licence.

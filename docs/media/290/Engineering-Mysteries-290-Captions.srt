@@ -1,0 +1,225 @@
+1
+00:00:00,120 --> 00:00:02,065
+An electric car
+battery looks like
+
+2
+00:00:02,065 --> 00:00:04,010
+one enormous object,
+but inside is
+
+3
+00:00:04,010 --> 00:00:06,002
+an integrated energy
+storage system.
+
+4
+00:00:06,322 --> 00:00:09,269
+Battery manufacturing research
+facilities develop and
+
+5
+00:00:09,269 --> 00:00:11,331
+test processes that
+can improve the
+
+6
+00:00:11,331 --> 00:00:13,639
+reliability of future
+rechargeable cells.
+
+7
+00:00:13,959 --> 00:00:16,049
+Individual lithium
+ion cells arrive at
+
+8
+00:00:16,049 --> 00:00:18,511
+pack assembly facilities
+in different standard
+
+9
+00:00:18,511 --> 00:00:20,694
+physical forms,
+depending on the design.
+
+10
+00:00:21,014 --> 00:00:22,976
+Factories inspect
+incoming components,
+
+11
+00:00:22,976 --> 00:00:24,847
+since the finished
+pack depends on
+
+12
+00:00:24,847 --> 00:00:26,490
+the reliability
+of every cell.
+
+13
+00:00:26,810 --> 00:00:28,779
+Many vehicle designs
+group cells into
+
+14
+00:00:28,779 --> 00:00:31,151
+separate enclosed modules,
+although some newer
+
+15
+00:00:31,151 --> 00:00:32,763
+packs integrate
+cells directly.
+
+16
+00:00:33,083 --> 00:00:35,760
+Specialised automated
+equipment handles and positions
+
+17
+00:00:35,760 --> 00:00:37,410
+the modules at
+the pack plant,
+
+18
+00:00:37,410 --> 00:00:39,418
+where production is
+closely controlled.
+
+19
+00:00:39,738 --> 00:00:41,671
+A strong enclosure
+supports the battery
+
+20
+00:00:41,671 --> 00:00:43,521
+components and helps
+shield them from
+
+21
+00:00:43,521 --> 00:00:45,748
+stresses experienced
+beneath a moving vehicle.
+
+22
+00:00:46,068 --> 00:00:48,779
+Internal insulating barriers
+and purpose designed
+
+23
+00:00:48,779 --> 00:00:51,441
+protective systems help
+limit electrical hazards
+
+24
+00:00:51,441 --> 00:00:52,506
+during normal use.
+
+25
+00:00:52,826 --> 00:00:55,192
+A battery management
+system monitors operating
+
+26
+00:00:55,192 --> 00:00:58,138
+conditions, including temperature
+and electrical behaviour,
+
+27
+00:00:58,138 --> 00:01:00,415
+to keep performance
+within permitted limits.
+
+28
+00:01:00,735 --> 00:01:02,875
+Many electric vehicles
+also use thermal
+
+29
+00:01:02,875 --> 00:01:06,039
+management systems, helping
+maintain appropriate temperatures
+
+30
+00:01:06,039 --> 00:01:07,575
+during charging and driving.
+
+31
+00:01:07,895 --> 00:01:10,028
+Factory teams integrate
+these subsystems,
+
+32
+00:01:10,028 --> 00:01:11,980
+creating a complete
+pack designed as
+
+33
+00:01:11,980 --> 00:01:13,478
+part of the vehicle itself.
+
+34
+00:01:13,798 --> 00:01:15,373
+Some battery packs
+look like flat
+
+35
+00:01:15,373 --> 00:01:17,381
+platforms, while others
+have shapes tailored
+
+36
+00:01:17,381 --> 00:01:18,640
+around the available space.
+
+37
+00:01:18,960 --> 00:01:21,486
+Manufacturers verify the
+assembled product through
+
+38
+00:01:21,486 --> 00:01:24,012
+controlled inspection and
+testing before approving
+
+39
+00:01:24,012 --> 00:01:25,917
+the battery for
+vehicle installation.
+
+40
+00:01:26,237 --> 00:01:28,779
+Trained vehicle factory
+personnel and specialised
+
+41
+00:01:28,779 --> 00:01:31,728
+machinery safely handle the
+heavy finished battery pack.
+
+42
+00:01:32,048 --> 00:01:33,536
+From the driver's
+perspective,
+
+43
+00:01:33,536 --> 00:01:35,535
+all this precision
+engineering is hidden
+
+44
+00:01:35,535 --> 00:01:37,959
+beneath the vehicle and
+controlled electronically.
+
+45
+00:01:38,279 --> 00:01:41,304
+Rechargeable battery packs are
+professionally manufactured,
+
+46
+00:01:41,304 --> 00:01:44,650
+integrated systems, not ordinary
+collections of loose batteries.
