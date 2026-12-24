@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 252,
+  "count": 255,
   "episodes": [
     {
       "number": 1,
@@ -17030,6 +17030,210 @@
       "sha256": "d14a235561e8915f0531542583e5ca8d52e2399cac4460511cf089a79fa10503",
       "bytes": 19877586,
       "thumbnail": "media/252/Engineering-Mysteries-252-Thumbnail.jpg"
+    },
+    {
+      "number": 253,
+      "title": "How Bicycle Helmets Bond Shells and Foam",
+      "description": "A modern in-mould cycling helmet combines an outer shell and expanding foam liner. Authentic bicycle helmet images, real non-graphic impact damage photography and real cyclist footage accompany explanatory diagrams of moulding, assembly and controlled testing.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19170630,
+      "archive": "engineering-mysteries-archive-26",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Captions.srt",
+          "role": "captions",
+          "size": 3145,
+          "sha256": "4a105f3dd7dd1874b2529eaee8428dcd44cad5578e8b388211ff92bfcd57164f",
+          "episode": 253,
+          "zip_path": "253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Captions.srt",
+          "url": "media/253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Credits.txt",
+          "role": "credits",
+          "size": 1930,
+          "sha256": "4e60803a3535b8828a5cf7dd62a06d9c4b9709a90b8e92b322af0fd5bd598549",
+          "episode": 253,
+          "zip_path": "253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Credits.txt",
+          "url": "media/253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 380058,
+          "sha256": "5ee495409c5d209a4bd3e2abf19d24b576e7f029d221a2f4de2665afb984a1d6",
+          "episode": 253,
+          "zip_path": "253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Thumbnail.jpg",
+          "url": "media/253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-YouTube.txt",
+          "role": "youtube",
+          "size": 2319,
+          "sha256": "52856c8ec240ec9e01c18be6520205efd0b4bae2966a99e5c546fb8c7501c2ea",
+          "episode": 253,
+          "zip_path": "253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-YouTube.txt",
+          "url": "media/253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam.mp4",
+          "role": "video",
+          "size": 18783178,
+          "sha256": "070fd8572a2b0ee8f4f4e560fa14eb4b106252ebd14adecfd81567b6bc102160",
+          "episode": 253,
+          "zip_path": "253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam.mp4",
+      "sha256": "070fd8572a2b0ee8f4f4e560fa14eb4b106252ebd14adecfd81567b6bc102160",
+      "bytes": 18783178,
+      "thumbnail": "media/253/Engineering-Mysteries-253-How-Bicycle-Helmets-Bond-Shells-and-Foam-Thumbnail.jpg"
+    },
+    {
+      "number": 254,
+      "title": "How Do Shea Tree Nuts Become Shea Butter?",
+      "description": "Authentic Ghana shea butter production footage, real African shea fruits and seeds, processing machinery, hand whisking, heating and cooling photos, and authentic finished shea butter for sale. Explains a common West African process and notes differences by region; does not make medical claims.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 34601573,
+      "archive": "engineering-mysteries-archive-26",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-254-Captions.srt",
+          "role": "captions",
+          "size": 2728,
+          "sha256": "54899b9241bbff366a77767a89553696ff5b5657ad949301ad09743f4d38c143",
+          "episode": 254,
+          "zip_path": "254/Engineering-Mysteries-254-Captions.srt",
+          "url": "media/254/Engineering-Mysteries-254-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-254-Credits.txt",
+          "role": "credits",
+          "size": 2845,
+          "sha256": "17206ee9e3c0c44a8b23ae0b8f731b389bb8588bf804291f87d09986a92fc4d7",
+          "episode": 254,
+          "zip_path": "254/Engineering-Mysteries-254-Credits.txt",
+          "url": "media/254/Engineering-Mysteries-254-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-254-How-Shea-Nuts-Become-Shea-Butter.mp4",
+          "role": "video",
+          "size": 34148540,
+          "sha256": "384d6f164e3c093ebda0a59383cf86768fa5cfd12e5f483c2ac614ee4195a09a",
+          "episode": 254,
+          "zip_path": "254/Engineering-Mysteries-254-How-Shea-Nuts-Become-Shea-Butter.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-254-How-Shea-Nuts-Become-Shea-Butter.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-254-Narration.txt",
+          "role": "narration",
+          "size": 1773,
+          "sha256": "f1dc17267d3a77a751941d9f3ac662e2b0fdc52a646fe4f5d981ee4b2267e200",
+          "episode": 254,
+          "zip_path": "254/Engineering-Mysteries-254-Narration.txt",
+          "url": "media/254/Engineering-Mysteries-254-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-254-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 442851,
+          "sha256": "4cbc611e2f89eaf2cbddd19eef58e27dac8420d679a22e6bc877a9cc49593bbe",
+          "episode": 254,
+          "zip_path": "254/Engineering-Mysteries-254-Thumbnail.jpg",
+          "url": "media/254/Engineering-Mysteries-254-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-254-YouTube.txt",
+          "role": "youtube",
+          "size": 2836,
+          "sha256": "a969dcf470bbd6993766f0160fe00a51024b977aa3df1291687e71f5229c4048",
+          "episode": 254,
+          "zip_path": "254/Engineering-Mysteries-254-YouTube.txt",
+          "url": "media/254/Engineering-Mysteries-254-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-254-How-Shea-Nuts-Become-Shea-Butter.mp4",
+      "sha256": "384d6f164e3c093ebda0a59383cf86768fa5cfd12e5f483c2ac614ee4195a09a",
+      "bytes": 34148540,
+      "thumbnail": "media/254/Engineering-Mysteries-254-Thumbnail.jpg"
+    },
+    {
+      "number": 255,
+      "title": "Why Is There a U-Shaped Pipe Under Your Sink?",
+      "description": "Genuine sink footage and real brass and PVC pipe fittings accompany original water-seal diagrams. A separate bottle trap example illustrates other designs.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22913131,
+      "archive": "engineering-mysteries-archive-26",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-255-Captions.srt",
+          "role": "captions",
+          "size": 2699,
+          "sha256": "e471d5771601e5aca30df46c08cd42e8950d7e9418b15e5fbc059ed97783eb97",
+          "episode": 255,
+          "zip_path": "255/Engineering-Mysteries-255-Captions.srt",
+          "url": "media/255/Engineering-Mysteries-255-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-255-Credits.txt",
+          "role": "credits",
+          "size": 2055,
+          "sha256": "4eeced1b941ba4cdaa09a5fbc4a6200437c1b4348404e9a6e9295284d551367d",
+          "episode": 255,
+          "zip_path": "255/Engineering-Mysteries-255-Credits.txt",
+          "url": "media/255/Engineering-Mysteries-255-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-255-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 474399,
+          "sha256": "32477951f8009d63e3a7f9290ed65773954e7b31e92cfe6195b9ce4108e5629c",
+          "episode": 255,
+          "zip_path": "255/Engineering-Mysteries-255-Thumbnail.jpg",
+          "url": "media/255/Engineering-Mysteries-255-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-255-Why-a-Sink-Has-a-Curved-Pipe.mp4",
+          "role": "video",
+          "size": 22431626,
+          "sha256": "7ab9d57814f375300895020f4e98ea0a206107d5b5b9a98f112790733b67d202",
+          "episode": 255,
+          "zip_path": "255/Engineering-Mysteries-255-Why-a-Sink-Has-a-Curved-Pipe.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-255-Why-a-Sink-Has-a-Curved-Pipe.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-255-YouTube.txt",
+          "role": "youtube",
+          "size": 2352,
+          "sha256": "d857df026981c45b63d10a731a64e4d69d15ce5e617c6ceb38cc303b17e7924e",
+          "episode": 255,
+          "zip_path": "255/Engineering-Mysteries-255-YouTube.txt",
+          "url": "media/255/Engineering-Mysteries-255-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-255-Why-a-Sink-Has-a-Curved-Pipe.mp4",
+      "sha256": "7ab9d57814f375300895020f4e98ea0a206107d5b5b9a98f112790733b67d202",
+      "bytes": 22431626,
+      "thumbnail": "media/255/Engineering-Mysteries-255-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -17633,6 +17837,23 @@
         250,
         251,
         252
+      ]
+    },
+    {
+      "number": 26,
+      "repo": "engineering-mysteries-archive-26",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-26.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-26/releases/download/archive-v1/Engineering-Mysteries-Archive-26.zip",
+      "zip_sha256": "9dfdf1e3c97ac4b602c3a94987f73a6383643f530e3f93463fe511c433c6e65c",
+      "zip_bytes": 76700733,
+      "source_bytes": 76685334,
+      "release_bytes": 152064077,
+      "files": 16,
+      "episodes": [
+        253,
+        254,
+        255
       ]
     }
   ]
