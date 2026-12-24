@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,403
+An electric toothbrush can recharge while standing on
+
+2
+00:00:03,403 --> 00:00:07,506
+smooth plastic, without an exposed electrical plug entering its handle.
+
+3
+00:00:07,826 --> 00:00:11,418
+Many rechargeable brushes sit on a charger without
+
+4
+00:00:11,418 --> 00:00:13,214
+direct metal electrical contact.
+
+5
+00:00:13,535 --> 00:00:15,432
+Inside this real disassembled brush,
+
+6
+00:00:15,432 --> 00:00:18,089
+notice the copper winding near the bottom.
+
+7
+00:00:18,089 --> 00:00:20,366
+It is an inductive charging coil.
+
+8
+00:00:20,687 --> 00:00:23,514
+The charger contains another coil: one in the base,
+
+9
+00:00:23,514 --> 00:00:24,771
+one in the handle.
+
+10
+00:00:25,091 --> 00:00:28,346
+Alternating current in the charger coil creates a
+
+11
+00:00:28,346 --> 00:00:32,414
+changing magnetic field that reaches through the nearby plastic casing.
+
+12
+00:00:32,735 --> 00:00:35,082
+Faraday's law explains what happens next.
+
+13
+00:00:35,082 --> 00:00:39,385
+Changing magnetic flux through a second coil can produce a voltage.
+
+14
+00:00:39,706 --> 00:00:43,806
+The receiving coil gains energy without the windings physically touching.
+
+15
+00:00:44,126 --> 00:00:47,396
+Electronics convert and control that electrical energy,
+
+16
+00:00:47,396 --> 00:00:52,067
+allowing the rechargeable battery to receive an appropriate charging current.
+
+17
+00:00:52,388 --> 00:00:55,039
+The actual battery sits beside the brush circuit
+
+18
+00:00:55,039 --> 00:00:58,352
+and motor, storing energy for brushing away from the base.
+
+19
+00:00:58,673 --> 00:01:00,829
+The stand keeps both coils close.
+
+20
+00:01:00,829 --> 00:01:03,703
+Matching shapes help align the coils so the
+
+21
+00:01:03,703 --> 00:01:05,141
+magnetic coupling works efficiently.
+
+22
+00:01:05,461 --> 00:01:08,432
+Some charging systems use magnetic cores to guide
+
+23
+00:01:08,432 --> 00:01:11,774
+flux and improve coupling between the two separate coils.
+
+24
+00:01:12,094 --> 00:01:16,441
+Contactless charging keeps the interface closed, useful around water.
+
+25
+00:01:16,761 --> 00:01:21,155
+Actual water resistance depends on the complete product design.
+
+26
+00:01:21,155 --> 00:01:25,060
+Contactless charging does not automatically make electronics waterproof.
+
+27
+00:01:25,380 --> 00:01:28,158
+Not every electric toothbrush uses induction.
+
+28
+00:01:28,158 --> 00:01:32,788
+Some use replaceable batteries or different charging contacts and connectors.
+
+29
+00:01:33,109 --> 00:01:35,907
+The same physics powers other wireless chargers,
+
+30
+00:01:35,907 --> 00:01:37,506
+although their designs differ.
+
+31
+00:01:37,827 --> 00:01:40,859
+Next time your brush sits on its charger,
+
+32
+00:01:40,859 --> 00:01:44,650
+remember that a changing magnetic field transfers energy through plastic.
+

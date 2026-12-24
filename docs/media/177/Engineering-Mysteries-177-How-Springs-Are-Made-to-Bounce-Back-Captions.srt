@@ -1,0 +1,179 @@
+1
+00:00:00,120 --> 00:00:02,545
+A spring works by bending a piece of
+
+2
+00:00:02,545 --> 00:00:04,971
+metal and then letting it return to its
+
+3
+00:00:04,971 --> 00:00:05,577
+original shape.
+
+4
+00:00:05,902 --> 00:00:09,259
+Not every wire can survive that repeated
+
+5
+00:00:09,259 --> 00:00:11,177
+deformation. Manufacturers select steel
+
+6
+00:00:11,177 --> 00:00:14,055
+suitable for the spring's intended loading.
+
+7
+00:00:14,379 --> 00:00:16,961
+Many small and medium compression springs
+
+8
+00:00:16,961 --> 00:00:19,972
+start with wire supplied in large coils.
+
+9
+00:00:20,297 --> 00:00:22,930
+A machine feeds the wire through rollers
+
+10
+00:00:22,930 --> 00:00:24,435
+towards the forming tools.
+
+11
+00:00:24,760 --> 00:00:27,644
+Coiling points force the wire to bend and
+
+12
+00:00:27,644 --> 00:00:29,447
+curl into a continuous helix.
+
+13
+00:00:29,771 --> 00:00:32,249
+A guiding tool helps define the distance
+
+14
+00:00:32,249 --> 00:00:34,372
+between turns, known as the pitch.
+
+15
+00:00:34,697 --> 00:00:37,091
+The machine controls diameter, length and
+
+16
+00:00:37,091 --> 00:00:40,284
+the number of coils so the spring meets
+
+17
+00:00:40,284 --> 00:00:41,481
+the intended specification.
+
+18
+00:00:41,806 --> 00:00:44,493
+Once the correct number of turns is formed,
+
+19
+00:00:44,493 --> 00:00:46,844
+a cutting tool separates the spring from
+
+20
+00:00:46,844 --> 00:00:47,851
+the remaining wire.
+
+21
+00:00:48,176 --> 00:00:50,647
+Large springs may instead be coiled while
+
+22
+00:00:50,647 --> 00:00:53,470
+hot, as shown in this real factory image.
+
+23
+00:00:53,795 --> 00:00:56,133
+Cold forming introduces residual stresses
+
+24
+00:00:56,133 --> 00:00:58,940
+into the metal. Controlled heat treatment
+
+25
+00:00:58,940 --> 00:01:00,343
+can reduce them.
+
+26
+00:01:00,668 --> 00:01:03,057
+Some spring materials are hardened and
+
+27
+00:01:03,057 --> 00:01:05,446
+tempered after coiling; the exact process
+
+28
+00:01:05,446 --> 00:01:07,039
+depends on the alloy.
+
+29
+00:01:07,364 --> 00:01:10,044
+Compression spring ends may be ground flat
+
+30
+00:01:10,044 --> 00:01:12,724
+so the spring sits squarely against the
+
+31
+00:01:12,724 --> 00:01:13,872
+surfaces it supports.
+
+32
+00:01:14,197 --> 00:01:16,403
+Shot peening can introduce compressive
+
+33
+00:01:16,403 --> 00:01:19,491
+stresses at the surface and improve fatigue
+
+34
+00:01:19,491 --> 00:01:19,932
+resistance.
+
+35
+00:01:20,256 --> 00:01:22,928
+Some springs receive protective paint or
+
+36
+00:01:22,928 --> 00:01:25,154
+coatings to help resist corrosion.
+
+37
+00:01:25,478 --> 00:01:27,817
+Manufacturers measure dimensions and test
+
+38
+00:01:27,817 --> 00:01:31,091
+how much force the spring produces when
+
+39
+00:01:31,091 --> 00:01:31,559
+compressed.
+
+40
+00:01:31,883 --> 00:01:34,831
+The spring is engineered to work reliably
+
+41
+00:01:34,831 --> 00:01:37,357
+over many repeated cycles, within its
+
+42
+00:01:37,357 --> 00:01:38,199
+intended load.
+
+43
+00:01:38,524 --> 00:01:42,024
+That simple coil is the result of precisely
+
+44
+00:01:42,024 --> 00:01:44,212
+controlled forming, material selection and
+
+45
+00:01:44,212 --> 00:01:44,649
+treatment.

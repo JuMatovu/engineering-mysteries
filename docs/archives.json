@@ -376,5 +376,38 @@
       167,
       168
     ]
+  },
+  {
+    "number": 16,
+    "repo": "engineering-mysteries-archive-16",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-16.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-Archive-16.zip",
+    "zip_sha256": "677132dd499c41c7684f60ad6353c26b5fe512220cfe9bb601ad2503dc7a050e",
+    "zip_bytes": 449562008,
+    "source_bytes": 449468241,
+    "release_bytes": 890386958,
+    "files": 102,
+    "episodes": [
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ]
   }
 ]

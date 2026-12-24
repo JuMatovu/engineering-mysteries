@@ -1,0 +1,21 @@
+Engineering Mysteries 170 — How Food Cans Get Their Double Seam
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+
+VISUAL SOURCES
+Person Opening Can of Anchovies — alleksana. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/person-opening-can-of-anchovies-6398611/
+Figure 13 Canning Production Line at StarKist Samoa Cannery — US Government Accountability Office. US Government work, public domain.
+https://commons.wikimedia.org/wiki/File:Figure_13_Canning_Production_Line_at_StarKist_Samoa_Cannery_(49995644721).jpg
+Bliss No. 18 Automatic Double Seamer, Pacific Fisherman Annual Statistical Review, 1912, FMIB 47605 — Unknown photographer / University of Washington Freshwater and Marine Image Bank. Public domain.
+https://commons.wikimedia.org/wiki/File:FMIB_47605_Bliss_No_18_Automatic_Double_Seamer--The_operation_of_this_machine,_which_is_used_for_double_seaming_tops_of_filled_cans,_is.jpeg
+The Ingenious Design of the Aluminum Beverage Can (excerpt 6:33–6:40.5, actual beverage-can section, same principle; muted and cropped) — Bill Hammack (engineerguy). CC BY 3.0 https://creativecommons.org/licenses/by/3.0/.
+https://commons.wikimedia.org/wiki/File:The_Ingenious_Design_of_the_Aluminum_Beverage_Can.webm
+Inside of a tin platted can.jpg — Schtone. Public domain.
+https://commons.wikimedia.org/wiki/File:Inside_of_a_tin_platted_can.jpg
+Canned beans.JPG — KVDP. Public domain.
+https://commons.wikimedia.org/wiki/File:Canned_beans.JPG
+
+FACT SOURCES
+US FDA, Guide to Inspections of Low Acid Canned Food Manufacturers Part 3 — metal can structure, body flange, cover hook and the two operations: https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/inspection-guides/guide-inspections-low-acid-canned-food-manufacturers-part-3
+US FDA, Bacteriological Analytical Manual Chapter 22A — Examination of Metal Containers for Integrity: https://www.fda.gov/media/183739/download
+US FDA, BAM Chapter 22D glossary — sealing compound, body hook, chuck and can end: https://www.fda.gov/food/laboratory-methods-food/bam-chapter-22d-examination-containers-integrity

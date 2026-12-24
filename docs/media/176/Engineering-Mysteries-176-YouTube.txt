@@ -1,0 +1,33 @@
+Why Can an Electric Toothbrush Charge Through Plastic? | Engineering Mysteries #176
+
+Authentic induction coil teardown photos and original diagrams reveal magnetic-field coupling from a charging base to a battery.
+
+#EngineeringMysteries #EverydayEngineering #HowItWorks #Shorts
+
+Engineering-Mysteries-176 — Why Can an Electric Toothbrush Charge Through Plastic?
+Edited video and thumbnail CC BY-SA 4.0, adapted from share-alike assets; Pexels sources separately retain their Pexels License.
+
+Visual sources:
+- © Raimond Spekking (via Wikimedia Commons): Braun 3756 Oral B-8463.jpg
+  https://commons.wikimedia.org/wiki/File:Braun_3756_Oral_B-8463.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; cropped or excerpted
+- © Raimond Spekking (via Wikimedia Commons): Braun 3756 Oral B - case removed-8415.jpg
+  https://commons.wikimedia.org/wiki/File:Braun_3756_Oral_B_-_case_removed-8415.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; cropped or excerpted; reoriented
+- © Raimond Spekking (via Wikimedia Commons): Braun 3756 Oral B - Induction coil-8601.jpg
+  https://commons.wikimedia.org/wiki/File:Braun_3756_Oral_B_-_Induction_coil-8601.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; cropped or excerpted
+- © Raimond Spekking (via Wikimedia Commons): Braun 3756 Oral B - FDK Ni-MH battery-8469.jpg
+  https://commons.wikimedia.org/wiki/File:Braun_3756_Oral_B_-_FDK_Ni-MH_battery-8469.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; cropped or excerpted; reoriented
+- Andy Dingley: Oral-B toothbrush with TP3 screw head.jpg
+  https://commons.wikimedia.org/wiki/File:Oral-B_toothbrush_with_TP3_screw_head.jpg
+  CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ ; cropped or excerpted
+- Achiahe: Battery compartment.jpg
+  https://commons.wikimedia.org/wiki/File:Battery_compartment.jpg
+  CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ ; cropped, battery-powered comparison
+
+Primary sources used for narration (not footage):
+https://patents.google.com/patent/US20180041058A1/en
+https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.

@@ -1,0 +1,124 @@
+1
+00:00:00,120 --> 00:00:03,195
+A shampoo bottle bends when squeezed, releases thick liquid,
+
+2
+00:00:03,195 --> 00:00:06,270
+and often returns to shape when you let go.
+
+3
+00:00:06,589 --> 00:00:09,830
+This familiar container works without a separate mechanical pump.
+
+4
+00:00:09,830 --> 00:00:12,711
+Its flexible wall does most of the work.
+
+5
+00:00:13,030 --> 00:00:15,710
+A common bottle holds product and some air
+
+6
+00:00:15,710 --> 00:00:18,054
+inside a flexible shell with an opening.
+
+7
+00:00:18,373 --> 00:00:20,598
+The shell must hold the product securely,
+
+8
+00:00:20,598 --> 00:00:23,776
+yet remain flexible enough for the user to deform it.
+
+9
+00:00:24,095 --> 00:00:29,437
+Squeezing reduces internal space, increasing pressure while the opening is accessible.
+
+10
+00:00:29,757 --> 00:00:32,133
+The pressure difference pushes shampoo out;
+
+11
+00:00:32,133 --> 00:00:34,113
+gravity can assist when inverted.
+
+12
+00:00:34,433 --> 00:00:37,490
+Shampoo is often viscous, meaning it resists flow
+
+13
+00:00:37,490 --> 00:00:40,930
+through an opening more strongly than an easy-flowing liquid.
+
+14
+00:00:41,250 --> 00:00:44,146
+Opening shape and size affect the flow.
+
+15
+00:00:44,146 --> 00:00:48,284
+Packaging engineers match the cap design to the product's consistency.
+
+16
+00:00:48,603 --> 00:00:51,915
+Release the sides and elastic forces return the
+
+17
+00:00:51,915 --> 00:00:56,056
+plastic toward its previous shape, increasing the internal volume again.
+
+18
+00:00:56,375 --> 00:00:59,691
+Expansion lowers internal pressure, allowing air to flow
+
+19
+00:00:59,691 --> 00:01:01,350
+inward through the opening.
+
+20
+00:01:01,669 --> 00:01:05,020
+Returning air replaces the volume of product dispensed.
+
+21
+00:01:05,020 --> 00:01:09,208
+In some translucent bottles you can even see bubbles entering.
+
+22
+00:01:09,528 --> 00:01:12,685
+Some bottles use special valves to control air
+
+23
+00:01:12,685 --> 00:01:16,237
+or liquid. Others simply rely on the dispensing opening.
+
+24
+00:01:16,556 --> 00:01:19,290
+Many flexible bottles are blow moulded.
+
+25
+00:01:19,290 --> 00:01:23,846
+This authentic shampoo bottle base shows a characteristic manufacturing seam.
+
+26
+00:01:24,165 --> 00:01:27,588
+Shell material, thickness and geometry affect how easily
+
+27
+00:01:27,588 --> 00:01:31,010
+a bottle bends and recovers after repeated squeezing.
+
+28
+00:01:31,330 --> 00:01:36,322
+Rigid bottles and airless packaging sometimes use pumps or pistons instead.
+
+29
+00:01:36,641 --> 00:01:40,245
+The ordinary squeeze bottle is itself a pressure controller:
+
+30
+00:01:40,245 --> 00:01:42,648
+one flexible shell pushes product out,
+
+31
+00:01:42,648 --> 00:01:44,650
+then draws replacement air in.
+

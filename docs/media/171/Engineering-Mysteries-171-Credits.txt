@@ -1,0 +1,26 @@
+Engineering Mysteries 171 — How Zinc Protects Steel Even When Scratched
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+No rights-cleared live hot-dip factory footage verified. Genuine process photographs, actual microscopy and clearly labeled original explanatory animations are used instead.
+
+VISUAL SOURCES
+Galvanized surface.jpg, hot-dipped tie plate spangles — Splarka. Public domain.
+https://commons.wikimedia.org/wiki/File:Galvanized_surface.jpg
+Rust Macro.jpg, rust on steel — Goodthingfactory. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://commons.wikimedia.org/wiki/File:Rust_Macro.jpg
+The Hot Dip Galvanizing Process with workers.jpg, Bečej, Serbia, 2020 — Government of the Autonomous Province of Vojvodina. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ (VRT verified).
+https://commons.wikimedia.org/wiki/File:The_Hot_Dip_Galvanizing_Process_with_workers.jpg
+Hot-dip galvanization process.jpg, lifting metal from bath — jimpg2_2015. CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/ (Flickr reviewed).
+https://commons.wikimedia.org/wiki/File:Hot-dip_galvanization_process.jpg
+Figure 3a, SEM micrograph of cross-section of hot-dip galvanized 45 steel (cropped panel A preserving scale and labels) — Jun Cheng, Jian-hua Zhao, Jin-yong Zhang, Yu Guo, Ke He, Jing-Jing Shang-guan, Fu-lin Wen. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://doi.org/10.3390/ma12101651
+ECSC Financial report 1989 Echevarri hot-dip galvanizing line, steel strip emerges from zinc pot — European Coal and Steel Community; © European Union. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; EU attribution required.
+https://commons.wikimedia.org/wiki/File:ECSC_Financial_report_1989_Echevarri_hot-dip_galvanizing_line.jpg
+Hot dip galvanized buckle scaffolding.jpg — Fumikas Sagisavas. CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/.
+https://commons.wikimedia.org/wiki/File:Hot_dip_galvanized_buckle_scaffolding.jpg
+
+FACT SOURCES
+American Galvanizers Association, Batch Hot-Dip Galvanizing production process: https://galvanizeit.org/knowledgebase/article/batch-hot-dip-galvanizing-production-process
+American Galvanizers Association, Batch Hot-Dip Galvanizing, barrier and sacrificial protection: https://galvanizeit.org/corrosion/corrosion-protection/zinc-coatings/batch-hot-dip-galvanizing
+Cheng et al., Materials 2019, 12(10), 1651, section 3.1 and fig. 3a, DOI: https://doi.org/10.3390/ma12101651
+American Galvanizers Association, hot-dip galvanizing process and inspection: https://galvanizeit.org/hot-dip-galvanizing/hdg-process

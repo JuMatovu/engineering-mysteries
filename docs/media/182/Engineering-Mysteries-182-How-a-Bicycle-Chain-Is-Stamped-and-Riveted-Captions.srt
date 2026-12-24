@@ -1,0 +1,187 @@
+1
+00:00:00,120 --> 00:00:03,332
+A bicycle chain looks like a single
+
+2
+00:00:03,332 --> 00:00:05,627
+flexible strip. Actually, it contains
+
+3
+00:00:05,627 --> 00:00:07,921
+hundreds of carefully fitted metal
+
+4
+00:00:07,921 --> 00:00:08,380
+components.
+
+5
+00:00:08,702 --> 00:00:11,099
+Each repeating section has inner plates,
+
+6
+00:00:11,099 --> 00:00:13,895
+outer plates, pins and rollers that work
+
+7
+00:00:13,895 --> 00:00:14,294
+together.
+
+8
+00:00:14,616 --> 00:00:17,413
+The small side plates are precisely formed
+
+9
+00:00:17,413 --> 00:00:19,810
+from steel sheet, often using stamping
+
+10
+00:00:19,810 --> 00:00:20,210
+tools.
+
+11
+00:00:20,532 --> 00:00:23,175
+Punches form the holes that will hold the
+
+12
+00:00:23,175 --> 00:00:25,487
+pins, and cutters create the outline of
+
+13
+00:00:25,487 --> 00:00:26,148
+each plate.
+
+14
+00:00:26,470 --> 00:00:29,034
+That shape and hole spacing determine how
+
+15
+00:00:29,034 --> 00:00:31,597
+the parts fit and distribute the load.
+
+16
+00:00:31,919 --> 00:00:34,774
+Pins provide a pivot between links, while
+
+17
+00:00:34,774 --> 00:00:37,221
+rollers make contact with the bicycle's
+
+18
+00:00:37,221 --> 00:00:38,036
+sprocket teeth.
+
+19
+00:00:38,359 --> 00:00:41,239
+Many modern bicycle chains use a bushless
+
+20
+00:00:41,239 --> 00:00:44,120
+design, with formed collars on the inner
+
+21
+00:00:44,120 --> 00:00:44,531
+plates.
+
+22
+00:00:44,854 --> 00:00:47,592
+The collars support the rollers and create
+
+23
+00:00:47,592 --> 00:00:49,548
+bearing surfaces around the pins.
+
+24
+00:00:49,871 --> 00:00:52,448
+Components may be hardened and surface
+
+25
+00:00:52,448 --> 00:00:55,026
+treated to resist wear from repeated
+
+26
+00:00:55,026 --> 00:00:56,315
+movement under load.
+
+27
+00:00:56,637 --> 00:00:58,980
+During assembly, an inner link fits between
+
+28
+00:00:58,980 --> 00:01:00,987
+the plates of an outer link.
+
+29
+00:01:01,310 --> 00:01:03,802
+Pins are pressed through the holes, holding
+
+30
+00:01:03,802 --> 00:01:05,226
+the outer plates together.
+
+31
+00:01:05,549 --> 00:01:08,433
+The ends of the pins are riveted so
+
+32
+00:01:08,433 --> 00:01:10,236
+the plates remain securely connected.
+
+33
+00:01:10,558 --> 00:01:13,279
+This close view of a real rivet shows
+
+34
+00:01:13,279 --> 00:01:15,320
+how each joint is retained while
+
+35
+00:01:15,320 --> 00:01:17,360
+neighbouring links remain free to pivot.
+
+36
+00:01:17,683 --> 00:01:20,585
+The chain must flex around sprockets, so
+
+37
+00:01:20,585 --> 00:01:23,073
+the component fits and clearances are
+
+38
+00:01:23,073 --> 00:01:23,488
+critical.
+
+39
+00:01:23,810 --> 00:01:26,658
+Lubricant reduces friction and wear between
+
+40
+00:01:26,658 --> 00:01:29,507
+the moving bearing surfaces inside each
+
+41
+00:01:29,507 --> 00:01:29,982
+joint.
+
+42
+00:01:30,304 --> 00:01:32,898
+Manufacturers check that the assembled
+
+43
+00:01:32,898 --> 00:01:36,011
+chain meets its strength, dimension and
+
+44
+00:01:36,011 --> 00:01:37,048
+mobility requirements.
+
+45
+00:01:37,371 --> 00:01:40,606
+Every pedal stroke depends on a long series
+
+46
+00:01:40,606 --> 00:01:43,032
+of small precision joints working together
+
+47
+00:01:43,032 --> 00:01:44,649
+to transfer your power.

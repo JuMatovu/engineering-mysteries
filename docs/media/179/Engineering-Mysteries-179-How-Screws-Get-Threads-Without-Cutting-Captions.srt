@@ -1,0 +1,199 @@
+1
+00:00:00,120 --> 00:00:02,807
+Imagine making a screw's spiral without
+
+2
+00:00:02,807 --> 00:00:05,941
+cutting any metal away. Many fasteners are
+
+3
+00:00:05,941 --> 00:00:07,732
+manufactured exactly this way.
+
+4
+00:00:08,052 --> 00:00:10,289
+Rather than a finished threaded rod,
+
+5
+00:00:10,289 --> 00:00:12,525
+manufacturers start with a smooth metal
+
+6
+00:00:12,525 --> 00:00:12,898
+blank.
+
+7
+00:00:13,218 --> 00:00:15,703
+The head can be shaped separately, leaving
+
+8
+00:00:15,703 --> 00:00:18,188
+an unthreaded shaft ready for the next
+
+9
+00:00:18,188 --> 00:00:18,544
+operation.
+
+10
+00:00:18,864 --> 00:00:21,134
+Thread rolling uses hardened tools called
+
+11
+00:00:21,134 --> 00:00:23,783
+dies, which have the pattern of the
+
+12
+00:00:23,783 --> 00:00:24,540
+required thread.
+
+13
+00:00:24,860 --> 00:00:27,907
+A flat die arrangement places the blank
+
+14
+00:00:27,907 --> 00:00:30,083
+between two precisely shaped surfaces.
+
+15
+00:00:30,403 --> 00:00:33,191
+As one die moves relative to the other,
+
+16
+00:00:33,191 --> 00:00:35,282
+the blank rolls between them under
+
+17
+00:00:35,282 --> 00:00:35,631
+pressure.
+
+18
+00:00:35,951 --> 00:00:39,104
+The raised ridges on the dies indent the
+
+19
+00:00:39,104 --> 00:00:41,470
+surface and force surrounding material to
+
+20
+00:00:41,470 --> 00:00:42,258
+flow upward.
+
+21
+00:00:42,578 --> 00:00:45,193
+The material that was pushed out of a
+
+22
+00:00:45,193 --> 00:00:47,155
+groove becomes the raised crest alongside
+
+23
+00:00:47,155 --> 00:00:47,482
+it.
+
+24
+00:00:47,801 --> 00:00:50,397
+Because the workpiece is rolling, the
+
+25
+00:00:50,397 --> 00:00:52,559
+deformation continues around the blank,
+
+26
+00:00:52,559 --> 00:00:54,722
+creating a continuous helical thread.
+
+27
+00:00:55,042 --> 00:00:57,448
+Another machine design uses rotating
+
+28
+00:00:57,448 --> 00:01:00,816
+cylindrical dies to achieve the same basic
+
+29
+00:01:00,816 --> 00:01:01,297
+effect.
+
+30
+00:01:01,617 --> 00:01:04,424
+The starting diameter is smaller than the
+
+31
+00:01:04,424 --> 00:01:06,830
+finished outer diameter, because the metal
+
+32
+00:01:06,830 --> 00:01:07,632
+moves outward.
+
+33
+00:01:07,952 --> 00:01:10,586
+Unlike a cutting tool, a rolling die
+
+34
+00:01:10,586 --> 00:01:12,843
+doesn't generate chips by removing the
+
+35
+00:01:12,843 --> 00:01:13,595
+thread grooves.
+
+36
+00:01:13,915 --> 00:01:17,329
+Rolled threads can have a smooth finish and
+
+37
+00:01:17,329 --> 00:01:19,463
+improved fatigue performance in suitable
+
+38
+00:01:19,463 --> 00:01:19,890
+materials.
+
+39
+00:01:20,210 --> 00:01:22,542
+However, not every material or fastener
+
+40
+00:01:22,542 --> 00:01:25,651
+design can be rolled. Some are made by
+
+41
+00:01:25,651 --> 00:01:26,040
+cutting.
+
+42
+00:01:26,360 --> 00:01:28,519
+Manufacturers inspect the thread's shape,
+
+43
+00:01:28,519 --> 00:01:31,543
+pitch and diameter to ensure it fits
+
+44
+00:01:31,543 --> 00:01:31,974
+correctly.
+
+45
+00:01:32,294 --> 00:01:34,796
+Depending on the intended application, the
+
+46
+00:01:34,796 --> 00:01:37,715
+fastener may receive heat treatment or a
+
+47
+00:01:37,715 --> 00:01:38,549
+protective finish.
+
+48
+00:01:38,869 --> 00:01:41,438
+The next time you see a bolt, remember
+
+49
+00:01:41,438 --> 00:01:44,007
+its raised spiral may have been formed by
+
+50
+00:01:44,007 --> 00:01:44,649
+pressure alone.

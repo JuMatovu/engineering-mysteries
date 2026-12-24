@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:02,232
+Water can rinse some dirt away,
+
+2
+00:00:02,232 --> 00:00:03,993
+but grease often sticks stubbornly.
+
+3
+00:00:03,993 --> 00:00:06,105
+A little soap changes what happens.
+
+4
+00:00:06,426 --> 00:00:09,472
+In this real experiment, soap touches floating oil.
+
+5
+00:00:09,472 --> 00:00:11,375
+Notice the oily patch move.
+
+6
+00:00:11,696 --> 00:00:15,273
+Oil and water don't readily mix because their
+
+7
+00:00:15,273 --> 00:00:19,297
+molecules interact differently. Water strongly attracts other water molecules.
+
+8
+00:00:19,618 --> 00:00:23,967
+Soap molecules have a water-attracting head and an oil-attracting tail.
+
+9
+00:00:24,288 --> 00:00:27,337
+The tail interacts with oily material while its
+
+10
+00:00:27,337 --> 00:00:30,768
+head interacts with surrounding water. Soap has two roles.
+
+11
+00:00:31,088 --> 00:00:33,869
+At the boundary, soap molecules collect with tails
+
+12
+00:00:33,869 --> 00:00:36,996
+pointing toward oil and heads toward the watery side.
+
+13
+00:00:37,317 --> 00:00:40,526
+This reduces interfacial tension, making it easier to
+
+14
+00:00:40,526 --> 00:00:44,135
+break grease into small droplets when stirring or rubbing.
+
+15
+00:00:44,456 --> 00:00:47,784
+Surfactant molecules cluster into structures called micelles,
+
+16
+00:00:47,784 --> 00:00:52,062
+with water-attracting heads facing out and tails pointing inward.
+
+17
+00:00:52,383 --> 00:00:55,899
+These structures can carry oily material inside their
+
+18
+00:00:55,899 --> 00:00:59,854
+hydrophobic regions while remaining dispersed in the washing water.
+
+19
+00:01:00,174 --> 00:01:04,714
+Real washing combines rubbing, water and surfactants to detach grease.
+
+20
+00:01:05,035 --> 00:01:07,978
+During rinsing, water can carry dispersed material away
+
+21
+00:01:07,978 --> 00:01:11,290
+rather than leaving it as a sticky surface layer.
+
+22
+00:01:11,611 --> 00:01:15,364
+Soap and synthetic detergents can both act as surfactants,
+
+23
+00:01:15,364 --> 00:01:18,701
+though their chemistry and reactions with minerals differ.
+
+24
+00:01:19,022 --> 00:01:22,598
+In hard water, certain soap molecules react with
+
+25
+00:01:22,598 --> 00:01:27,069
+calcium or magnesium ions, forming insoluble material called soap scum.
+
+26
+00:01:27,389 --> 00:01:30,409
+Foam looks satisfying, but the amount of foam
+
+27
+00:01:30,409 --> 00:01:33,806
+alone does not indicate how effectively grease is removed.
+
+28
+00:01:34,127 --> 00:01:37,877
+Different cleaning products combine ingredients for specific tasks.
+
+29
+00:01:38,198 --> 00:01:40,475
+Soap does not make grease disappear.
+
+30
+00:01:40,475 --> 00:01:44,650
+It helps water remove material that ordinary water struggles to carry.
+
