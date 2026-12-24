@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 228,
+  "count": 234,
   "episodes": [
     {
       "number": 1,
@@ -15389,6 +15389,414 @@
       "sha256": "27074959a962a76e5d01911760b0b196e58e8cd402d884c1f48a75dd222294d6",
       "bytes": 45347802,
       "thumbnail": "media/228/Engineering-Mysteries-228-Thumbnail.jpg"
+    },
+    {
+      "number": 229,
+      "title": "How Kitchen Sponges Get Their Scrubbing Side",
+      "description": "The two sides of an ordinary scouring sponge have two very different jobs. A real urethane sponge microscope photo, authentic scouring pad macro image and dishwashing footage, combined with original diagrams, explain open foam, nonwoven fibres, resin, abrasive particles and lamination.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14282936,
+      "archive": "engineering-mysteries-archive-22",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Captions.srt",
+          "role": "captions",
+          "size": 3136,
+          "sha256": "794336f3befb5d962d19ca19743a91bcda4e234848072cc118b0482f173ea19c",
+          "episode": 229,
+          "zip_path": "229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Captions.srt",
+          "url": "media/229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Credits.txt",
+          "role": "credits",
+          "size": 1892,
+          "sha256": "79a927ac9405e860e2358d26028a9e2d80cf9fa61b45e7a12a652f77e8222991",
+          "episode": 229,
+          "zip_path": "229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Credits.txt",
+          "url": "media/229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 302776,
+          "sha256": "fea0c07bb848c7903a5605cce2d08a6b314357b75c0e69455a2219c6c67a1833",
+          "episode": 229,
+          "zip_path": "229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Thumbnail.jpg",
+          "url": "media/229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-YouTube.txt",
+          "role": "youtube",
+          "size": 2311,
+          "sha256": "1a16ac5b111e352985bd10079e52ea1b2f056a63032b8b1c413f3d48a104be61",
+          "episode": 229,
+          "zip_path": "229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-YouTube.txt",
+          "url": "media/229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side.mp4",
+          "role": "video",
+          "size": 13972821,
+          "sha256": "0a9a7979821560aa384efbc088b5f39cc2cc5c6aa538b0e807e59e0661cbac05",
+          "episode": 229,
+          "zip_path": "229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side.mp4",
+      "sha256": "0a9a7979821560aa384efbc088b5f39cc2cc5c6aa538b0e807e59e0661cbac05",
+      "bytes": 13972821,
+      "thumbnail": "media/229/Engineering-Mysteries-229-How-Kitchen-Sponges-Get-Their-Scrubbing-Side-Thumbnail.jpg"
+    },
+    {
+      "number": 230,
+      "title": "Why Your Refrigerator Door Closes With a Magnetic Seal",
+      "description": "A refrigerator door gasket uses compliant material and, on many models, a flexible magnetic strip to maintain contact around the cabinet. Genuine refrigerator footage, historic gasket manufacturing photography and diagrams show how the seal reduces heat and moisture exchange.",
+      "category": "Everyday Engineering Secrets",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33537563,
+      "archive": "engineering-mysteries-archive-22",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-230-Captions.srt",
+          "role": "captions",
+          "size": 2783,
+          "sha256": "85aa734347e747458d26b6b8ef9aa85777775b3e5fa3932a9c57e27e08b39f4c",
+          "episode": 230,
+          "zip_path": "230/Engineering-Mysteries-230-Captions.srt",
+          "url": "media/230/Engineering-Mysteries-230-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-230-Credits.txt",
+          "role": "credits",
+          "size": 2484,
+          "sha256": "252cfb534cfc33e0991c64668d5679c97545f7a909774aa719cca31e3677a1dd",
+          "episode": 230,
+          "zip_path": "230/Engineering-Mysteries-230-Credits.txt",
+          "url": "media/230/Engineering-Mysteries-230-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-230-Narration.txt",
+          "role": "narration",
+          "size": 1582,
+          "sha256": "772d161e4281d81b9d2607c8aa4ba6f25b7abcd22a05718e5a22b345ff938ee8",
+          "episode": 230,
+          "zip_path": "230/Engineering-Mysteries-230-Narration.txt",
+          "url": "media/230/Engineering-Mysteries-230-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-230-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 574931,
+          "sha256": "8d59f33ca5a69e609f5a0e10fbf812b6206ebd00a68e001473b0d272cb5bab5d",
+          "episode": 230,
+          "zip_path": "230/Engineering-Mysteries-230-Thumbnail.jpg",
+          "url": "media/230/Engineering-Mysteries-230-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-230-Why-Refrigerator-Doors-Have-Magnetic-Gaskets.mp4",
+          "role": "video",
+          "size": 32953256,
+          "sha256": "26beb1344ce712abc9811ba6b8bc8728af9682ddff74de2235a21a0f77cfbe26",
+          "episode": 230,
+          "zip_path": "230/Engineering-Mysteries-230-Why-Refrigerator-Doors-Have-Magnetic-Gaskets.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-230-Why-Refrigerator-Doors-Have-Magnetic-Gaskets.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-230-YouTube.txt",
+          "role": "youtube",
+          "size": 2527,
+          "sha256": "aab46009d693466d7a1f619ba53c67f58c6a93a84102be04dfbdce4dca3ae29f",
+          "episode": 230,
+          "zip_path": "230/Engineering-Mysteries-230-YouTube.txt",
+          "url": "media/230/Engineering-Mysteries-230-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-230-Why-Refrigerator-Doors-Have-Magnetic-Gaskets.mp4",
+      "sha256": "26beb1344ce712abc9811ba6b8bc8728af9682ddff74de2235a21a0f77cfbe26",
+      "bytes": 32953256,
+      "thumbnail": "media/230/Engineering-Mysteries-230-Thumbnail.jpg"
+    },
+    {
+      "number": 231,
+      "title": "How Traditional Brooms Are Made",
+      "description": "Authentic demonstrations of palm and dried plant broom making, plus separate broomgrass and broomcorn techniques.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28485492,
+      "archive": "engineering-mysteries-archive-22",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-231-Captions.srt",
+          "role": "captions",
+          "size": 2951,
+          "sha256": "ca2baeb84a710083f75594a48c8dc017561752303908a7831f85dee481829dfe",
+          "episode": 231,
+          "zip_path": "231/Engineering-Mysteries-231-Captions.srt",
+          "url": "media/231/Engineering-Mysteries-231-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-231-Credits.txt",
+          "role": "credits",
+          "size": 3469,
+          "sha256": "f6c313a09ceb70dca28a4049cbfd2852091ef7b98fae35a400037e063cf6134c",
+          "episode": 231,
+          "zip_path": "231/Engineering-Mysteries-231-Credits.txt",
+          "url": "media/231/Engineering-Mysteries-231-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-231-How-Traditional-Brooms-Are-Made.mp4",
+          "role": "video",
+          "size": 28149914,
+          "sha256": "95d4e960ad6331a7b73fb6adad6150d60b2f43da96e013280713bcab3274e0b8",
+          "episode": 231,
+          "zip_path": "231/Engineering-Mysteries-231-How-Traditional-Brooms-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-231-How-Traditional-Brooms-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-231-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 326938,
+          "sha256": "5cb3857d6936c75b349984aa78769e28d6aed48906c51a7a514d163c88b3e620",
+          "episode": 231,
+          "zip_path": "231/Engineering-Mysteries-231-Thumbnail.jpg",
+          "url": "media/231/Engineering-Mysteries-231-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-231-YouTube.txt",
+          "role": "youtube",
+          "size": 2220,
+          "sha256": "79702b8411c0c999d754880c5b85d77392129efb5eafbfbcce7cd13c6edd8414",
+          "episode": 231,
+          "zip_path": "231/Engineering-Mysteries-231-YouTube.txt",
+          "url": "media/231/Engineering-Mysteries-231-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-231-How-Traditional-Brooms-Are-Made.mp4",
+      "sha256": "95d4e960ad6331a7b73fb6adad6150d60b2f43da96e013280713bcab3274e0b8",
+      "bytes": 28149914,
+      "thumbnail": "media/231/Engineering-Mysteries-231-Thumbnail.jpg"
+    },
+    {
+      "number": 232,
+      "title": "How Coconut Husks Become Coir Mats and Rope",
+      "description": "Discover the natural coir fibre between a coconut's outer covering and shell. Authentic photographs of coir industries and rope spinning in Kerala, real Odisha coir toy craft footage, and labeled diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 34486746,
+      "archive": "engineering-mysteries-archive-22",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-232-Captions.srt",
+          "role": "captions",
+          "size": 2557,
+          "sha256": "59d217947619346b9f4321ae06b30ff79b8be6fb4a13ab6f15253654e615a10c",
+          "episode": 232,
+          "zip_path": "232/Engineering-Mysteries-232-Captions.srt",
+          "url": "media/232/Engineering-Mysteries-232-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-232-Credits.txt",
+          "role": "credits",
+          "size": 3785,
+          "sha256": "253b3aa1a43310b5b93c8c6bde26ae17bbcd2beb3e0c21ae1a96e2c56b16d0b8",
+          "episode": 232,
+          "zip_path": "232/Engineering-Mysteries-232-Credits.txt",
+          "url": "media/232/Engineering-Mysteries-232-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-232-How-Coconut-Husks-Become-Coir.mp4",
+          "role": "video",
+          "size": 33583504,
+          "sha256": "28bcac4d15a32e130533494fa2029994f10f91134dc65d93088e13256a3b6618",
+          "episode": 232,
+          "zip_path": "232/Engineering-Mysteries-232-How-Coconut-Husks-Become-Coir.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-232-How-Coconut-Husks-Become-Coir.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-232-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 893220,
+          "sha256": "384a24aa3113281ae9c7c54720d8ed43d2674e849a750635167857a89ec13311",
+          "episode": 232,
+          "zip_path": "232/Engineering-Mysteries-232-Thumbnail.jpg",
+          "url": "media/232/Engineering-Mysteries-232-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-232-YouTube.txt",
+          "role": "youtube",
+          "size": 3680,
+          "sha256": "703a2eb82a82c3ed703e0e3ced38315395f6a5f4a2618bdc795227f76180aa76",
+          "episode": 232,
+          "zip_path": "232/Engineering-Mysteries-232-YouTube.txt",
+          "url": "media/232/Engineering-Mysteries-232-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-232-How-Coconut-Husks-Become-Coir.mp4",
+      "sha256": "28bcac4d15a32e130533494fa2029994f10f91134dc65d93088e13256a3b6618",
+      "bytes": 33583504,
+      "thumbnail": "media/232/Engineering-Mysteries-232-Thumbnail.jpg"
+    },
+    {
+      "number": 233,
+      "title": "How Cut-and-Polished Combs Are Made",
+      "description": "Explore a distinct process in which cellulose acetate sheets become sawn, shaped and polished combs.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13382418,
+      "archive": "engineering-mysteries-archive-22",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-233-Captions.srt",
+          "role": "captions",
+          "size": 2955,
+          "sha256": "992d7ab1c1399f325d11e5f7bce588300a3eac9e053230724f73f4cbf04890b2",
+          "episode": 233,
+          "zip_path": "233/Engineering-Mysteries-233-Captions.srt",
+          "url": "media/233/Engineering-Mysteries-233-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-233-Credits.txt",
+          "role": "credits",
+          "size": 3146,
+          "sha256": "69c8ec949d53bd62d8865be6ef799b752833c4d2caad0c63c166e80dc2bce20d",
+          "episode": 233,
+          "zip_path": "233/Engineering-Mysteries-233-Credits.txt",
+          "url": "media/233/Engineering-Mysteries-233-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-233-How-Plastic-Combs-Are-Made.mp4",
+          "role": "video",
+          "size": 13028796,
+          "sha256": "c980c63d3971a4f8718b7973cc8a80e8a118b3f4e075c66a17b0d2017bb3d2e8",
+          "episode": 233,
+          "zip_path": "233/Engineering-Mysteries-233-How-Plastic-Combs-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-233-How-Plastic-Combs-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-233-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 345452,
+          "sha256": "c99c2abfce088d7fe42e4d757dc1bd378d8ea6fee497c082af5969259c7cf76b",
+          "episode": 233,
+          "zip_path": "233/Engineering-Mysteries-233-Thumbnail.jpg",
+          "url": "media/233/Engineering-Mysteries-233-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-233-YouTube.txt",
+          "role": "youtube",
+          "size": 2069,
+          "sha256": "83f978f6feeeb6e30a62644d1f6a79be13d03adbfa89b1c0ac03d531ccfa2baa",
+          "episode": 233,
+          "zip_path": "233/Engineering-Mysteries-233-YouTube.txt",
+          "url": "media/233/Engineering-Mysteries-233-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-233-How-Plastic-Combs-Are-Made.mp4",
+      "sha256": "c980c63d3971a4f8718b7973cc8a80e8a118b3f4e075c66a17b0d2017bb3d2e8",
+      "bytes": 13028796,
+      "thumbnail": "media/233/Engineering-Mysteries-233-Thumbnail.jpg"
+    },
+    {
+      "number": 234,
+      "title": "How Can Coconut Shells Become Activated Carbon?",
+      "description": "The hard coconut shell, not the outer coir fibre, can be transformed into a carbon-rich material with a large porous internal surface. Genuine coconut shells, actual coconut-shell activated carbon research SEM, and authentic carbon filter cutaway, carbon forms, industrial unit and dye comparison. No DIY recipe or claims of water safety; process shown conceptually.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18708618,
+      "archive": "engineering-mysteries-archive-22",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-234-Captions.srt",
+          "role": "captions",
+          "size": 2738,
+          "sha256": "072e13a542dcf4dac99bb6b161a4f114a4b8739cb2a9c2d69482040168b701d1",
+          "episode": 234,
+          "zip_path": "234/Engineering-Mysteries-234-Captions.srt",
+          "url": "media/234/Engineering-Mysteries-234-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-234-Credits.txt",
+          "role": "credits",
+          "size": 2420,
+          "sha256": "e0055a0f61774db0131ba4684b2b057a6dd497a75fccde2f57ae65e819d05f6e",
+          "episode": 234,
+          "zip_path": "234/Engineering-Mysteries-234-Credits.txt",
+          "url": "media/234/Engineering-Mysteries-234-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-234-How-Coconut-Shells-Become-Activated-Carbon.mp4",
+          "role": "video",
+          "size": 18192734,
+          "sha256": "9c3862e9ca177a66b97d5fefd72c3478dd208c8652b7a88c358faa5a2560be77",
+          "episode": 234,
+          "zip_path": "234/Engineering-Mysteries-234-How-Coconut-Shells-Become-Activated-Carbon.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-234-How-Coconut-Shells-Become-Activated-Carbon.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-234-Narration.txt",
+          "role": "narration",
+          "size": 1851,
+          "sha256": "ead48349beb2fade79ef99ced0dd236d53c691419d80cf1800dd75c24358dbe4",
+          "episode": 234,
+          "zip_path": "234/Engineering-Mysteries-234-Narration.txt",
+          "url": "media/234/Engineering-Mysteries-234-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-234-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 506454,
+          "sha256": "eb54e60101b7c5123528c192257ba08e26603b16d8d9aa2fa73ce5bd1276b2cb",
+          "episode": 234,
+          "zip_path": "234/Engineering-Mysteries-234-Thumbnail.jpg",
+          "url": "media/234/Engineering-Mysteries-234-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-234-YouTube.txt",
+          "role": "youtube",
+          "size": 2421,
+          "sha256": "2b55c68be8e681ed4171326ef6003ee972be1c7e7080f0829477ce81c5165ff1",
+          "episode": 234,
+          "zip_path": "234/Engineering-Mysteries-234-YouTube.txt",
+          "url": "media/234/Engineering-Mysteries-234-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-234-How-Coconut-Shells-Become-Activated-Carbon.mp4",
+      "sha256": "9c3862e9ca177a66b97d5fefd72c3478dd208c8652b7a88c358faa5a2560be77",
+      "bytes": 18192734,
+      "thumbnail": "media/234/Engineering-Mysteries-234-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -15912,6 +16320,26 @@
         226,
         227,
         228
+      ]
+    },
+    {
+      "number": 22,
+      "repo": "engineering-mysteries-archive-22",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-22.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-22/releases/download/archive-v1/Engineering-Mysteries-Archive-22.zip",
+      "zip_sha256": "b1fcef32f547f14308e995d27cfd9e9ac0c5e00c0459973e3a6da2c2b03de448",
+      "zip_bytes": 142913424,
+      "source_bytes": 142883773,
+      "release_bytes": 282794449,
+      "files": 32,
+      "episodes": [
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
       ]
     }
   ]
