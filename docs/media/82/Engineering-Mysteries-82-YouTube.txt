@@ -1,0 +1,31 @@
+How Digital Scales Feel Weight | Engineering Mysteries #82
+
+How does a digital scale turn the weight of fruit into a number? Many scales transfer the load from their platform to a sensor called a load cell. Here is an actual research load cell with sensing elements attached to its structure.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — How Digital Scales Feel Weight
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+
+Narration-only audio mix; original source audio is muted, and no music or recreated environmental sound is used.
+Weighing Food For Exact Serving — Sergio Alejandro Ubilla Narvaez — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/weighing-food-for-exact-serving-2948582/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Figure 14, photographed strain-gauge load-cell prototype showing active and dummy gauges — Omar Sabah Al-Dahiree et al. (2022) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/s22197508
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Force transducer calibration at NIST — NIST — US Government public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+Source: https://www.nist.gov/image/kevincelljpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Using a Digital Scale in Minimalist Kitchen Setting — Anh Nguyen — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/using-a-digital-scale-in-minimalist-kitchen-setting-33050658/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Figure 15, photographed strain-gauge load cell test setup — Omar Sabah Al-Dahiree et al. (2022) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/s22197508
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Factual sources:
+https://sea.omega.com/my/technical-learning/sensor-theory-of-operation.html
+https://sea.omega.com/prodinfo/loadcells.html
+https://www.nist.gov/programs-projects/calibration-force-transducers
+https://doi.org/10.3390/s22197508

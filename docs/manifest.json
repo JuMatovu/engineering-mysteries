@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 77,
+  "count": 87,
   "episodes": [
     {
       "number": 1,
@@ -5151,6 +5151,665 @@
       "video": "https://github.com/JuMatovu/engineering-mysteries-archive-08/releases/download/archive-v1/Engineering-Mysteries-77-How-Clay-Becomes-Ceramic-Tiles.mp4",
       "sha256": "ec7ae9cb1f4e4105d5b268c99b41069247172f1abda57eaf7f12a08215d4d788",
       "bytes": 8720019
+    },
+    {
+      "number": 78,
+      "title": "How Pencils Are Really Made",
+      "description": "A writing pencil contains graphite, not metallic lead. Graphite and clay form the pencil core. Learn the science with real footage and original animated diagrams.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 4913734,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Captions.srt",
+          "role": "captions",
+          "size": 1584,
+          "sha256": "1356f7e3d028e66921f1149b058fff536cf4fd7bf334108ed6e534e38ae681a8",
+          "episode": 78,
+          "zip_path": "78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Captions.srt",
+          "url": "media/78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Credits.txt",
+          "role": "credits",
+          "size": 1753,
+          "sha256": "8caf22f50e1b21ea603f7af0c307cc10471e24d119b57b4e9c22aa5218203652",
+          "episode": 78,
+          "zip_path": "78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Credits.txt",
+          "url": "media/78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 352601,
+          "sha256": "6ccbeb2283ad0f493f970f841f228f90b3b953ee2d0c6621ad3300acffeeaf6c",
+          "episode": 78,
+          "zip_path": "78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Thumbnail.jpg",
+          "url": "media/78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-78-How-Pencils-Are-Really-Made-YouTube.txt",
+          "role": "youtube",
+          "size": 2091,
+          "sha256": "2edbdd4dddd54d93eba17f7bc09aea6a07d55c15a69cc865bba6667de0f03f93",
+          "episode": 78,
+          "zip_path": "78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-YouTube.txt",
+          "url": "media/78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-78-How-Pencils-Are-Really-Made.mp4",
+          "role": "video",
+          "size": 4555705,
+          "sha256": "4b7e29d049428ee172a47e954da4d835e3d5d4b16a3d9f2585585a39500a3cce",
+          "episode": 78,
+          "zip_path": "78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-78-How-Pencils-Are-Really-Made.mp4"
+        }
+      ],
+      "thumbnail": "media/78/Engineering-Mysteries-78-How-Pencils-Are-Really-Made-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-78-How-Pencils-Are-Really-Made.mp4",
+      "sha256": "4b7e29d049428ee172a47e954da4d835e3d5d4b16a3d9f2585585a39500a3cce",
+      "bytes": 4555705
+    },
+    {
+      "number": 79,
+      "title": "How Glass Becomes Optical Fiber",
+      "description": "A tiny strand of glass can carry information as pulses of light. It starts with a larger glass cylinder called a preform. For conventional fiber, glass compositions give the core and cladding different refractive indices.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7071301,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-79-Captions.srt",
+          "role": "captions",
+          "size": 1365,
+          "sha256": "4e85320ec71fa7ea3ddf366c032458452efbada522ab782ae22a6afce956d481",
+          "episode": 79,
+          "zip_path": "79/Engineering-Mysteries-79-Captions.srt",
+          "url": "media/79/Engineering-Mysteries-79-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-79-Credits.txt",
+          "role": "credits",
+          "size": 2435,
+          "sha256": "5009665d53f9adb01f9d14f553eb10e131493328587db1c7796f7ae78120d800",
+          "episode": 79,
+          "zip_path": "79/Engineering-Mysteries-79-Credits.txt",
+          "url": "media/79/Engineering-Mysteries-79-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-79-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 418601,
+          "sha256": "a0db0e9e880f9f997a77aec17ee777caca0dec37b0e81ddf38fa0850d203869d",
+          "episode": 79,
+          "zip_path": "79/Engineering-Mysteries-79-Thumbnail.jpg",
+          "url": "media/79/Engineering-Mysteries-79-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-79-YouTube.txt",
+          "role": "youtube",
+          "size": 2774,
+          "sha256": "8477a9d4f2a3d17100ec7d55eab48473deefdaca24440c042e073fc96e5fb7df",
+          "episode": 79,
+          "zip_path": "79/Engineering-Mysteries-79-YouTube.txt",
+          "url": "media/79/Engineering-Mysteries-79-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-79.mp4",
+          "role": "video",
+          "size": 6646126,
+          "sha256": "c82d84a462fa77d7d8d071584a936e59d0930373e565cdf11e1b42dc1fd9f8ed",
+          "episode": 79,
+          "zip_path": "79/Engineering-Mysteries-79.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-79.mp4"
+        }
+      ],
+      "thumbnail": "media/79/Engineering-Mysteries-79-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-79.mp4",
+      "sha256": "c82d84a462fa77d7d8d071584a936e59d0930373e565cdf11e1b42dc1fd9f8ed",
+      "bytes": 6646126
+    },
+    {
+      "number": 80,
+      "title": "How OLED Screens Make Their Own Light",
+      "description": "This flexible display is built from tiny light emitting devices, not a separate backlight. Fabricating thin electronic layers demands precise control of particles and materials. An active matrix display uses tiny transistors to control individual pixel circuits.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 5860210,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-80-Captions.srt",
+          "role": "captions",
+          "size": 1440,
+          "sha256": "8cb89bc15961c556a8bf54f71a2bd49fa5bde93a756cb7ca03ac1694fb0f11eb",
+          "episode": 80,
+          "zip_path": "80/Engineering-Mysteries-80-Captions.srt",
+          "url": "media/80/Engineering-Mysteries-80-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-80-Credits.txt",
+          "role": "credits",
+          "size": 2183,
+          "sha256": "635850295eb8f07579eec063f8c9291e28cf1dbab0c80145b748c44fc05b6c65",
+          "episode": 80,
+          "zip_path": "80/Engineering-Mysteries-80-Credits.txt",
+          "url": "media/80/Engineering-Mysteries-80-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-80-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 395446,
+          "sha256": "88efee201aad3079d0ce2d2ef2fc3fd30d796a9bcdc519adc8bb0843df498aef",
+          "episode": 80,
+          "zip_path": "80/Engineering-Mysteries-80-Thumbnail.jpg",
+          "url": "media/80/Engineering-Mysteries-80-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-80-YouTube.txt",
+          "role": "youtube",
+          "size": 2569,
+          "sha256": "b3e23e01b70f0e0fb9bb1ed544cfe5515d3896dee3f0748c799aa371117434a2",
+          "episode": 80,
+          "zip_path": "80/Engineering-Mysteries-80-YouTube.txt",
+          "url": "media/80/Engineering-Mysteries-80-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-80.mp4",
+          "role": "video",
+          "size": 5458572,
+          "sha256": "0e0cb2503dd5b3eeeaac67c073280b50f1b7bf5e97c30a87c72b86889faa8bee",
+          "episode": 80,
+          "zip_path": "80/Engineering-Mysteries-80.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-80.mp4"
+        }
+      ],
+      "thumbnail": "media/80/Engineering-Mysteries-80-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-80.mp4",
+      "sha256": "0e0cb2503dd5b3eeeaac67c073280b50f1b7bf5e97c30a87c72b86889faa8bee",
+      "bytes": 5458572
+    },
+    {
+      "number": 81,
+      "title": "How a Barcode Scanner Reads Black and White",
+      "description": "How can a machine recognise a product using only a few black lines? A standard retail barcode usually identifies the product, rather than containing its price. In a laser scanner, moving optics sweep a beam across the barcode.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6846660,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-81-Captions.srt",
+          "role": "captions",
+          "size": 1383,
+          "sha256": "b01b7bf23022c4756599847e9dbf25b1f0089f374948f7d71db53b4fdf724695",
+          "episode": 81,
+          "zip_path": "81/Engineering-Mysteries-81-Captions.srt",
+          "url": "media/81/Engineering-Mysteries-81-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-81-Credits.txt",
+          "role": "credits",
+          "size": 1611,
+          "sha256": "f47f2b0f8402b5325e936165ad557f9801f3d0caea1fde88f9a4afe81af96bfd",
+          "episode": 81,
+          "zip_path": "81/Engineering-Mysteries-81-Credits.txt",
+          "url": "media/81/Engineering-Mysteries-81-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-81-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 318857,
+          "sha256": "b174ad07c880c8296b7ceef5d34f8bc2c6255e212ecaae3bf51a7c0472714111",
+          "episode": 81,
+          "zip_path": "81/Engineering-Mysteries-81-Thumbnail.jpg",
+          "url": "media/81/Engineering-Mysteries-81-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-81-YouTube.txt",
+          "role": "youtube",
+          "size": 1969,
+          "sha256": "4f3a531f4e4a0eaf2068af9070c685ad9e78f5acf09ccf85bbce9cbbfce9f1d1",
+          "episode": 81,
+          "zip_path": "81/Engineering-Mysteries-81-YouTube.txt",
+          "url": "media/81/Engineering-Mysteries-81-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-81.mp4",
+          "role": "video",
+          "size": 6522840,
+          "sha256": "9ba762c7f52e91e69b8e8ae9b0d429066df81438713fe842610e881bdcc1b1e8",
+          "episode": 81,
+          "zip_path": "81/Engineering-Mysteries-81.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-81.mp4"
+        }
+      ],
+      "thumbnail": "media/81/Engineering-Mysteries-81-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-81.mp4",
+      "sha256": "9ba762c7f52e91e69b8e8ae9b0d429066df81438713fe842610e881bdcc1b1e8",
+      "bytes": 6522840
+    },
+    {
+      "number": 82,
+      "title": "How Digital Scales Feel Weight",
+      "description": "How does a digital scale turn the weight of fruit into a number? Many scales transfer the load from their platform to a sensor called a load cell. Here is an actual research load cell with sensing elements attached to its structure.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 4758404,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-82-Captions.srt",
+          "role": "captions",
+          "size": 1420,
+          "sha256": "17c2ef80d5c47925a1b894b9175edbacf10247885ae976aebb6e83a67e9115a9",
+          "episode": 82,
+          "zip_path": "82/Engineering-Mysteries-82-Captions.srt",
+          "url": "media/82/Engineering-Mysteries-82-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-82-Credits.txt",
+          "role": "credits",
+          "size": 2125,
+          "sha256": "05d68e309a9cf51530b017dd2f774769e112488a14b42471c241b051b5338e35",
+          "episode": 82,
+          "zip_path": "82/Engineering-Mysteries-82-Credits.txt",
+          "url": "media/82/Engineering-Mysteries-82-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-82-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 309215,
+          "sha256": "afbb71e3018df0a7b9ba826027d9b83f53715878607f5bdf7a114f6d9b12afe0",
+          "episode": 82,
+          "zip_path": "82/Engineering-Mysteries-82-Thumbnail.jpg",
+          "url": "media/82/Engineering-Mysteries-82-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-82-YouTube.txt",
+          "role": "youtube",
+          "size": 2475,
+          "sha256": "98b750f7533c88fb4f0dad4afbbd2ee7dd69512f15e7fcf7c9a334c6db180f31",
+          "episode": 82,
+          "zip_path": "82/Engineering-Mysteries-82-YouTube.txt",
+          "url": "media/82/Engineering-Mysteries-82-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-82.mp4",
+          "role": "video",
+          "size": 4443169,
+          "sha256": "d28a13e8ed51afdc79f8b26fab0e32bbf293c48c81ae7b33e9fa9ef691a76eb7",
+          "episode": 82,
+          "zip_path": "82/Engineering-Mysteries-82.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-82.mp4"
+        }
+      ],
+      "thumbnail": "media/82/Engineering-Mysteries-82-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-82.mp4",
+      "sha256": "d28a13e8ed51afdc79f8b26fab0e32bbf293c48c81ae7b33e9fa9ef691a76eb7",
+      "bytes": 4443169
+    },
+    {
+      "number": 83,
+      "title": "How Does a Camera Steady a Shaky Picture?",
+      "description": "Optical stabilization can counteract small camera movements. Real demonstration of stabilization’s effect.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6860305,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-83-Captions.srt",
+          "role": "captions",
+          "size": 1477,
+          "sha256": "10aaa60bd2de330ab2292491c19e3424a917dfbf991b9e9ee6ea11a39fa9214e",
+          "episode": 83,
+          "zip_path": "83/Engineering-Mysteries-83-Captions.srt",
+          "url": "media/83/Engineering-Mysteries-83-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-83-Credits.txt",
+          "role": "credits",
+          "size": 1910,
+          "sha256": "de0ebfac455fa3fc4ff8da6625ca352d0ab6786b5f0c965fa60c39889edcaa68",
+          "episode": 83,
+          "zip_path": "83/Engineering-Mysteries-83-Credits.txt",
+          "url": "media/83/Engineering-Mysteries-83-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-83-How-Cameras-Steady-Shaky-Footage.mp4",
+          "role": "video",
+          "size": 6496006,
+          "sha256": "63435c726b5f01ad88c3c9c49e6acfae387660565fe3e307692d4bf4c4d47ed3",
+          "episode": 83,
+          "zip_path": "83/Engineering-Mysteries-83-How-Cameras-Steady-Shaky-Footage.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-83-How-Cameras-Steady-Shaky-Footage.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-83-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 358646,
+          "sha256": "6b7213a0f6a0e6fbeeb72902929701cdaa84b8e2ca34b89e7662d1b0e2133da0",
+          "episode": 83,
+          "zip_path": "83/Engineering-Mysteries-83-Thumbnail.jpg",
+          "url": "media/83/Engineering-Mysteries-83-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-83-YouTube.txt",
+          "role": "youtube",
+          "size": 2266,
+          "sha256": "2d9b96bad888c139abffd9ca386c8eb43695359147fe181aa8b2b79ecd439b7a",
+          "episode": 83,
+          "zip_path": "83/Engineering-Mysteries-83-YouTube.txt",
+          "url": "media/83/Engineering-Mysteries-83-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-83-How-Cameras-Steady-Shaky-Footage.mp4",
+      "sha256": "63435c726b5f01ad88c3c9c49e6acfae387660565fe3e307692d4bf4c4d47ed3",
+      "bytes": 6496006,
+      "thumbnail": "media/83/Engineering-Mysteries-83-Thumbnail.jpg"
+    },
+    {
+      "number": 84,
+      "title": "Why Does This Building Have Two Glass Walls?",
+      "description": "One Angel Square has a double-skin glass facade. A controlled second skin can reduce heating and cooling demand.",
+      "category": "Structures",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9593705,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-84-Captions.srt",
+          "role": "captions",
+          "size": 1535,
+          "sha256": "fbd8cfb755a8d7f1892c24381be72a0a80103ec3aa26a55864c39d0cb11c0827",
+          "episode": 84,
+          "zip_path": "84/Engineering-Mysteries-84-Captions.srt",
+          "url": "media/84/Engineering-Mysteries-84-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-84-Credits.txt",
+          "role": "credits",
+          "size": 2383,
+          "sha256": "9e07ac53fc4643bd70495d02ee8942f588434dcfb44c9f5d4e472b89fbd560a6",
+          "episode": 84,
+          "zip_path": "84/Engineering-Mysteries-84-Credits.txt",
+          "url": "media/84/Engineering-Mysteries-84-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-84-The-Building-With-Two-Glass-Walls.mp4",
+          "role": "video",
+          "size": 9169072,
+          "sha256": "e63ac253e420a63186050e02f76ea2fbd2754f43da8d20f48e201478629eefaf",
+          "episode": 84,
+          "zip_path": "84/Engineering-Mysteries-84-The-Building-With-Two-Glass-Walls.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-84-The-Building-With-Two-Glass-Walls.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-84-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 417969,
+          "sha256": "7552105705d913fa0b596fd026b19dfec0405e758111404e85409a78620a03ce",
+          "episode": 84,
+          "zip_path": "84/Engineering-Mysteries-84-Thumbnail.jpg",
+          "url": "media/84/Engineering-Mysteries-84-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-84-YouTube.txt",
+          "role": "youtube",
+          "size": 2746,
+          "sha256": "5aa9edcc38bc5d4a52a8a09597e98142815b353c2775c0b0d6fb9e4c503cc5d8",
+          "episode": 84,
+          "zip_path": "84/Engineering-Mysteries-84-YouTube.txt",
+          "url": "media/84/Engineering-Mysteries-84-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-84-The-Building-With-Two-Glass-Walls.mp4",
+      "sha256": "e63ac253e420a63186050e02f76ea2fbd2754f43da8d20f48e201478629eefaf",
+      "bytes": 9169072,
+      "thumbnail": "media/84/Engineering-Mysteries-84-Thumbnail.jpg"
+    },
+    {
+      "number": 85,
+      "title": "Why Does the Plate Inside a Microwave Spin?",
+      "description": "The glass plate helps even out heating. Moving the food helps average the heating.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7250485,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-85-Captions.srt",
+          "role": "captions",
+          "size": 1521,
+          "sha256": "9ccf1a23cd43e0409fba4ce9a0ba28bf77912e69b855c5373ae04be10ae7bdea",
+          "episode": 85,
+          "zip_path": "85/Engineering-Mysteries-85-Captions.srt",
+          "url": "media/85/Engineering-Mysteries-85-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-85-Credits.txt",
+          "role": "credits",
+          "size": 1892,
+          "sha256": "71b4af89d80e14d1aa696edb6060283034bcc28c41b0112ff2fcd6d0f17f2df4",
+          "episode": 85,
+          "zip_path": "85/Engineering-Mysteries-85-Credits.txt",
+          "url": "media/85/Engineering-Mysteries-85-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-85-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 359175,
+          "sha256": "18dce37ff68e691bc9b4c8cfe2561d9b60e61b16ed4241b50972b4396b251be1",
+          "episode": 85,
+          "zip_path": "85/Engineering-Mysteries-85-Thumbnail.jpg",
+          "url": "media/85/Engineering-Mysteries-85-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-85-Why-Microwave-Plates-Spin.mp4",
+          "role": "video",
+          "size": 6885673,
+          "sha256": "9531692b38218bf61ab2ddf6352aa0c2014e3ed49be6fc1465a60f16f3b1b61a",
+          "episode": 85,
+          "zip_path": "85/Engineering-Mysteries-85-Why-Microwave-Plates-Spin.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-85-Why-Microwave-Plates-Spin.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-85-YouTube.txt",
+          "role": "youtube",
+          "size": 2224,
+          "sha256": "8a27d00e2e8741efd34f686f989834844f22d710dcbd9391f52f39cdbc2005bd",
+          "episode": 85,
+          "zip_path": "85/Engineering-Mysteries-85-YouTube.txt",
+          "url": "media/85/Engineering-Mysteries-85-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/85/Engineering-Mysteries-85-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-85-Why-Microwave-Plates-Spin.mp4",
+      "sha256": "9531692b38218bf61ab2ddf6352aa0c2014e3ed49be6fc1465a60f16f3b1b61a",
+      "bytes": 6885673
+    },
+    {
+      "number": 86,
+      "title": "How Does Induction Heat Metal Without Fire?",
+      "description": "Actual research photograph of induction-heated metal. Changing magnetism can transfer energy into metal.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 5470185,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-86-Captions.srt",
+          "role": "captions",
+          "size": 1507,
+          "sha256": "04d4ac4d9281460b97544193e746985bb6212f74fa790cf8e345b5d5066d9f30",
+          "episode": 86,
+          "zip_path": "86/Engineering-Mysteries-86-Captions.srt",
+          "url": "media/86/Engineering-Mysteries-86-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-86-Credits.txt",
+          "role": "credits",
+          "size": 2330,
+          "sha256": "022f0a043daa579878b840940aaa58eaa976806786401808b943e0ac8306e462",
+          "episode": 86,
+          "zip_path": "86/Engineering-Mysteries-86-Credits.txt",
+          "url": "media/86/Engineering-Mysteries-86-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-86-How-Induction-Heats-Metal-Without-Fire.mp4",
+          "role": "video",
+          "size": 5190365,
+          "sha256": "809af24259bed64258031192b812bc58e2257fa0973a41d62c5a1bbf870af358",
+          "episode": 86,
+          "zip_path": "86/Engineering-Mysteries-86-How-Induction-Heats-Metal-Without-Fire.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-86-How-Induction-Heats-Metal-Without-Fire.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-86-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 273299,
+          "sha256": "0e048be6fa47851d38ce4b14e8ae7b50c8b95ea7c920f2e933d4ba882d0f2989",
+          "episode": 86,
+          "zip_path": "86/Engineering-Mysteries-86-Thumbnail.jpg",
+          "url": "media/86/Engineering-Mysteries-86-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-86-YouTube.txt",
+          "role": "youtube",
+          "size": 2684,
+          "sha256": "3dadbe33169332f9635fe3060c244922ddaf21d0b08c3062fe12b58352b706c0",
+          "episode": 86,
+          "zip_path": "86/Engineering-Mysteries-86-YouTube.txt",
+          "url": "media/86/Engineering-Mysteries-86-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-86-How-Induction-Heats-Metal-Without-Fire.mp4",
+      "sha256": "809af24259bed64258031192b812bc58e2257fa0973a41d62c5a1bbf870af358",
+      "bytes": 5190365,
+      "thumbnail": "media/86/Engineering-Mysteries-86-Thumbnail.jpg"
+    },
+    {
+      "number": 87,
+      "title": "Why Your Fridge Is Hot on the Outside",
+      "description": "Your fridge keeps food cold, but its outside can be warm. Where does the heat go? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 4980404,
+      "archive": "engineering-mysteries-archive-09",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-87-Captions.srt",
+          "role": "captions",
+          "size": 1485,
+          "sha256": "bbb91c0126667bc34e01ac8d1d2eac4bfca15c92ca0e81c106a84cfa7a971b25",
+          "episode": 87,
+          "zip_path": "87/Engineering-Mysteries-87-Captions.srt",
+          "url": "media/87/Engineering-Mysteries-87-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-87-Credits.txt",
+          "role": "credits",
+          "size": 1928,
+          "sha256": "0478f9d2f548e9a8dea15afb156b4b65820e404f8ba28f3ec4a17771e27ac4cc",
+          "episode": 87,
+          "zip_path": "87/Engineering-Mysteries-87-Credits.txt",
+          "url": "media/87/Engineering-Mysteries-87-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-87-Narration.txt",
+          "role": "narration",
+          "size": 1229,
+          "sha256": "978548f0677f462e0bbd2cfa03631f79b0b56c4948ed5a9c6fa795971bf77b8b",
+          "episode": 87,
+          "zip_path": "87/Engineering-Mysteries-87-Narration.txt",
+          "url": "media/87/Engineering-Mysteries-87-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-87-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 355345,
+          "sha256": "e0df56a9f468e52da011450a48d9aedd110ab34f7b0a3f4dbb26b9b59c89cc90",
+          "episode": 87,
+          "zip_path": "87/Engineering-Mysteries-87-Thumbnail.jpg",
+          "url": "media/87/Engineering-Mysteries-87-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-87-Why-Your-Fridge-Is-Hot-on-the-Outside.mp4",
+          "role": "video",
+          "size": 4618131,
+          "sha256": "1ed2cbd523b6faf2c4ee904311bedc2ff22ab5ad7e2dbf0df03d48464577a9b7",
+          "episode": 87,
+          "zip_path": "87/Engineering-Mysteries-87-Why-Your-Fridge-Is-Hot-on-the-Outside.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-87-Why-Your-Fridge-Is-Hot-on-the-Outside.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-87-YouTube.txt",
+          "role": "youtube",
+          "size": 2286,
+          "sha256": "bb3edca7bbc0ce725acbeb05c3190ac36c30ac2419870f6bbbbdf4ef94bd9a65",
+          "episode": 87,
+          "zip_path": "87/Engineering-Mysteries-87-YouTube.txt",
+          "url": "media/87/Engineering-Mysteries-87-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/87/Engineering-Mysteries-87-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-87-Why-Your-Fridge-Is-Hot-on-the-Outside.mp4",
+      "sha256": "1ed2cbd523b6faf2c4ee904311bedc2ff22ab5ad7e2dbf0df03d48464577a9b7",
+      "bytes": 4618131
     }
   ],
   "archives": [
@@ -5341,6 +6000,30 @@
         75,
         76,
         77
+      ]
+    },
+    {
+      "number": 9,
+      "repo": "engineering-mysteries-archive-09",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-09.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-Archive-09.zip",
+      "zip_sha256": "b283c4f77ba34124c559719f7933f5cb0baddcf7e75be0b6833c540e0f1d4f81",
+      "zip_bytes": 63637699,
+      "source_bytes": 63605393,
+      "release_bytes": 123623358,
+      "files": 51,
+      "episodes": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
       ]
     }
   ]

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,689
+This office building has two separate glass walls, and the gap between them helps manage heat.
+
+2
+00:00:05,120 --> 00:00:09,700
+One Angel Square in Manchester uses a double skin facade as part of its energy strategy.
+
+3
+00:00:10,120 --> 00:00:14,690
+Look at the two layers. They create a buffer space between the outside and the occupied building.
+
+4
+00:00:15,120 --> 00:00:19,690
+The two layers create an air cavity, which can act as a controlled thermal buffer.
+
+5
+00:00:20,120 --> 00:00:24,695
+Sunlight can heat the outer facade and the air inside the space between the glass layers.
+
+6
+00:00:25,120 --> 00:00:29,697
+In warm weather, motorized louvres can open, allowing heated cavity air to rise and escape.
+
+7
+00:00:30,120 --> 00:00:34,692
+The facade is part of the building design itself, not an ordinary window added later.
+
+8
+00:00:35,120 --> 00:00:39,711
+In cold weather, the louvres can close, helping the cavity act as a layer of insulation.
+
+9
+00:00:40,120 --> 00:00:44,693
+So the same outer wall works differently across the seasons, depending on the building conditions.
+
+10
+00:00:45,120 --> 00:00:49,704
+The building also incorporates an atrium and other integrated strategies for daylight and ventilation.
+
+11
+00:00:50,120 --> 00:00:54,709
+Double skin facades do not automatically eliminate cooling. Their performance depends on climate and design.
+
+12
+00:00:55,120 --> 00:00:59,694
+The remarkable detail is the gap itself. This glass skin helps the building adapt to changing weather.
+

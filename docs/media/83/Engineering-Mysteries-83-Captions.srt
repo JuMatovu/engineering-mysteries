@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,706
+Your hands can shake while holding a camera. Yet the image can remain surprisingly steady.
+
+2
+00:00:05,120 --> 00:00:09,711
+This real comparison shows what stabilization achieves. Here the correction was applied in software afterwards.
+
+3
+00:00:10,120 --> 00:00:14,699
+Even small angular movements can shift the projected image across the camera sensor.
+
+4
+00:00:15,120 --> 00:00:19,699
+Optical stabilization can use tiny motion sensors to detect the direction of camera shake.
+
+5
+00:00:20,120 --> 00:00:24,717
+Image stabilized lenses contain a moving optical group to compensate for that motion.
+
+6
+00:00:25,120 --> 00:00:29,760
+The group shifts inside the lens to redirect light while the camera is moving.
+
+7
+00:00:30,120 --> 00:00:34,360
+That change in the path of light can keep the image more stable on the sensor.
+
+8
+00:00:35,120 --> 00:00:39,698
+Another optical method physically moves the image sensor instead of a lens group.
+
+9
+00:00:40,120 --> 00:00:44,710
+Both approaches aim to reduce image movement during exposure, but use different moving parts.
+
+10
+00:00:45,120 --> 00:00:49,702
+Even some compact phone camera modules have tiny moving optical elements for stabilization.
+
+11
+00:00:50,120 --> 00:00:54,710
+Stabilization corrects camera shake, but it cannot freeze a subject moving across the frame.
+
+12
+00:00:55,120 --> 00:00:59,697
+Optical systems aim for this steadier view by correcting motion before the image is recorded.
+

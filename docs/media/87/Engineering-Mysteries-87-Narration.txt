@@ -1,0 +1,12 @@
+000–005s: Your fridge keeps food cold, but its outside can be warm. Where does the heat go?
+005–010s: A refrigerator moves heat out of its insulated compartment and releases it into the room.
+010–015s: A refrigerant circulates through a closed system, repeatedly changing pressure and physical state.
+015–020s: Inside the cold compartment, the refrigerant evaporates and absorbs heat from its surroundings.
+020–025s: A compressor uses electrical energy to raise the pressure and temperature of the refrigerant vapor.
+025–030s: Outside the refrigerated space, the warm refrigerant releases heat and condenses into liquid.
+030–035s: That is why the condenser area can feel warm, even while the food compartment cools.
+035–040s: A metering device lowers the pressure before the refrigerant returns to the cold side.
+040–045s: The process repeats, carrying energy from the colder interior to the warmer surroundings.
+045–050s: The insulated cabinet and sealed door help slow the heat flowing back inside.
+050–055s: Moving heat against its natural temperature gradient requires work, provided by the compressor.
+055–060s: A refrigerator is really a heat-moving machine, quietly pumping energy out of your food.

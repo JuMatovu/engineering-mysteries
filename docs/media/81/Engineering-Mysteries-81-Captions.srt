@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,650
+How can a machine recognise a product using only a few black lines?
+
+2
+00:00:05,120 --> 00:00:09,656
+A standard retail barcode usually identifies the product, rather than containing its price.
+
+3
+00:00:10,120 --> 00:00:14,430
+In a laser scanner, moving optics sweep a beam across the barcode.
+
+4
+00:00:15,120 --> 00:00:19,360
+Light spaces reflect more of the beam than the dark bars do.
+
+5
+00:00:20,120 --> 00:00:24,646
+A photodetector converts changing reflected light into a changing electrical signal.
+
+6
+00:00:25,120 --> 00:00:29,652
+The decoder interprets the relative widths of bars and spaces to recover the code.
+
+7
+00:00:30,120 --> 00:00:34,730
+A check digit helps detect many errors when the product number is read.
+
+8
+00:00:35,120 --> 00:00:39,656
+The checkout system looks up the identifier to retrieve the corresponding product and price.
+
+9
+00:00:40,120 --> 00:00:44,652
+Many modern readers instead capture an image and decode the barcode using software.
+
+10
+00:00:45,120 --> 00:00:49,653
+Image based readers can interpret many two dimensional codes, like square matrix symbols.
+
+11
+00:00:50,120 --> 00:00:54,655
+The same principle of machine readable identifiers also helps track products through warehouses.
+
+12
+00:00:55,120 --> 00:00:59,640
+Those small black marks are simply a bridge between physical goods and digital information.
+

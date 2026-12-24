@@ -1,0 +1,49 @@
+How Does Induction Heat Metal Without Fire? | Engineering Mysteries #86
+
+Actual research photograph of induction-heated metal. Changing magnetism can transfer energy into metal.
+
+Authentic media, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Science #Physics
+
+Sources and media credits:
+ENGINEERING MYSTERIES 86 — How Does Induction Heat Metal Without Fire?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops
+https://bbi.energy.gov/sites/default/files/attachments/Induction_Cooktop_Analysis_Report.pdf
+https://www.energy.gov/cmei/ito/what-are-different-kinds-process-heating-systems
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Using induction heating to observe the behavior of metals in high magnetic fields (10349574823).jpg — Oak Ridge National Laboratory. CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Using_induction_heating_to_observe_the_behavior_of_metals_in_high_magnetic_fields_(10349574823).jpg
+https://creativecommons.org/licenses/by/2.0
+
+• California Kitchen Cooktop 2.jpg — Stilfehler. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:California_Kitchen_Cooktop_2.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Melting of metal by induction process.jpg — PowderBN. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Melting_of_metal_by_induction_process.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+• InductionPanThermography.jpg — CharlesMJames. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:InductionPanThermography.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• Induktionskochplatte.jpg — Pic p ter. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Induktionskochplatte.jpg
+https://creativecommons.org/licenses/by/3.0/
+
+• Melting of metal with an induction heating furnace.jpg — PowderBN. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Melting_of_metal_with_an_induction_heating_furnace.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,651
+A tiny strand of glass can carry information as pulses of light.
+
+2
+00:00:05,120 --> 00:00:08,710
+It starts with a larger glass cylinder called a preform.
+
+3
+00:00:10,120 --> 00:00:14,653
+For conventional fiber, glass compositions give the core and cladding different refractive indices.
+
+4
+00:00:15,120 --> 00:00:19,638
+A furnace softens the preform, which is drawn into a long thin strand.
+
+5
+00:00:20,120 --> 00:00:24,653
+Here is an experimental silica preform, the drawing equipment and resulting fiber.
+
+6
+00:00:25,120 --> 00:00:29,639
+Sensors measure the fiber diameter continuously, helping control the drawing speed.
+
+7
+00:00:30,120 --> 00:00:34,658
+Common communication fiber has a glass cladding diameter of just one hundred twenty-five micrometres.
+
+8
+00:00:35,120 --> 00:00:39,653
+A protective polymer coating protects the delicate glass from surface damage.
+
+9
+00:00:40,120 --> 00:00:44,660
+The fiber is proof tested under tension and wound onto spools.
+
+10
+00:00:45,120 --> 00:00:49,636
+The refractive index difference helps confine light inside the core as it travels.
+
+11
+00:00:50,120 --> 00:00:54,654
+NASA has also investigated making specialized fluoride glass fibers in microgravity.
+
+12
+00:00:55,120 --> 00:00:59,644
+Different fiber designs can even contain microscopic holes, opening new optical possibilities.
+

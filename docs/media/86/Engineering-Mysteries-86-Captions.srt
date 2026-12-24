@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,695
+This metal can become red hot without touching a flame. The secret is a magnetic field.
+
+2
+00:00:05,120 --> 00:00:09,710
+Exactly the same broad principle is used in induction cooktops around the world.
+
+3
+00:00:10,120 --> 00:00:14,711
+Inside the appliance, an energized coil produces a magnetic field that changes direction rapidly.
+
+4
+00:00:15,120 --> 00:00:19,702
+When suitable metal is in the field, electric currents can be induced inside the metal itself.
+
+5
+00:00:20,120 --> 00:00:24,713
+The resistance of the metal turns some of that electrical energy into thermal energy.
+
+6
+00:00:25,120 --> 00:00:29,694
+In this real photograph the metal itself is heated, rather than relying on a hot flame.
+
+7
+00:00:30,120 --> 00:00:34,770
+This thermal image shows a ring of heat within a real saucepan on an induction burner.
+
+8
+00:00:35,120 --> 00:00:39,710
+Typical household induction cooktops are designed for cookware with a compatible magnetic base.
+
+9
+00:00:40,120 --> 00:00:44,310
+The glass surface is not the main heat source, but it can become hot from the cookware.
+
+10
+00:00:45,120 --> 00:00:49,696
+Induction allows heat input to change quickly because the energy is transferred directly into the cookware.
+
+11
+00:00:50,120 --> 00:00:54,700
+Industrial induction systems use the principle to heat metal for manufacturing processes.
+
+12
+00:00:55,120 --> 00:00:59,701
+There is no magic here. Changing magnetism creates electric currents, and the currents heat the metal.
+

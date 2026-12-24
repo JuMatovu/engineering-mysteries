@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,638
+This flexible display is built from tiny light emitting devices, not a separate backlight.
+
+2
+00:00:05,120 --> 00:00:09,659
+Fabricating thin electronic layers demands precise control of particles and materials.
+
+3
+00:00:10,120 --> 00:00:14,654
+An active matrix display uses tiny transistors to control individual pixel circuits.
+
+4
+00:00:15,120 --> 00:00:19,653
+Extremely thin organic semiconductor layers are deposited between electrical contacts.
+
+5
+00:00:20,120 --> 00:00:24,654
+Researchers have demonstrated organic layer deposition using this slot die coating equipment.
+
+6
+00:00:25,120 --> 00:00:29,640
+These research photographs show stages in producing and testing an OLED device.
+
+7
+00:00:30,120 --> 00:00:34,640
+Electrical charges recombine within the organic device, releasing energy as light.
+
+8
+00:00:35,120 --> 00:00:39,652
+Some screens use red, green and blue emitting subpixels to build different colours.
+
+9
+00:00:40,120 --> 00:00:44,654
+Unlike conventional backlit LCDs, OLED pixel circuits can switch their own emission off.
+
+10
+00:00:45,120 --> 00:00:49,654
+Thin protective encapsulation helps keep oxygen and water away from sensitive layers.
+
+11
+00:00:50,120 --> 00:00:54,654
+This documented thirty-one inch flexible display demonstrates the potential of active matrix OLED.
+
+12
+00:00:55,120 --> 00:00:59,632
+Millions of controlled points of light make the pictures on an OLED screen.
+

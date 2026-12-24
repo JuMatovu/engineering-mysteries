@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,380
+The black core of an ordinary writing pencil is called lead, but it contains graphite instead.
+
+2
+00:00:05,120 --> 00:00:09,640
+Manufacturers combine graphite with clay, and vary their ratio to control how hard the core is.
+
+3
+00:00:10,120 --> 00:00:14,630
+The mixture is shaped into slender writing cores, then dried and fired to achieve useful properties.
+
+4
+00:00:15,120 --> 00:00:19,600
+Meanwhile, wood is prepared in thin boards called slats, wide enough to make several pencils at once.
+
+5
+00:00:20,120 --> 00:00:24,500
+Precision machinery cuts matching parallel grooves, ready to receive the slender writing cores.
+
+6
+00:00:25,120 --> 00:00:29,260
+The cores are glued into one set of grooves, then covered with a second grooved wooden slat.
+
+7
+00:00:30,120 --> 00:00:34,800
+The two slats are bonded together, enclosing the fragile graphite cores in a single wooden sandwich.
+
+8
+00:00:35,120 --> 00:00:39,710
+A cutting machine shapes the joined boards into separate pencils, often with hexagonal or round bodies.
+
+9
+00:00:40,120 --> 00:00:44,430
+The wooden bodies are finished, often painted and printed with the brand and their hardness grade.
+
+10
+00:00:45,120 --> 00:00:49,640
+More clay generally makes the writing core harder. Softer graphite rich cores leave darker marks.
+
+11
+00:00:50,120 --> 00:00:54,689
+The wood protects the brittle core while you write and can be cut away as the point wears.
+
+12
+00:00:55,120 --> 00:00:59,701
+From tiny rods and grooved slats to a finished pencil, a surprising amount of engineering fits in your hand.
+

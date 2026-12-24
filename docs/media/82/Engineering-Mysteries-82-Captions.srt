@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:03,880
+How does a digital scale turn the weight of fruit into a number?
+
+2
+00:00:05,120 --> 00:00:09,637
+Many scales transfer the load from their platform to a sensor called a load cell.
+
+3
+00:00:10,120 --> 00:00:14,635
+Here is an actual research load cell with sensing elements attached to its structure.
+
+4
+00:00:15,120 --> 00:00:19,652
+The force bends or stretches the elastic element by an extremely small amount.
+
+5
+00:00:20,120 --> 00:00:24,654
+As a foil strain gauge stretches or compresses, its electrical resistance changes slightly.
+
+6
+00:00:25,120 --> 00:00:29,659
+A circuit called a Wheatstone bridge converts tiny resistance changes into measurable voltage differences.
+
+7
+00:00:30,120 --> 00:00:34,653
+Electronics amplify that small signal, digitise it, and calculate a weight reading.
+
+8
+00:00:35,120 --> 00:00:39,654
+Researchers evaluate this prototype by applying loads and measuring its electrical response.
+
+9
+00:00:40,120 --> 00:00:44,652
+Calibration compares a sensor against known forces so its readings can be trusted.
+
+10
+00:00:45,120 --> 00:00:49,651
+The tare function subtracts the container reading, leaving the weight of what you add.
+
+11
+00:00:50,120 --> 00:00:54,652
+A calibrated weighing scale converts the measured force into a mass indication.
+
+12
+00:00:55,120 --> 00:00:59,651
+A minute change in shape becomes an electrical signal, and then a familiar number.
+

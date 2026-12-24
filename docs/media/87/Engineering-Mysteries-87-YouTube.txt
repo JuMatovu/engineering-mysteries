@@ -1,0 +1,26 @@
+Why Your Fridge Is Hot on the Outside | Engineering Mysteries #87
+
+Your fridge keeps food cold, but its outside can be warm. Where does the heat go? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+WWS Floralrefrigerator.ogg — Work With Sounds / Werstas; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:WWS_Floralrefrigerator.ogg
+
+Condensing Unit.jpg — AnyNameWillExpire; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Condensing_Unit.jpg
+
+The opening and usage of a refrigerator.webm — Sounds of Changes / Erik Pålsson / Helena Törnqvist; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:The_opening_and_usage_of_a_refrigerator.webm
+
+Open refrigerator with food at night.jpg — W.carter; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Photograph used for thumbnail (cropped/reframed and text added).
+https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+US DOE, Refrigerators final technical support document, refrigeration process: https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/refrig_finalrule_tsd.pdf#page=75
+US DOE, Miscellaneous refrigeration products technical support document: https://www.energy.gov/sites/default/files/2022-01/mref-pa-tsd.pdf#page=80

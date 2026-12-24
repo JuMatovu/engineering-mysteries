@@ -1,0 +1,33 @@
+Engineering Mysteries — How Glass Becomes Optical Fiber
+
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+
+Illustrative industrial field recording: Boštjan Troha / Technical Museum of Slovenia, Work With Sounds, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg. Not recorded at the pictured facilities.
+
+Figure 1, 3D printed silica fiber preform, draw tower and resulting fiber (research example) — Yitao Wang et al. (2021) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/app11020600
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Photonic crystal fiber with ultraviolet light — Slichter / NIST — US Government public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+Source: https://www.nist.gov/image/opticalfiberjpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Vibrant Abstract Fiber Optic Lights Display — Pachon in Motion — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/vibrant-abstract-fiber-optic-lights-display-33717724/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Making Fiber Optics in Space, NASA Johnson archive video — NASA Johnson Space Center — US Government public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+Source: https://archive.org/details/jsc2017m000907_Making-fiber-Optics-in-Space
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+NASA fiber optic draw tower archival facility photograph, page 116 — NASA Langley Research Center — US Government public domain (https://creativecommons.org/publicdomain/mark/1.0/)
+Source: https://ntrs.nasa.gov/api/citations/20000093989/downloads/20000093989.pdf#page=116
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Factual sources:
+https://www.corning.com/optical-communications/emea/en/home/products/fiber/manufacturing-excellence.html
+https://www.corning.com/catalog/coc/documents/white-papers/WP1212.pdf
+https://www.nasa.gov/missions/station/iss-research/optical-fiber-production/
+https://doi.org/10.3390/app11020600

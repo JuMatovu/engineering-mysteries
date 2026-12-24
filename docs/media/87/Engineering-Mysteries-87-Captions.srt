@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,721
+Your fridge keeps food cold, but its outside can be warm. Where does the heat go?
+
+2
+00:00:05,120 --> 00:00:09,470
+A refrigerator moves heat out of its insulated compartment and releases it into the room.
+
+3
+00:00:10,120 --> 00:00:14,420
+A refrigerant circulates through a closed system, repeatedly changing pressure and physical state.
+
+4
+00:00:15,120 --> 00:00:19,712
+Inside the cold compartment, the refrigerant evaporates and absorbs heat from its surroundings.
+
+5
+00:00:20,120 --> 00:00:24,730
+A compressor uses electrical energy to raise the pressure and temperature of the refrigerant vapor.
+
+6
+00:00:25,120 --> 00:00:29,770
+Outside the refrigerated space, the warm refrigerant releases heat and condenses into liquid.
+
+7
+00:00:30,120 --> 00:00:34,692
+That is why the condenser area can feel warm, even while the food compartment cools.
+
+8
+00:00:35,120 --> 00:00:39,711
+A metering device lowers the pressure before the refrigerant returns to the cold side.
+
+9
+00:00:40,120 --> 00:00:44,693
+The process repeats, carrying energy from the colder interior to the warmer surroundings.
+
+10
+00:00:45,120 --> 00:00:49,690
+The insulated cabinet and sealed door help slow the heat flowing back inside.
+
+11
+00:00:50,120 --> 00:00:54,690
+Moving heat against its natural temperature gradient requires work, provided by the compressor.
+
+12
+00:00:55,120 --> 00:00:59,710
+A refrigerator is really a heat-moving machine, quietly pumping energy out of your food.
+

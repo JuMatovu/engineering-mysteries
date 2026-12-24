@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,694
+This spinning glass plate is not just a moving shelf. It helps solve an invisible physics problem.
+
+2
+00:00:05,120 --> 00:00:09,699
+A microwave oven sends electromagnetic waves into a metal cooking chamber to heat the food.
+
+3
+00:00:10,120 --> 00:00:14,716
+The changing electric field transfers energy to molecules in the food, including water molecules.
+
+4
+00:00:15,120 --> 00:00:19,694
+But waves reflect from the metal walls, and incoming and reflected waves can overlap.
+
+5
+00:00:20,120 --> 00:00:24,705
+The overlapping waves can create regions with stronger and weaker electric fields inside the oven.
+
+6
+00:00:25,120 --> 00:00:29,716
+Food in strong field regions can heat faster than food in weaker regions nearby.
+
+7
+00:00:30,120 --> 00:00:34,691
+The turntable moves the food through different regions of the cavity as the plate rotates.
+
+8
+00:00:35,120 --> 00:00:39,711
+Instead of staying in one field region, different parts of the food move through the heating pattern.
+
+9
+00:00:40,120 --> 00:00:44,640
+This is why a simple moving plate can help produce a more even result.
+
+10
+00:00:45,120 --> 00:00:49,702
+Not every microwave needs a turntable. Some models use other ways to distribute the electromagnetic field.
+
+11
+00:00:50,120 --> 00:00:54,698
+Rotation helps, but uneven food shape and composition can still leave warmer and cooler areas.
+
+12
+00:00:55,120 --> 00:00:59,697
+The plate spins because electromagnetic waves do not heat every part of the cooking chamber equally.
+

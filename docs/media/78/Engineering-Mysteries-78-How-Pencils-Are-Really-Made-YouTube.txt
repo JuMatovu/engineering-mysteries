@@ -1,0 +1,30 @@
+How Pencils Are Really Made | Engineering Mysteries #78
+
+A writing pencil contains graphite, not metallic lead. Graphite and clay form the pencil core. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Pencils #Graphite #Manufacturing
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 78
+How Pencils Are Really Made
+
+Scientific/engineering references:
+https://www.faber-castell.com/corporate/history/production
+https://www.faber-castell.com/service/frequently-asked-questions/faq-pens-and-pencils
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• factory1.jpg: Fedsmir87 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:VKF_pencil_factory_1.jpg
+• factory3.jpg: Fedsmir87 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:VKF_pencil_factory_3.jpg
+• graphite.jpg: Juliancolton — Public domain 
+  https://commons.wikimedia.org/wiki/File:Pencil_tip_closeup.JPG
+• tip.jpg: Xer S. Rowan — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  https://commons.wikimedia.org/wiki/File:Untitled_No._2_(52041462291).jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded machinery ambience: Work With Sounds / Technical Museum of Slovenia; Boštjan Troha, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

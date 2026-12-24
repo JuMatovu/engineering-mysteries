@@ -1,0 +1,30 @@
+How OLED Screens Make Their Own Light | Engineering Mysteries #80
+
+This flexible display is built from tiny light emitting devices, not a separate backlight. Fabricating thin electronic layers demands precise control of particles and materials. An active matrix display uses tiny transistors to control individual pixel circuits.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — How OLED Screens Make Their Own Light
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+Illustrative industrial field recording: Boštjan Troha / Technical Museum of Slovenia, Work With Sounds, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg. Not recorded at the pictured facilities.
+Modern High-Tech Manufacturing Factory Floor — Usman AbdulrasheedGambo — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/modern-high-tech-manufacturing-factory-floor-32386623/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Figure 1, actual experimental slot-die coater and coating meniscus — Amruth C et al. (2019) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/mi10010053
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Figure 8 upper two photographs, 31-inch flexible AMOLED display lighting test (cropped) — Yan Xue et al. (2023) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/cryst13040687
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Figure 8, experimental 31-inch 4K flexible AMOLED display lighting test — Yan Xue et al. (2023) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/cryst13040687
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Figure 2, real OLED substrate fabrication stages and light emission — Amruth C et al. (2019) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/mi10010053
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Factual sources:
+https://doi.org/10.3390/mi10010053
+https://doi.org/10.3390/cryst13040687
+https://www.mdpi.com/2072-666X/12/6/652
+https://www.mdpi.com/1996-1944/18/13/3175

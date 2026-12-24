@@ -1,0 +1,41 @@
+How Does a Camera Steady a Shaky Picture? | Engineering Mysteries #83
+
+Optical stabilization can counteract small camera movements. Real demonstration of stabilization’s effect.
+
+Authentic media, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Science #Physics
+
+Sources and media credits:
+ENGINEERING MYSTERIES 83 — How Does a Camera Steady a Shaky Picture?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.usa.canon.com/pro/rf-lens-world/features/image-stabilization
+https://downloads.canon.com/bctv/4K_Box_Lenses_White_Paper.pdf
+https://www.usa.canon.com/pro/rf-lens-world/advantages/technology
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Sigma DC-OS-HSM 18-125 3,8-5,6.jpg — Niklas Bildhauer, Germany.. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Sigma_DC-OS-HSM_18-125_3,8-5,6.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+• Video image stabilization.ogv — Oggencoder. Public domain.
+https://commons.wikimedia.org/wiki/File:Video_image_stabilization.ogv
+https://commons.wikimedia.org/wiki/File:Video_image_stabilization.ogv
+
+• Olympus OM-D E-M1 image stabilization unit.jpg — 456 Photo. CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Olympus_OM-D_E-M1_image_stabilization_unit.jpg
+https://creativecommons.org/licenses/by/2.0
+
+• Galaxy S7 camera closeup.jpg — Psiĥedelisto. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Galaxy_S7_camera_closeup.jpg
+https://creativecommons.org/licenses/by/4.0
+
+• Gentle wind after shower accompanied by thunders.ogg — CutSomeSlackenstein. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Gentle_wind_after_shower_accompanied_by_thunders.ogg
+https://creativecommons.org/licenses/by/4.0
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

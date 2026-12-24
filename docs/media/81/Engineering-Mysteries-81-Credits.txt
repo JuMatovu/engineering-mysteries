@@ -1,0 +1,25 @@
+Engineering Mysteries — How a Barcode Scanner Reads Black and White
+
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+
+Narration-only audio mix; original source audio is muted, and no music or recreated environmental sound is used.
+
+Retail Checkout Process with Scanner and Items — Ahimsa - OM — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/retail-checkout-process-with-scanner-and-items-29832466/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Man Doing Self-Checkout in Supermarket — Max Medyk — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/man-doing-self-checkout-in-supermarket-7457422/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Man Scanning the Codes of the Stocks in the Warehouse — Tiger Lily — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/man-scanning-the-codes-of-the-stocks-in-the-warehouse-4292903/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Factual sources:
+https://www.keyence.com/products/barcode/barcode-readers/
+https://www.keyence.com/products/barcode/handheld-scanners/
+https://support.gs1.org/support/solutions/articles/43000734095-how-do-gs1-gtins-and-barcodes-work-/
+https://ref.gs1.org/docs/2025/GS1-2D-colour-guide-i10-f-25-02-10
