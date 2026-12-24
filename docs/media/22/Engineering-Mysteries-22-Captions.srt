@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,440
+Why do moving stairs keep your feet level, even on a steep slope?
+
+2
+00:00:05,120 --> 00:00:09,691
+At a landing the steps begin flat, then the familiar staircase appears.
+
+3
+00:00:10,120 --> 00:00:14,711
+Under the stairs, an endless chain carries the steps around a continuous loop.
+
+4
+00:00:15,120 --> 00:00:19,590
+Each step has rollers that follow two specially shaped guide tracks.
+
+5
+00:00:20,120 --> 00:00:24,712
+On the incline, those tracks hold the front and rear of each step horizontal.
+
+6
+00:00:25,120 --> 00:00:28,750
+At the landing, the tracks change their relative position.
+
+7
+00:00:30,120 --> 00:00:34,697
+The level surfaces draw together into one moving platform before reaching the floor.
+
+8
+00:00:35,120 --> 00:00:39,530
+The steps travel around a sprocket and return underneath the machine.
+
+9
+00:00:40,120 --> 00:00:44,699
+This maintenance footage reveals the machinery beneath an escalator landing.
+
+10
+00:00:45,120 --> 00:00:49,320
+The moving handrail is driven to follow the speed of the steps.
+
+11
+00:00:50,120 --> 00:00:54,689
+Each step repeats that journey, from staircase to flat platform and back.
+
+12
+00:00:55,120 --> 00:00:59,691
+The secret is not a separate motor in every step. It is the guide tracks.
+

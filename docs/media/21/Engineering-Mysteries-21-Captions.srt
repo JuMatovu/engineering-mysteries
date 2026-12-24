@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,715
+When your suitcase disappears behind the check-in desk, where does it actually go?
+
+2
+00:00:05,120 --> 00:00:09,712
+Each checked bag gets a tag with an identity linked to its travel information.
+
+3
+00:00:10,120 --> 00:00:14,692
+Behind the terminal is a network of moving belts that carries bags between stations.
+
+4
+00:00:15,120 --> 00:00:19,713
+Automatic scanners can identify each bag using the barcode printed on its luggage tag.
+
+5
+00:00:20,120 --> 00:00:24,701
+The handling system uses flight information to decide where an identified bag should go.
+
+6
+00:00:25,120 --> 00:00:29,694
+Some airports use sorting trays that tip luggage onto the correct chute or conveyor.
+
+7
+00:00:30,120 --> 00:00:34,770
+Bags for the same departure can then gather in a common collection area.
+
+8
+00:00:35,120 --> 00:00:39,697
+If a tag cannot be read, another identification process or human assistance may be needed.
+
+9
+00:00:40,120 --> 00:00:44,716
+Airport teams take the sorted bags to the plane, sometimes in special containers.
+
+10
+00:00:45,120 --> 00:00:49,696
+After landing, arriving bags go to the terminal’s baggage reclaim facilities.
+
+11
+00:00:50,120 --> 00:00:54,694
+The final conveyor delivers the bags to the carousel where passengers collect them.
+
+12
+00:00:55,120 --> 00:00:59,701
+Your suitcase has just travelled a hidden highway inside the airport. Brilliant engineering.
+

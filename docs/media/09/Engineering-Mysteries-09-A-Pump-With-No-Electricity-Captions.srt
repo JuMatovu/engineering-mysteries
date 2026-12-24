@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,711
+This water pump lifts water uphill without an engine, battery or electricity.
+
+2
+00:00:05,120 --> 00:00:09,660
+It is a hydraulic ram. Gravity supplies energy as water flows downhill to the pump.
+
+3
+00:00:10,120 --> 00:00:14,695
+Water flows downhill through the drive pipe, and escapes through an open waste valve.
+
+4
+00:00:15,120 --> 00:00:19,711
+As the flow accelerates, the waste valve snaps shut, suddenly stopping the moving water.
+
+5
+00:00:20,120 --> 00:00:24,690
+The sudden stop creates a pressure surge called water hammer, normally an unwanted effect.
+
+6
+00:00:25,120 --> 00:00:29,460
+This time, the surge opens another valve, forcing some water into a chamber containing air.
+
+7
+00:00:30,120 --> 00:00:34,790
+The trapped air compresses, like a spring, and pushes water through the delivery pipe.
+
+8
+00:00:35,120 --> 00:00:39,390
+When the surge fades, one valve closes and the waste valve opens, restarting the process.
+
+9
+00:00:40,120 --> 00:00:44,710
+The same cycle repeats automatically, sometimes dozens of times every minute, without electricity.
+
+10
+00:00:45,120 --> 00:00:49,719
+There is a trade off. Only part of the original flow reaches the higher tank.
+
+11
+00:00:50,120 --> 00:00:54,730
+Where power supplies are limited, the ram can deliver small amounts of water to higher ground.
+
+12
+00:00:55,120 --> 00:00:59,693
+It is not magic or free energy. Falling water lifts a smaller flow uphill.
+

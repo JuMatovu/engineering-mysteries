@@ -1,0 +1,30 @@
+How a Mechanical Watch Keeps Time | Engineering Mysteries #24
+
+This mechanical watch keeps time using tiny gears and springs, with no battery. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Clock ticking.ogg — natalie / PDSounds; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded clock ticking (illustrative, not recording of the pictured watch), looped and level-adjusted.
+https://commons.wikimedia.org/wiki/File:Clock_ticking.ogg
+
+Lever of a Watch Lever Escapement.jpg — Micky Aldridge; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Lever_of_a_Watch_Lever_Escapement.jpg
+
+Landeron 189 Chronograph movement.webm — Erik Sutterud; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Landeron_189_Chronograph_movement.webm
+
+Watch, Movement (48709465341).jpg — Auckland Museum Collections; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Photograph used for thumbnail (cropped and text added); Auckland War Memorial Museum, 1919, 18603, H103.
+https://commons.wikimedia.org/wiki/File:Watch%2C_Movement_%2848709465341%29.jpg
+
+Mechanical and quartz watches.webm — Kjetil Ree; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Mechanical_and_quartz_watches.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Fondation Haute Horlogerie, Understanding the Mechanics of a Mechanical Watch: https://www.hautehorlogerie.org/en/watches-and-culture/library/how-does-a-mechanical-watch-work
+NOMOS Glashütte, Mechanical watches explained: https://nomos-glashuette.com/en-it/topics/mechanical-watches
+Nagoya City Science Museum, Ticking Mechanism: https://www.ncsm.city.nagoya.jp/cgi-bin/en/exhibition_guide/exhibit.cgi?id=S319&key=A&keyword=anchor+escapement

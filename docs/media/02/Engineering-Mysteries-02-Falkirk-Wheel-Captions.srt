@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,430
+This giant wheel in Scotland lifts boats twenty-four metres, without lifting them out of water.
+
+2
+00:00:05,120 --> 00:00:09,717
+The Forth and Clyde Canal sits thirty-five metres below the Union Canal.
+
+3
+00:00:10,120 --> 00:00:14,480
+Instead of a staircase of locks, two giant water-filled tubs rotate around a central axle.
+
+4
+00:00:15,120 --> 00:00:19,691
+A vessel enters the lower gondola, and watertight doors seal the water inside.
+
+5
+00:00:20,120 --> 00:00:24,694
+But a boat seems heavy. Surely adding one should throw the entire wheel off balance?
+
+6
+00:00:25,120 --> 00:00:29,560
+Archimedes had the answer. A floating boat displaces exactly its own weight in water.
+
+7
+00:00:30,120 --> 00:00:34,692
+As the boat enters, water flows out. The gondola remains almost the same weight.
+
+8
+00:00:35,120 --> 00:00:39,710
+A system of gears keeps each gondola level, even while the arms rotate.
+
+9
+00:00:40,120 --> 00:00:44,690
+Scottish Canals says a rotation uses only about one and a half kilowatt hours.
+
+10
+00:00:45,120 --> 00:00:49,711
+In about ten minutes, the boat reaches an aqueduct twenty-four metres above the basin.
+
+11
+00:00:50,120 --> 00:00:54,760
+Two ordinary locks then lift it another eleven metres, completing the connection between canals.
+
+12
+00:00:55,120 --> 00:00:59,460
+The Falkirk Wheel shows what happens when ancient physics meets modern engineering. Would you ride it?
+

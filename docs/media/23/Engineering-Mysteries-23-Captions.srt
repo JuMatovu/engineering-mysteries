@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,710
+These cars turn a corner, but their driven wheels cannot both spin at the same speed.
+
+2
+00:00:05,120 --> 00:00:09,693
+The outer wheel follows a longer path than the inner wheel around a bend.
+
+3
+00:00:10,120 --> 00:00:14,693
+If both wheels were forced to spin equally, one tyre would have to slip.
+
+4
+00:00:15,120 --> 00:00:19,694
+The differential is a gearbox that solves this problem without disconnecting either wheel.
+
+5
+00:00:20,120 --> 00:00:24,711
+A large ring gear rotates a carrier containing a set of smaller bevel gears.
+
+6
+00:00:25,120 --> 00:00:29,710
+Travel straight, and the gears carry both axle shafts around together.
+
+7
+00:00:30,120 --> 00:00:34,560
+On a bend, the small spider gears turn on their own axis as well.
+
+8
+00:00:35,120 --> 00:00:39,710
+Their motion allows one axle to slow down while the other speeds up.
+
+9
+00:00:40,120 --> 00:00:44,440
+Both sides can receive torque while rotating at different speeds.
+
+10
+00:00:45,120 --> 00:00:49,691
+An ordinary open differential is limited by whichever wheel has less grip.
+
+11
+00:00:50,120 --> 00:00:54,710
+Limited slip designs can help send more torque to the wheel with grip.
+
+12
+00:00:55,120 --> 00:00:59,712
+Every ordinary corner hides this remarkable little piece of mechanical engineering.
+

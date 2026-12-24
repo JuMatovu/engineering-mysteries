@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,690
+This mechanical watch keeps time using tiny gears and springs, with no battery.
+
+2
+00:00:05,120 --> 00:00:09,711
+Winding the watch stores energy in a tightly coiled mainspring inside a barrel.
+
+3
+00:00:10,120 --> 00:00:14,710
+The mainspring slowly unwinds, supplying energy to a train of tiny gears.
+
+4
+00:00:15,120 --> 00:00:19,490
+Without a regulator, that energy would simply escape too quickly.
+
+5
+00:00:20,120 --> 00:00:24,710
+A balance wheel swings back and forth against a delicate spiral spring.
+
+6
+00:00:25,120 --> 00:00:29,691
+The balance and its spring form an oscillator, much like a tiny pendulum.
+
+7
+00:00:30,120 --> 00:00:34,693
+In a lever escapement, a fork alternately locks and releases the escape wheel.
+
+8
+00:00:35,120 --> 00:00:39,690
+Each release lets the gear train move a tiny, controlled amount.
+
+9
+00:00:40,120 --> 00:00:44,692
+The escapement also gives the balance wheel little pushes to keep it swinging.
+
+10
+00:00:45,120 --> 00:00:49,690
+The hands move at a controlled pace set by the oscillator and gear ratios.
+
+11
+00:00:50,120 --> 00:00:54,693
+A mechanical second hand appears to sweep, but it moves in many tiny steps.
+
+12
+00:00:55,120 --> 00:00:59,699
+That tick is a mechanical system releasing energy in precisely timed intervals.
+

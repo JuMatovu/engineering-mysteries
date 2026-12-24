@@ -1,0 +1,37 @@
+Engineering Mysteries — Buildings That Slide Through Earthquakes
+
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+
+Illustrative recorded ventilation room tone: Kinoton, Room Tone, Soft Ventilation, CC0, https://freesound.org/people/Kinoton/sounds/393574/. Mixed below speech, not recorded in the pictured locations.
+
+Te Papa's base isolators.jpg — Museum of New Zealand Te Papa Tongarewa — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+Source: https://commons.wikimedia.org/wiki/File:Te_Papa%27s_base_isolators.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Aerial View of Utah State Capitol Building — Michael — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/aerial-view-of-utah-state-capitol-building-34668535/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Lead-rubber isolator model, Figure 2(b), Yu et al. 2023 — Xu Yu et al. — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/su15118693
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Base-isolation.gif — Valentin Shustov — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+Source: https://commons.wikimedia.org/wiki/File:Base-isolation.gif
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Earthquake-protector.gif — Valentin Shustov — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+Source: https://commons.wikimedia.org/wiki/File:Earthquake-protector.gif
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Adapted CC BY-SA image segments and thumbnail (where they use CC BY-SA visuals) are licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Pexels footage remains subject to its own stock-media license. No restrictions added to originally CC-licensed assets.
+
+Factual sources:
+https://pubs.usgs.gov/fs/old.2003/fs068-03/eval.html
+https://www.dis-inc.com/products.html
+https://utahstatecapitol.utah.gov/state-capitol-history/
+https://doi.org/10.3390/su15118693
+
+Thumbnail additionally uses: Base isolators under the Utah State Capitol.jpg — Mike Renlund, CC BY 2.0, https://creativecommons.org/licenses/by/2.0/, https://commons.wikimedia.org/wiki/File:Base_isolators_under_the_Utah_State_Capitol.jpg. Cropped and captioned. Background: Utah State Capitol footage by Michael (Pexels License) as credited above.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,698
+These little bent tips on airplane wings can save huge amounts of fuel.
+
+2
+00:00:05,120 --> 00:00:09,692
+They are called winglets, miniature airfoils designed to work at the wing tips.
+
+3
+00:00:10,120 --> 00:00:14,712
+A lifting wing creates a pressure difference, with higher pressure underneath than above.
+
+4
+00:00:15,120 --> 00:00:19,698
+Air tends to spill around the tip from the underside toward the upper surface.
+
+5
+00:00:20,120 --> 00:00:24,692
+The result is a pair of rotating wakes, called wingtip vortices, trailing behind.
+
+6
+00:00:25,120 --> 00:00:29,696
+These vortices change the local airflow, creating a resistance called induced drag.
+
+7
+00:00:30,120 --> 00:00:34,692
+Engineers shape the winglet to reduce the energy lost in that swirling airflow.
+
+8
+00:00:35,120 --> 00:00:39,691
+A well-designed winglet reduces induced drag without needing a much wider wingspan.
+
+9
+00:00:40,120 --> 00:00:44,660
+NASA researchers developed and flight-tested modern winglet designs in the nineteen seventies.
+
+10
+00:00:45,120 --> 00:00:49,440
+NASA reports a six point five percent fuel saving in Boeing seven-oh-seven type tests.
+
+11
+00:00:50,120 --> 00:00:54,711
+NASA made vortices visible with smoke, showing the rotating wake behind giant aircraft.
+
+12
+00:00:55,120 --> 00:00:59,690
+A small tip changes a giant invisible wake. That is the clever engineering.
+

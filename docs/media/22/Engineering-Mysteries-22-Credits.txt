@@ -1,0 +1,16 @@
+WWS Escalator.ogg — Work With Sounds / La Fonderie; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:WWS_Escalator.ogg
+
+Escalators - tokyo area - 2020 1 3.webm — Nesnad; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Escalators_-_tokyo_area_-_2020_1_3.webm
+
+Escalator maintenance, escalator testing.webm — Alexis Jazz; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Escalator_maintenance%2C_escalator_testing.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+KONE, Escalator Basics Today: https://continuingeducation.bnpmedia.com/architect/courses/kone-inc/escalator-basics-today-how-to-plan--design-and-update/4/
+Elesca, Escalator Working Principle: https://www.elescaasansor.com/en/blog/escalator-working-principle

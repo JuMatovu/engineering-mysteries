@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,691
+Look closely. This drill bit is stationary, yet it is cutting straight into metal.
+
+2
+00:00:05,120 --> 00:00:09,696
+The trick is that the metal gear itself is rotating at high speed.
+
+3
+00:00:10,120 --> 00:00:14,700
+A machine called a lathe grips a workpiece in a rotating chuck.
+
+4
+00:00:15,120 --> 00:00:19,694
+To the cutting edge, the rotating metal moves past just as a spinning drill would.
+
+5
+00:00:20,120 --> 00:00:24,660
+Here the drill advances along the centre of that spinning gear.
+
+6
+00:00:25,120 --> 00:00:29,694
+The flutes carry away the metal chips as the cutting edges enlarge the hole.
+
+7
+00:00:30,120 --> 00:00:34,692
+A different stationary tool can cut the outside of a rotating cylinder.
+
+8
+00:00:35,120 --> 00:00:39,696
+Moving the cutting tool along the length of the part shapes a precise profile.
+
+9
+00:00:40,120 --> 00:00:44,692
+The spindle defines the main axis, making concentric features possible.
+
+10
+00:00:45,120 --> 00:00:49,710
+This viewpoint reveals why the bit itself does not have to rotate.
+
+11
+00:00:50,120 --> 00:00:54,728
+The material has been removed from the centre while the gear keeps rotating.
+
+12
+00:00:55,120 --> 00:00:59,694
+It is all about the relative motion between the cutter and the workpiece.
+

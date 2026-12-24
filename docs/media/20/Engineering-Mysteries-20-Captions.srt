@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,660
+This airplane is being sprayed before takeoff, but it is not being washed.
+
+2
+00:00:05,120 --> 00:00:09,711
+In freezing weather, snow, frost, and ice can collect on an airplane wing.
+
+3
+00:00:10,120 --> 00:00:14,698
+The wing has a carefully designed shape that helps it produce aerodynamic lift.
+
+4
+00:00:15,120 --> 00:00:19,695
+Even a thin layer of rough ice can disturb that airflow and increase resistance.
+
+5
+00:00:20,120 --> 00:00:24,695
+The danger is not mainly extra weight. It is how ice changes aerodynamics.
+
+6
+00:00:25,120 --> 00:00:29,717
+Trained airport crews use special deicing fluids to remove snow, frost, and ice.
+
+7
+00:00:30,120 --> 00:00:34,695
+The spraying vehicles can reach the large surfaces of wings and aircraft tails.
+
+8
+00:00:35,120 --> 00:00:39,711
+Anti-icing fluids temporarily help protect cleaned surfaces from fresh ice in freezing conditions.
+
+9
+00:00:40,120 --> 00:00:44,712
+But the protection is temporary, and different weather conditions affect how long it lasts.
+
+10
+00:00:45,120 --> 00:00:49,711
+Flight safety requires contamination-free critical surfaces, under approved aircraft and airport procedures.
+
+11
+00:00:50,120 --> 00:00:54,700
+Once the critical surfaces are clean, the aircraft has its intended aerodynamic shape again.
+
+12
+00:00:55,120 --> 00:00:59,770
+So that very unusual spray is not a car wash. It protects flight itself.
+

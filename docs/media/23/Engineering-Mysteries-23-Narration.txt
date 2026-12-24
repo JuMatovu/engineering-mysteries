@@ -1,0 +1,12 @@
+000–005s: These cars turn a corner, but their driven wheels cannot both spin at the same speed.
+005–010s: The outer wheel follows a longer path than the inner wheel around a bend.
+010–015s: If both wheels were forced to spin equally, one tyre would have to slip.
+015–020s: The differential is a gearbox that solves this problem without disconnecting either wheel.
+020–025s: A large ring gear rotates a carrier containing a set of smaller bevel gears.
+025–030s: Travel straight, and the gears carry both axle shafts around together.
+030–035s: On a bend, the small spider gears turn on their own axis as well.
+035–040s: Their motion allows one axle to slow down while the other speeds up.
+040–045s: Both sides can receive torque while rotating at different speeds.
+045–050s: An ordinary open differential is limited by whichever wheel has less grip.
+050–055s: Limited slip designs can help send more torque to the wheel with grip.
+055–060s: Every ordinary corner hides this remarkable little piece of mechanical engineering.

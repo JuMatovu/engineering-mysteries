@@ -1,0 +1,1780 @@
+{
+  "schema": 1,
+  "collection": "Engineering Mysteries",
+  "count": 26,
+  "episodes": [
+    {
+      "number": 1,
+      "title": "How Can Ships Travel Uphill? 🚢",
+      "description": "A ship travels about 26 metres above sea level without leaving the water. The secret is the Panama Canal’s ingenious system of locks: enormous chambers that use water to lift and lower entire vessels. Discover how this works through real footage, an original animated cutaway and documentary narration.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8738180,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-01-Captions.srt",
+          "role": "captions",
+          "size": 1319,
+          "sha256": "3c906c105c564b584c13c480e33d6c215a2f421974f49486cbde4fa50a02e8e7",
+          "episode": 1,
+          "zip_path": "01/Engineering-Mysteries-01-Captions.srt",
+          "url": "media/01/Engineering-Mysteries-01-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-01-Credits.txt",
+          "role": "credits",
+          "size": 3481,
+          "sha256": "73d249a7a7404905b6aa966701c3ea6ab38e6175e3af90ae91661e13f91dfff8",
+          "episode": 1,
+          "zip_path": "01/Engineering-Mysteries-01-Credits.txt",
+          "url": "media/01/Engineering-Mysteries-01-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-01-How-Ships-Travel-Uphill.mp4",
+          "role": "video",
+          "size": 8307855,
+          "sha256": "84b573c2b03a5467d436c8d7622bbb94806b2181edf966600b3f8b3b9af67f81",
+          "episode": 1,
+          "zip_path": "01/Engineering-Mysteries-01-How-Ships-Travel-Uphill.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-01-How-Ships-Travel-Uphill.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-01-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 424582,
+          "sha256": "1048541bc843892da5bd4575ea0af8ab695d8aea319570b0d47badf26f7a0ce6",
+          "episode": 1,
+          "zip_path": "01/Engineering-Mysteries-01-Thumbnail.jpg",
+          "url": "media/01/Engineering-Mysteries-01-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-01-YouTube.txt",
+          "role": "youtube",
+          "size": 943,
+          "sha256": "6440bf6f1a7687ca7e6c90a99a48e9fbbcbb3eeb28a9cfb2d7eeb8ff6669b38c",
+          "episode": 1,
+          "zip_path": "01/Engineering-Mysteries-01-YouTube.txt",
+          "url": "media/01/Engineering-Mysteries-01-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-01-How-Ships-Travel-Uphill.mp4",
+      "sha256": "84b573c2b03a5467d436c8d7622bbb94806b2181edf966600b3f8b3b9af67f81",
+      "bytes": 8307855,
+      "thumbnail": "media/01/Engineering-Mysteries-01-Thumbnail.jpg"
+    },
+    {
+      "number": 2,
+      "title": "A Ferris Wheel for Boats?",
+      "description": "Scotland's rotating boat lift raises canal boats while they remain afloat. The explanation is ancient physics: Archimedes' principle. Discover why the two gondolas balance, and how the last eleven metres of the canal connection are completed.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8436210,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-02-Falkirk-Wheel-Captions.srt",
+          "role": "captions",
+          "size": 1428,
+          "sha256": "8b0089d54f2c332ee166f4882e5ef838c401846fa6ba42221ecdfdcf90d66db6",
+          "episode": 2,
+          "zip_path": "02/Engineering-Mysteries-02-Falkirk-Wheel-Captions.srt",
+          "url": "media/02/Engineering-Mysteries-02-Falkirk-Wheel-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-02-Falkirk-Wheel-Credits.txt",
+          "role": "credits",
+          "size": 1826,
+          "sha256": "126a6f5a3437702373d1b2ce475d2b9fad9120390fa75dbd64501cd469a6e089",
+          "episode": 2,
+          "zip_path": "02/Engineering-Mysteries-02-Falkirk-Wheel-Credits.txt",
+          "url": "media/02/Engineering-Mysteries-02-Falkirk-Wheel-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-02-Falkirk-Wheel-Description.txt",
+          "role": "youtube",
+          "size": 2190,
+          "sha256": "181c9733328b5e199860762e99ebb2174b3c6a53a8dd7a531e66df405076e3a5",
+          "episode": 2,
+          "zip_path": "02/Engineering-Mysteries-02-Falkirk-Wheel-Description.txt",
+          "url": "media/02/Engineering-Mysteries-02-Falkirk-Wheel-Description.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-02-Falkirk-Wheel-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 409095,
+          "sha256": "461ec893e317c4e8539d13e4b6fe2bd87b3ae9d27f9d774ca3c126c90e0bab91",
+          "episode": 2,
+          "zip_path": "02/Engineering-Mysteries-02-Falkirk-Wheel-Thumbnail.jpg",
+          "url": "media/02/Engineering-Mysteries-02-Falkirk-Wheel-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-02-Falkirk-Wheel.mp4",
+          "role": "video",
+          "size": 8021671,
+          "sha256": "3e3f242cd57a9f8ff439beb2ae347da6fbc005a813d872cba963fcb8c848f1d0",
+          "episode": 2,
+          "zip_path": "02/Engineering-Mysteries-02-Falkirk-Wheel.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-02-Falkirk-Wheel.mp4"
+        }
+      ],
+      "thumbnail": "media/02/Engineering-Mysteries-02-Falkirk-Wheel-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-02-Falkirk-Wheel.mp4",
+      "sha256": "3e3f242cd57a9f8ff439beb2ae347da6fbc005a813d872cba963fcb8c848f1d0",
+      "bytes": 8021671
+    },
+    {
+      "number": 3,
+      "title": "Trains That Lift Each Other?",
+      "description": "A funicular combines a railway, a cable and gravity to transport people up and down steep hills. Discover how opposing cars counterbalance, why passing loops work and how the motor controls their movement.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23720832,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-03-Funicular-Railways-Captions.srt",
+          "role": "captions",
+          "size": 1436,
+          "sha256": "9004c8394adc6337a914e204836e7032480567fe6b298b558de57da5635aea78",
+          "episode": 3,
+          "zip_path": "03/Engineering-Mysteries-03-Funicular-Railways-Captions.srt",
+          "url": "media/03/Engineering-Mysteries-03-Funicular-Railways-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-03-Funicular-Railways-Credits.txt",
+          "role": "credits",
+          "size": 1568,
+          "sha256": "6f67a4c04a55a176cee8aa6fb8dc1656a55bf7d63a1818aa9fd0d5b2e145e29c",
+          "episode": 3,
+          "zip_path": "03/Engineering-Mysteries-03-Funicular-Railways-Credits.txt",
+          "url": "media/03/Engineering-Mysteries-03-Funicular-Railways-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-03-Funicular-Railways-Description.txt",
+          "role": "youtube",
+          "size": 1898,
+          "sha256": "70cf7b38234830f12666903652426742c5feb2077825b3a60a91faf49845a474",
+          "episode": 3,
+          "zip_path": "03/Engineering-Mysteries-03-Funicular-Railways-Description.txt",
+          "url": "media/03/Engineering-Mysteries-03-Funicular-Railways-Description.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-03-Funicular-Railways-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 434458,
+          "sha256": "03f9e5d2ebc04e96be44ab96cd10dbf397f9d8fadd40e60c8b75b6c9d885ca6e",
+          "episode": 3,
+          "zip_path": "03/Engineering-Mysteries-03-Funicular-Railways-Thumbnail.jpg",
+          "url": "media/03/Engineering-Mysteries-03-Funicular-Railways-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-03-Funicular-Railways.mp4",
+          "role": "video",
+          "size": 23281472,
+          "sha256": "c9c46250241e83287694be28a5a16a376a440d2be106c09410e092dd1431684d",
+          "episode": 3,
+          "zip_path": "03/Engineering-Mysteries-03-Funicular-Railways.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-03-Funicular-Railways.mp4"
+        }
+      ],
+      "thumbnail": "media/03/Engineering-Mysteries-03-Funicular-Railways-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-03-Funicular-Railways.mp4",
+      "sha256": "c9c46250241e83287694be28a5a16a376a440d2be106c09410e092dd1431684d",
+      "bytes": 23281472
+    },
+    {
+      "number": 4,
+      "title": "Why This Railway Bridge Spins Sideways",
+      "description": "How can a railway cross a river without stopping tall vessels? A swing bridge rotates about its central pier. Watch the actual La Crosse swing bridge and see how a shipping route shares space with railway tracks; compare the bascule bridge that lifts instead.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6894210,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-04-Swing-Bridge-Captions.srt",
+          "role": "captions",
+          "size": 1511,
+          "sha256": "b87bdf87c7b27b7ee48bf6110b7e714a02cff028fb80f746df4e62c7533a4346",
+          "episode": 4,
+          "zip_path": "04/Engineering-Mysteries-04-Swing-Bridge-Captions.srt",
+          "url": "media/04/Engineering-Mysteries-04-Swing-Bridge-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-04-Swing-Bridge-Credits.txt",
+          "role": "credits",
+          "size": 1696,
+          "sha256": "7af3eeb5e9b6d95c299453074721cab6f1af98ff5bda92340ee1708880d550ab",
+          "episode": 4,
+          "zip_path": "04/Engineering-Mysteries-04-Swing-Bridge-Credits.txt",
+          "url": "media/04/Engineering-Mysteries-04-Swing-Bridge-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-04-Swing-Bridge-Description.txt",
+          "role": "youtube",
+          "size": 2090,
+          "sha256": "e2b1a2198aa32099ec2b2571d5aa7af4404d29553c8ded0e8670020c6d62016c",
+          "episode": 4,
+          "zip_path": "04/Engineering-Mysteries-04-Swing-Bridge-Description.txt",
+          "url": "media/04/Engineering-Mysteries-04-Swing-Bridge-Description.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-04-Swing-Bridge-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 296713,
+          "sha256": "62a91211e527e9e19efd95b3c70088a33ba0d3833a72b053ddd8908ecf79e4ed",
+          "episode": 4,
+          "zip_path": "04/Engineering-Mysteries-04-Swing-Bridge-Thumbnail.jpg",
+          "url": "media/04/Engineering-Mysteries-04-Swing-Bridge-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-04-Swing-Bridge.mp4",
+          "role": "video",
+          "size": 6592200,
+          "sha256": "005bf05d59a695f4c9587802fe6cca6e3550c83da2e445f4eea93663f58ec7b9",
+          "episode": 4,
+          "zip_path": "04/Engineering-Mysteries-04-Swing-Bridge.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-04-Swing-Bridge.mp4"
+        }
+      ],
+      "thumbnail": "media/04/Engineering-Mysteries-04-Swing-Bridge-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-04-Swing-Bridge.mp4",
+      "sha256": "005bf05d59a695f4c9587802fe6cca6e3550c83da2e445f4eea93663f58ec7b9",
+      "bytes": 6592200
+    },
+    {
+      "number": 5,
+      "title": "Why Train Wheels Aren't Flat",
+      "description": "Conventional train wheelsets rotate together on one axle. So how can the outside wheel travel farther on a curve? Find out how the tapered tread changes effective rolling radii, and how flanges and carefully engineered profiles help guide trains.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8173993,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-05-Train-Wheel-Shape-Captions.srt",
+          "role": "captions",
+          "size": 1495,
+          "sha256": "c51af65a1aef6474f6088249b2e3ceb076ec153fc79f77db08b2191b91266f3a",
+          "episode": 5,
+          "zip_path": "05/Engineering-Mysteries-05-Train-Wheel-Shape-Captions.srt",
+          "url": "media/05/Engineering-Mysteries-05-Train-Wheel-Shape-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-05-Train-Wheel-Shape-Credits.txt",
+          "role": "credits",
+          "size": 1342,
+          "sha256": "c88b7a71af5c89a184e8dc665717c1b3b34b5fba66bfd80fced4d50f79fbee7e",
+          "episode": 5,
+          "zip_path": "05/Engineering-Mysteries-05-Train-Wheel-Shape-Credits.txt",
+          "url": "media/05/Engineering-Mysteries-05-Train-Wheel-Shape-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-05-Train-Wheel-Shape-Description.txt",
+          "role": "youtube",
+          "size": 1713,
+          "sha256": "ca241006c2b54c074693da512b4c671bc49620b746dd4ad91656b20fcd39dc5c",
+          "episode": 5,
+          "zip_path": "05/Engineering-Mysteries-05-Train-Wheel-Shape-Description.txt",
+          "url": "media/05/Engineering-Mysteries-05-Train-Wheel-Shape-Description.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-05-Train-Wheel-Shape-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 268618,
+          "sha256": "27cc49c9800e56db2a3989eddda29f9436bc3d15a14070910c7542dec74a3dd9",
+          "episode": 5,
+          "zip_path": "05/Engineering-Mysteries-05-Train-Wheel-Shape-Thumbnail.jpg",
+          "url": "media/05/Engineering-Mysteries-05-Train-Wheel-Shape-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-05-Train-Wheel-Shape.mp4",
+          "role": "video",
+          "size": 7900825,
+          "sha256": "609aee9b03e26402c1e2c4d9fb235e7044262b32521579229ffa757daac87844",
+          "episode": 5,
+          "zip_path": "05/Engineering-Mysteries-05-Train-Wheel-Shape.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-05-Train-Wheel-Shape.mp4"
+        }
+      ],
+      "thumbnail": "media/05/Engineering-Mysteries-05-Train-Wheel-Shape-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-05-Train-Wheel-Shape.mp4",
+      "sha256": "609aee9b03e26402c1e2c4d9fb235e7044262b32521579229ffa757daac87844",
+      "bytes": 7900825
+    },
+    {
+      "number": 6,
+      "title": "The Gates That Stop the Sea",
+      "description": "Two giant doors can close an entire shipping channel. A storm surge threatens low-lying land. Learn the science with real footage and original animated diagrams.",
+      "category": "Water engineering",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10294233,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Captions.srt",
+          "role": "captions",
+          "size": 1388,
+          "sha256": "9915b359449dcac17ea7d3c720e7c656a7e8634bb632b69db44cc737154c722c",
+          "episode": 6,
+          "zip_path": "06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Captions.srt",
+          "url": "media/06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Credits.txt",
+          "role": "credits",
+          "size": 1976,
+          "sha256": "cbc477c7644531fe7ebf754fb10d0909c6d5adb569ea5e429d0ce2a4301c5dc5",
+          "episode": 6,
+          "zip_path": "06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Credits.txt",
+          "url": "media/06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 350603,
+          "sha256": "01dfe7cc31e75789505748cebb00236a08c934eef3310b82092e8e287367a50b",
+          "episode": 6,
+          "zip_path": "06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Thumbnail.jpg",
+          "url": "media/06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-YouTube.txt",
+          "role": "youtube",
+          "size": 2325,
+          "sha256": "24ab000a353bec902e577cfeb755fdc83be1c4f304a7b2e1adcad59e4d130d42",
+          "episode": 6,
+          "zip_path": "06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-YouTube.txt",
+          "url": "media/06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea.mp4",
+          "role": "video",
+          "size": 9937941,
+          "sha256": "fbf536565b39d24ab658c2d5d9ce68313c8ad0be567a992fa67ccf4d96d56e03",
+          "episode": 6,
+          "zip_path": "06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea.mp4"
+        }
+      ],
+      "thumbnail": "media/06/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-06-The-Gates-That-Stop-the-Sea.mp4",
+      "sha256": "fbf536565b39d24ab658c2d5d9ce68313c8ad0be567a992fa67ccf4d96d56e03",
+      "bytes": 9937941
+    },
+    {
+      "number": 7,
+      "title": "The Ancient Screw That Lifts Water",
+      "description": "This rotating spiral makes water climb uphill. It is known as the Archimedes screw. Learn the science with real footage and original animated diagrams.",
+      "category": "Water engineering",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12762349,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Captions.srt",
+          "role": "captions",
+          "size": 1445,
+          "sha256": "7bee02c9153dbdec6794234abe0a8217566f9ca35aa9287c52b77a84d066548e",
+          "episode": 7,
+          "zip_path": "07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Captions.srt",
+          "url": "media/07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Credits.txt",
+          "role": "credits",
+          "size": 1917,
+          "sha256": "2b8161ca740ba2903b7b58e0377baef13752da7eeba9126fea038361bc7d69f4",
+          "episode": 7,
+          "zip_path": "07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Credits.txt",
+          "url": "media/07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 332333,
+          "sha256": "bc3cc741028ace0784c40a48496f80da7498d592877cc0fbe2dba1dc6eef6d86",
+          "episode": 7,
+          "zip_path": "07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Thumbnail.jpg",
+          "url": "media/07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-YouTube.txt",
+          "role": "youtube",
+          "size": 2271,
+          "sha256": "e07df92eb0b21363f4e80671a3651d9d8be2112e10bfa29095aee4163c77f42c",
+          "episode": 7,
+          "zip_path": "07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-YouTube.txt",
+          "url": "media/07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water.mp4",
+          "role": "video",
+          "size": 12424383,
+          "sha256": "1bfc71d2d45b3c7aa67c2ec6854c6fb65916f9b8cd301d3b924c388e849128a9",
+          "episode": 7,
+          "zip_path": "07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water.mp4"
+        }
+      ],
+      "thumbnail": "media/07/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-07-The-Ancient-Screw-That-Lifts-Water.mp4",
+      "sha256": "1bfc71d2d45b3c7aa67c2ec6854c6fb65916f9b8cd301d3b924c388e849128a9",
+      "bytes": 12424383
+    },
+    {
+      "number": 8,
+      "title": "A Bridge for Ships",
+      "description": "A canal flows above another river. A 918-metre water bridge crosses the Elbe. Learn the science with real footage and original animated diagrams.",
+      "category": "Water engineering",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11984082,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-08-A-Bridge-for-Ships-Captions.srt",
+          "role": "captions",
+          "size": 1412,
+          "sha256": "7741cbd74c6337c6c5ab70dd97868aae6f12606e0ef180c76f0ac1fe509ae633",
+          "episode": 8,
+          "zip_path": "08/Engineering-Mysteries-08-A-Bridge-for-Ships-Captions.srt",
+          "url": "media/08/Engineering-Mysteries-08-A-Bridge-for-Ships-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-08-A-Bridge-for-Ships-Credits.txt",
+          "role": "credits",
+          "size": 2268,
+          "sha256": "29425834c125c2fbb161c818b27be528a1f5377901b2063f3a49d3208dfd6f16",
+          "episode": 8,
+          "zip_path": "08/Engineering-Mysteries-08-A-Bridge-for-Ships-Credits.txt",
+          "url": "media/08/Engineering-Mysteries-08-A-Bridge-for-Ships-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-08-A-Bridge-for-Ships-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 537917,
+          "sha256": "ba27c1ff5d0e112c2d9479180d1efee5f071c4f002c67a96fddb683009dea332",
+          "episode": 8,
+          "zip_path": "08/Engineering-Mysteries-08-A-Bridge-for-Ships-Thumbnail.jpg",
+          "url": "media/08/Engineering-Mysteries-08-A-Bridge-for-Ships-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-08-A-Bridge-for-Ships-YouTube.txt",
+          "role": "youtube",
+          "size": 2588,
+          "sha256": "4fb2227a90da3e2328187af89c148206d9e73be8f7f01f7eef54bcb35f75f9cc",
+          "episode": 8,
+          "zip_path": "08/Engineering-Mysteries-08-A-Bridge-for-Ships-YouTube.txt",
+          "url": "media/08/Engineering-Mysteries-08-A-Bridge-for-Ships-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-08-A-Bridge-for-Ships.mp4",
+          "role": "video",
+          "size": 11439897,
+          "sha256": "eff8c3b1cc4c30de909861de4222ed3d7f60963a27c41c9971941332607fe7fc",
+          "episode": 8,
+          "zip_path": "08/Engineering-Mysteries-08-A-Bridge-for-Ships.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-08-A-Bridge-for-Ships.mp4"
+        }
+      ],
+      "thumbnail": "media/08/Engineering-Mysteries-08-A-Bridge-for-Ships-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-08-A-Bridge-for-Ships.mp4",
+      "sha256": "eff8c3b1cc4c30de909861de4222ed3d7f60963a27c41c9971941332607fe7fc",
+      "bytes": 11439897
+    },
+    {
+      "number": 9,
+      "title": "A Pump With No Electricity",
+      "description": "It lifts water uphill with the energy of flowing water. A falling stream supplies the energy. Learn the science with real footage and original animated diagrams.",
+      "category": "Water engineering",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13265089,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-09-A-Pump-With-No-Electricity-Captions.srt",
+          "role": "captions",
+          "size": 1443,
+          "sha256": "b24479229ec85ac7c7905b9140b7956c216046afe842785d5be3aae1edace4e6",
+          "episode": 9,
+          "zip_path": "09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Captions.srt",
+          "url": "media/09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-09-A-Pump-With-No-Electricity-Credits.txt",
+          "role": "credits",
+          "size": 1500,
+          "sha256": "5632fb2ea9bda2200b1c4f6f4340e03ebdfb4ec162c1bdf038efbdaac8415eb3",
+          "episode": 9,
+          "zip_path": "09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Credits.txt",
+          "url": "media/09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-09-A-Pump-With-No-Electricity-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 406397,
+          "sha256": "a06606c6a0b4190dd2f4013aa54ca94792a384df020d24d37aae148c69fe4fe3",
+          "episode": 9,
+          "zip_path": "09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Thumbnail.jpg",
+          "url": "media/09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-09-A-Pump-With-No-Electricity-YouTube.txt",
+          "role": "youtube",
+          "size": 1850,
+          "sha256": "bf1188d7537656b95476a2fcbcb2255b04b56d205f7570d26e42e23fa6163e63",
+          "episode": 9,
+          "zip_path": "09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-YouTube.txt",
+          "url": "media/09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-09-A-Pump-With-No-Electricity.mp4",
+          "role": "video",
+          "size": 12853899,
+          "sha256": "d91566d2b6628f49513e12b5ac3c098c6ba91a8912ee78ebd65dbfdfa6898290",
+          "episode": 9,
+          "zip_path": "09/Engineering-Mysteries-09-A-Pump-With-No-Electricity.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-09-A-Pump-With-No-Electricity.mp4"
+        }
+      ],
+      "thumbnail": "media/09/Engineering-Mysteries-09-A-Pump-With-No-Electricity-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-09-A-Pump-With-No-Electricity.mp4",
+      "sha256": "d91566d2b6628f49513e12b5ac3c098c6ba91a8912ee78ebd65dbfdfa6898290",
+      "bytes": 12853899
+    },
+    {
+      "number": 10,
+      "title": "Why a Skyscraper Hides a Giant Steel Ball",
+      "description": "This skyscraper hides a gigantic ball of solid steel. But why? Taipei one oh one is a tall tower exposed to powerful winds. Near the top hangs a steel sphere weighing six hundred and sixty tonnes.",
+      "category": "Structures",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 78187330,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-10-Captions.srt",
+          "role": "captions",
+          "size": 1325,
+          "sha256": "995505f9a1a4ac48f710d1369a6ead54431ebe0390016b660999a7502b39234b",
+          "episode": 10,
+          "zip_path": "10/Engineering-Mysteries-10-Captions.srt",
+          "url": "media/10/Engineering-Mysteries-10-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-10-Credits.txt",
+          "role": "credits",
+          "size": 2495,
+          "sha256": "a15ee9c2b9731c69ec94f1c943d5bd5782119dbc8347f424f2b627e93896eaf6",
+          "episode": 10,
+          "zip_path": "10/Engineering-Mysteries-10-Credits.txt",
+          "url": "media/10/Engineering-Mysteries-10-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-10-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 433541,
+          "sha256": "d2ab5fbb22671fce12a388f2d17f70ea914ec7fca0c3bace2259b33003809451",
+          "episode": 10,
+          "zip_path": "10/Engineering-Mysteries-10-Thumbnail.jpg",
+          "url": "media/10/Engineering-Mysteries-10-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-10-YouTube.txt",
+          "role": "youtube",
+          "size": 2818,
+          "sha256": "5549d2658853cccf7b0caabd75ea3dc66671a1fc9c10c5684b763bcb6465d2a4",
+          "episode": 10,
+          "zip_path": "10/Engineering-Mysteries-10-YouTube.txt",
+          "url": "media/10/Engineering-Mysteries-10-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-10.mp4",
+          "role": "video",
+          "size": 77747151,
+          "sha256": "abaf506f59812a889953ea611afe9b5af71e7afef4e9d5398f947bd87ec665a1",
+          "episode": 10,
+          "zip_path": "10/Engineering-Mysteries-10.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-10.mp4"
+        }
+      ],
+      "thumbnail": "media/10/Engineering-Mysteries-10-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-10.mp4",
+      "sha256": "abaf506f59812a889953ea611afe9b5af71e7afef4e9d5398f947bd87ec665a1",
+      "bytes": 77747151
+    },
+    {
+      "number": 11,
+      "title": "Buildings That Slide Through Earthquakes",
+      "description": "What if we let the ground shake underneath a building, instead of shaking it? During an earthquake, a conventional foundation transmits ground motion into the structure. Base isolation places flexible or sliding bearings between a structure and its foundation.",
+      "category": "Structures",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 68761744,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-11-Captions.srt",
+          "role": "captions",
+          "size": 1447,
+          "sha256": "127e768b242a6b86e2591e55fd33e90562f969896f982df1c123f0c58451b850",
+          "episode": 11,
+          "zip_path": "11/Engineering-Mysteries-11-Captions.srt",
+          "url": "media/11/Engineering-Mysteries-11-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-11-Credits.txt",
+          "role": "credits",
+          "size": 2732,
+          "sha256": "ef9c3651970a04abab67401702f55afa496ec56aa06b0aa722cac4d74d1dcf88",
+          "episode": 11,
+          "zip_path": "11/Engineering-Mysteries-11-Credits.txt",
+          "url": "media/11/Engineering-Mysteries-11-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-11-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 465358,
+          "sha256": "917b84745c6ccde1ffaac69ce2463073248b95b36bfca85f39be4012e14732ca",
+          "episode": 11,
+          "zip_path": "11/Engineering-Mysteries-11-Thumbnail.jpg",
+          "url": "media/11/Engineering-Mysteries-11-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-11-YouTube.txt",
+          "role": "youtube",
+          "size": 3118,
+          "sha256": "000700b409c2886af87133fd4cfdc46777ce6d36a288ece3b17f97e771f1a2d5",
+          "episode": 11,
+          "zip_path": "11/Engineering-Mysteries-11-YouTube.txt",
+          "url": "media/11/Engineering-Mysteries-11-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-11.mp4",
+          "role": "video",
+          "size": 68289089,
+          "sha256": "0733100a89788ac798dde0ab44a92bdfc874f684e9edf4dce4f85591e0d5051d",
+          "episode": 11,
+          "zip_path": "11/Engineering-Mysteries-11.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-11.mp4"
+        }
+      ],
+      "thumbnail": "media/11/Engineering-Mysteries-11-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-11.mp4",
+      "sha256": "0733100a89788ac798dde0ab44a92bdfc874f684e9edf4dce4f85591e0d5051d",
+      "bytes": 68289089
+    },
+    {
+      "number": 12,
+      "title": "Two Bridges, Two Completely Different Secrets",
+      "description": "These steel cables reveal an amazing difference between two types of bridge. Look at San Francisco's Golden Gate Bridge. Its deck hangs from vertical suspenders. The roadway loads pull on the vertical ropes, which pull on the curved main cables.",
+      "category": "Structures",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 80878704,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-12-Captions.srt",
+          "role": "captions",
+          "size": 1399,
+          "sha256": "2efa4592a91702b8c8085cc2baf027e267cd2f27ba47f87229811c93e3f66c8f",
+          "episode": 12,
+          "zip_path": "12/Engineering-Mysteries-12-Captions.srt",
+          "url": "media/12/Engineering-Mysteries-12-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-12-Credits.txt",
+          "role": "credits",
+          "size": 1526,
+          "sha256": "5e3ee79c61a39ddd7c5b2d1e03b6535da41bc02b95322cfc16771ecae2d8abe0",
+          "episode": 12,
+          "zip_path": "12/Engineering-Mysteries-12-Credits.txt",
+          "url": "media/12/Engineering-Mysteries-12-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-12-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 359842,
+          "sha256": "9073888553678da7b65834d6b5d2773df0e22c15b21c80b1d3a80d5211368219",
+          "episode": 12,
+          "zip_path": "12/Engineering-Mysteries-12-Thumbnail.jpg",
+          "url": "media/12/Engineering-Mysteries-12-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-12-YouTube.txt",
+          "role": "youtube",
+          "size": 1905,
+          "sha256": "0ebe7376902e593e8425dbed3e62b87ce1f120e3b89630efac3d14961f4e3016",
+          "episode": 12,
+          "zip_path": "12/Engineering-Mysteries-12-YouTube.txt",
+          "url": "media/12/Engineering-Mysteries-12-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-12.mp4",
+          "role": "video",
+          "size": 80514032,
+          "sha256": "5c3603099bc488eb1292d515a9e6567586cac2998d3e413a43d1f21b85555e5b",
+          "episode": 12,
+          "zip_path": "12/Engineering-Mysteries-12.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-12.mp4"
+        }
+      ],
+      "thumbnail": "media/12/Engineering-Mysteries-12-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-12.mp4",
+      "sha256": "5c3603099bc488eb1292d515a9e6567586cac2998d3e413a43d1f21b85555e5b",
+      "bytes": 80514032
+    },
+    {
+      "number": 13,
+      "title": "How Tower Cranes Get So High",
+      "description": "When a skyscraper is still growing, how does its crane keep getting higher? A tower crane rotates over a construction site, lifting loads to great heights. But a building may eventually become higher than the crane could initially reach.",
+      "category": "Structures",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 88049489,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-13-Captions.srt",
+          "role": "captions",
+          "size": 1375,
+          "sha256": "36fb8869204e041676f7ec967f16d7a6065c07da6f544fd65f226e3917d55ada",
+          "episode": 13,
+          "zip_path": "13/Engineering-Mysteries-13-Captions.srt",
+          "url": "media/13/Engineering-Mysteries-13-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-13-Credits.txt",
+          "role": "credits",
+          "size": 1623,
+          "sha256": "52bd453dc2e53f98b2332f04584231b58143c055775cf80746c8e6ec27fcc7fe",
+          "episode": 13,
+          "zip_path": "13/Engineering-Mysteries-13-Credits.txt",
+          "url": "media/13/Engineering-Mysteries-13-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-13-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 541606,
+          "sha256": "3d649529d61a416123cc77769bf5ad875f7cb601f67401198130ce8f5ae965b1",
+          "episode": 13,
+          "zip_path": "13/Engineering-Mysteries-13-Thumbnail.jpg",
+          "url": "media/13/Engineering-Mysteries-13-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-13-YouTube.txt",
+          "role": "youtube",
+          "size": 1977,
+          "sha256": "1d5c41ee469ff99f4decb995ffcbc5247d471864d27836e33eb8ba67e116aeb0",
+          "episode": 13,
+          "zip_path": "13/Engineering-Mysteries-13-YouTube.txt",
+          "url": "media/13/Engineering-Mysteries-13-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-13.mp4",
+          "role": "video",
+          "size": 87502908,
+          "sha256": "4c596b60531400c41da9b222cb122d85db4aae0b937edb670d7d6e611dcff126",
+          "episode": 13,
+          "zip_path": "13/Engineering-Mysteries-13.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-13.mp4"
+        }
+      ],
+      "thumbnail": "media/13/Engineering-Mysteries-13-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-13.mp4",
+      "sha256": "4c596b60531400c41da9b222cb122d85db4aae0b937edb670d7d6e611dcff126",
+      "bytes": 87502908
+    },
+    {
+      "number": 14,
+      "title": "How Does Water Become Paper?",
+      "description": "This enormous paper roll began as a soup of water and tiny fibres. Every ordinary sheet owes its existence to that remarkable journey from liquid to solid. Real footage and original diagrams reveal the science in one minute.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 36703497,
+      "archive": "engineering-mysteries-archive-01",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-14-Captions.srt",
+          "role": "captions",
+          "size": 1340,
+          "sha256": "5532eefb5ee74a22f0af382a09489291e9cb8276a479144fd603dbbdb8c011fb",
+          "episode": 14,
+          "zip_path": "14/Engineering-Mysteries-14-Captions.srt",
+          "url": "media/14/Engineering-Mysteries-14-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-14-Credits.txt",
+          "role": "credits",
+          "size": 1317,
+          "sha256": "0aa51123ccda0bab5e7d63fae38f4b81de43166ba7af3fbc8f2f7aae4e0f565a",
+          "episode": 14,
+          "zip_path": "14/Engineering-Mysteries-14-Credits.txt",
+          "url": "media/14/Engineering-Mysteries-14-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-14-How-Paper-Is-Made.mp4",
+          "role": "video",
+          "size": 36382940,
+          "sha256": "842426cc2d44e37b59bcd2804731683d12f19a400a46c6c213526bbaa9a3d75a",
+          "episode": 14,
+          "zip_path": "14/Engineering-Mysteries-14-How-Paper-Is-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-14-How-Paper-Is-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-14-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 316234,
+          "sha256": "c79c48c7fcd60c91a2e404dbebbf297e7639af280358c81d66b3bd17e333eee8",
+          "episode": 14,
+          "zip_path": "14/Engineering-Mysteries-14-Thumbnail.jpg",
+          "url": "media/14/Engineering-Mysteries-14-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-14-YouTube.txt",
+          "role": "youtube",
+          "size": 1666,
+          "sha256": "b5888ec9052243b25eaef007c9d8fea5f8c6128fb94bdc62bb353bede7086363",
+          "episode": 14,
+          "zip_path": "14/Engineering-Mysteries-14-YouTube.txt",
+          "url": "media/14/Engineering-Mysteries-14-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-14-How-Paper-Is-Made.mp4",
+      "sha256": "842426cc2d44e37b59bcd2804731683d12f19a400a46c6c213526bbaa9a3d75a",
+      "bytes": 36382940,
+      "thumbnail": "media/14/Engineering-Mysteries-14-Thumbnail.jpg"
+    },
+    {
+      "number": 15,
+      "title": "How Can Glass Be Blown Like a Balloon?",
+      "description": "How can a hard, brittle material be inflated like a balloon? What began as a glowing blob becomes an ordinary, transparent drinking vessel. Real footage and original diagrams reveal the science in one minute.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17067632,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-15-Captions.srt",
+          "role": "captions",
+          "size": 1274,
+          "sha256": "eee43e3ae0fe8f388c8139dcbdc94c16ad1ec16be4a6c7782524d7dfc7cd3021",
+          "episode": 15,
+          "zip_path": "15/Engineering-Mysteries-15-Captions.srt",
+          "url": "media/15/Engineering-Mysteries-15-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-15-Credits.txt",
+          "role": "credits",
+          "size": 1344,
+          "sha256": "5f31bd8dbd80e861ec1e2ab283daaf99e080ab3e55af6c589ab167c2dbd52e68",
+          "episode": 15,
+          "zip_path": "15/Engineering-Mysteries-15-Credits.txt",
+          "url": "media/15/Engineering-Mysteries-15-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-15-How-Glassblowers-Make-Glass.mp4",
+          "role": "video",
+          "size": 16874046,
+          "sha256": "82ca4b96cdb93b79bba5cf44b329990ead32d8f6e4e7c2def2f639dc777d5680",
+          "episode": 15,
+          "zip_path": "15/Engineering-Mysteries-15-How-Glassblowers-Make-Glass.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-15-How-Glassblowers-Make-Glass.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-15-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 189281,
+          "sha256": "3e5b62d616f87345cbfbba3bcde93aac22ec5a741b3c1d061d89c88d449be0aa",
+          "episode": 15,
+          "zip_path": "15/Engineering-Mysteries-15-Thumbnail.jpg",
+          "url": "media/15/Engineering-Mysteries-15-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-15-YouTube.txt",
+          "role": "youtube",
+          "size": 1687,
+          "sha256": "d81b66fa71812e246b0e33146a0becd153f253cf410510d9cd11443611e49e51",
+          "episode": 15,
+          "zip_path": "15/Engineering-Mysteries-15-YouTube.txt",
+          "url": "media/15/Engineering-Mysteries-15-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-15-How-Glassblowers-Make-Glass.mp4",
+      "sha256": "82ca4b96cdb93b79bba5cf44b329990ead32d8f6e4e7c2def2f639dc777d5680",
+      "bytes": 16874046,
+      "thumbnail": "media/15/Engineering-Mysteries-15-Thumbnail.jpg"
+    },
+    {
+      "number": 16,
+      "title": "How Does a Factory Make Identical Plastic Parts?",
+      "description": "How does a factory produce thousands of plastic parts with exactly the same shape? From phone housings to everyday plastic objects, this technique shapes our world. Real footage and original diagrams reveal the science in one minute.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15607085,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-16-Captions.srt",
+          "role": "captions",
+          "size": 1350,
+          "sha256": "44f85283191e2a9a501c77cb2b9384ed264256d45f9596c1ec91260d22884636",
+          "episode": 16,
+          "zip_path": "16/Engineering-Mysteries-16-Captions.srt",
+          "url": "media/16/Engineering-Mysteries-16-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-16-Credits.txt",
+          "role": "credits",
+          "size": 1077,
+          "sha256": "0eba2b6dc76e7e30f1ee20e51caf8b179aee6a08b6d0c38fb0c8fd2d79375609",
+          "episode": 16,
+          "zip_path": "16/Engineering-Mysteries-16-Credits.txt",
+          "url": "media/16/Engineering-Mysteries-16-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-16-How-Injection-Moulding-Works.mp4",
+          "role": "video",
+          "size": 15293782,
+          "sha256": "6ca93b4fa388bd04fcf060ec70ad7164ea1c5934dc2f1bced3b3e0958605198f",
+          "episode": 16,
+          "zip_path": "16/Engineering-Mysteries-16-How-Injection-Moulding-Works.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-16-How-Injection-Moulding-Works.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-16-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 309421,
+          "sha256": "d15b2c203e88fb844d7d431a3ddbe75836be4a5060fd13305575788cada1020b",
+          "episode": 16,
+          "zip_path": "16/Engineering-Mysteries-16-Thumbnail.jpg",
+          "url": "media/16/Engineering-Mysteries-16-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-16-YouTube.txt",
+          "role": "youtube",
+          "size": 1455,
+          "sha256": "161930a2e41eac90dfc6321627515857736908145a280b916628e8c576e4aecf",
+          "episode": 16,
+          "zip_path": "16/Engineering-Mysteries-16-YouTube.txt",
+          "url": "media/16/Engineering-Mysteries-16-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-16-How-Injection-Moulding-Works.mp4",
+      "sha256": "6ca93b4fa388bd04fcf060ec70ad7164ea1c5934dc2f1bced3b3e0958605198f",
+      "bytes": 15293782,
+      "thumbnail": "media/16/Engineering-Mysteries-16-Thumbnail.jpg"
+    },
+    {
+      "number": 17,
+      "title": "Why Does This Drill Not Spin?",
+      "description": "Look closely. This drill bit is stationary, yet it is cutting straight into metal. It is all about the relative motion between the cutter and the workpiece. Real footage and original diagrams reveal the science in one minute.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 43558659,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-17-Captions.srt",
+          "role": "captions",
+          "size": 1278,
+          "sha256": "e3048a45e56fce38c09513c7354e1a5c5ff5f7dc6175b37f60088a25d9dc0dab",
+          "episode": 17,
+          "zip_path": "17/Engineering-Mysteries-17-Captions.srt",
+          "url": "media/17/Engineering-Mysteries-17-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-17-Credits.txt",
+          "role": "credits",
+          "size": 1333,
+          "sha256": "6e06e1cca073f36f674c1b29c39c12ab25cd9af28e590cb8ee76e61858bae1aa",
+          "episode": 17,
+          "zip_path": "17/Engineering-Mysteries-17-Credits.txt",
+          "url": "media/17/Engineering-Mysteries-17-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-17-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 316773,
+          "sha256": "474b7e5fa7e06cd45083324544a013c1b6a0ec6698c4257eff148a3ac87f6200",
+          "episode": 17,
+          "zip_path": "17/Engineering-Mysteries-17-Thumbnail.jpg",
+          "url": "media/17/Engineering-Mysteries-17-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-17-Why-Lathes-Spin-The-Metal.mp4",
+          "role": "video",
+          "size": 43237591,
+          "sha256": "e2693bd9076b11be605da0f68456de00571b8ac364871327ec72055afa06bf93",
+          "episode": 17,
+          "zip_path": "17/Engineering-Mysteries-17-Why-Lathes-Spin-The-Metal.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-17-Why-Lathes-Spin-The-Metal.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-17-YouTube.txt",
+          "role": "youtube",
+          "size": 1684,
+          "sha256": "650aa87d0eae9cabef710e58527d865beb1f008f6470f746bcceb094ef374b2c",
+          "episode": 17,
+          "zip_path": "17/Engineering-Mysteries-17-YouTube.txt",
+          "url": "media/17/Engineering-Mysteries-17-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/17/Engineering-Mysteries-17-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-17-Why-Lathes-Spin-The-Metal.mp4",
+      "sha256": "e2693bd9076b11be605da0f68456de00571b8ac364871327ec72055afa06bf93",
+      "bytes": 43237591
+    },
+    {
+      "number": 18,
+      "title": "Why Do Airplane Wings Bend Up?",
+      "description": "Those little tips are saving aircraft fuel. A small shape can change an enormous wake.",
+      "category": "Aviation",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 37558129,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-18-Captions.srt",
+          "role": "captions",
+          "size": 1396,
+          "sha256": "6a4f1278be493415795373f2776afc5f83e45ad4f48fffc6e92f317ae5af31b0",
+          "episode": 18,
+          "zip_path": "18/Engineering-Mysteries-18-Captions.srt",
+          "url": "media/18/Engineering-Mysteries-18-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-18-Credits.txt",
+          "role": "credits",
+          "size": 2041,
+          "sha256": "c9e332b3e94f9b0730f460e2ec7d25178642a41b9b9e28092cbe4caf6c1bd230",
+          "episode": 18,
+          "zip_path": "18/Engineering-Mysteries-18-Credits.txt",
+          "url": "media/18/Engineering-Mysteries-18-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-18-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 201148,
+          "sha256": "fc0b709be7064506b943a343e50d0944b75596bc21ad0d9ae1253260c332ac36",
+          "episode": 18,
+          "zip_path": "18/Engineering-Mysteries-18-Thumbnail.jpg",
+          "url": "media/18/Engineering-Mysteries-18-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-18-Why-Wings-Bend-Up.mp4",
+          "role": "video",
+          "size": 37351191,
+          "sha256": "6d9659f401dcfc1d6a93e64b79bfded247382be5097385847b02c592cd4abf81",
+          "episode": 18,
+          "zip_path": "18/Engineering-Mysteries-18-Why-Wings-Bend-Up.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-18-Why-Wings-Bend-Up.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-18-YouTube.txt",
+          "role": "youtube",
+          "size": 2353,
+          "sha256": "03ab71389b5483d3ca677b33c203f99cddd7de7d66216f4ec6475f3423714286",
+          "episode": 18,
+          "zip_path": "18/Engineering-Mysteries-18-YouTube.txt",
+          "url": "media/18/Engineering-Mysteries-18-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/18/Engineering-Mysteries-18-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-18-Why-Wings-Bend-Up.mp4",
+      "sha256": "6d9659f401dcfc1d6a93e64b79bfded247382be5097385847b02c592cd4abf81",
+      "bytes": 37351191
+    },
+    {
+      "number": 19,
+      "title": "How Does the Airport Bridge Reach Your Plane?",
+      "description": "A whole corridor drives towards your aircraft. Terminal to aircraft, one adaptable connection.",
+      "category": "Aviation",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 27016634,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-19-Captions.srt",
+          "role": "captions",
+          "size": 1422,
+          "sha256": "26daeb00bdbf1c72b85f9ed0937a2bd073256eaae1a0c2577984d52b0c4f818d",
+          "episode": 19,
+          "zip_path": "19/Engineering-Mysteries-19-Captions.srt",
+          "url": "media/19/Engineering-Mysteries-19-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-19-Credits.txt",
+          "role": "credits",
+          "size": 1261,
+          "sha256": "7bcf9dca80bce71283fac71bd201e713c9fa970238bd0e52ede0f8c06055b3ac",
+          "episode": 19,
+          "zip_path": "19/Engineering-Mysteries-19-Credits.txt",
+          "url": "media/19/Engineering-Mysteries-19-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-19-The-Airport-Bridge-That-Moves.mp4",
+          "role": "video",
+          "size": 26749396,
+          "sha256": "4afecd4a854b80a98e7f10fc1f23ee7c6ef100eb3ed0930d4a8d21c9a840914c",
+          "episode": 19,
+          "zip_path": "19/Engineering-Mysteries-19-The-Airport-Bridge-That-Moves.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-19-The-Airport-Bridge-That-Moves.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-19-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 262959,
+          "sha256": "45fa759f4c19319b89edde23a0af8434c501a8188bc39a6f717415f29a44bbb9",
+          "episode": 19,
+          "zip_path": "19/Engineering-Mysteries-19-Thumbnail.jpg",
+          "url": "media/19/Engineering-Mysteries-19-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-19-YouTube.txt",
+          "role": "youtube",
+          "size": 1596,
+          "sha256": "28352c76c4e42fda8acbec9b943da407a5c9b4423f88f63ff9609b523e7d1fff",
+          "episode": 19,
+          "zip_path": "19/Engineering-Mysteries-19-YouTube.txt",
+          "url": "media/19/Engineering-Mysteries-19-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-19-The-Airport-Bridge-That-Moves.mp4",
+      "sha256": "4afecd4a854b80a98e7f10fc1f23ee7c6ef100eb3ed0930d4a8d21c9a840914c",
+      "bytes": 26749396,
+      "thumbnail": "media/19/Engineering-Mysteries-19-Thumbnail.jpg"
+    },
+    {
+      "number": 20,
+      "title": "Why Do Aircraft Get Sprayed Before Takeoff?",
+      "description": "This is not an ordinary aircraft wash. The spray protects the science of flight.",
+      "category": "Aviation",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 24051826,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-20-Captions.srt",
+          "role": "captions",
+          "size": 1412,
+          "sha256": "e26cd2c0024b0e3823545961180e24258e934558d44a1a8cf0fcf9c42e06bebe",
+          "episode": 20,
+          "zip_path": "20/Engineering-Mysteries-20-Captions.srt",
+          "url": "media/20/Engineering-Mysteries-20-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-20-Credits.txt",
+          "role": "credits",
+          "size": 1616,
+          "sha256": "a18d00e7bd8578013f677c91eee2526437748b94fe19dd28924d46e409818372",
+          "episode": 20,
+          "zip_path": "20/Engineering-Mysteries-20-Credits.txt",
+          "url": "media/20/Engineering-Mysteries-20-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-20-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 244642,
+          "sha256": "7646eb9fcf92c0bbf6ad506f03a123052ab0551003ebcfac0562f6060b23fc98",
+          "episode": 20,
+          "zip_path": "20/Engineering-Mysteries-20-Thumbnail.jpg",
+          "url": "media/20/Engineering-Mysteries-20-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-20-Why-Aircraft-Get-Sprayed.mp4",
+          "role": "video",
+          "size": 23802221,
+          "sha256": "5eeed4bb4b9270524d3019a5e32016f333ea18e4f9380255b411448ce8338b02",
+          "episode": 20,
+          "zip_path": "20/Engineering-Mysteries-20-Why-Aircraft-Get-Sprayed.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-20-Why-Aircraft-Get-Sprayed.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-20-YouTube.txt",
+          "role": "youtube",
+          "size": 1935,
+          "sha256": "e14696f6a2c78e2f71288cf54c1e8e2dc20722f4ae32511a7cf4c8b1cbf4aeb7",
+          "episode": 20,
+          "zip_path": "20/Engineering-Mysteries-20-YouTube.txt",
+          "url": "media/20/Engineering-Mysteries-20-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/20/Engineering-Mysteries-20-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-20-Why-Aircraft-Get-Sprayed.mp4",
+      "sha256": "5eeed4bb4b9270524d3019a5e32016f333ea18e4f9380255b411448ce8338b02",
+      "bytes": 23802221
+    },
+    {
+      "number": 21,
+      "title": "Where Does Your Suitcase Go Behind the Airport?",
+      "description": "A hidden system moves it towards your flight. An airport contains its own baggage highway.",
+      "category": "Aviation",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 49249329,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-21-Captions.srt",
+          "role": "captions",
+          "size": 1410,
+          "sha256": "db477a0866bc64ec57454b39b01acc4d8864baf0bb43195757675d04642094bf",
+          "episode": 21,
+          "zip_path": "21/Engineering-Mysteries-21-Captions.srt",
+          "url": "media/21/Engineering-Mysteries-21-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-21-Credits.txt",
+          "role": "credits",
+          "size": 1937,
+          "sha256": "2f6231d41b79f9859ae4d89f5e6177b6958c4714a49ae57346035a412e5cfcb9",
+          "episode": 21,
+          "zip_path": "21/Engineering-Mysteries-21-Credits.txt",
+          "url": "media/21/Engineering-Mysteries-21-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-21-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 484247,
+          "sha256": "3c95f302c089fed00169ed06808701abb15846ae27774789080848f6a4754eac",
+          "episode": 21,
+          "zip_path": "21/Engineering-Mysteries-21-Thumbnail.jpg",
+          "url": "media/21/Engineering-Mysteries-21-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-21-Where-Your-Suitcase-Goes.mp4",
+          "role": "video",
+          "size": 48759465,
+          "sha256": "012d307220a237d077fab1099e52d4506c669de6f4bffcbe285f42cd72051ab5",
+          "episode": 21,
+          "zip_path": "21/Engineering-Mysteries-21-Where-Your-Suitcase-Goes.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-21-Where-Your-Suitcase-Goes.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-21-YouTube.txt",
+          "role": "youtube",
+          "size": 2270,
+          "sha256": "ffe28fa9372e8e28954fd2f43fe251600a79cb0e557ce0ffbf8c3407df0e8e28",
+          "episode": 21,
+          "zip_path": "21/Engineering-Mysteries-21-YouTube.txt",
+          "url": "media/21/Engineering-Mysteries-21-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/21/Engineering-Mysteries-21-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-21-Where-Your-Suitcase-Goes.mp4",
+      "sha256": "012d307220a237d077fab1099e52d4506c669de6f4bffcbe285f42cd72051ab5",
+      "bytes": 48759465
+    },
+    {
+      "number": 22,
+      "title": "Why Escalator Steps Stay Flat",
+      "description": "Why do moving stairs keep your feet level, even on a steep slope? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11642219,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-22-Captions.srt",
+          "role": "captions",
+          "size": 1266,
+          "sha256": "8df9d3906b4849658fd4c0bef99aed94eb0ff0060aeb480573728d5d75797db8",
+          "episode": 22,
+          "zip_path": "22/Engineering-Mysteries-22-Captions.srt",
+          "url": "media/22/Engineering-Mysteries-22-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-22-Credits.txt",
+          "role": "credits",
+          "size": 1567,
+          "sha256": "409f0a5295e8c3be7af767076bff36dfad3d93c24ead0bd85f5790e358bc1834",
+          "episode": 22,
+          "zip_path": "22/Engineering-Mysteries-22-Credits.txt",
+          "url": "media/22/Engineering-Mysteries-22-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-22-Narration.txt",
+          "role": "narration",
+          "size": 1010,
+          "sha256": "7031043cbe986b88b73c6040e01b66d134903ed2fb90f3e26b259896f8e438ef",
+          "episode": 22,
+          "zip_path": "22/Engineering-Mysteries-22-Narration.txt",
+          "url": "media/22/Engineering-Mysteries-22-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-22-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 360071,
+          "sha256": "1e511bf79bc70197d7425c02f9bc7bdac33666ee9796d6d992efe5cec30d0df6",
+          "episode": 22,
+          "zip_path": "22/Engineering-Mysteries-22-Thumbnail.jpg",
+          "url": "media/22/Engineering-Mysteries-22-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-22-Why-Escalator-Steps-Stay-Flat.mp4",
+          "role": "video",
+          "size": 11276404,
+          "sha256": "8cdf57fa3447d88e5c5d9ea109481711f652dcf78565db06fb2e6b15f2621622",
+          "episode": 22,
+          "zip_path": "22/Engineering-Mysteries-22-Why-Escalator-Steps-Stay-Flat.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-22-Why-Escalator-Steps-Stay-Flat.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-22-YouTube.txt",
+          "role": "youtube",
+          "size": 1901,
+          "sha256": "14571f88df381b1d9c59ad2541c8e19e9a7a9b28cae006428db610487c6aafb8",
+          "episode": 22,
+          "zip_path": "22/Engineering-Mysteries-22-YouTube.txt",
+          "url": "media/22/Engineering-Mysteries-22-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/22/Engineering-Mysteries-22-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-22-Why-Escalator-Steps-Stay-Flat.mp4",
+      "sha256": "8cdf57fa3447d88e5c5d9ea109481711f652dcf78565db06fb2e6b15f2621622",
+      "bytes": 11276404
+    },
+    {
+      "number": 23,
+      "title": "Why Car Wheels Turn at Different Speeds",
+      "description": "These cars turn a corner, but their driven wheels cannot both spin at the same speed. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6161453,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-23-Captions.srt",
+          "role": "captions",
+          "size": 1302,
+          "sha256": "a11d5ebbc4293713914947de011724379e3a017946055c5207d01eb9b87af7f7",
+          "episode": 23,
+          "zip_path": "23/Engineering-Mysteries-23-Captions.srt",
+          "url": "media/23/Engineering-Mysteries-23-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-23-Credits.txt",
+          "role": "credits",
+          "size": 2257,
+          "sha256": "199af6570c0c203692390e41014173d560c18e91c25917893837108bb1bca287",
+          "episode": 23,
+          "zip_path": "23/Engineering-Mysteries-23-Credits.txt",
+          "url": "media/23/Engineering-Mysteries-23-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-23-Narration.txt",
+          "role": "narration",
+          "size": 1046,
+          "sha256": "3221d6f0b8e56f58a860f4af1a8c1b7244ca994b9ab1bc8d49e72b0a0151da2f",
+          "episode": 23,
+          "zip_path": "23/Engineering-Mysteries-23-Narration.txt",
+          "url": "media/23/Engineering-Mysteries-23-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-23-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 498474,
+          "sha256": "303014257dbe3bef601f0ec2fe8e4544deadccb97eec49242d6d2f44a7c2a5cf",
+          "episode": 23,
+          "zip_path": "23/Engineering-Mysteries-23-Thumbnail.jpg",
+          "url": "media/23/Engineering-Mysteries-23-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-23-Why-Car-Wheels-Turn-at-Different-Speeds.mp4",
+          "role": "video",
+          "size": 5655753,
+          "sha256": "733e42db2e8f8b1643aabbe99ce295964c488a368af4b3114624321c12db2a47",
+          "episode": 23,
+          "zip_path": "23/Engineering-Mysteries-23-Why-Car-Wheels-Turn-at-Different-Speeds.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-23-Why-Car-Wheels-Turn-at-Different-Speeds.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-23-YouTube.txt",
+          "role": "youtube",
+          "size": 2621,
+          "sha256": "2e10a666c833fe3ae86c1d5d100251eed97ff6880802dabaabb07a288667d4fe",
+          "episode": 23,
+          "zip_path": "23/Engineering-Mysteries-23-YouTube.txt",
+          "url": "media/23/Engineering-Mysteries-23-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/23/Engineering-Mysteries-23-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-23-Why-Car-Wheels-Turn-at-Different-Speeds.mp4",
+      "sha256": "733e42db2e8f8b1643aabbe99ce295964c488a368af4b3114624321c12db2a47",
+      "bytes": 5655753
+    },
+    {
+      "number": 24,
+      "title": "How a Mechanical Watch Keeps Time",
+      "description": "This mechanical watch keeps time using tiny gears and springs, with no battery. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7586077,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-24-Captions.srt",
+          "role": "captions",
+          "size": 1299,
+          "sha256": "c637ce7c17b434a30afde027321968a416ea2b429950dc2a0f0870021e805b8b",
+          "episode": 24,
+          "zip_path": "24/Engineering-Mysteries-24-Captions.srt",
+          "url": "media/24/Engineering-Mysteries-24-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-24-Credits.txt",
+          "role": "credits",
+          "size": 2346,
+          "sha256": "d2baa81e3c9c777db878d0abff02f14fdca09ca8d903095ae203333c4df0159e",
+          "episode": 24,
+          "zip_path": "24/Engineering-Mysteries-24-Credits.txt",
+          "url": "media/24/Engineering-Mysteries-24-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-24-How-a-Mechanical-Watch-Keeps-Time.mp4",
+          "role": "video",
+          "size": 7023716,
+          "sha256": "fe5e0004ba2254f061f1cff0e0068f62cda198f8c633c181883a7343de217114",
+          "episode": 24,
+          "zip_path": "24/Engineering-Mysteries-24-How-a-Mechanical-Watch-Keeps-Time.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-24-How-a-Mechanical-Watch-Keeps-Time.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-24-Narration.txt",
+          "role": "narration",
+          "size": 1043,
+          "sha256": "ef2af0ad4fc206c4ad4715e88dbab76624efcf0c1028900ffe471f669a0d133e",
+          "episode": 24,
+          "zip_path": "24/Engineering-Mysteries-24-Narration.txt",
+          "url": "media/24/Engineering-Mysteries-24-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-24-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 554975,
+          "sha256": "9a29f543e4a9d6558efb91aea9015b8b024d913d5fbb9c6df476e691bd320e99",
+          "episode": 24,
+          "zip_path": "24/Engineering-Mysteries-24-Thumbnail.jpg",
+          "url": "media/24/Engineering-Mysteries-24-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-24-YouTube.txt",
+          "role": "youtube",
+          "size": 2698,
+          "sha256": "bd4b779845101dc70d5ee5e8c37d21289dfd01d25dd6020ffaa88aae36c36f5e",
+          "episode": 24,
+          "zip_path": "24/Engineering-Mysteries-24-YouTube.txt",
+          "url": "media/24/Engineering-Mysteries-24-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-24-How-a-Mechanical-Watch-Keeps-Time.mp4",
+      "sha256": "fe5e0004ba2254f061f1cff0e0068f62cda198f8c633c181883a7343de217114",
+      "bytes": 7023716,
+      "thumbnail": "media/24/Engineering-Mysteries-24-Thumbnail.jpg"
+    },
+    {
+      "number": 26,
+      "title": "Solar Wings That Unroll Themselves!",
+      "description": "How do huge spacecraft solar panels fit inside a rocket, then unfold without a deployment motor? Meet NASA's roll-out solar array, which stores elastic energy in composite booms to deploy a flexible photovoltaic blanket. Watch genuine NASA flight-test footage, ground hardware and an animated explanation.",
+      "category": "Space technology",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12681217,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-26-Captions.srt",
+          "role": "captions",
+          "size": 1246,
+          "sha256": "851a45330ee2e18d8ab8ab1d96091df9e2fc52d8bf363acdd1f2882a4724df20",
+          "episode": 26,
+          "zip_path": "26/Engineering-Mysteries-26-Captions.srt",
+          "url": "media/26/Engineering-Mysteries-26-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-26-Credits.txt",
+          "role": "credits",
+          "size": 2409,
+          "sha256": "bb352b1f244d4c4ed01ab1f9abb17b86dcf9fbb7dc0554d54c792a964f4e2e76",
+          "episode": 26,
+          "zip_path": "26/Engineering-Mysteries-26-Credits.txt",
+          "url": "media/26/Engineering-Mysteries-26-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-26-Solar-Wings-That-Unroll.mp4",
+          "role": "video",
+          "size": 12157556,
+          "sha256": "a821ad9088bcd5bb9aa3c9957d96fde76aeab120a66518a5a74f36f3ce9a749e",
+          "episode": 26,
+          "zip_path": "26/Engineering-Mysteries-26-Solar-Wings-That-Unroll.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-26-Solar-Wings-That-Unroll.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-26-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 519066,
+          "sha256": "8e5d4eb36804958099dc06ec7e3e8c2b84a195e0d210d4a86b974be65636bbbc",
+          "episode": 26,
+          "zip_path": "26/Engineering-Mysteries-26-Thumbnail.jpg",
+          "url": "media/26/Engineering-Mysteries-26-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-26-YouTube.txt",
+          "role": "youtube",
+          "size": 940,
+          "sha256": "9a6fc8b1d9a992565d10337c226582af6ac639fb38b2e91ab8c1c89ada58e02a",
+          "episode": 26,
+          "zip_path": "26/Engineering-Mysteries-26-YouTube.txt",
+          "url": "media/26/Engineering-Mysteries-26-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-26-Solar-Wings-That-Unroll.mp4",
+      "sha256": "a821ad9088bcd5bb9aa3c9957d96fde76aeab120a66518a5a74f36f3ce9a749e",
+      "bytes": 12157556,
+      "thumbnail": "media/26/Engineering-Mysteries-26-Thumbnail.jpg"
+    },
+    {
+      "number": 27,
+      "title": "This Machine Digs AND Builds Tunnels!",
+      "description": "A tunnel boring machine is more than a giant drill. Some shielded machines excavate, remove spoil, assemble concrete lining rings and push against the completed lining to travel forward. Learn how it works through actual tunnelling footage, genuine machine photographs, a labeled physical scale model and original animations.",
+      "category": "Structures",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10973567,
+      "archive": "engineering-mysteries-archive-02",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-27-Captions.srt",
+          "role": "captions",
+          "size": 1355,
+          "sha256": "358e521897bd5e402cd5e1bef505b4cd88cd08bcd7ab74d61c50a60f31db8954",
+          "episode": 27,
+          "zip_path": "27/Engineering-Mysteries-27-Captions.srt",
+          "url": "media/27/Engineering-Mysteries-27-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-27-Credits.txt",
+          "role": "credits",
+          "size": 3168,
+          "sha256": "5ecbcedbf8c535cec230eae240fcf80c703415b23848abf512258a4fabf540d4",
+          "episode": 27,
+          "zip_path": "27/Engineering-Mysteries-27-Credits.txt",
+          "url": "media/27/Engineering-Mysteries-27-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-27-Machine-That-Digs-and-Builds.mp4",
+          "role": "video",
+          "size": 10386534,
+          "sha256": "e9142d2d994c2e6ba924ff7715bcc568dd763fb09069940409ddd1d427a6c0c5",
+          "episode": 27,
+          "zip_path": "27/Engineering-Mysteries-27-Machine-That-Digs-and-Builds.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-27-Machine-That-Digs-and-Builds.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-27-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 581608,
+          "sha256": "b41ce686a99409e8d8c20782d22132bb6650e38ab9fce59348f86a2b8a74da04",
+          "episode": 27,
+          "zip_path": "27/Engineering-Mysteries-27-Thumbnail.jpg",
+          "url": "media/27/Engineering-Mysteries-27-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-27-YouTube.txt",
+          "role": "youtube",
+          "size": 902,
+          "sha256": "a898ed771d7da3977a713f7a95b878ab17d880efd7d4f62ee803ad07a0d87b95",
+          "episode": 27,
+          "zip_path": "27/Engineering-Mysteries-27-YouTube.txt",
+          "url": "media/27/Engineering-Mysteries-27-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-27-Machine-That-Digs-and-Builds.mp4",
+      "sha256": "e9142d2d994c2e6ba924ff7715bcc568dd763fb09069940409ddd1d427a6c0c5",
+      "bytes": 10386534,
+      "thumbnail": "media/27/Engineering-Mysteries-27-Thumbnail.jpg"
+    }
+  ],
+  "archives": [
+    {
+      "number": 1,
+      "repo": "engineering-mysteries-archive-01",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-01.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-Archive-01.zip",
+      "zip_sha256": "5c1ea852a371b2e7c57ff89d6f9b0f893fe706bb59122b21f01b59b9ae8f45a8",
+      "zip_bytes": 456897142,
+      "source_bytes": 456849942,
+      "release_bytes": 908093405,
+      "files": 70,
+      "episodes": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "number": 2,
+      "repo": "engineering-mysteries-archive-02",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-02.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-Archive-02.zip",
+      "zip_sha256": "b32df9e1b07e746390e58f75efaa020b2d1b73cbcd63978c940339035fab7da4",
+      "zip_bytes": 263193423,
+      "source_bytes": 263153827,
+      "release_bytes": 521761078,
+      "files": 63,
+      "episodes": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27
+      ]
+    }
+  ]
+}

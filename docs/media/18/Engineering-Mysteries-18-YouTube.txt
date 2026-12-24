@@ -1,0 +1,45 @@
+Why Do Airplane Wings Bend Up? | Engineering Mysteries #18
+
+Those little tips are saving aircraft fuel. A small shape can change an enormous wake.
+
+Real footage, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Aviation
+
+Sources and media credits:
+ENGINEERING MYSTERIES 18 — Why Do Airplane Wings Bend Up?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/winglets/
+https://www.nasa.gov/centers-and-facilities/armstrong/on-the-winglets-of-innovation-with-nasa-armstrong-2/
+https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/induced-drag-coefficient/
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Boeing 737-800 winglet.jpg — Andrew Dunn. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Boeing_737-800_winglet.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• B767-381ER JA619A RJTT Blended Winglet.jpg — Cassiopeia sweet. Public domain.
+https://commons.wikimedia.org/wiki/File:B767-381ER_JA619A_RJTT_Blended_Winglet.jpg
+
+
+• Lift-induced vortices behind aircraft (DLR demonstration).ogv — DLR. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Lift-induced_vortices_behind_aircraft_(DLR_demonstration).ogv
+https://creativecommons.org/licenses/by-sa/3.0
+
+• test.jpg — NASA. Public domain (NASA US government work).
+https://www.nasa.gov/centers-and-facilities/armstrong/on-the-winglets-of-innovation-with-nasa-armstrong-2/
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+• 727.jpg — NASA. Public domain (NASA US government work).
+https://www.nasa.gov/image-article/boeing-727/
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+• Sound in air plane 1.ogg — ezwa / pdsounds.org. Public domain.
+https://commons.wikimedia.org/wiki/File:Sound_in_air_plane_1.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

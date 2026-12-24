@@ -1,0 +1,18 @@
+ENGINEERING MYSTERIES #26 — SOLAR WINGS THAT UNROLL
+Original narration, graphics and editorial assembly by Engineering Mysteries.
+Real video (illustrative and documentary) and still imagery:
+- NASA Johnson, "Roll-Out Solar Array Experiment (ROSA) Deploys on International Space Station", 18 June 2017, NASA public-domain US-government footage, source speed already accelerated 300%; edited and cropped; original source audio silent. https://commons.wikimedia.org/wiki/File:Roll-Out_Solar_Array_Experiment_(ROSA)_Deploys_on_International_Space_Station.webm
+- NASA / Cory S. Huston, "ISS Rollout Solar Array (IROSA) Lift and Mate", 23 March 2023, KSC ground preparation B-roll, NASA public-domain US-government visual material, only visuals used and cropped. https://images.nasa.gov/details/KSC-20230323-RV-CSH01_0001-IROSA_Lift-3326012
+- NASA, actual 2017 ROSA flight test imagery. https://www.nasa.gov/image-article/roll-out-solar-array-experiment-deploys/ and https://www.nasa.gov/image-article/deployment-of-space-stations-roll-out-solar-array-experiment/
+- NASA, first iROSA deployed over existing station arrays, 20 June 2021. https://images.nasa.gov/details/iss065e125924
+- NASA, a pair of station roll-out arrays, 18 March 2026. https://images.nasa.gov/details/iss074e0403068
+- NASA, orbital sunrise reflected off station solar arrays, 17 June 2024. https://images.nasa.gov/details/iss071e196615
+All photos used either as actual images or illustrative NASA flight hardware; no NASA endorsement is claimed or implied. NASA public imagery guidelines: https://www.nasa.gov/nasa-brand-center/images-and-media/
+Original animated diagrams are simplified conceptual illustrations, not scale drawings. 
+Technical references:
+- NASA technical report, "On Orbit Flight Testing of the Roll-Out Solar Array", https://ntrs.nasa.gov/citations/20205003936
+- NASA, "Impact Story: Roll-Out Solar Arrays", https://www.nasa.gov/directorates/stmd/impact-story-roll-out-solar-arrays/
+- NASA, "Roll Out Solar Array Experiment Deploys", https://www.nasa.gov/image-article/roll-out-solar-array-experiment-deploys/
+Voice: generic synthesized British English documentary narration (Kokoro ONNX v1.0 bm_george; Apache-2.0 engine/models, no impersonation). No music; narration only because space has no audible ambient sound. Original source audio not used.
+
+Thumbnail: NASA image iss071e196615, crop and original title overlay.

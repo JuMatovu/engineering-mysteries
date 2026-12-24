@@ -1,0 +1,23 @@
+Engineering Mysteries — Two Bridges, Two Completely Different Secrets
+
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+
+Illustrative recorded water ambience: Fg2, Flowing-water-100019.ogg, public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg. Not recorded at these bridges.
+
+Golden Gate Bridge aerial footage — ArtHouse Studio — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/aerial-shot-of-a-bridge-8491293/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Cable-stayed bridge in Detroit filmed during construction — Destiny Photography — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/aerial-view-of-cable-stayed-bridge-in-detroit-32383166/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Cable-stayed bridge aerial view — Destiny Photography — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/aerial-view-of-modern-cable-stayed-bridge-32382953/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+
+Factual sources:
+https://www.goldengate.org/assets/1/6/ggb-exhibit-chapter-statistics1.pdf
+https://www.goldengate.org/exhibits/how-the-bridge-spans-the-golden-gate/

@@ -1,0 +1,10 @@
+TITLE
+Solar Wings That Unroll Themselves! | Engineering Mysteries #26
+
+DESCRIPTION
+How do huge spacecraft solar panels fit inside a rocket, then unfold without a deployment motor? Meet NASA's roll-out solar array, which stores elastic energy in composite booms to deploy a flexible photovoltaic blanket. Watch genuine NASA flight-test footage, ground hardware and an animated explanation. 
+NASA technical reference: https://ntrs.nasa.gov/citations/20205003936
+NASA real flight-test video: https://commons.wikimedia.org/wiki/File:Roll-Out_Solar_Array_Experiment_(ROSA)_Deploys_on_International_Space_Station.webm
+NASA ground preparation B-roll: https://images.nasa.gov/details/KSC-20230323-RV-CSH01_0001-IROSA_Lift-3326012
+Full source credits included separately. Footage time-compressed; diagrams simplified. Independent educational video, not endorsed by NASA.
+#EngineeringMysteries #Science #SpaceStation #SolarPower #Engineering #Shorts

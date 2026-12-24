@@ -1,0 +1,29 @@
+How Does the Airport Bridge Reach Your Plane? | Engineering Mysteries #19
+
+A whole corridor drives towards your aircraft. Terminal to aircraft, one adaptable connection.
+
+Real footage, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Aviation
+
+Sources and media credits:
+ENGINEERING MYSTERIES 19 — How Does the Airport Bridge Reach Your Plane?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://airportsolutions.tkelevator.com/global-en/products/passenger-boarding-bridges/apron-drive/
+https://www.adelte.com/airports/passenger-boarding-bridges/
+https://onlinepubs.trb.org/onlinepubs/acrp/acrp_rpt_025v1.pdf
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Aircraft Passenger Boarding Bridges in japan.webm — Project Kei. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Aircraft_Passenger_Boarding_Bridges_in_japan.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Sound in air plane 1.ogg — ezwa / pdsounds.org. Public domain.
+https://commons.wikimedia.org/wiki/File:Sound_in_air_plane_1.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

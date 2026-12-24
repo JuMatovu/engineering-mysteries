@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,692
+This solar panel opens itself in orbit, without a deployment motor.
+
+2
+00:00:05,120 --> 00:00:09,750
+Satellites need large solar panels, but launch space is limited.
+
+3
+00:00:10,120 --> 00:00:14,670
+Engineers made a flexible array that packs into a compact roll.
+
+4
+00:00:15,120 --> 00:00:19,630
+The secret lies in two composite booms along the panel's sides.
+
+5
+00:00:20,120 --> 00:00:24,190
+When rolled up, the booms bend and store elastic energy.
+
+6
+00:00:25,120 --> 00:00:29,770
+Release the restraint, and the booms straighten using that stored energy.
+
+7
+00:00:30,120 --> 00:00:34,790
+As they extend, they unfurl a blanket of lightweight solar cells.
+
+8
+00:00:35,120 --> 00:00:39,692
+NASA tested this roll-out technology on the space station in twenty seventeen.
+
+9
+00:00:40,120 --> 00:00:44,711
+Later arrays were installed over sections of the station's existing solar wings.
+
+10
+00:00:45,120 --> 00:00:49,697
+Once extended, the cells turn sunlight into the electricity the station needs.
+
+11
+00:00:50,120 --> 00:00:54,692
+The compact design saves valuable launch volume, without sacrificing collecting area.
+
+12
+00:00:55,120 --> 00:00:59,420
+Sometimes the cleverest machine needs less machinery, not more.
+

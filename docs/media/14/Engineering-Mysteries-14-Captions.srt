@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,820
+This enormous paper roll began as a soup of water and tiny fibres.
+
+2
+00:00:05,120 --> 00:00:09,820
+At the wet end, the machine receives a very dilute mixture called pulp.
+
+3
+00:00:10,120 --> 00:00:14,820
+A headbox spreads that mixture across a moving mesh, forming a continuous sheet.
+
+4
+00:00:15,120 --> 00:00:19,820
+Water drains through the mesh while the fibres begin to lock together.
+
+5
+00:00:20,120 --> 00:00:24,820
+Next, powerful rollers squeeze the fragile web, removing much of its water.
+
+6
+00:00:25,120 --> 00:00:29,820
+The wet sheet travels through the machine without breaking into individual pages.
+
+7
+00:00:30,120 --> 00:00:34,820
+Heated cylinders evaporate the remaining moisture as the sheet snakes around them.
+
+8
+00:00:35,120 --> 00:00:39,820
+The machine controls surface smoothness and thickness to suit the paper’s purpose.
+
+9
+00:00:40,120 --> 00:00:44,820
+Finally, a reel winds up the continuous web into one enormous roll.
+
+10
+00:00:45,120 --> 00:00:49,820
+These rolls can feed a cutting machine, which produces sheets of the required size.
+
+11
+00:00:50,120 --> 00:00:54,820
+This Slovenian machine can process paper from as many as six rolls simultaneously.
+
+12
+00:00:55,120 --> 00:00:59,820
+Every ordinary sheet owes its existence to that remarkable journey from liquid to solid.
+

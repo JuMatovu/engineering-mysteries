@@ -1,0 +1,25 @@
+Why Does This Drill Not Spin? | Engineering Mysteries #17
+
+Look closely. This drill bit is stationary, yet it is cutting straight into metal. It is all about the relative motion between the cutter and the workpiece. Real footage and original diagrams reveal the science in one minute.
+
+#EngineeringMysteries #Engineering #HowItsMade #Shorts #Science
+
+Engineering Mysteries #17: Why Does This Drill Not Spin?
+
+Adapted video & thumbnail: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+Gear wheel drilling on a lathe — Musicaloris
+https://commons.wikimedia.org/wiki/File:Drilling_a_gear_wheel_on_a_turning_machine.WebM
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Edited excerpts, cropped and captioned, original audio muted except recording used as ambience where noted.
+
+Illustrative lathe ambience (not the filmed lathe) — Work With Sounds / Technical Museum of Slovenia; Boštjan Troha
+https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Edited excerpts, cropped and captioned, original audio muted except recording used as ambience where noted.
+
+Factual reference sources:
+Haas CNC, lathe setup and explanation of turning: https://haascnc.com/content/dam/haascnc/hfo-microsite/hfo-morris-trident/Morris_Trident_TMT-Haas-Lathe-Set-up.pdf#page=12
+Haas lathe safety: https://haascnc.com/service/service-content/guide-procedures/lathe---operators-manual---safety.html
+
+Original explanatory diagrams. No music generated or added. Narration: Kokoro v1.0, bm_george British English, Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M. Illustrative licensed machinery ambience: lathe-amb.ogg.

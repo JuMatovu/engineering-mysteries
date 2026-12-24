@@ -1,0 +1,12 @@
+000–005s: This mechanical watch keeps time using tiny gears and springs, with no battery.
+005–010s: Winding the watch stores energy in a tightly coiled mainspring inside a barrel.
+010–015s: The mainspring slowly unwinds, supplying energy to a train of tiny gears.
+015–020s: Without a regulator, that energy would simply escape too quickly.
+020–025s: A balance wheel swings back and forth against a delicate spiral spring.
+025–030s: The balance and its spring form an oscillator, much like a tiny pendulum.
+030–035s: In a lever escapement, a fork alternately locks and releases the escape wheel.
+035–040s: Each release lets the gear train move a tiny, controlled amount.
+040–045s: The escapement also gives the balance wheel little pushes to keep it swinging.
+045–050s: The hands move at a controlled pace set by the oscillator and gear ratios.
+050–055s: A mechanical second hand appears to sweep, but it moves in many tiny steps.
+055–060s: That tick is a mechanical system releasing energy in precisely timed intervals.

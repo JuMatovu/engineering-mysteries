@@ -1,0 +1,30 @@
+Why a Skyscraper Hides a Giant Steel Ball | Engineering Mysteries #10
+
+This skyscraper hides a gigantic ball of solid steel. But why? Taipei one oh one is a tall tower exposed to powerful winds. Near the top hangs a steel sphere weighing six hundred and sixty tonnes.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — Why a Skyscraper Hides a Giant Steel Ball
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+Illustrative recorded city ambience: DCphotofilm, City ambience, CC0, https://freesound.org/people/DCphotofilm/sounds/411604/. Edited and mixed below speech, not recorded at Taipei 101.
+Taipei 101 Tuned Mass Damper 2010.jpg — Armand du Plessis — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Source: https://commons.wikimedia.org/wiki/File:Taipei_101_Tuned_Mass_Damper_2010.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+2017-10-23 Mass damper of Taipei 101.jpg — eugene_o — CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+Source: https://commons.wikimedia.org/wiki/File:2017-10-23_Mass_damper_of_Taipei_101.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Tuned mass damper - Taipei 101 - Wikimania 2007 0224.jpg, extracted from Figure 5(c) of El Ouni et al., Sensors 2022 — Guillaume Paumier — CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+Source: https://commons.wikimedia.org/wiki/File:Tuned_mass_damper_-_Taipei_101_-_Wikimania_2007_0224.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Hyper Lapse of Taipei 101 — Timo Volz — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/hyper-lapse-of-taipei-101-8340999/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Sunny day in Taipei City — Timo Volz — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/sunny-day-in-taipei-city-19498518/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Adapted CC BY-SA image segments and thumbnail (where they use CC BY-SA visuals) are licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Pexels footage remains subject to its own stock-media license. No restrictions added to originally CC-licensed assets.
+Factual sources:
+https://www.taipei-101.com.tw/en/observatory/feature/damper
+https://global.ctbuh.org/resources/papers/download/1650-structural-design-of-taipei-101-the-worlds-tallest-building.pdf
+https://doi.org/10.3390/s22218581

@@ -1,0 +1,28 @@
+ENGINEERING MYSTERIES • EPISODE 08
+A Bridge for Ships
+
+Scientific/engineering references:
+https://www.magdeburg.de/index.php?La=&NavID=&object=tx%2C115.1143.1
+https://moderndenken.sachsen-anhalt.de/moderne-denker/wasserstrassenkreuz-magdeburg
+https://www.magdeburg.de/PDF/Wasserstra%C3%9Fenkreuz.PDF?Ext=PDF&ObjID=1899&ObjLa=1&ObjSvrID=557&WTR=1&_ts=1639129873
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• aerial01.jpg: Olivier Cleynen — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  https://commons.wikimedia.org/wiki/File:Magdeburg_Kanalbr%C3%BCcke_aerial_view_01.jpg
+• aerial12.jpg: Olivier Cleynen — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  https://commons.wikimedia.org/wiki/File:Magdeburg_Kanalbr%C3%BCcke_aerial_view_12.jpg
+• bridge.jpg: Michael Barera — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Wasserstra%C3%9Fenkreuz_Magdeburg_Jun_2012_1.JPG
+• overflow.ogv: Max Lankau — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Entlastung_Trogbruecke_Magdeburg.ogv
+• overview.jpg: Patrick Schön — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Trogbr%C3%BCcke_Magdeburg.jpg
+• side.jpg: Maarten Sepp — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Wasserstra%C3%9Fenkreuz_Magdeburg.jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

@@ -1,0 +1,33 @@
+ENGINEERING MYSTERIES 21 — Where Does Your Suitcase Go Behind the Airport?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.vanderlande.com/news-insights/towards-a-fully-automated-baggage-hall/
+https://www.vanderlande.com/software/baggage-vision/
+https://www.heathrow.com/arrivals/baggage-reclaim
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Baggage handling system in operation.webm — Z22. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Baggage_handling_system_in_operation.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• VTBS-Check-In counters - conveyors.JPG — Mattes. Public domain.
+https://commons.wikimedia.org/wiki/File:VTBS-Check-In_counters_-_conveyors.JPG
+
+
+• Baggage loading on a jet aircraft.jpg — Ptrump16. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Baggage_loading_on_a_jet_aircraft.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• Aéroport international Sir-Seewoosagur-Ramgoolam (bagages).webm — Benoît Prieur. CC0.
+https://commons.wikimedia.org/wiki/File:A%C3%A9roport_international_Sir-Seewoosagur-Ramgoolam_%28bagages%29.webm
+https://creativecommons.org/publicdomain/zero/1.0/
+
+• WWS Luggagebeltincargospace.ogg — Work With Sounds / Sound Culture Linkopings University; Niklas Eriksson and Marcus Lundberg. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:WWS_Luggagebeltincargospace.ogg
+https://creativecommons.org/licenses/by/4.0/
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

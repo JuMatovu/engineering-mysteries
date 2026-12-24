@@ -1,0 +1,15 @@
+ENGINEERING MYSTERIES #27 — THE MACHINE THAT DIGS AND BUILDS
+Original editorial narration and animated technical explanations. Simplified section diagrams are conceptual, not scale or machinery operating instructions.
+REAL MEDIA:
+- Cooper.ch, “TBM S-210 Alptransit Faido East.jpg”, actual Gotthard Base Tunnel cutter head after breakthrough, with cutters already removed, CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/ — portrait crop and overlays/thumbnail. https://commons.wikimedia.org/wiki/File:TBM_S-210_Alptransit_Faido_East.jpg
+- Erik Lundin, “Hallandsåsen TBM model - 01.webm”, real video of physical scale model of the Åsa tunnel boring machine in Sweden, explicitly labeled model (not footage of the full-size machine), CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ — excerpts, crop, mute, overlay. https://commons.wikimedia.org/wiki/File:Hallands%C3%A5sen_TBM_model_-_01.webm
+- Marcus Rowland, “Tbm2.jpg”, actual Crossrail TBM Phyllis moved for start of excavation, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ — crop and overlay. https://commons.wikimedia.org/wiki/File:Tbm2.jpg
+- Matt Brown, “Tunnel Boring Machine.jpg”, actual Chelsea to Battersea gas tunnel machine, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ — crop and overlay. https://commons.wikimedia.org/wiki/File:Tunnel_Boring_Machine.jpg
+- Dominik Zítka, “Underground Tunnel Construction with Heavy Machinery” authentic general tunnelling-work footage (illustrative, not claimed to show a TBM operating), Pexels License https://www.pexels.com/license/ — excerpts, crop, mute, overlays. https://www.pexels.com/video/underground-tunnel-construction-with-heavy-machinery-31752064/
+Original contributions and CC-adapted portions licensed CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/. Pexels footage remains governed by its original Pexels license; do not extract or redistribute it as a stock asset. No source creators endorse this video.
+FACTS:
+- Crossrail Learning Legacy, Structural engineering for the Elizabeth line, https://learninglegacy.crossrail.co.uk/wp-content/uploads/2018/07/7K-001-Damage-assessment-and-monitoring-for-buildings-on-the-Elizabeth-line.pdf — earth pressure balance, rotating cutter head, lining segments and advance.
+- US Bureau of Reclamation, Navajo-Gallup Water Supply newsletter Vol 4, Aug 2024, p6 https://www.usbr.gov/uc/progact/navajo-gallup/pdf/newsletter/NavajoGallupProjectNewsletter-3rdQtr2024-508-UCRO.pdf — cutter and conveyor, variety of diameters and ground types.
+- Crossrail construction methodology https://learninglegacy.crossrail.co.uk/wp-content/uploads/2023/03/d08tunnelconstructionmethodology1.pdf — tunnel-face pressure and segment erector.
+Voice: locally synthesized generic British English (Kokoro ONNX v1.0 bm_george), user-authorized alternative narration. Source video audio omitted. No added music.
+Illustrative field-recorded construction ambience: csnmedia, “construction Site.mp3”, CC0, https://freesound.org/people/csnmedia/sounds/381383/ — looped and mixed below narration. Not recorded at the specific sites shown.

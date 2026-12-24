@@ -1,0 +1,29 @@
+ENGINEERING MYSTERIES 20 — Why Do Aircraft Get Sprayed Before Takeoff?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.faa.gov/blog/clearedfortakeoff/frost-flight
+https://www.faa.gov/aircraft/air_cert/step/disciplines/flight_meteorological_effects
+https://www.faa.gov/documentlibrary/media/advisory_circular/ac_20-73a.pdf
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Aircraft deicing at Cincinnati–NKY 2026.webm — Antony-22. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Aircraft_deicing_at_Cincinnati%E2%80%93NKY_2026.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• De-icing of aircraft, Frankfurt Airport.webm — Olga Ernst. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:De-icing_of_aircraft%2C_Frankfurt_Airport.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• De-icing.ogv — Pierre5018. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:De-icing.ogv
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• Sound in air plane 1.ogg — ezwa / pdsounds.org. Public domain.
+https://commons.wikimedia.org/wiki/File:Sound_in_air_plane_1.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

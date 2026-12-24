@@ -1,0 +1,30 @@
+Why Car Wheels Turn at Different Speeds | Engineering Mysteries #23
+
+These cars turn a corner, but their driven wheels cannot both spin at the same speed. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Ambient sound street traffic Berlin 2026-05-17.oga — SchlurcherBot (uploaded by Panjamo); CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Ambient_sound_street_traffic_Berlin_2026-05-17.oga
+
+Differential (mechanical device).webm — Raquel García Martínez; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Differential_%28mechanical_device%29.webm
+
+Differential with gears and bearings.jpg — BiH; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Differential_with_gears_and_bearings.jpg
+
+Differential Gear Box Model.jpg — Felixaraj; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Differential_Gear_Box_Model.jpg
+
+Cars driving at night.webm — Editor (YouTube); CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Cars_driving_at_night.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+MIT 2.972, How a Differential Works: https://www.mit.edu/course/2/2.972/www/reports/differential/differential.html
+BYU Idaho, Introduction to Drivetrains: https://books.byui.edu/auto_366_textbook/automotive_drivetrai
+Peer-reviewed paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC3956495/

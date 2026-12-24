@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,540
+What if we let the ground shake underneath a building, instead of shaking it?
+
+2
+00:00:05,120 --> 00:00:09,690
+During an earthquake, a conventional foundation transmits ground motion into the structure.
+
+3
+00:00:10,120 --> 00:00:14,500
+Base isolation places flexible or sliding bearings between a structure and its foundation.
+
+4
+00:00:15,120 --> 00:00:19,692
+Some isolation bearings use layers of steel and rubber to support enormous loads.
+
+5
+00:00:20,120 --> 00:00:24,719
+They can deform horizontally while maintaining their ability to carry the weight above.
+
+6
+00:00:25,120 --> 00:00:29,693
+In this shake table demonstration, the building on the right uses isolation.
+
+7
+00:00:30,120 --> 00:00:34,712
+The flexible system changes the way the building responds, lengthening its vibration period.
+
+8
+00:00:35,120 --> 00:00:39,697
+Much of the relative movement occurs at the base rather than between floors.
+
+9
+00:00:40,120 --> 00:00:44,711
+You can find base isolation beneath real buildings, including Utah's State Capitol.
+
+10
+00:00:45,120 --> 00:00:49,693
+In the nineteen ninety-four Northridge earthquake, recordings showed reduced shaking at an isolated hospital.
+
+11
+00:00:50,120 --> 00:00:54,714
+It does not make buildings invincible. Engineers design for the specific site and structure.
+
+12
+00:00:55,120 --> 00:00:59,693
+Sometimes the secret to earthquake protection is letting parts of a building move.
+

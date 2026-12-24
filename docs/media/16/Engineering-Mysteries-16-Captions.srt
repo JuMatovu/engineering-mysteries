@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,693
+How does a factory produce thousands of plastic parts with exactly the same shape?
+
+2
+00:00:05,120 --> 00:00:09,697
+This press forms plastic inside a steel mould, using a repeating cycle.
+
+3
+00:00:10,120 --> 00:00:14,716
+Plastic pellets enter a heated barrel, where a rotating screw conveys them forward.
+
+4
+00:00:15,120 --> 00:00:19,692
+Heat and mechanical shear convert the pellets into a flowing, molten material.
+
+5
+00:00:20,120 --> 00:00:24,790
+The two halves of the mould close, leaving a cavity shaped like the product.
+
+6
+00:00:25,120 --> 00:00:29,710
+The screw moves forward, forcing molten plastic through a nozzle and into the cavity.
+
+7
+00:00:30,120 --> 00:00:34,713
+Pressure is maintained briefly while the plastic starts to cool and contract.
+
+8
+00:00:35,120 --> 00:00:39,691
+Cooling channels inside the mould remove heat, allowing the part to become solid.
+
+9
+00:00:40,120 --> 00:00:44,693
+The mould opens and ejector pins can push the newly formed part free.
+
+10
+00:00:45,120 --> 00:00:49,710
+The machine prepares the next shot and repeats this entire sequence.
+
+11
+00:00:50,120 --> 00:00:54,694
+One mould creates many identical components, although the mould itself can be expensive.
+
+12
+00:00:55,120 --> 00:00:59,690
+From phone housings to everyday plastic objects, this technique shapes our world.
+

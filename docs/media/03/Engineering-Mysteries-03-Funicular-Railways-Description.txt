@@ -1,0 +1,23 @@
+Trains That Lift Each Other? | Engineering Mysteries #03
+
+A funicular combines a railway, a cable and gravity to transport people up and down steep hills. Discover how opposing cars counterbalance, why passing loops work and how the motor controls their movement.
+
+#EngineeringMysteries #Engineering #HowItWorks #Science #Shorts
+
+Engineering Mysteries episode 03 — Trains That Lift Each Other?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Cable car going up a mountain – The Nature Box, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Cable_car_going_up_a_mountain.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (excerpts cropped, overlay, thumbnail frame, original sound removed).
+On the funicular cable ride – Dandy1022, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:On_the_funicular_cable_ride.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (excerpts cropped, overlays, original sound removed).
+Hastings railway ride – Secretlondon, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Hastings_railway_ride.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (excerpt cropped, overlay, original sound removed).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+No background ambience added; narration only.
+No music added. All source video audio removed.
+
+Factual sources:
+Doppelmayr technical brochure (rope systems, passing loops, brakes): https://www.doppelmayr.com/uploads/tx_vcs/Standseilbahnen2013_ENG-Doppelmayr.pdf
+Doppelmayr Istanbul funicular example: https://www.doppelmayr.com/en/reference-projects/referenzprojekt-375-ful-taksim-kabatas-istanbul/

@@ -1,0 +1,18 @@
+Engineering Mysteries episode 02 — A Ferris Wheel for Boats?
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Falkirk Wheel Timelapse, Scotland – DAVID ILIFF (Diliff), CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_Timelapse,_Scotland_-_Diliff.webm ; https://creativecommons.org/licenses/by-sa/3.0/ (excerpts, portrait crop, playback speed, overlay; thumbnail frame).
+Falkirk Wheel doors in operation – Z22, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_doors_in_operation.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (video excerpt, crop, overlay, original audio omitted).
+Falkirk Wheel – Petoft, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Falkirk_Wheel.ogv ; https://creativecommons.org/licenses/by/3.0/ (excerpts, crop, overlay, original audio omitted).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+Institution of Civil Engineers: https://prod.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel
+Scottish Canals official attraction and rotation energy: https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel
+ICE civil engineering trail, Archimedes principle: https://prod.ice.org.uk/media/c0mjvi2v/falkirk-tunnel-wheel-civil-engineering-trail.pdf

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,694
+These steel cables reveal an amazing difference between two types of bridge.
+
+2
+00:00:05,120 --> 00:00:09,692
+Look at San Francisco's Golden Gate Bridge. Its deck hangs from vertical suspenders.
+
+3
+00:00:10,120 --> 00:00:14,695
+The roadway loads pull on the vertical ropes, which pull on the curved main cables.
+
+4
+00:00:15,120 --> 00:00:19,696
+The cables pass over tall towers, with massive anchorages resisting their pull.
+
+5
+00:00:20,120 --> 00:00:24,690
+This system is ideal for many extremely long crossings, such as the Golden Gate.
+
+6
+00:00:25,120 --> 00:00:29,712
+Now look at this cable-stayed bridge in Detroit. The cables run straight and diagonal.
+
+7
+00:00:30,120 --> 00:00:34,697
+A cable-stayed bridge connects its deck directly to its towers with diagonal cables.
+
+8
+00:00:35,120 --> 00:00:39,694
+The stays pull upward on the deck and transmit their forces into the towers.
+
+9
+00:00:40,120 --> 00:00:44,697
+Rather than hanging from one great curved cable, separate stays support the deck.
+
+10
+00:00:45,120 --> 00:00:49,693
+Compare the two patterns: a huge curved cable, or a fan of straight cables.
+
+11
+00:00:50,120 --> 00:00:54,692
+The best choice depends on the crossing, materials, foundations and construction requirements.
+
+12
+00:00:55,120 --> 00:00:59,691
+The next time you see a cable-supported bridge, look closely. Now you know the difference.
+

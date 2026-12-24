@@ -1,0 +1,32 @@
+The Gates That Stop the Sea | Engineering Mysteries #06
+
+Two giant doors can close an entire shipping channel. A storm surge threatens low-lying land. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #FloodProtection #Netherlands #Maeslantkering
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 06
+The Gates That Stop the Sea
+
+Scientific/engineering references:
+https://www.rijkswaterstaat.nl/en/projects/iconic-structures/maeslant-barrier
+https://www.rijkswaterstaat.nl/en/news/archive/2025/11/dutch-storm-surge-barriers-forever-prepared
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• barrier.jpg: VileGecko — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Maeslantkering_S.jpg
+• closed.jpg: Quistnix — CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
+  https://commons.wikimedia.org/wiki/File:Panorama_sluiting_Maeslantkering.jpg
+• closeup.ogv: M.M. Minderhoud / Michiel1972 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Maeslantkering_close_up_video.ogv
+• closure.webm: JHvW — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Functioneringssluiting-2013.webm
+• panorama.jpg: Adriaan van Oost — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Maeslantkering_-_panoramio_-_Adriaan_van_Oost.jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

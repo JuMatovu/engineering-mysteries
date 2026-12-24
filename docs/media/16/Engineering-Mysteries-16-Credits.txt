@@ -1,0 +1,14 @@
+Engineering Mysteries #16: How Does a Factory Make Identical Plastic Parts?
+
+Adapted video & thumbnail: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+ENGEL moulding press · telephone production — Sounds of Changes; sound Kathinka Engels, video Inke Pickhardt
+https://commons.wikimedia.org/wiki/File:Gigaset_Cordless_Telephone_Production_II_-_Engel_Injection_Moulding_Machine.webm
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+Edited excerpts, cropped and captioned, original audio muted except recording used as ambience where noted.
+
+Factual reference sources:
+ENGEL injection moulding manufacturer, process optimisation: https://www.engelglobal.com/en/gb/blog/tips-for-process-optimisation-in-injection-moulding
+ENGEL surface finishing: https://www.engelglobal.com/en/products/injection-moulding-processes/plastic-surface-finishing
+
+Original explanatory diagrams. No music generated or added. Narration: Kokoro v1.0, bm_george British English, Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M. Illustrative licensed machinery ambience: mould.webm.

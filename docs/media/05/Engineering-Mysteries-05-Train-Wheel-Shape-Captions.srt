@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,692
+Train wheels may look flat, but a slight taper helps them find their way around bends.
+
+2
+00:00:05,120 --> 00:00:09,705
+On a conventional railway wheelset, both wheels are rigidly attached to the same axle.
+
+3
+00:00:10,120 --> 00:00:14,696
+Around a bend, the wheel on the outside must travel farther than the one inside.
+
+4
+00:00:15,120 --> 00:00:19,712
+Yet the axle means both wheels rotate at the same speed. How can that work?
+
+5
+00:00:20,120 --> 00:00:24,690
+Each wheel has a shaped, gently tapered running surface. Its rolling radius varies across the tread.
+
+6
+00:00:25,120 --> 00:00:29,690
+On straight track, a centered wheelset contacts both rails at approximately equal rolling radii.
+
+7
+00:00:30,120 --> 00:00:34,711
+At a bend, the wheelset can shift sideways. The contact point moves across each tread.
+
+8
+00:00:35,120 --> 00:00:39,260
+The outer wheel can roll on a larger radius, while the inner wheel uses a smaller radius.
+
+9
+00:00:40,120 --> 00:00:44,711
+In one rotation, the larger radius covers more distance. Both wheels still turn together.
+
+10
+00:00:45,120 --> 00:00:49,250
+The raised flanges also help guide the wheels, especially when the tread cannot steer enough.
+
+11
+00:00:50,120 --> 00:00:54,711
+Real wheel profiles are more complex than perfect cones and designed for stability, wear and guidance.
+
+12
+00:00:55,120 --> 00:00:59,690
+A tiny variation in wheel shape helps a massive train follow the track. That is brilliant engineering.
+

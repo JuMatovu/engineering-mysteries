@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,689
+This ship is about to climb twenty-six metres, without ever leaving the water.
+
+2
+00:00:05,120 --> 00:00:09,693
+The Panama Canal connects two oceans through an artificial lake called Gatun.
+
+3
+00:00:10,120 --> 00:00:14,480
+Gatun Lake is about twenty-six metres above sea level. Ships cannot simply sail uphill.
+
+4
+00:00:15,120 --> 00:00:19,697
+The answer is a staircase made of water, using enormous lock chambers.
+
+5
+00:00:20,120 --> 00:00:24,650
+First, the ship enters a chamber filled to the lower water level.
+
+6
+00:00:25,120 --> 00:00:29,692
+The gate closes behind it. Water flows in from above through hidden channels.
+
+7
+00:00:30,120 --> 00:00:34,694
+As the water rises, the whole ship rises with it. No crane needed.
+
+8
+00:00:35,120 --> 00:00:39,716
+Once the water levels match, the next gate opens, and the ship moves forward.
+
+9
+00:00:40,120 --> 00:00:44,691
+The process repeats, step by step, until the vessel reaches the elevated lake.
+
+10
+00:00:45,120 --> 00:00:49,693
+On the other side, the process reverses. Water drains, and the vessel descends.
+
+11
+00:00:50,120 --> 00:00:54,694
+The original canal locks use water flowing by gravity, rather than pumping it.
+
+12
+00:00:55,120 --> 00:00:59,710
+A staircase for ships, built from water itself. What should we explore next?
+

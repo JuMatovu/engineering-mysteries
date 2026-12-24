@@ -1,0 +1,19 @@
+Engineering Mysteries #14: How Does Water Become Paper?
+
+Adapted video & thumbnail: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Paper mill · Slovenia — Sounds of Changes; video Barbara Rezar Grilc, audio Boštjan Troha
+https://commons.wikimedia.org/wiki/File:Cross_cutting_machine.webm
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+Edited excerpts, cropped and captioned, original audio muted except recording used as ambience where noted.
+
+Paper machine · Bangladesh — Kazi S. M. Faysal
+https://commons.wikimedia.org/wiki/File:Paper_machine.ogv
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+Edited excerpts, cropped and captioned, original audio muted except recording used as ambience where noted.
+
+Factual reference sources:
+Valmet, Papermaking production line and machine sections: https://www.valmet.com/packaging-and-paper/board-and-paper-machines/paper-and-board-grades/printing-papers/
+https://www.valmet.com/globalassets/investors/reports--presentations/roadshows--other-presentations/2018/jyvaskyla-site-visit-presentation-2018-.pdf#page=4
+
+Original explanatory diagrams. No music generated or added. Narration: Kokoro v1.0, bm_george British English, Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M. Illustrative licensed machinery ambience: cut.webm.

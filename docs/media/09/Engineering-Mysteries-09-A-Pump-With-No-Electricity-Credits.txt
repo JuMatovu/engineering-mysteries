@@ -1,0 +1,20 @@
+ENGINEERING MYSTERIES • EPISODE 09
+A Pump With No Electricity
+
+Scientific/engineering references:
+https://content.ces.ncsu.edu/hydraulic-ram-pumps
+https://www.kcare.k-state.edu/pubs/livestock-watering-handbook/chapters/pps/lwh-pps-water.html
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• kajny.webm: Popik — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  https://commons.wikimedia.org/wiki/File:Hydraulic_ram_Kajny.webm
+• ram.ogv: © 2011 by Tomasz Sienicki — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Ram_Pump_(Vogn_2011)_ubt.ogv
+Thumbnail/still taken from actual ram video by Tomasz Sienicki, same CC BY 3.0 license.
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,698
+This skyscraper hides a gigantic ball of solid steel. But why?
+
+2
+00:00:05,120 --> 00:00:09,691
+Taipei one oh one is a tall tower exposed to powerful winds.
+
+3
+00:00:10,120 --> 00:00:14,693
+Near the top hangs a steel sphere weighing six hundred and sixty tonnes.
+
+4
+00:00:15,120 --> 00:00:19,694
+Wind makes tall structures bend and sway, sometimes enough to unsettle occupants.
+
+5
+00:00:20,120 --> 00:00:24,693
+The sphere is a tuned mass damper, hanging from strong steel cables.
+
+6
+00:00:25,120 --> 00:00:29,693
+When the building sways, the suspended mass can move in the opposite direction.
+
+7
+00:00:30,120 --> 00:00:34,580
+Its inertia helps counteract the movement, reducing the uncomfortable oscillations felt inside.
+
+8
+00:00:35,120 --> 00:00:39,710
+Hydraulic dampers beneath the sphere help dissipate energy as it moves.
+
+9
+00:00:40,120 --> 00:00:44,690
+The five point five metre sphere consists of forty-one layers of steel plates.
+
+10
+00:00:45,120 --> 00:00:49,700
+The goal is not to eliminate movement completely, but reduce the swaying.
+
+11
+00:00:50,120 --> 00:00:54,725
+Unlike many concealed systems, this extraordinary mechanism is visible from the observation deck.
+
+12
+00:00:55,120 --> 00:00:59,691
+One moving weight helps calm a whole skyscraper. That's engineering ingenuity.
+

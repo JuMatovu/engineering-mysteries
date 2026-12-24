@@ -1,0 +1,56 @@
+[
+  {
+    "number": 1,
+    "repo": "engineering-mysteries-archive-01",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-01.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-01/releases/download/archive-v1/Engineering-Mysteries-Archive-01.zip",
+    "zip_sha256": "5c1ea852a371b2e7c57ff89d6f9b0f893fe706bb59122b21f01b59b9ae8f45a8",
+    "zip_bytes": 456897142,
+    "source_bytes": 456849942,
+    "release_bytes": 908093405,
+    "files": 70,
+    "episodes": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  {
+    "number": 2,
+    "repo": "engineering-mysteries-archive-02",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-02.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-02/releases/download/archive-v1/Engineering-Mysteries-Archive-02.zip",
+    "zip_sha256": "b32df9e1b07e746390e58f75efaa020b2d1b73cbcd63978c940339035fab7da4",
+    "zip_bytes": 263193423,
+    "source_bytes": 263153827,
+    "release_bytes": 521761078,
+    "files": 63,
+    "episodes": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27
+    ]
+  }
+]

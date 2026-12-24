@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,691
+What if one train rolling downhill could help another train climb a mountain?
+
+2
+00:00:05,120 --> 00:00:09,220
+A funicular is a railway pulled by a cable instead of relying only on wheel traction.
+
+3
+00:00:10,120 --> 00:00:14,660
+In a typical system, two cars are linked by a steel rope driven at the top.
+
+4
+00:00:15,120 --> 00:00:19,460
+When the first car travels uphill, its partner descends the same distance in the opposite direction.
+
+5
+00:00:20,120 --> 00:00:24,691
+Gravity pulls the descending car downhill, helping the cable raise the other car.
+
+6
+00:00:25,120 --> 00:00:29,692
+The motor controls the motion and supplies extra energy for friction and unequal passenger loads.
+
+7
+00:00:30,120 --> 00:00:34,780
+Here is the next puzzle. Many systems share one track rather than building two.
+
+8
+00:00:35,120 --> 00:00:39,694
+Halfway up, a passing loop splits the rails. The cars glide past each other.
+
+9
+00:00:40,120 --> 00:00:44,692
+Look at the angle of the railway. Stepped cabins can keep the passenger floors level.
+
+10
+00:00:45,120 --> 00:00:49,693
+Funiculars can even carry passengers through tunnels, crossing incredibly steep terrain in tight spaces.
+
+11
+00:00:50,120 --> 00:00:54,711
+Special brakes and control systems help bring both vehicles safely to a stop.
+
+12
+00:00:55,120 --> 00:00:59,560
+The secret of the funicular is not defeating gravity. It is making gravity work with you.
+

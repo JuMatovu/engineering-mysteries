@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,700
+Imagine a machine that digs a tunnel, then builds the tunnel behind itself.
+
+2
+00:00:05,120 --> 00:00:09,692
+Underground, the biggest challenge is not just digging, but supporting the ground.
+
+3
+00:00:10,120 --> 00:00:14,711
+A tunnel boring machine has a rotating circular head to excavate soil or rock.
+
+4
+00:00:15,120 --> 00:00:19,694
+A steel shield surrounds the working space as the machine inches forward.
+
+5
+00:00:20,120 --> 00:00:24,710
+Depending on its design, conveyors or slurry lines carry excavated material away.
+
+6
+00:00:25,120 --> 00:00:29,693
+Behind the cutter stretches a machine carrying power, tools, and materials.
+
+7
+00:00:30,120 --> 00:00:34,700
+In many shield machines, curved precast concrete segments form the tunnel lining.
+
+8
+00:00:35,120 --> 00:00:39,711
+Hydraulic cylinders can push against the completed ring to advance the machine.
+
+9
+00:00:40,120 --> 00:00:44,711
+Then the cycle repeats, leaving a supported circular tunnel behind.
+
+10
+00:00:45,120 --> 00:00:49,712
+London's Crossrail used shielded machines with pressure control to limit ground movement.
+
+11
+00:00:50,120 --> 00:00:54,630
+Tunnel boring machines can range from compact utility machines to huge rail tunnel machines.
+
+12
+00:00:55,120 --> 00:00:59,691
+It is not just a drill. It is an entire underground factory on the move.
+

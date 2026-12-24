@@ -1,0 +1,26 @@
+ENGINEERING MYSTERIES · Episode 01
+How Can Ships Travel Uphill? — The Panama Canal
+
+Original narration, script, editing and original explanatory diagrams for Jumation. Diagram is a simplified educational cross-section and elevation profile, not an engineering blueprint or to scale. The 26 m is the approximate total elevation of Gatun Lake above sea level, not the lift of a single chamber.
+
+FACT CHECK / Primary sources
+Panama Canal Authority: History of the Panama Canal — https://pancanal.com/en/history-of-the-panama-canal/
+Panama Canal Authority: Design of the Locks — https://pancanal.com/en/design-of-the-locks/
+U.S. Army Corps of Engineers: How Navigation Locks Operate — https://www.swt.usace.army.mil/Missions/Navigation/Locking.aspx
+Claims: ships are raised to Gatun Lake (approximately 26 m above sea level), then lowered on the other side. Original locks admit and release water by gravity through a system of culverts. Gates close before water is raised/lowered and reopen when levels equalize.
+
+VISUAL ASSETS — all real source media, edited/cropped/color-adjusted for vertical layout.
+00–05: Biberbaer, "Panama Kanal 01 (9).jpg" (ship in lock, 2003), CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:Panama_Kanal_01_(9).jpg ; https://creativecommons.org/licenses/by-sa/3.0/
+05–10: Earth Science and Remote Sensing Unit, NASA Johnson Space Center, ISS034-E-49445, 2013 — public domain NASA imagery, no NASA endorsement intended; https://commons.wikimedia.org/wiki/File:ISS034-E-49445_-_View_of_Panama.jpg
+10–15: Uwebart, "Miraflores Locks Panama Canal 24h time lapse.webm" (2012), CC BY-SA 3.0; time-lapse excerpt with crop — https://commons.wikimedia.org/wiki/File:Miraflores_Locks_Panama_Canal_24h_time_lapse.webm ; https://creativecommons.org/licenses/by-sa/3.0/
+15–40 and 45–50: original animated educational diagrams based on factual canal lock mechanics, not to scale.
+40–45 and thumbnail: Lux Valens, "Panama Canal.gif" (2016), CC BY-SA 4.0; edited selection from the authentic ship elevation sequence — https://commons.wikimedia.org/wiki/File:Panama_Canal.gif ; https://creativecommons.org/licenses/by-sa/4.0/
+50–55: Mariordo (Mario Roberto Durán Ortiz), "Panama Canal Ago 2006 55.JPG", CC BY-SA 4.0; open gates at equal water levels, Miraflores — https://commons.wikimedia.org/wiki/File:Panama_Canal_Ago_2006_55.JPG ; https://creativecommons.org/licenses/by-sa/4.0/
+55–60: Dr. Thomas Liptak, "Panama Canal, Agua Clara locks.jpg" (2025), CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Panama_Canal,_Agua_Clara_locks.jpg ; https://creativecommons.org/licenses/by-sa/4.0/
+
+AUDIO
+English documentary narration: user-authorized local Kokoro v1.0 text-to-speech, bm_george voice, Apache 2.0 model, https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx
+Flowing water ambience: Fg2, "Flowing-water-100019.ogg" (2008), public domain; recorded water sound, trimmed, looped with crossfades, and mixed beneath narration. https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . The sound bed is illustrative, not claimed to be recorded at these locks.
+No added music or synthetic sound effects.
+
+Adapted video and thumbnail are licensed under CC BY-SA 4.0 to satisfy compatible share-alike conditions of source material: https://creativecommons.org/licenses/by-sa/4.0/ . Preserve attribution and license information when sharing or modifying. Source licenses remain intact.

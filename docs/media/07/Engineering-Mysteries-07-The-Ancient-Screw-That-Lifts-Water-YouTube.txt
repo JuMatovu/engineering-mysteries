@@ -1,0 +1,32 @@
+The Ancient Screw That Lifts Water | Engineering Mysteries #07
+
+This rotating spiral makes water climb uphill. It is known as the Archimedes screw. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #ArchimedesScrew #WaterEngineering #AncientTechnology
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 07
+The Ancient Screw That Lifts Water
+
+Scientific/engineering references:
+https://authors.library.caltech.edu/records/y9skc-3z683
+https://www.smith.edu/bigbad/historyscitech/museum/ancient_inventions/hsc14b.htm
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• kinderdijk.jpg: M. A. Wijngaarden (Ellywa) — CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5
+  https://commons.wikimedia.org/wiki/File:IMG_1729_Gemaal_met_schroef_van_Archimedes_bij_Kinderdijk.JPG
+• pump.ogv: Stunteltje — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Zoetermeer_Vakgemaal_De_Leyens_Video_(1).ogv
+• station.jpg: User:Caseman — Public domain 
+  https://commons.wikimedia.org/wiki/File:Gemaal_de_Leyens.jpg
+• test.webm: elisfkc — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+  https://commons.wikimedia.org/wiki/File:Disney_Springs_Archimedes%27_screw_2.webm
+• turbine.webm: Latente Flickr — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Screw_turbine.webm
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

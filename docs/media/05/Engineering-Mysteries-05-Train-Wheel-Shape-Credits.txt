@@ -1,0 +1,16 @@
+Engineering Mysteries episode 05 — Why Train Wheels Aren't Flat
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Wheelsets of rail vehicles with fitted journals – Ural-66, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Wheelsets_of_rail_vehicles_with_fitted_journals.jpg ; https://creativecommons.org/licenses/by-sa/4.0/ (photo excerpt, layout and overlay).
+Steam train at station – Petar Milošević, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Steam_train_at_station.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (actual Ljubljana locomotive excerpts; cropped and overlaid, original audio removed, thumbnail frame).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+No background ambience added; narration only.
+No music added. All source video audio removed.
+
+Factual sources:
+PRC Rail Consulting technical overview, wheel conicity and curve compensation: https://www.railway-technical.com/trains/
+Network Rail, rail and wheel profile maintenance: https://www.networkrail.co.uk/our-work/looking-after-the-railway/track

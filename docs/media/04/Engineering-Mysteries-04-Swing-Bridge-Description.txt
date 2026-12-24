@@ -1,0 +1,22 @@
+Why This Railway Bridge Spins Sideways | Engineering Mysteries #04
+
+How can a railway cross a river without stopping tall vessels? A swing bridge rotates about its central pier. Watch the actual La Crosse swing bridge and see how a shipping route shares space with railway tracks; compare the bascule bridge that lifts instead.
+
+#EngineeringMysteries #Engineering #HowItWorks #Science #Shorts
+
+Engineering Mysteries episode 04 — Why This Railway Bridge Spins Sideways
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Barge train bridge La Crosse swing bridge – Wikideas1, CC0: https://commons.wikimedia.org/wiki/File:Barge_train_bridge_La_Crosse_swing_bridge.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (video excerpts, portrait layout, thumbnail frame).
+Draw span of Broadway Bridge opening - Portland, Oregon – Steve Morgan, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Draw_span_of_Broadway_Bridge_opening_-_Portland,_Oregon.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (excerpts, layout, text overlay, original audio removed). Broadway is a road bridge comparator, not the La Crosse railway bridge.
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+US Army Corps of Engineers, Our Mississippi education guide, La Crosse rail swing bridge: https://www.mvd.usace.army.mil/Portals/52/docs/regional_flood_risk_management/our_mississippi/EdGuide/SupplementalMaterial.pdf#page=6
+USACE, historical swing bridge explanation: https://www.mvr.usace.army.mil/Portals/48/docs/Recreation/ODM/pdf/Bridging%20the%20Years.pdf#page=4

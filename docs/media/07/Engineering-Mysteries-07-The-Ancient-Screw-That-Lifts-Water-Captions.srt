@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,689
+This gigantic screw makes water climb uphill. The idea is thousands of years old.
+
+2
+00:00:05,120 --> 00:00:09,695
+Named for Archimedes, the screw pump was used in the ancient world for irrigation.
+
+3
+00:00:10,120 --> 00:00:14,490
+An inclined spiral rotates within a closely fitting tube or trough, partly submerged below.
+
+4
+00:00:15,120 --> 00:00:19,693
+As the lower end turns through the water, each spiral pocket captures a small volume.
+
+5
+00:00:20,120 --> 00:00:24,695
+Water stays trapped between the spiral blades and casing as the screw rotates.
+
+6
+00:00:25,120 --> 00:00:29,694
+The turning screw carries those pockets upward, rather than pushing one continuous column.
+
+7
+00:00:30,120 --> 00:00:34,710
+At the top, each pocket empties into the higher channel, then the cycle repeats.
+
+8
+00:00:35,120 --> 00:00:39,690
+Lifting water needs energy. A motor, wind power, or a person can supply the rotation.
+
+9
+00:00:40,120 --> 00:00:44,530
+Large screws remain useful where engineers need to lift plenty of water over modest heights.
+
+10
+00:00:45,120 --> 00:00:49,691
+Look at these modern Netherlands pumping screws, built for exactly that kind of work.
+
+11
+00:00:50,120 --> 00:00:54,692
+The same idea can run in reverse: falling water turns a screw to generate power.
+
+12
+00:00:55,120 --> 00:00:59,560
+A remarkably simple spiral still solving modern engineering problems, more than two thousand years later.
+
