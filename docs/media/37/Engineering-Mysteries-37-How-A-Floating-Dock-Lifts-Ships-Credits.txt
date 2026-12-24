@@ -1,0 +1,26 @@
+ENGINEERING MYSTERIES • EPISODE 37
+How A Floating Dock Lifts Ships
+
+Scientific/engineering references:
+https://www.osha.gov/ship-building-repair/dry-docking
+https://www.oregon.gov/deq/FilterDocs/shipyards.pdf
+https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=50000HAD.TXT
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• agility.jpg: Tvabutzku1234 — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:Ship_DS_Agility_in_drydock.jpg
+• dock-archive.webm: Polygoon Hollands Nieuws (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder) — Public domain 
+  https://commons.wikimedia.org/wiki/File:Een_nieuw_dok_voor_de_Rotterdamse_Droogdok_Maatschappij.webm
+• dock.jpg: Tom — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+  https://commons.wikimedia.org/wiki/File:Floating_drydock.jpg
+• saigon.jpg: Rudolph.A.Furtado — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:%27FLOATING_DRY_DOCK%27_on_Saigon_River..JPG
+• ship-archive.ogv: Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder) — CC BY-SA 3.0 nl https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+  https://commons.wikimedia.org/wiki/File:Grootste_dok_van_het_continent_weer_in_gebruik_gesteld-524532.ogv
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

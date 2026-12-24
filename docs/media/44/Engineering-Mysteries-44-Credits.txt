@@ -1,0 +1,11 @@
+ENGINEERING MYSTERIES #44 — WHY FARMLAND FORMS PERFECT CIRCLES
+Original educational narration and conceptual animated diagrams (not scale drawings or specific irrigation design).
+Real imagery:
+- NASA Earth Observatory, ISS Crew Earth Observations Facility and Earth Science & Remote Sensing Unit, Johnson Space Center. Astronaut photograph ISS049-E-33726, Expedition 49, Oct 6 2016, Sharq El Owainat, Egypt. NASA US-government imagery, cropped, reframed and overlaid; NASA does not endorse this production. https://science.nasa.gov/earth/earth-observatory/crop-circles-in-sharq-el-owainat-90937/ and https://www.nasa.gov/nasa-brand-center/images-and-media/
+- USDA Media / Lance Cheung, “20200728-NRCS-LSC-9001-Pivot Irrigation”, 2020, Schirmer Farms near Macdona, Texas. Genuine center-pivot equipment footage, US-government public-domain original; excerpts, crop, mute, text overlay. https://commons.wikimedia.org/wiki/File:20200728-NRCS-LSC-9001-Pivot_Irrigation.webm — Texas footage illustrates the mechanism, NOT Egypt location.
+- Vi Ulloa, “Aerial View of Irrigation on a Farm Field”, genuine farm-sprinkler footage, illustration of water application (not asserted to be a center-pivot machine nor Egypt), Pexels License https://www.pexels.com/license/; excerpt cropped, muted, captions. https://www.pexels.com/video/aerial-view-of-irrigation-on-a-farm-field-17298949/
+Factual sources:
+NASA Earth Observatory, “Crop Circles in Sharq El Owainat”, https://science.nasa.gov/earth/earth-observatory/crop-circles-in-sharq-el-owainat-90937/
+USDA NRCS Irrigation System Design https://www.nrcs.usda.gov/sites/default/files/2022-11/WA-Irrigation-Guide_4.pdf
+USDA ARS, Center Pivot Irrigation https://www.ars.usda.gov/ARSUserFiles/21563/center%20pivot%20design%202.pdf
+Audio: generic British English documentary narrator (Kokoro ONNX v1.0 bm_george, Apache 2.0), plus separately recorded illustrative flowing water by Fg2, PD, https://commons.wikimedia.org/wiki/File:Flowing_water.ogg (looped and mixed low). Original source clip audio muted. No added music.

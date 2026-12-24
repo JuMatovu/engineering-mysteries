@@ -1,0 +1,33 @@
+The Bridge That Rolls Up | Engineering Mysteries #39
+
+Instead of lifting like a drawbridge, it curls into a wheel. A 12-metre pedestrian bridge spans a canal inlet. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #RollingBridge #Heatherwick #CivilEngineering
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 39
+The Bridge That Rolls Up
+
+Scientific/engineering references:
+https://heatherwick.com/project/rolling-bridge/
+https://littlehamptonwelding.co.uk/portfolio/thomas-heatherwick-rolling-bridge/
+https://www.thisispaddington.com/article/heatherwicks-rolling-bridge
+https://trid.trb.org/View/769874
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• curled.jpg: en:User:Dbiv — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Curlingbridge.jpg
+• open.jpg: Loz Pycock — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+  https://commons.wikimedia.org/wiki/File:The_Rolling_Bridge_by_Thomas_Heatherwick,_Paddington_Basin.jpg
+• roll.ogv: Albin Olsson — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:The_Rolling_Bridge_opening_and_closing_(600px,_5x_speed).ogv
+• side.jpg: Cristina Bejarano — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  https://commons.wikimedia.org/wiki/File:London,_Rolling_Bridge.jpg
+The Rolling Bridge source video is itself five-times speed; opening hook additionally accelerated fivefold (25x overall), labelled on screen.
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

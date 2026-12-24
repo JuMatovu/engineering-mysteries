@@ -1,0 +1,31 @@
+How Ships Break Ice | Engineering Mysteries #36
+
+Some ships climb onto ice and use their own weight. Sea ice can form a continuous floating barrier. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Icebreaker #PolarEngineering #Ships
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 36
+How Ships Break Ice
+
+Scientific/engineering references:
+https://www.bas.ac.uk/news/rrs-sir-david-attenborough-completes-ice-trials/
+https://www.bas.ac.uk/polar-operations/sites-and-facilities/facility/rrs-sir-david-attenborough/
+https://legacy.bas.ac.uk/met/momu/International_Antarctic_Weather_Forecasting_Handbook/2.8_Sea_ice.php
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• aerial.ogv: Brocken Inaglory — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Icebreaker_Kapitan_Khlebnikov_in_the_Ross_Sea,_Antarctica_from_helicopter.ogv
+• baltic.webm: Eduard47 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Eisfahrt_im_Bottnischen_Meerbusen_mit_MS_CONMAR_GULF.webm
+• sampo.jpg: arcticroute.com — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+  https://commons.wikimedia.org/wiki/File:A_Finnish_icebreaker.jpg
+• sda.jpg: The wub — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:RRS_Sir_David_Attenborough_and_City_of_London_-_2021-10-30.jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

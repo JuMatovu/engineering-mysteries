@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,711
+This enormous Golden Gate Bridge cable contains twenty-seven thousand five hundred and seventy-two steel wires.
+
+2
+00:00:05,120 --> 00:00:09,540
+Look at the cross-section. The massive cable is not a solid rod of steel.
+
+3
+00:00:10,120 --> 00:00:14,694
+It is a bundle of parallel wires, working together to resist an enormous pulling force.
+
+4
+00:00:15,120 --> 00:00:19,692
+The Golden Gate Bridge has two main cables running over the towers to anchorages.
+
+5
+00:00:20,120 --> 00:00:24,694
+A suspension cable carries its load in tension, rather than acting as a rigid beam.
+
+6
+00:00:25,120 --> 00:00:29,694
+The weight of the roadway hangs from the main cables through vertical steel suspender ropes.
+
+7
+00:00:30,120 --> 00:00:34,694
+The towers support the cables through saddles at the top, transmitting weight towards their foundations.
+
+8
+00:00:35,120 --> 00:00:39,696
+At either end, enormous concrete anchorages resist the pulling forces in the main cables.
+
+9
+00:00:40,120 --> 00:00:44,696
+During construction, workers used a shuttle to carry wires back and forth across the towers.
+
+10
+00:00:45,120 --> 00:00:49,696
+The wires were grouped and tightly compacted, creating the finished main cable cross-section.
+
+11
+00:00:50,120 --> 00:00:54,698
+The main span is one thousand two hundred and eighty metres between the towers.
+
+12
+00:00:55,120 --> 00:00:59,691
+Thousands of thin wires together support a bridge that spans one immense stretch of water.
+

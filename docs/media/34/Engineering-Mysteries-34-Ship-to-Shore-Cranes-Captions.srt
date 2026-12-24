@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,580
+How do huge ports unload thousands of enormous steel boxes from ships with such precision?
+
+2
+00:00:05,120 --> 00:00:09,711
+At major container ports, towering ship-to-shore gantry cranes reach out from the quay.
+
+3
+00:00:10,120 --> 00:00:14,714
+Their long booms extend over the ship, reaching across rows and rows of containers.
+
+4
+00:00:15,120 --> 00:00:19,691
+The lifting attachment, called a spreader, engages the four corner fittings of the container.
+
+5
+00:00:20,120 --> 00:00:24,692
+Here is a close view of a spreader on a different type of port crane, gripping a container.
+
+6
+00:00:25,120 --> 00:00:29,630
+On a gantry crane, a hoist raises the secured container vertically, clearing the neighbouring boxes.
+
+7
+00:00:30,120 --> 00:00:34,660
+Then the trolley moves along the overhead boom, carrying the suspended box toward the quay.
+
+8
+00:00:35,120 --> 00:00:39,694
+The hoist lowers it at the quayside, where other equipment can collect and transport it.
+
+9
+00:00:40,120 --> 00:00:44,710
+Modern crane controls coordinate travel, trolley and hoist motion, making each unloading cycle more efficient.
+
+10
+00:00:45,120 --> 00:00:49,693
+Because container corner fittings are standardized, compatible equipment can handle containers across different ports.
+
+11
+00:00:50,120 --> 00:00:54,701
+Manufacturers build different crane sizes to suit different ship widths, lifting heights and cargo loads.
+
+12
+00:00:55,120 --> 00:00:59,730
+The machines keep global trade moving, one precisely positioned shipping container at a time.
+

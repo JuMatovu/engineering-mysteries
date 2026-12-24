@@ -1,0 +1,18 @@
+Engineering Mysteries episode 35 — Why Ships Have This Strange Nose
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+Maersk Buffalo in the dry dock – Maersk Line, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Maersk_Buffalo_in_the_dry_dock.jpg ; https://creativecommons.org/licenses/by-sa/2.0/ (actual bow retrofit photo; crop, overlay, thumbnail).
+Maersk Triple-E Semi-launch time-lapse – Maersk, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Maersk_-_Triple-E_-_Semi-launch_time-lapse.webm ; https://creativecommons.org/licenses/by-sa/3.0/ (480p public transcode used; excerpts, crop, captions and original audio removed).
+22,000 cbm LPG Carrier Navigator Centauri transits Porpoise Bay – Extemporalist, CC0: https://commons.wikimedia.org/wiki/File:22,000_cbm_LPG_Carrier_Navigator_Centauri_transits_Porpoise_Bay.webm ; https://creativecommons.org/publicdomain/zero/1.0/ (real merchant ship underway, excerpt, captions, original sound removed; above-water comparison, not Maersk vessel).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+IMO Ship Energy Efficiency and Underwater Radiated Noise, wave resistance and bulb interference: https://wwwcdn.imo.org/localresources/en/MediaCentre/HotTopics/Documents/Ship%20Energy%20Efficiency%20and%20Underwater%20Radiated%20Noise.pdf#page=15
+IMO onboard energy management, bulb design and wave cancellation: https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/Air%20pollution/M4%20energy%20management%20onboard%20final.pdf#page=71
+Maersk efficiency retrofit programme: https://www.maersk.com/news/articles/2025/10/02/maersk-rolls-out-efficiency-programme-for-its-time-chartered-fleet

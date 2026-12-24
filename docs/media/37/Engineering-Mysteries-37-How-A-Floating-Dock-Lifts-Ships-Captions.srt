@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,690
+This floating dock can lift a massive cargo ship out of the sea, without a crane.
+
+2
+00:00:05,120 --> 00:00:09,693
+Propellers, rudders and the underwater hull need inspection, cleaning and repairs.
+
+3
+00:00:10,120 --> 00:00:14,699
+Unlike an excavation in the ground, a floating dry dock is a vessel in its own right.
+
+4
+00:00:15,120 --> 00:00:19,490
+First, engineers admit seawater to ballast tanks, increasing the dock’s weight so it sinks lower.
+
+5
+00:00:20,120 --> 00:00:24,420
+A ship floats between the wing walls and is positioned carefully over the submerged support blocks.
+
+6
+00:00:25,120 --> 00:00:29,714
+Pumps then remove water from the ballast tanks. The entire dock begins to rise.
+
+7
+00:00:30,120 --> 00:00:34,460
+The dock floor rises underneath the keel, and the vessel’s weight transfers onto support blocks.
+
+8
+00:00:35,120 --> 00:00:39,710
+The ship is lifted clear of the water, exposing surfaces that are normally inaccessible.
+
+9
+00:00:40,120 --> 00:00:44,570
+Careful stability control is essential, because the ship’s support changes from buoyancy to blocks.
+
+10
+00:00:45,120 --> 00:00:49,690
+When repairs are finished, the dock is lowered again by returning water to its ballast tanks.
+
+11
+00:00:50,120 --> 00:00:54,790
+Once the ship floats freely, it can leave the dock and return to service.
+
+12
+00:00:55,120 --> 00:00:59,713
+A ship that lifts other ships, using the physics of floating rather than a giant crane.
+

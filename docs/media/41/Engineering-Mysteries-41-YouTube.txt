@@ -1,0 +1,47 @@
+What Is Inside a Giant Bridge Cable? | Engineering Mysteries #41
+
+A giant cable is made from thousands of wires. Many thin wires, one enormous load path.
+
+Real footage, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Aviation
+
+Sources and media credits:
+ENGINEERING MYSTERIES 41 — What Is Inside a Giant Bridge Cable?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.goldengate.org/exhibits/cross-section-of-a-main-cable/
+https://www.goldengate.org/exhibits/facts-and-figures-about-the-bridge/
+https://www.goldengate.org/exhibits/spinning-the-main-cables/
+https://www.goldengate.org/exhibits/how-the-bridge-spans-the-golden-gate/
+https://www.goldengate.org/exhibits/hanging-the-roadway-deck/
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• GG-bridge-cable.jpg — © 2007 David Ball. Attribution-only (all use including commercial and derivative permitted).
+https://commons.wikimedia.org/wiki/File:GG-bridge-cable.jpg
+https://commons.wikimedia.org/wiki/Template:Attribution
+
+• Closeup of wires inside cable on Golden Gate Bridge, San Francisco (2006).jpg — http://photo.doobya.com. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Closeup_of_wires_inside_cable_on_Golden_Gate_Bridge,_San_Francisco_(2006).jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+
+• Golden Gate Bridge 1 2017-06-27.webm — F  ASTILY. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_1_2017-06-27.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Golden Gate Bridge 2 2017-06-27.webm — F  ASTILY. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_2_2017-06-27.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Golden Gate Bridge timelapse.webm — Eugenia Loli. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_timelapse.webm
+https://creativecommons.org/licenses/by/3.0
+
+• Flowing-water-100019.ogg — Fg2. Public domain.
+https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

@@ -1,0 +1,33 @@
+Tunnels That Float Before Sinking | Engineering Mysteries #38
+
+Huge tunnel sections are floated like boats before immersion. An immersed tunnel is assembled from prefabricated elements. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #ImmersedTunnel #CivilEngineering #Tunnels
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 38
+Tunnels That Float Before Sinking
+
+Scientific/engineering references:
+https://femern.com/the-construction/the-blue-building-site/
+https://femern.com/press/news/first-tunnel-element-of-the-fehmarnbelt-tunnel-to-be-immersed/
+https://femern.com/press/news/dredging-works-on-the-fehmarnbelt-tunnel-trench-completed/
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• cast.jpg: Joop van Bilsen for Anefo — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:Bouw_IJtunnel._Persexcursie._Eerste_tunnelgedeelte_gereed_voor_transport,_Bestanddeelnr_915-6066.jpg
+• float.jpg: Ron Kroon / Anefo — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:Afzinken_laatste_IJtunnel-element._Drijft_nog_in_het_IJ,_Bestanddeelnr_920-9769.jpg
+• ij.ogv: Polygoon-Profilti (producent) / Nederlands Instituut voor Beeld en Geluid (beheerder) — CC BY-SA 3.0 nl https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+  https://commons.wikimedia.org/wiki/File:Bouw_IJ-tunnel-517009.ogv
+• metro.ogv: Nederlands Instituut voor Beeld en Geluid — CC BY-SA 3.0 nl https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en
+  https://commons.wikimedia.org/wiki/File:Rotterdam_bouwt_aan_zijn_metro_Weeknummer_61-26_-_Open_Beelden_-_31405.ogv
+• tow.jpg: Joop van Bilsen for Anefo — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+  https://commons.wikimedia.org/wiki/File:Tunnel-element-I_voor_de_IJtunnel_naar_ligplaats_in_de_Houthaven_gesleept_Het_t,_Bestanddeelnr_915-7585.jpg
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience: Fg2, Flowing-water-100019.ogg (2008), public domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

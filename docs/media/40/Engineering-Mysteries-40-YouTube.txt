@@ -1,0 +1,47 @@
+How Can a Concrete Highway Float? | Engineering Mysteries #40
+
+A concrete bridge can float over deep water. Water supports the bridge instead of continuous piers.
+
+Real footage, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Aviation
+
+Sources and media credits:
+ENGINEERING MYSTERIES 40 — How Can a Concrete Highway Float?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://wsdot.wa.gov/construction-planning/search-projects/sr-520-pontoon-construction-project
+https://wsdot.wa.gov/construction-planning/search-projects/sr-520-floating-bridge-and-landings-project
+https://wsdot.wa.gov/sites/default/files/2021-11/SR520-Booklet-FB042017.pdf
+https://www.wsdot.wa.gov/research/reports/fullreports/558.1.pdf
+https://www.curacao.com/nl/article/bridges
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Evergreen Point Floating Bridge west approach, looking eastbound (2019).jpg — SounderBruce. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Evergreen_Point_Floating_Bridge_west_approach,_looking_eastbound_(2019).jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+• SR-520 Bridge Construction (19720340719).jpg — Atomic Taco  from Seattle, WA, USA. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:SR-520_Bridge_Construction_(19720340719).jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• SR 520 Floating Bridge and its replacement from Evergreen Point.jpg — SounderBruce. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:SR_520_Floating_Bridge_and_its_replacement_from_Evergreen_Point.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• Nordhordaland Bridge - pontoon bridge section crossing the Salhusfjorden, Hordaland, Norway.jpg — Rosser1954. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Nordhordaland_Bridge_-_pontoon_bridge_section_crossing_the_Salhusfjorden,_Hordaland,_Norway.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Nieuwe brug op Curaçao Weeknummer 72-31 - Open Beelden - 58367.ogv — Polygoon-Profilti / Nederlands Instituut voor Beeld en Geluid (Open Beelden). CC BY-SA 3.0 Netherlands.
+https://commons.wikimedia.org/wiki/File:Nieuwe_brug_op_Cura%C3%A7ao_Weeknummer_72-31_-_Open_Beelden_-_58367.ogv
+https://creativecommons.org/licenses/by-sa/3.0/nl/
+
+• Flowing-water-100019.ogg — Fg2. Public domain.
+https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

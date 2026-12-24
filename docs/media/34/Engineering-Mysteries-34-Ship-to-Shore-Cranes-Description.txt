@@ -1,0 +1,23 @@
+How Ports Lift Shipping Containers | Engineering Mysteries #34
+
+Huge gantry cranes move shipping containers vertically and horizontally between vessels and the quay. Discover the spreader, hoist and trolley, with real footage of a port gantry installation and a close look at a mobile port crane spreader.
+
+#EngineeringMysteries #Engineering #HowItWorks #Science #Shorts
+
+Engineering Mysteries episode 34 — How Ports Lift Shipping Containers
+
+Adaptation of footage and thumbnail licensed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Visuals (actual footage and original diagrams):
+20201119-TFAA-LSC-0052-CLIP – USDAgov, US Department of Agriculture, public domain: https://commons.wikimedia.org/wiki/File:20201119-TFAA-LSC-0052-CLIP.webm (actual Wando Welch container terminal gantry cranes, public 1080p transcode excerpts, crop, captions, audio omitted).
+20201119-TFAA-LSC-0117-CLIP – USDAgov, US Department of Agriculture, public domain: https://commons.wikimedia.org/wiki/File:20201119-TFAA-LSC-0117-CLIP.webm (actual Wando Welch terminal, public 1080p transcode excerpt; captions/audio omitted).
+Containerkraan Delfzijl – Riki1979, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Containerkraan_Delfzijl.webm ; https://creativecommons.org/licenses/by-sa/4.0/ (actual mobile harbour crane spreader comparator, NOT a ship-to-shore gantry; labelled; public 480p transcode excerpts, crop, thumbnail, captions, audio removed).
+Original diagrams simplified and not to scale.
+
+Narration: Kokoro v1.0, bm_george British-English documentary voice; Apache 2.0 model https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded water ambience, Fg2, Public Domain (illustrative): https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg (reused from pilot, excerpt looped and mixed low).
+No music added. All source video audio removed.
+
+Factual sources:
+Liebherr ship-to-shore container cranes: https://www.liebherr.com/en-us/maritime-cranes/products/port-equipment/ship-to-shore-container-cranes-4433170
+Liebherr technical brochure, separate hoist/gantry/trolley drives: https://www-assets.liebherr.com/media/bu-media/lhbu-mcc/downloads-and-brochures/brochures/lcc/liebherr-sts-cranes-technical-description.pdf

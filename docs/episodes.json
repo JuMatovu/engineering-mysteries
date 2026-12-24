@@ -2049,5 +2049,590 @@
     "video": "https://github.com/JuMatovu/engineering-mysteries-archive-03/releases/download/archive-v1/Engineering-Mysteries-33-Ship-Slipway-Launch.mp4",
     "sha256": "869755bb03e5c4b5fb566c51161d6035108c817000dcdb0254a1eb7b2b91ca48",
     "bytes": 10579988
+  },
+  {
+    "number": 34,
+    "title": "How Ports Lift Shipping Containers",
+    "description": "Huge gantry cranes move shipping containers vertically and horizontally between vessels and the quay. Discover the spreader, hoist and trolley, with real footage of a port gantry installation and a close look at a mobile port crane spreader.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9555061,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-34-Ship-to-Shore-Cranes-Captions.srt",
+        "role": "captions",
+        "size": 1560,
+        "sha256": "0e2e15a78df2f01a568566c8cc903118e27a45c47285559bfa8c17f207179b4d",
+        "episode": 34,
+        "zip_path": "34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Captions.srt",
+        "url": "media/34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-34-Ship-to-Shore-Cranes-Credits.txt",
+        "role": "credits",
+        "size": 1917,
+        "sha256": "e32a75766391cfdb0115591d450175dab6c0151616afed404281e92e65eda823",
+        "episode": 34,
+        "zip_path": "34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Credits.txt",
+        "url": "media/34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-34-Ship-to-Shore-Cranes-Description.txt",
+        "role": "youtube",
+        "size": 2289,
+        "sha256": "197203a7b5390b44230011802b48f0aaf575b1d8609cd6fc39e9af5587a42ca8",
+        "episode": 34,
+        "zip_path": "34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Description.txt",
+        "url": "media/34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Description.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-34-Ship-to-Shore-Cranes-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 327494,
+        "sha256": "764767fb16eddd9574dd9ef02c4829d3b979f66defa8880da4b4345e820e3528",
+        "episode": 34,
+        "zip_path": "34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Thumbnail.jpg",
+        "url": "media/34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-34-Ship-to-Shore-Cranes.mp4",
+        "role": "video",
+        "size": 9221801,
+        "sha256": "974b9c80818fcec6a0299b92d343f7eee0b588c7630b5a4cc947d761c144dd4c",
+        "episode": 34,
+        "zip_path": "34/Engineering-Mysteries-34-Ship-to-Shore-Cranes.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-34-Ship-to-Shore-Cranes.mp4"
+      }
+    ],
+    "thumbnail": "media/34/Engineering-Mysteries-34-Ship-to-Shore-Cranes-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-34-Ship-to-Shore-Cranes.mp4",
+    "sha256": "974b9c80818fcec6a0299b92d343f7eee0b588c7630b5a4cc947d761c144dd4c",
+    "bytes": 9221801
+  },
+  {
+    "number": 35,
+    "title": "Why Ships Have This Strange Nose",
+    "description": "The bulbous bow isn't decoration. See actual merchant ships and a bow retrofit, then discover how interacting waves can lower the wave-making resistance of a ship under suitable operating conditions.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 8260702,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-35-Bulbous-Bows-Captions.srt",
+        "role": "captions",
+        "size": 1495,
+        "sha256": "50198ac6e3844de562e21a1287db7ca94eaadaa8a072fcbfe942f22605ebc3dc",
+        "episode": 35,
+        "zip_path": "35/Engineering-Mysteries-35-Bulbous-Bows-Captions.srt",
+        "url": "media/35/Engineering-Mysteries-35-Bulbous-Bows-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-35-Bulbous-Bows-Credits.txt",
+        "role": "credits",
+        "size": 2202,
+        "sha256": "e5e8b00b5dbb834f533ece8ae68b7eca9f40d7b7f1be9f6b2f73b3e176c1a475",
+        "episode": 35,
+        "zip_path": "35/Engineering-Mysteries-35-Bulbous-Bows-Credits.txt",
+        "url": "media/35/Engineering-Mysteries-35-Bulbous-Bows-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-35-Bulbous-Bows-Description.txt",
+        "role": "youtube",
+        "size": 2530,
+        "sha256": "53a6e7df80eefee5e5fe80bc86f48b84b22de4021504d5303d3bb502eb1921a9",
+        "episode": 35,
+        "zip_path": "35/Engineering-Mysteries-35-Bulbous-Bows-Description.txt",
+        "url": "media/35/Engineering-Mysteries-35-Bulbous-Bows-Description.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-35-Bulbous-Bows-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 324737,
+        "sha256": "c801ef6febf142f4a060ea61482e4dfecd24447f97b94faa86f4644a9f7431b7",
+        "episode": 35,
+        "zip_path": "35/Engineering-Mysteries-35-Bulbous-Bows-Thumbnail.jpg",
+        "url": "media/35/Engineering-Mysteries-35-Bulbous-Bows-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-35-Bulbous-Bows.mp4",
+        "role": "video",
+        "size": 7929738,
+        "sha256": "03268e09f15b61682d74321f5d4afb55c230c70560847366001b2df14c9265b3",
+        "episode": 35,
+        "zip_path": "35/Engineering-Mysteries-35-Bulbous-Bows.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-35-Bulbous-Bows.mp4"
+      }
+    ],
+    "thumbnail": "media/35/Engineering-Mysteries-35-Bulbous-Bows-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-35-Bulbous-Bows.mp4",
+    "sha256": "03268e09f15b61682d74321f5d4afb55c230c70560847366001b2df14c9265b3",
+    "bytes": 7929738
+  },
+  {
+    "number": 36,
+    "title": "How Ships Break Ice",
+    "description": "Some ships climb onto ice and use their own weight. Sea ice can form a continuous floating barrier. Learn the science with real footage and original animated diagrams.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9462049,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-36-How-Ships-Break-Ice-Captions.srt",
+        "role": "captions",
+        "size": 1415,
+        "sha256": "51e30393ca44ed20c85d90542843a34d18ca4d873f80d4332f269507289e3ed8",
+        "episode": 36,
+        "zip_path": "36/Engineering-Mysteries-36-How-Ships-Break-Ice-Captions.srt",
+        "url": "media/36/Engineering-Mysteries-36-How-Ships-Break-Ice-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-36-How-Ships-Break-Ice-Credits.txt",
+        "role": "credits",
+        "size": 1967,
+        "sha256": "bf8c1269106587f5bad7fc954eea5eff03c7aa43f8ea53516df4122032763ffa",
+        "episode": 36,
+        "zip_path": "36/Engineering-Mysteries-36-How-Ships-Break-Ice-Credits.txt",
+        "url": "media/36/Engineering-Mysteries-36-How-Ships-Break-Ice-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-36-How-Ships-Break-Ice-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 320620,
+        "sha256": "517961858c090dbef1c02c045bed10969f78ad2dedaa7e3a6a75eecd44a4b4ca",
+        "episode": 36,
+        "zip_path": "36/Engineering-Mysteries-36-How-Ships-Break-Ice-Thumbnail.jpg",
+        "url": "media/36/Engineering-Mysteries-36-How-Ships-Break-Ice-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-36-How-Ships-Break-Ice-YouTube.txt",
+        "role": "youtube",
+        "size": 2305,
+        "sha256": "68b56a2f182ab94f30c96a4932d2642d545fda32840454e26468728cbc98eefd",
+        "episode": 36,
+        "zip_path": "36/Engineering-Mysteries-36-How-Ships-Break-Ice-YouTube.txt",
+        "url": "media/36/Engineering-Mysteries-36-How-Ships-Break-Ice-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-36-How-Ships-Break-Ice.mp4",
+        "role": "video",
+        "size": 9135742,
+        "sha256": "6d7a508964c2c8a743be1528fced85bb0954768cc6761ad32361dcd8c877b3b3",
+        "episode": 36,
+        "zip_path": "36/Engineering-Mysteries-36-How-Ships-Break-Ice.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-36-How-Ships-Break-Ice.mp4"
+      }
+    ],
+    "thumbnail": "media/36/Engineering-Mysteries-36-How-Ships-Break-Ice-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-36-How-Ships-Break-Ice.mp4",
+    "sha256": "6d7a508964c2c8a743be1528fced85bb0954768cc6761ad32361dcd8c877b3b3",
+    "bytes": 9135742
+  },
+  {
+    "number": 37,
+    "title": "How A Floating Dock Lifts Ships",
+    "description": "A floating dry dock raises an entire ship above water. Maintenance often requires access to the underwater hull. Learn the science with real footage and original animated diagrams.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9801636,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Captions.srt",
+        "role": "captions",
+        "size": 1476,
+        "sha256": "431bd98cb42985f6283313fd8d69de928589b63d842d43e7f20aec4d12a89d0e",
+        "episode": 37,
+        "zip_path": "37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Captions.srt",
+        "url": "media/37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Credits.txt",
+        "role": "credits",
+        "size": 2145,
+        "sha256": "0c9e1483b966f7b2ef8acfdf8beb1ac1c6143112a974899d2b3391110373fc15",
+        "episode": 37,
+        "zip_path": "37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Credits.txt",
+        "url": "media/37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 422180,
+        "sha256": "3b28ecaecc3c8601a5d353d321b0e979190efd29adb825e0d2089925983faad2",
+        "episode": 37,
+        "zip_path": "37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Thumbnail.jpg",
+        "url": "media/37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-YouTube.txt",
+        "role": "youtube",
+        "size": 2506,
+        "sha256": "361858e100d0312a0e116b8bf3321dda7aa16d9ba23bde43d2a9e522b7d0b101",
+        "episode": 37,
+        "zip_path": "37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-YouTube.txt",
+        "url": "media/37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships.mp4",
+        "role": "video",
+        "size": 9373329,
+        "sha256": "a7dba57ac361cb3f5c592f3b0364f89670fd9c3e221bd900275f962985105b49",
+        "episode": 37,
+        "zip_path": "37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships.mp4"
+      }
+    ],
+    "thumbnail": "media/37/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-37-How-A-Floating-Dock-Lifts-Ships.mp4",
+    "sha256": "a7dba57ac361cb3f5c592f3b0364f89670fd9c3e221bd900275f962985105b49",
+    "bytes": 9373329
+  },
+  {
+    "number": 38,
+    "title": "Tunnels That Float Before Sinking",
+    "description": "Huge tunnel sections are floated like boats before immersion. An immersed tunnel is assembled from prefabricated elements. Learn the science with real footage and original animated diagrams.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10706047,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Captions.srt",
+        "role": "captions",
+        "size": 1543,
+        "sha256": "53f7bb1f04c7491f942e470e4498e52aa312fcc119e865def9e39d3ab36c57a9",
+        "episode": 38,
+        "zip_path": "38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Captions.srt",
+        "url": "media/38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Credits.txt",
+        "role": "credits",
+        "size": 2416,
+        "sha256": "b971f95039edde90de9427979248cedf01551ab5162ef7b38840c4ec820d143b",
+        "episode": 38,
+        "zip_path": "38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Credits.txt",
+        "url": "media/38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 457897,
+        "sha256": "9de69469782b88b192af9496ba2c3de8b1abcd9f79f991db1985c357fbc7c764",
+        "episode": 38,
+        "zip_path": "38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Thumbnail.jpg",
+        "url": "media/38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-YouTube.txt",
+        "role": "youtube",
+        "size": 2797,
+        "sha256": "a75bf3ab64e5a2168cdaa96b8b0f0cc9b686ca1be0c38c20bf143e341045f54f",
+        "episode": 38,
+        "zip_path": "38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-YouTube.txt",
+        "url": "media/38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking.mp4",
+        "role": "video",
+        "size": 10241394,
+        "sha256": "5a1890623a647d3701e1901eef004c62e7224b323e05394995324c8a953c1858",
+        "episode": 38,
+        "zip_path": "38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking.mp4"
+      }
+    ],
+    "thumbnail": "media/38/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-38-Tunnels-That-Float-Before-Sinking.mp4",
+    "sha256": "5a1890623a647d3701e1901eef004c62e7224b323e05394995324c8a953c1858",
+    "bytes": 10241394
+  },
+  {
+    "number": 39,
+    "title": "The Bridge That Rolls Up",
+    "description": "Instead of lifting like a drawbridge, it curls into a wheel. A 12-metre pedestrian bridge spans a canal inlet. Learn the science with real footage and original animated diagrams.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9962148,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Captions.srt",
+        "role": "captions",
+        "size": 1578,
+        "sha256": "a3895fb2d3a3adf8945a4704eb6f17c77db81aac2360d2be71f6d1c03a2dffee",
+        "episode": 39,
+        "zip_path": "39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Captions.srt",
+        "url": "media/39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Credits.txt",
+        "role": "credits",
+        "size": 2015,
+        "sha256": "5eff5ccab221f67cb710024a9ad3385fbb49ed82af00f1ca9e498184df4cac88",
+        "episode": 39,
+        "zip_path": "39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Credits.txt",
+        "url": "media/39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 441127,
+        "sha256": "4f3e5e5aaad0cb5d916d8f13d972bdbe2adcab2d464bf27b159ffb71c5560f05",
+        "episode": 39,
+        "zip_path": "39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Thumbnail.jpg",
+        "url": "media/39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-YouTube.txt",
+        "role": "youtube",
+        "size": 2378,
+        "sha256": "a16dbb96f11d275f4e00722f15e9b6199ca2b79b1991ee66dfe1be0b51dbe965",
+        "episode": 39,
+        "zip_path": "39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-YouTube.txt",
+        "url": "media/39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-39-The-Bridge-That-Rolls-Up.mp4",
+        "role": "video",
+        "size": 9515050,
+        "sha256": "1287836f8a7294a1a478a5d4561b8bbffa8b5f60c053d2b6b217ee6a719badf4",
+        "episode": 39,
+        "zip_path": "39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up.mp4"
+      }
+    ],
+    "thumbnail": "media/39/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-39-The-Bridge-That-Rolls-Up.mp4",
+    "sha256": "1287836f8a7294a1a478a5d4561b8bbffa8b5f60c053d2b6b217ee6a719badf4",
+    "bytes": 9515050
+  },
+  {
+    "number": 40,
+    "title": "How Can a Concrete Highway Float?",
+    "description": "A concrete bridge can float over deep water. Water supports the bridge instead of continuous piers.",
+    "category": "Structures",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9142286,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-40-Captions.srt",
+        "role": "captions",
+        "size": 1452,
+        "sha256": "1642dbe7cc02d699aaffce445575af438ff1dfebb5957bde5cf521f982cd049b",
+        "episode": 40,
+        "zip_path": "40/Engineering-Mysteries-40-Captions.srt",
+        "url": "media/40/Engineering-Mysteries-40-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-40-Credits.txt",
+        "role": "credits",
+        "size": 2600,
+        "sha256": "ee1dcd6c48069918931298c9ffad94578405154f4978e6cf27ec20ae568d3f60",
+        "episode": 40,
+        "zip_path": "40/Engineering-Mysteries-40-Credits.txt",
+        "url": "media/40/Engineering-Mysteries-40-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-40-How-Concretes-Bridges-Float.mp4",
+        "role": "video",
+        "size": 8748775,
+        "sha256": "1391fc9d42e8755d6ff905b917a74f879b581db5ce5744a9029a724c64cc5760",
+        "episode": 40,
+        "zip_path": "40/Engineering-Mysteries-40-How-Concretes-Bridges-Float.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-40-How-Concretes-Bridges-Float.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-40-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 386531,
+        "sha256": "7d712a186610967c3fb3d4780f00da7789da5dd987c3c3de7c500de0d2a4a4b9",
+        "episode": 40,
+        "zip_path": "40/Engineering-Mysteries-40-Thumbnail.jpg",
+        "url": "media/40/Engineering-Mysteries-40-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-40-YouTube.txt",
+        "role": "youtube",
+        "size": 2928,
+        "sha256": "82c9ba81eda555a92fb7878ca1619d5d716bef00d230bd5e3ff770659dd4c54f",
+        "episode": 40,
+        "zip_path": "40/Engineering-Mysteries-40-YouTube.txt",
+        "url": "media/40/Engineering-Mysteries-40-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-40-How-Concretes-Bridges-Float.mp4",
+    "sha256": "1391fc9d42e8755d6ff905b917a74f879b581db5ce5744a9029a724c64cc5760",
+    "bytes": 8748775,
+    "thumbnail": "media/40/Engineering-Mysteries-40-Thumbnail.jpg"
+  },
+  {
+    "number": 41,
+    "title": "What Is Inside a Giant Bridge Cable?",
+    "description": "A giant cable is made from thousands of wires. Many thin wires, one enormous load path.",
+    "category": "Structures",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 8318193,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-41-Captions.srt",
+        "role": "captions",
+        "size": 1485,
+        "sha256": "b18ab00a3c2dc99ddd80754f042009b7e06647c8884e4941e90719d2536425ac",
+        "episode": 41,
+        "zip_path": "41/Engineering-Mysteries-41-Captions.srt",
+        "url": "media/41/Engineering-Mysteries-41-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-41-Credits.txt",
+        "role": "credits",
+        "size": 2235,
+        "sha256": "55419cace57586ba069e5efd873009c45079a7bd77f61a5efd7aaf387454e58f",
+        "episode": 41,
+        "zip_path": "41/Engineering-Mysteries-41-Credits.txt",
+        "url": "media/41/Engineering-Mysteries-41-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-41-The-27572-Wires-In-A-Bridge-Cable.mp4",
+        "role": "video",
+        "size": 7818000,
+        "sha256": "302754bdad643a7280c21110517e0dc60e7a02327ed749be5eb3a38385c761f8",
+        "episode": 41,
+        "zip_path": "41/Engineering-Mysteries-41-The-27572-Wires-In-A-Bridge-Cable.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-41-The-27572-Wires-In-A-Bridge-Cable.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-41-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 493919,
+        "sha256": "b1d66611fa9f2acfdee579cc232e31c0673e332934d5ad159155b5282d9cb8a8",
+        "episode": 41,
+        "zip_path": "41/Engineering-Mysteries-41-Thumbnail.jpg",
+        "url": "media/41/Engineering-Mysteries-41-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-41-YouTube.txt",
+        "role": "youtube",
+        "size": 2554,
+        "sha256": "42c8c7f92e6be5f80faa0233f1b4d6b89e3b1a5108ad210032e8ef2d0c91a210",
+        "episode": 41,
+        "zip_path": "41/Engineering-Mysteries-41-YouTube.txt",
+        "url": "media/41/Engineering-Mysteries-41-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-41-The-27572-Wires-In-A-Bridge-Cable.mp4",
+    "sha256": "302754bdad643a7280c21110517e0dc60e7a02327ed749be5eb3a38385c761f8",
+    "bytes": 7818000,
+    "thumbnail": "media/41/Engineering-Mysteries-41-Thumbnail.jpg"
+  },
+  {
+    "number": 44,
+    "title": "Why Are There Perfect Circles in the Sahara?",
+    "description": "These real circles in Egypt's desert are farms photographed from the International Space Station. The engineering secret is center-pivot irrigation. A wheeled sprinkler arm rotates around a fixed central point and covers a circular area. See real equipment footage in Texas, the actual NASA photograph of Egypt, and animated explanations. Groundwater management matters even with efficient irrigation.",
+    "category": "Agricultural engineering",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10772456,
+    "archive": "engineering-mysteries-archive-04",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-44-Captions.srt",
+        "role": "captions",
+        "size": 1282,
+        "sha256": "7e3e5132a846ef1e550b1208185ff2113143857c1824900a3357477f029baf5c",
+        "episode": 44,
+        "zip_path": "44/Engineering-Mysteries-44-Captions.srt",
+        "url": "media/44/Engineering-Mysteries-44-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-44-Credits.txt",
+        "role": "credits",
+        "size": 2071,
+        "sha256": "b8dff229cdcb8428df6b103a340ad4f823af4b0a5589a5a2e4237aac349489a9",
+        "episode": 44,
+        "zip_path": "44/Engineering-Mysteries-44-Credits.txt",
+        "url": "media/44/Engineering-Mysteries-44-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-44-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 545332,
+        "sha256": "397cf21c5db7130098e050bdb54f26a49afce1a2c444b0bb0537f51ee085a599",
+        "episode": 44,
+        "zip_path": "44/Engineering-Mysteries-44-Thumbnail.jpg",
+        "url": "media/44/Engineering-Mysteries-44-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-44-Why-Farmland-Forms-Perfect-Circles.mp4",
+        "role": "video",
+        "size": 10222909,
+        "sha256": "39c11ba12f9c5a6af9a65313b4befbd18704e5b6a0692996bd8b410816f71da6",
+        "episode": 44,
+        "zip_path": "44/Engineering-Mysteries-44-Why-Farmland-Forms-Perfect-Circles.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-44-Why-Farmland-Forms-Perfect-Circles.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-44-YouTube.txt",
+        "role": "youtube",
+        "size": 862,
+        "sha256": "2cb0eab5ecffb4a73affe04cd73f4ac8e86a9b29189fd6e8228ef17fc24e550c",
+        "episode": 44,
+        "zip_path": "44/Engineering-Mysteries-44-YouTube.txt",
+        "url": "media/44/Engineering-Mysteries-44-YouTube.txt"
+      }
+    ],
+    "thumbnail": "media/44/Engineering-Mysteries-44-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-44-Why-Farmland-Forms-Perfect-Circles.mp4",
+    "sha256": "39c11ba12f9c5a6af9a65313b4befbd18704e5b6a0692996bd8b410816f71da6",
+    "bytes": 10222909
   }
 ]
