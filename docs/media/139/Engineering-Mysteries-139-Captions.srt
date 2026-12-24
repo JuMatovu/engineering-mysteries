@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:02,604
+Press a click pen once and the tip
+
+2
+00:00:02,604 --> 00:00:05,708
+stays out. Press again and the same button hides it.
+
+3
+00:00:06,030 --> 00:00:10,535
+Your thumb makes nearly the same movement both times, with different results.
+
+4
+00:00:10,857 --> 00:00:13,299
+Here is a real dismantled pen.
+
+5
+00:00:13,299 --> 00:00:16,148
+Its barrel contains a refill, a spring,
+
+6
+00:00:16,148 --> 00:00:17,776
+and click mechanism parts.
+
+7
+00:00:18,098 --> 00:00:21,713
+The spring pushes the refill toward its retracted position.
+
+8
+00:00:21,713 --> 00:00:24,525
+Something must hold it forward for writing.
+
+9
+00:00:24,846 --> 00:00:27,994
+One common design uses a rotating member and
+
+10
+00:00:27,994 --> 00:00:31,536
+a fixed sleeve with differently shaped teeth and grooves.
+
+11
+00:00:31,857 --> 00:00:34,963
+Think of these teeth and grooves as a track.
+
+12
+00:00:34,963 --> 00:00:37,723
+The rotating member settles at two different heights.
+
+13
+00:00:38,045 --> 00:00:41,217
+Press the button. The refill moves forwards against
+
+14
+00:00:41,217 --> 00:00:44,389
+the spring, and the rotating member changes position.
+
+15
+00:00:44,710 --> 00:00:47,491
+Sloping surfaces help turn the internal member,
+
+16
+00:00:47,491 --> 00:00:51,464
+aligning its protrusions with a different part of the track.
+
+17
+00:00:51,786 --> 00:00:54,246
+Release the button. The spring pushes back,
+
+18
+00:00:54,246 --> 00:00:56,707
+but a stop keeps the tip extended.
+
+19
+00:00:57,029 --> 00:01:00,562
+Press again and the mechanism moves beyond that stop.
+
+20
+00:01:00,562 --> 00:01:03,703
+The rotating member aligns with a deeper groove.
+
+21
+00:01:04,024 --> 00:01:07,003
+When released now, the spring returns the refill
+
+22
+00:01:07,003 --> 00:01:09,981
+farther into the barrel, hiding the tip inside.
+
+23
+00:01:10,303 --> 00:01:13,860
+The rotating member effectively remembers the previous state.
+
+24
+00:01:13,860 --> 00:01:17,418
+Its position determines which stop it meets next.
+
+25
+00:01:17,739 --> 00:01:20,145
+This is a mechanical toggle:
+
+26
+00:01:20,145 --> 00:01:24,956
+one input alternates between two stable positions without using electronics.
+
+27
+00:01:25,278 --> 00:01:27,977
+Some pens use another latch, side release,
+
+28
+00:01:27,977 --> 00:01:31,061
+or rotating barrel. Not all have this cam.
+
+29
+00:01:31,383 --> 00:01:33,911
+The tip isn't held out by your thumb.
+
+30
+00:01:33,911 --> 00:01:36,439
+A little mechanical stop keeps it in place.
+
+31
+00:01:36,760 --> 00:01:40,267
+The satisfying click comes from precise mechanical parts
+
+32
+00:01:40,267 --> 00:01:44,650
+changing state inside an object small enough for your pocket.
+

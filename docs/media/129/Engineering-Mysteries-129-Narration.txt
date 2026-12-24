@@ -1,0 +1,23 @@
+0.120–7.749s: This older microchip looks entirely artificial. Yet the silicon beneath its microscopic circuitry began in a rock. How is that possible?
+
+8.072–16.006s: Quartz is silicon dioxide. Silicon and oxygen are bound together in its mineral structure, so crushing quartz cannot produce elemental silicon.
+
+16.329–24.338s: Industrial producers start with suitable silica-rich stone, such as quartz or quartzite. They control the raw materials fed to an electric furnace.
+
+24.661–34.091s: Inside an industrial furnace, carbon helps separate oxygen from silicon dioxide at high temperatures. Oxygen leaves mainly as carbon monoxide, and silicon forms.
+
+34.414–42.408s: This photograph shows related ferrosilicon alloy production. Silicon metal is produced separately, and its first product is not computer-grade silicon.
+
+42.730–52.052s: Much silicon metal goes into aluminium alloys and chemical manufacture. This pure specimen illustrates the element, which electronics require at exceptional purity.
+
+52.374–61.534s: In a separate industrial chemical process, silicon-containing compounds are purified before silicon is deposited again. This equipment belongs to a polysilicon plant.
+
+61.856–69.585s: High-purity silicon can form rods like this one, containing many crystals. Next, producers need a very carefully controlled crystal structure.
+
+69.908–78.589s: For conventional chips, manufacturers grow single crystal ingots from purified silicon. This cylindrical crystal is a genuine Intel Museum specimen.
+
+78.911–87.325s: Precision machines slice the ingot into thin wafers and polish the surfaces. These are ready for the extremely precise fabrication of electronic circuits.
+
+87.647–94.444s: Many circuits can be built across a wafer before it is cut into chips. The repeating patterns show how controlled the surface becomes.
+
+94.766–104.650s: Magnification reveals a tiny landscape of circuitry. From quartz-bearing rock to these minute structures, chemistry, purification and crystal engineering made the transformation possible.

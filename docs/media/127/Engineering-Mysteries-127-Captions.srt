@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,047
+Every time you write with a ballpoint pen,
+
+2
+00:00:03,047 --> 00:00:05,974
+a tiny metal sphere rolls across the paper.
+
+3
+00:00:06,304 --> 00:00:09,674
+This is real microscope footage of a ballpoint
+
+4
+00:00:09,674 --> 00:00:13,887
+pen writing. Watch the contact point and the trail behind.
+
+5
+00:00:14,217 --> 00:00:17,241
+A small metal ball sits in a shaped socket,
+
+6
+00:00:17,241 --> 00:00:19,258
+with part of its surface exposed.
+
+7
+00:00:19,588 --> 00:00:22,320
+Behind that tiny sphere is a reservoir.
+
+8
+00:00:22,320 --> 00:00:26,222
+Narrow passages guide ink towards the back of the ball.
+
+9
+00:00:26,552 --> 00:00:28,850
+As the ball touches moving paper,
+
+10
+00:00:28,850 --> 00:00:31,531
+friction makes it rotate inside the socket.
+
+11
+00:00:31,861 --> 00:00:34,670
+The wet ball surface emerges from the socket
+
+12
+00:00:34,670 --> 00:00:38,181
+and transfers a thin film of ink onto the paper.
+
+13
+00:00:38,511 --> 00:00:41,784
+The surface rolls back inside and receives fresh ink,
+
+14
+00:00:41,784 --> 00:00:45,056
+ready to deliver the next portion to the page.
+
+15
+00:00:45,386 --> 00:00:47,850
+The socket must be precisely machined.
+
+16
+00:00:47,850 --> 00:00:51,545
+The ball has to rotate freely without falling out.
+
+17
+00:00:51,876 --> 00:00:54,312
+The small gap helps regulate ink,
+
+18
+00:00:54,312 --> 00:00:58,779
+letting it reach the ball while discouraging uncontrolled flow at rest.
+
+19
+00:00:59,109 --> 00:01:01,721
+Many ordinary ballpoints use thick ink.
+
+20
+00:01:01,721 --> 00:01:06,075
+Other designs use thinner or gel inks with different properties.
+
+21
+00:01:06,406 --> 00:01:08,887
+The paper takes up the transferred ink,
+
+22
+00:01:08,887 --> 00:01:12,432
+leaving a visible line of colour behind the moving point.
+
+23
+00:01:12,762 --> 00:01:15,983
+The listed pen size commonly describes ball diameter,
+
+24
+00:01:15,983 --> 00:01:18,802
+not the exact width of the line.
+
+25
+00:01:19,133 --> 00:01:21,882
+Line width also depends on the ink,
+
+26
+00:01:21,882 --> 00:01:25,809
+paper and pen, so two similar sizes can write differently.
+
+27
+00:01:26,139 --> 00:01:28,905
+Look at this actual microscope demonstration.
+
+28
+00:01:28,905 --> 00:01:32,593
+As the tip moves, a continuous trace appears.
+
+29
+00:01:32,923 --> 00:01:35,124
+No electric pump is needed.
+
+30
+00:01:35,124 --> 00:01:39,085
+A rolling metal surface transfers ink with every stroke.
+
+31
+00:01:39,415 --> 00:01:41,263
+Next time you write a word,
+
+32
+00:01:41,263 --> 00:01:44,650
+remember you are running a machine almost too small to see.
+

@@ -1,0 +1,31 @@
+ENGINEERING MYSTERIES / 129
+Title: How Does Quartz Become the Silicon Inside Electronics?
+License for adaptation: CC BY-SA 4.0 (entire edited video and thumbnail; individual sources retain original licenses)
+Visuals: real source clips and photographs (cropped/reframed; source audio muted); new diagrams are marked as explanatory.
+English narration: Kokoro ONNX bm_george, synthetic speech (user-approved fallback when Sound unavailable). No music.
+Original editorial diagrams, captions, and video assembly.
+All source authors and references:
+
+Zoom Into a Microchip — NISENet (CC BY 3.0) | https://commons.wikimedia.org/wiki/File:Zoom_Into_a_Microchip.webm | https://creativecommons.org/licenses/by/3.0/
+
+Quartzite — James St. John (CC BY 2.0) | https://commons.wikimedia.org/wiki/File:Quartzite_%28Precambrian%3B_Rock_Creek_Canyon%2C_Beartooth_Mountains%2C_Montana%2C_USA%29_9.jpg | https://creativecommons.org/licenses/by/2.0/
+
+Quartz — H. Zell (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:Quarz_01.JPG | https://creativecommons.org/licenses/by-sa/3.0/
+
+Ferrosilicon tapping — Jarle Vines (CC BY 3.0; related alloy production, not pure silicon) | https://commons.wikimedia.org/wiki/File:Fesil_ferrosilisium.JPG | https://creativecommons.org/licenses/by/3.0/
+
+Ultrapure silicon — Jurii (CC BY 3.0) | https://commons.wikimedia.org/wiki/File:Silicon.jpg | https://creativecommons.org/licenses/by/3.0/
+
+Polysilicon plant — LeoCRogers (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:Chemical_Processing_Equipment_at_a_Poly-Silicon_Plant.JPG | https://creativecommons.org/licenses/by-sa/3.0/
+
+Polycrystalline silicon rod — Warut Roonguthai (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:Polycrystalline_silicon_rod.jpg | https://creativecommons.org/licenses/by-sa/3.0/
+
+Silicon ingot, Intel Museum — Oleg Alexandrov (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:Siligon_ingot_at_Intel_Museum.JPG | https://creativecommons.org/licenses/by-sa/3.0/
+
+Silicon wafer close view — Le hollandais volant (CC BY 4.0) | https://commons.wikimedia.org/wiki/File:Silicon_wafer_close_view.jpg | https://creativecommons.org/licenses/by/4.0/
+
+Technical source: USGS Silicon statistics and information | https://www.usgs.gov/centers/national-minerals-information-center/silicon-statistics-and-information
+
+DOE photovoltaic manufacturing basics | https://www.energy.gov/cmei/systems/solar-photovoltaic-manufacturing-basics
+
+USGS silicon, ferrosilicon and high-purity silicon industrial processes | https://apps.usgs.gov/minerals-information-archives/ferroalloys/myb1-2015-ferroalloys.pdf#page=4

@@ -1,0 +1,27 @@
+ENGINEERING MYSTERIES / 126
+Title: Why Not All Sand Can Become Clear Glass?
+License for adaptation: CC BY-SA 4.0 (entire edited video and thumbnail; individual sources retain original licenses)
+Visuals: real source clips and photographs (cropped/reframed; source audio muted); new diagrams are marked as explanatory.
+English narration: Kokoro ONNX bm_george, synthetic speech (user-approved fallback when Sound unavailable). No music.
+Original editorial diagrams, captions, and video assembly.
+All source authors and references:
+
+Clear glass bottle — Santeri Viinamäki (CC BY-SA 4.0) | https://commons.wikimedia.org/wiki/File:Clear_empty_glass_bottle.jpg | https://creativecommons.org/licenses/by-sa/4.0/
+
+Western Desert Egypt — Wilson44691 (CC0) | https://commons.wikimedia.org/wiki/File:Western_Desert_Egypt_sand.jpg
+
+Quarzsand documentary — Berthold Heizmann, Dagmar Hänel, LVR Institute (CC BY 3.0) | https://commons.wikimedia.org/wiki/File:Aus_Sand_gebaut._Quarzsand_-_Ein_rheinischer_Rohstoff.webm | https://creativecommons.org/licenses/by/3.0/
+
+Washed sand conveyor — Peter Craven (CC BY 2.0; general washing example) | https://commons.wikimedia.org/wiki/File:M2500_washed_sand_on_conveyor_%286238147930%29.jpg | https://creativecommons.org/licenses/by/2.0/
+
+GlassSand GS Coarse — Benedict Industries (CC BY-SA 3.0) | https://commons.wikimedia.org/wiki/File:GlassSand_GS_Coarse.jpg | https://creativecommons.org/licenses/by-sa/3.0/
+
+Quartz sand — Hi-Res Images of Chemical Elements (CC BY 3.0) | https://commons.wikimedia.org/wiki/File:Quartz_sand.jpg | https://creativecommons.org/licenses/by/3.0/
+
+Technical reference: Quarzwerke glass sand specifications | https://www.quarzwerke.com/maerkte/glas
+
+Technical reference: Quarzwerke processing brochure | https://www.quarzwerke.com/fileadmin/quarzwerke/Broschueren/HPF_22_Productrange_DE_EN_Web.pdf#page=4
+
+USGS Industrial silica resources | https://www.usgs.gov/centers/national-minerals-information-center/silica-statistics-and-information
+
+Technical reference: Eriez, high-intensity magnetic separation for silica sand | https://www.eriez.com/Documents/Literature/Brochures/Products/Magnetic-Separation/MMPB-730-UK-Eriez-Europe-Rare-Earth-Roll-Dry-High-Intensity.pdf#page=1

@@ -1,0 +1,183 @@
+1
+00:00:00,120 --> 00:00:02,300
+This older microchip looks
+entirely artificial.
+
+2
+00:00:02,300 --> 00:00:05,206
+Yet the silicon beneath its
+microscopic circuitry began
+
+3
+00:00:05,206 --> 00:00:07,749
+in a rock. How is that possible?
+
+4
+00:00:08,072 --> 00:00:11,094
+Quartz is silicon dioxide. Silicon
+and oxygen are
+
+5
+00:00:11,094 --> 00:00:13,361
+bound together in its mineral
+structure,
+
+6
+00:00:13,361 --> 00:00:16,006
+so crushing quartz cannot
+produce elemental silicon.
+
+7
+00:00:16,333 --> 00:00:18,880
+Industrial producers start with
+suitable silica-rich stone,
+
+8
+00:00:18,880 --> 00:00:20,700
+such as quartz or quartzite.
+
+9
+00:00:20,700 --> 00:00:24,338
+They control the raw materials
+fed to an electric furnace.
+
+10
+00:00:24,667 --> 00:00:27,945
+Inside an industrial furnace,
+carbon helps separate oxygen
+
+11
+00:00:27,945 --> 00:00:30,403
+from silicon dioxide at high
+temperatures.
+
+12
+00:00:30,403 --> 00:00:34,091
+Oxygen leaves mainly as
+carbon monoxide, and silicon
+forms.
+
+13
+00:00:34,417 --> 00:00:37,214
+This photograph shows related
+ferrosilicon alloy production.
+
+14
+00:00:37,214 --> 00:00:39,211
+Silicon metal is produced
+separately,
+
+15
+00:00:39,211 --> 00:00:42,408
+and its first product is not
+computer-grade silicon.
+
+16
+00:00:42,733 --> 00:00:46,122
+Much silicon metal goes into
+aluminium alloys and
+
+17
+00:00:46,122 --> 00:00:49,510
+chemical manufacture. This
+pure specimen illustrates the
+element,
+
+18
+00:00:49,510 --> 00:00:52,052
+which electronics require at
+exceptional purity.
+
+19
+00:00:52,374 --> 00:00:54,872
+In a separate industrial
+chemical process,
+
+20
+00:00:54,872 --> 00:00:58,619
+silicon-containing compounds
+are purified before silicon is
+deposited again.
+
+21
+00:00:58,619 --> 00:01:01,534
+This equipment belongs to a
+polysilicon plant.
+
+22
+00:01:01,856 --> 00:01:04,948
+High-purity silicon can form
+rods like this one,
+
+23
+00:01:04,948 --> 00:01:08,040
+containing many crystals. Next,
+producers need a very
+
+24
+00:01:08,040 --> 00:01:09,585
+carefully controlled crystal
+structure.
+
+25
+00:01:09,908 --> 00:01:13,380
+For conventional chips,
+manufacturers grow single
+crystal ingots
+
+26
+00:01:13,380 --> 00:01:16,853
+from purified silicon. This
+cylindrical crystal is a
+
+27
+00:01:16,853 --> 00:01:18,589
+genuine Intel Museum
+specimen.
+
+28
+00:01:18,917 --> 00:01:21,841
+Precision machines slice the
+ingot into thin wafers
+
+29
+00:01:21,841 --> 00:01:24,766
+and polish the surfaces. These
+are ready for
+
+30
+00:01:24,766 --> 00:01:27,325
+the extremely precise
+fabrication of electronic
+circuits.
+
+31
+00:01:27,650 --> 00:01:30,013
+Many circuits can be built
+across a wafer
+
+32
+00:01:30,013 --> 00:01:31,785
+before it is cut into chips.
+
+33
+00:01:31,785 --> 00:01:34,444
+The repeating patterns show
+how controlled the surface
+becomes.
+
+34
+00:01:34,767 --> 00:01:37,775
+Magnification reveals a tiny
+landscape of circuitry.
+
+35
+00:01:37,775 --> 00:01:40,782
+From quartz-bearing rock to
+these minute structures,
+
+36
+00:01:40,782 --> 00:01:44,650
+chemistry, purification and
+crystal engineering made the
+transformation possible.
