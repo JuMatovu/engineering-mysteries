@@ -1921,6 +1921,136 @@
     "bytes": 16669369
   },
   {
+    "number": 30,
+    "title": "Why High-Speed Trains Lean Into Curves",
+    "description": "Look closely. Some high-speed trains actually lean into curves instead of staying upright. This is the Pendolino, a family of trains equipped with tilting technology. When a conventional train goes around a curve, passengers feel pushed outward.",
+    "category": "Transport",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9711406,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-30-Captions.srt",
+        "role": "captions",
+        "size": 1389,
+        "sha256": "33534836c536490f3eac81008e8593d32d16624fca1ce1dfa10c164586053af1",
+        "episode": 30,
+        "zip_path": "30/Engineering-Mysteries-30-Captions.srt",
+        "url": "media/30/Engineering-Mysteries-30-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-30-Credits.txt",
+        "role": "credits",
+        "size": 2101,
+        "sha256": "7a52f6dc9eeb961a0f406b76330ad6f6a8e9a701d2441c51e2821dc66f73ca84",
+        "episode": 30,
+        "zip_path": "30/Engineering-Mysteries-30-Credits.txt",
+        "url": "media/30/Engineering-Mysteries-30-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-30-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 423604,
+        "sha256": "2c23ae7b0adf012523dc931b4c008044d8eff574e796c85a5efd142213ec4414",
+        "episode": 30,
+        "zip_path": "30/Engineering-Mysteries-30-Thumbnail.jpg",
+        "url": "media/30/Engineering-Mysteries-30-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-30-YouTube.txt",
+        "role": "youtube",
+        "size": 2471,
+        "sha256": "e92b464bf81e2a0a2958d2b41f64ae8849cc0587fd223d011f8412ad77922cbd",
+        "episode": 30,
+        "zip_path": "30/Engineering-Mysteries-30-YouTube.txt",
+        "url": "media/30/Engineering-Mysteries-30-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-30.mp4",
+        "role": "video",
+        "size": 9281841,
+        "sha256": "2a0cc87483768b6d64ccfeff7cda2d4309558e0f66aa9a0bcfa0095c110879c2",
+        "episode": 30,
+        "zip_path": "30/Engineering-Mysteries-30.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-30.mp4"
+      }
+    ],
+    "thumbnail": "media/30/Engineering-Mysteries-30-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-30.mp4",
+    "sha256": "2a0cc87483768b6d64ccfeff7cda2d4309558e0f66aa9a0bcfa0095c110879c2",
+    "bytes": 9281841
+  },
+  {
+    "number": 31,
+    "title": "How Boats Fly Above the Water",
+    "description": "This passenger boat seems to fly above the water. But it has hidden wings. Hydrofoils are wing-like surfaces attached beneath a boat on supporting struts. At low speed, the boat floats normally. Its foils sit below the surface.",
+    "category": "Maritime",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 7703457,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-31-Captions.srt",
+        "role": "captions",
+        "size": 1353,
+        "sha256": "5365832642e4e09027b529ea6d5febcc926a31ea0220bc7439089b211050340c",
+        "episode": 31,
+        "zip_path": "31/Engineering-Mysteries-31-Captions.srt",
+        "url": "media/31/Engineering-Mysteries-31-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-31-Credits.txt",
+        "role": "credits",
+        "size": 2363,
+        "sha256": "9bd190619628b4535f71ad2e6a6a49256e019b33324287c928d97bf3e7d15181",
+        "episode": 31,
+        "zip_path": "31/Engineering-Mysteries-31-Credits.txt",
+        "url": "media/31/Engineering-Mysteries-31-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-31-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 377475,
+        "sha256": "7e8836173a81e4f6d4b58ba5b218e9c87464e461d6dd9cbda0be57fc0fba9f69",
+        "episode": 31,
+        "zip_path": "31/Engineering-Mysteries-31-Thumbnail.jpg",
+        "url": "media/31/Engineering-Mysteries-31-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-31-YouTube.txt",
+        "role": "youtube",
+        "size": 2705,
+        "sha256": "e36a17dd5e7b6db8ab66e4ad3443e0b7e51fdc1af42e43c0527f4c650feeb65a",
+        "episode": 31,
+        "zip_path": "31/Engineering-Mysteries-31-YouTube.txt",
+        "url": "media/31/Engineering-Mysteries-31-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-31.mp4",
+        "role": "video",
+        "size": 7319561,
+        "sha256": "aede86aa836b0ed8fd8c90c4cffe63cd5ddf6debfa54300625cdff0bf25cedd3",
+        "episode": 31,
+        "zip_path": "31/Engineering-Mysteries-31.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-31.mp4"
+      }
+    ],
+    "thumbnail": "media/31/Engineering-Mysteries-31-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-31.mp4",
+    "sha256": "aede86aa836b0ed8fd8c90c4cffe63cd5ddf6debfa54300625cdff0bf25cedd3",
+    "bytes": 7319561
+  },
+  {
     "number": 32,
     "title": "Why This Tug Can Turn Like a Dancer",
     "description": "The civilian tug Ajax turns in Helsinki's frozen harbour. Its swivelling azimuth thrusters direct propulsion in different directions. Discover the physics of thrust and why these tugs can manoeuvre in confined waters.",
@@ -2571,6 +2701,136 @@
     "thumbnail": "media/41/Engineering-Mysteries-41-Thumbnail.jpg"
   },
   {
+    "number": 42,
+    "title": "Why Do Some Skyscrapers Twist?",
+    "description": "The shape helps reduce wind loading. A twist can make a tower more wind-efficient.",
+    "category": "Structures",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 7810820,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-42-Captions.srt",
+        "role": "captions",
+        "size": 1507,
+        "sha256": "bb2509875ac1695f64d97993e75376af0807979300a62eb3fd10d7bed2b87d15",
+        "episode": 42,
+        "zip_path": "42/Engineering-Mysteries-42-Captions.srt",
+        "url": "media/42/Engineering-Mysteries-42-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-42-Credits.txt",
+        "role": "credits",
+        "size": 2051,
+        "sha256": "ce1d6c883e2a807a58a8ca71783c8d8b47c5b7c31a8420f0026dffef75a5d50c",
+        "episode": 42,
+        "zip_path": "42/Engineering-Mysteries-42-Credits.txt",
+        "url": "media/42/Engineering-Mysteries-42-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-42-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 250606,
+        "sha256": "c069bc7a41ff6a06dd19aa8cf5a9473dc92c2b4ea422975c6b704917871234b4",
+        "episode": 42,
+        "zip_path": "42/Engineering-Mysteries-42-Thumbnail.jpg",
+        "url": "media/42/Engineering-Mysteries-42-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-42-Why-Skyscrapers-Twist.mp4",
+        "role": "video",
+        "size": 7554297,
+        "sha256": "13d415b2ff9ddfd1d11e9ea3b22e8b5a2df71826e84f17e786f55254966dd0bd",
+        "episode": 42,
+        "zip_path": "42/Engineering-Mysteries-42-Why-Skyscrapers-Twist.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-42-Why-Skyscrapers-Twist.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-42-YouTube.txt",
+        "role": "youtube",
+        "size": 2359,
+        "sha256": "a395e8d2de19fbfc3c6b7bef69f81529a637215744cb4d5a8073ded204f26408",
+        "episode": 42,
+        "zip_path": "42/Engineering-Mysteries-42-YouTube.txt",
+        "url": "media/42/Engineering-Mysteries-42-YouTube.txt"
+      }
+    ],
+    "thumbnail": "media/42/Engineering-Mysteries-42-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-42-Why-Skyscrapers-Twist.mp4",
+    "sha256": "13d415b2ff9ddfd1d11e9ea3b22e8b5a2df71826e84f17e786f55254966dd0bd",
+    "bytes": 7554297
+  },
+  {
+    "number": 43,
+    "title": "Can Concrete Heal Its Own Cracks?",
+    "description": "Real study images, day zero and day 28. Promising for small cracks, not a fix for major damage.",
+    "category": "Structures",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 8483416,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-43-Captions.srt",
+        "role": "captions",
+        "size": 1551,
+        "sha256": "0c0fdcaf6575f2338036db5d22bf955720722a8f8a36fd16ae085239303d9559",
+        "episode": 43,
+        "zip_path": "43/Engineering-Mysteries-43-Captions.srt",
+        "url": "media/43/Engineering-Mysteries-43-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-43-Concrete-That-Heals-Its-Own-Cracks.mp4",
+        "role": "video",
+        "size": 8167800,
+        "sha256": "e9cd5b0e13d1eb84315f464934812234140abff7f5bfd1b0ea19df5898f49a02",
+        "episode": 43,
+        "zip_path": "43/Engineering-Mysteries-43-Concrete-That-Heals-Its-Own-Cracks.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-43-Concrete-That-Heals-Its-Own-Cracks.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-43-Credits.txt",
+        "role": "credits",
+        "size": 3666,
+        "sha256": "79c65151ca3a12d7719e7102764137d57990b38951c1d2f8b0ccd6df1cb84a62",
+        "episode": 43,
+        "zip_path": "43/Engineering-Mysteries-43-Credits.txt",
+        "url": "media/43/Engineering-Mysteries-43-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-43-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 306409,
+        "sha256": "9aafa0b856d2ad82d1cfb242248ebc35cea580a39a658356023e3d4aca6cb4c2",
+        "episode": 43,
+        "zip_path": "43/Engineering-Mysteries-43-Thumbnail.jpg",
+        "url": "media/43/Engineering-Mysteries-43-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-43-YouTube.txt",
+        "role": "youtube",
+        "size": 3990,
+        "sha256": "ea47422db213bc2d07c241338aeb03bbf383e8b2806c9035810768d2ecdc4c39",
+        "episode": 43,
+        "zip_path": "43/Engineering-Mysteries-43-YouTube.txt",
+        "url": "media/43/Engineering-Mysteries-43-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-43-Concrete-That-Heals-Its-Own-Cracks.mp4",
+    "sha256": "e9cd5b0e13d1eb84315f464934812234140abff7f5bfd1b0ea19df5898f49a02",
+    "bytes": 8167800,
+    "thumbnail": "media/43/Engineering-Mysteries-43-Thumbnail.jpg"
+  },
+  {
     "number": 44,
     "title": "Why Are There Perfect Circles in the Sahara?",
     "description": "These real circles in Egypt's desert are farms photographed from the International Space Station. The engineering secret is center-pivot irrigation. A wheeled sprinkler arm rotates around a fixed central point and covers a circular area. See real equipment footage in Texas, the actual NASA photograph of Egypt, and animated explanations. Groundwater management matters even with efficient irrigation.",
@@ -2634,5 +2894,366 @@
     "video": "https://github.com/JuMatovu/engineering-mysteries-archive-04/releases/download/archive-v1/Engineering-Mysteries-44-Why-Farmland-Forms-Perfect-Circles.mp4",
     "sha256": "39c11ba12f9c5a6af9a65313b4befbd18704e5b6a0692996bd8b410816f71da6",
     "bytes": 10222909
+  },
+  {
+    "number": 45,
+    "title": "Why Giant Dams Are Curved",
+    "description": "This dam in Lesotho is a hundred and eighty-five metres high. Why is it curved? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+    "category": "Water engineering",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 6083927,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-45-Captions.srt",
+        "role": "captions",
+        "size": 1365,
+        "sha256": "bd430e8a85cdcc5fe434056416e470e09d20d3fbaa361e1ef7f6ec01c3820329",
+        "episode": 45,
+        "zip_path": "45/Engineering-Mysteries-45-Captions.srt",
+        "url": "media/45/Engineering-Mysteries-45-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-45-Credits.txt",
+        "role": "credits",
+        "size": 1544,
+        "sha256": "89e5a59681c1b2b70aa0bc903399f0fab54765dd4cb2d70be69f4d6f2883212f",
+        "episode": 45,
+        "zip_path": "45/Engineering-Mysteries-45-Credits.txt",
+        "url": "media/45/Engineering-Mysteries-45-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-45-Narration.txt",
+        "role": "narration",
+        "size": 1109,
+        "sha256": "8d8564fe34dd095a9bcaafbd42afbf2d7078115108f5a03ffd4cfc7243497236",
+        "episode": 45,
+        "zip_path": "45/Engineering-Mysteries-45-Narration.txt",
+        "url": "media/45/Engineering-Mysteries-45-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-45-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 525676,
+        "sha256": "9e503936f6521557d62bf34d11ac9439da3220ad4bde5062b7f9962e541d6306",
+        "episode": 45,
+        "zip_path": "45/Engineering-Mysteries-45-Thumbnail.jpg",
+        "url": "media/45/Engineering-Mysteries-45-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-45-Why-Giant-Dams-Are-Curved.mp4",
+        "role": "video",
+        "size": 5552345,
+        "sha256": "f9767f5576fa383b7c0fa0cb3802c2d285cc44fa7f3bfb38ee99822aca6b419d",
+        "episode": 45,
+        "zip_path": "45/Engineering-Mysteries-45-Why-Giant-Dams-Are-Curved.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-45-Why-Giant-Dams-Are-Curved.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-45-YouTube.txt",
+        "role": "youtube",
+        "size": 1888,
+        "sha256": "9d0051d47de7b9f7534f9e21061e80bd7386400b13023985cf4ac6ec87d2fd8b",
+        "episode": 45,
+        "zip_path": "45/Engineering-Mysteries-45-YouTube.txt",
+        "url": "media/45/Engineering-Mysteries-45-YouTube.txt"
+      }
+    ],
+    "thumbnail": "media/45/Engineering-Mysteries-45-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-45-Why-Giant-Dams-Are-Curved.mp4",
+    "sha256": "f9767f5576fa383b7c0fa0cb3802c2d285cc44fa7f3bfb38ee99822aca6b419d",
+    "bytes": 5552345
+  },
+  {
+    "number": 46,
+    "title": "How Spillways Tame Rushing Floodwater",
+    "description": "This is water leaving a dam spillway. How do engineers manage that tremendous energy? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+    "category": "Water engineering",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15307067,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-46-Captions.srt",
+        "role": "captions",
+        "size": 1404,
+        "sha256": "3b1687d8f245ae93462949b2b4207e003c90de67a41ae10058bd6d065dc657fc",
+        "episode": 46,
+        "zip_path": "46/Engineering-Mysteries-46-Captions.srt",
+        "url": "media/46/Engineering-Mysteries-46-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-46-Credits.txt",
+        "role": "credits",
+        "size": 1917,
+        "sha256": "e3a77688329ed5df8a41caeccd430ee5979834815f1b18b9cb36896de68dd8a3",
+        "episode": 46,
+        "zip_path": "46/Engineering-Mysteries-46-Credits.txt",
+        "url": "media/46/Engineering-Mysteries-46-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-46-How-Spillways-Tame-Rushing-Floodwater.mp4",
+        "role": "video",
+        "size": 14868959,
+        "sha256": "346bf8ad106a9fdb584b64de0d75ae668586287eeaf133ab521d42a8d3c85f1e",
+        "episode": 46,
+        "zip_path": "46/Engineering-Mysteries-46-How-Spillways-Tame-Rushing-Floodwater.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-46-How-Spillways-Tame-Rushing-Floodwater.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-46-Narration.txt",
+        "role": "narration",
+        "size": 1148,
+        "sha256": "71e16041ddc883bb9c063eead19a591f3cf9488e02e9ffb116edb896767c720e",
+        "episode": 46,
+        "zip_path": "46/Engineering-Mysteries-46-Narration.txt",
+        "url": "media/46/Engineering-Mysteries-46-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-46-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 431360,
+        "sha256": "178422e3b220ce15460fbfdf0f8db79aaea623ffbbac7fdf401cc9da0cf06780",
+        "episode": 46,
+        "zip_path": "46/Engineering-Mysteries-46-Thumbnail.jpg",
+        "url": "media/46/Engineering-Mysteries-46-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-46-YouTube.txt",
+        "role": "youtube",
+        "size": 2279,
+        "sha256": "cc06b18787bee39d535836deea2863553431e06179d36b9069d30cc795e907d1",
+        "episode": 46,
+        "zip_path": "46/Engineering-Mysteries-46-YouTube.txt",
+        "url": "media/46/Engineering-Mysteries-46-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-46-How-Spillways-Tame-Rushing-Floodwater.mp4",
+    "sha256": "346bf8ad106a9fdb584b64de0d75ae668586287eeaf133ab521d42a8d3c85f1e",
+    "bytes": 14868959,
+    "thumbnail": "media/46/Engineering-Mysteries-46-Thumbnail.jpg"
+  },
+  {
+    "number": 47,
+    "title": "How Mountains Store Electricity",
+    "description": "This lake high in the Welsh mountains is part of an enormous rechargeable water battery. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 5449978,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-47-Captions.srt",
+        "role": "captions",
+        "size": 1421,
+        "sha256": "df06fc6da165e0e38096a39f202c18c1de8d57847516db823c6a1d145a3ff711",
+        "episode": 47,
+        "zip_path": "47/Engineering-Mysteries-47-Captions.srt",
+        "url": "media/47/Engineering-Mysteries-47-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-47-Credits.txt",
+        "role": "credits",
+        "size": 1970,
+        "sha256": "1327d88f9dd20ef56c0493acc0774c1909b56d838695fd5fe7fff0df324a036b",
+        "episode": 47,
+        "zip_path": "47/Engineering-Mysteries-47-Credits.txt",
+        "url": "media/47/Engineering-Mysteries-47-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-47-How-Mountains-Store-Electricity.mp4",
+        "role": "video",
+        "size": 5124322,
+        "sha256": "1704e39131daf28d7f6d081ca91db16b7357876e0bb9b05e5ea9b066fa5923cf",
+        "episode": 47,
+        "zip_path": "47/Engineering-Mysteries-47-How-Mountains-Store-Electricity.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-47-How-Mountains-Store-Electricity.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-47-Narration.txt",
+        "role": "narration",
+        "size": 1165,
+        "sha256": "18c9a4ef8faecf7b441e33c2552dd591317f7c55a15e67edfedfc778c962a5dd",
+        "episode": 47,
+        "zip_path": "47/Engineering-Mysteries-47-Narration.txt",
+        "url": "media/47/Engineering-Mysteries-47-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-47-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 318771,
+        "sha256": "a2a9405d82d69f85216be75e3d3729d363f1c3fa74cff21411bc1b83ad136aa5",
+        "episode": 47,
+        "zip_path": "47/Engineering-Mysteries-47-Thumbnail.jpg",
+        "url": "media/47/Engineering-Mysteries-47-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-47-YouTube.txt",
+        "role": "youtube",
+        "size": 2329,
+        "sha256": "3b6d5b136ef06e69d3cac8783c1cb05ba019c466ab25018d92ddb2ba1ae14d37",
+        "episode": 47,
+        "zip_path": "47/Engineering-Mysteries-47-YouTube.txt",
+        "url": "media/47/Engineering-Mysteries-47-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-47-How-Mountains-Store-Electricity.mp4",
+    "sha256": "1704e39131daf28d7f6d081ca91db16b7357876e0bb9b05e5ea9b066fa5923cf",
+    "bytes": 5124322,
+    "thumbnail": "media/47/Engineering-Mysteries-47-Thumbnail.jpg"
+  },
+  {
+    "number": 48,
+    "title": "How Waves Make Electricity With Air",
+    "description": "The energy in ocean waves can make electricity without the waves ever touching a turbine. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9207755,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-48-Captions.srt",
+        "role": "captions",
+        "size": 1455,
+        "sha256": "8c4cfdc57d40ba8b6e56ccbfa50981ba54198ce57e2031d4251f668a59c09c07",
+        "episode": 48,
+        "zip_path": "48/Engineering-Mysteries-48-Captions.srt",
+        "url": "media/48/Engineering-Mysteries-48-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-48-Credits.txt",
+        "role": "credits",
+        "size": 2376,
+        "sha256": "238d674ccb978328e7789bda1d5626246315883e71ae2ac80b80d72a7b514783",
+        "episode": 48,
+        "zip_path": "48/Engineering-Mysteries-48-Credits.txt",
+        "url": "media/48/Engineering-Mysteries-48-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-48-How-Waves-Make-Electricity-With-Air.mp4",
+        "role": "video",
+        "size": 8752810,
+        "sha256": "d59029ec31a38e5c602333e5a5ad315855f42757243382f5d72ddb52c4ac74c5",
+        "episode": 48,
+        "zip_path": "48/Engineering-Mysteries-48-How-Waves-Make-Electricity-With-Air.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-48-How-Waves-Make-Electricity-With-Air.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-48-Narration.txt",
+        "role": "narration",
+        "size": 1199,
+        "sha256": "db75e57b2315353101b41d6ca3589020f70fedbc0bc4cc8835ce96b17e68d43a",
+        "episode": 48,
+        "zip_path": "48/Engineering-Mysteries-48-Narration.txt",
+        "url": "media/48/Engineering-Mysteries-48-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-48-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 447175,
+        "sha256": "00a826d25d47016d23f1dd0a3605d1882a01668b103999047fdbc979545c5ca2",
+        "episode": 48,
+        "zip_path": "48/Engineering-Mysteries-48-Thumbnail.jpg",
+        "url": "media/48/Engineering-Mysteries-48-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-48-YouTube.txt",
+        "role": "youtube",
+        "size": 2740,
+        "sha256": "91055aaf9a5c3b60a6add57c38a78deb8b915d3dc7d6943603e3fb26d4a7e457",
+        "episode": 48,
+        "zip_path": "48/Engineering-Mysteries-48-YouTube.txt",
+        "url": "media/48/Engineering-Mysteries-48-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-48-How-Waves-Make-Electricity-With-Air.mp4",
+    "sha256": "d59029ec31a38e5c602333e5a5ad315855f42757243382f5d72ddb52c4ac74c5",
+    "bytes": 8752810,
+    "thumbnail": "media/48/Engineering-Mysteries-48-Thumbnail.jpg"
+  },
+  {
+    "number": 49,
+    "title": "Why Does This Giant Solar Tower Glow?",
+    "description": "California's Ivanpah solar power facility was built with 173,500 sun-tracking heliostats, each reflecting sunlight onto a tower receiver. Discover why the tower glows, how thermal energy can generate steam to turn a turbine, and how other solar-thermal designs store heat. Actual licensed Mojave Desert solar tower footage and original conceptual diagrams. The footage is archival; the molten salt example represents a different plant design.",
+    "category": "Energy systems",
+    "duration": 60,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14046588,
+    "archive": "engineering-mysteries-archive-05",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-49-Captions.srt",
+        "role": "captions",
+        "size": 1423,
+        "sha256": "9dee6c895e10397dd0a992611cc5fdbd6fc4ef9a8a8f53555d2e7c4b239fa5a2",
+        "episode": 49,
+        "zip_path": "49/Engineering-Mysteries-49-Captions.srt",
+        "url": "media/49/Engineering-Mysteries-49-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-49-Credits.txt",
+        "role": "credits",
+        "size": 2194,
+        "sha256": "5bec96332f5e12609e8865803195eb60629c4fc01cee86a0f0b8974363600634",
+        "episode": 49,
+        "zip_path": "49/Engineering-Mysteries-49-Credits.txt",
+        "url": "media/49/Engineering-Mysteries-49-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-49-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 629421,
+        "sha256": "8f3fb197a82491ad4e61fd68ec3f30088a2b609f79ead1c00c221c0f0ef86e49",
+        "episode": 49,
+        "zip_path": "49/Engineering-Mysteries-49-Thumbnail.jpg",
+        "url": "media/49/Engineering-Mysteries-49-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-49-Why-Solar-Towers-Glow.mp4",
+        "role": "video",
+        "size": 13412783,
+        "sha256": "fd9b8dd6e2e51b1c7fdb6767a472ab850b3678c43bf0ded41c90a7d96161a0de",
+        "episode": 49,
+        "zip_path": "49/Engineering-Mysteries-49-Why-Solar-Towers-Glow.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-49-Why-Solar-Towers-Glow.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-49-YouTube.txt",
+        "role": "youtube",
+        "size": 767,
+        "sha256": "277308aade9f62bd647cf5a7b3d5777bc7816ec82df26a347124393f1a8b47f1",
+        "episode": 49,
+        "zip_path": "49/Engineering-Mysteries-49-YouTube.txt",
+        "url": "media/49/Engineering-Mysteries-49-YouTube.txt"
+      }
+    ],
+    "thumbnail": "media/49/Engineering-Mysteries-49-Thumbnail.jpg",
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-05/releases/download/archive-v1/Engineering-Mysteries-49-Why-Solar-Towers-Glow.mp4",
+    "sha256": "fd9b8dd6e2e51b1c7fdb6767a472ab850b3678c43bf0ded41c90a7d96161a0de",
+    "bytes": 13412783
   }
 ]

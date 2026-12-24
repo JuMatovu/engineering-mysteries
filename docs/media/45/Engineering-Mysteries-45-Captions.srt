@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,780
+This dam in Lesotho is a hundred and eighty-five metres high. Why is it curved?
+
+2
+00:00:05,120 --> 00:00:09,711
+Behind the wall sits a vast reservoir, pushing continuously against the structure.
+
+3
+00:00:10,120 --> 00:00:14,694
+Water pressure increases with depth, so the lower part experiences greater pressure.
+
+4
+00:00:15,120 --> 00:00:19,692
+A massive gravity dam relies largely on its weight to resist the water.
+
+5
+00:00:20,120 --> 00:00:24,696
+An arch dam curves towards the reservoir, forming an arch across the valley.
+
+6
+00:00:25,120 --> 00:00:29,711
+Water pushes against the curved wall, which carries part of the load in compression.
+
+7
+00:00:30,120 --> 00:00:34,695
+Arch action transfers much of that force into the rock on either side.
+
+8
+00:00:35,120 --> 00:00:39,691
+Katse is a double-curvature concrete arch dam, curving horizontally and vertically.
+
+9
+00:00:40,120 --> 00:00:44,690
+The rock, concrete and foundation work together. The exact force distribution varies by design.
+
+10
+00:00:45,120 --> 00:00:49,694
+Some dams, such as Hoover, use both substantial weight and arch action.
+
+11
+00:00:50,120 --> 00:00:54,710
+The curved Katse wall stores water for the Lesotho Highlands Water Project.
+
+12
+00:00:55,120 --> 00:00:59,711
+The secret is not merely thick concrete. It is the geometry and the supporting rock.
+

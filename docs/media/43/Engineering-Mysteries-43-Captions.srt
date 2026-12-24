@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,701
+This crack in concrete became filled over twenty-eight days, using a tiny living helper.
+
+2
+00:00:05,120 --> 00:00:09,710
+Ordinary concrete is used everywhere, but water and salts can enter through small cracks.
+
+3
+00:00:10,120 --> 00:00:14,702
+One approach embeds protected microbes and ingredients that can help form minerals inside cracks.
+
+4
+00:00:15,120 --> 00:00:19,694
+When water enters a crack, suitable microbes can become active under the right conditions.
+
+5
+00:00:20,120 --> 00:00:24,711
+Their biological activity can help precipitate calcium carbonate, a mineral also found in limestone.
+
+6
+00:00:25,120 --> 00:00:29,710
+In a twenty-seventeen study, a marked test specimen had a crack measuring zero point five six millimetres.
+
+7
+00:00:30,120 --> 00:00:34,715
+After seven days, researchers photographed mineral deposits forming within the same marked crack.
+
+8
+00:00:35,120 --> 00:00:39,697
+At day twenty-eight, the selected bacteria-based specimen showed a nearly healed surface crack.
+
+9
+00:00:40,120 --> 00:00:44,610
+In the same study, the control specimen continued to show more of its crack.
+
+10
+00:00:45,120 --> 00:00:49,718
+This actual magnified image shows material deposited in the healed region of the concrete.
+
+11
+00:00:50,120 --> 00:00:54,702
+Surface closure does not automatically prove full structural strength. Engineers still test durability and performance.
+
+12
+00:00:55,120 --> 00:00:59,697
+Self-healing concrete is a promising approach for small cracks, not a cure for every failure.
+

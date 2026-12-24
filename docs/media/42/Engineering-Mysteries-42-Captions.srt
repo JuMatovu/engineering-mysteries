@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,697
+Shanghai Tower twists as it rises, and that unusual shape has a clever engineering purpose.
+
+2
+00:00:05,120 --> 00:00:09,696
+Up here, wind is a major design challenge for very tall and slender buildings.
+
+3
+00:00:10,120 --> 00:00:14,740
+When wind flows around a bluff shape, rotating whirls can form in its wake.
+
+4
+00:00:15,120 --> 00:00:19,713
+Watch this laboratory water-flow experiment. Rotating vortices alternate from either side of an obstacle.
+
+5
+00:00:20,120 --> 00:00:24,698
+Behind a tall building, similar alternating wind forces can push the structure sideways.
+
+6
+00:00:25,120 --> 00:00:29,703
+When vortex shedding becomes organised across the height, those alternating forces can reinforce one another.
+
+7
+00:00:30,120 --> 00:00:34,716
+Engineers can vary the building width with height, disrupting how those vortices align.
+
+8
+00:00:35,120 --> 00:00:39,696
+A twisting facade also changes the angle and shape presented to the wind at different levels.
+
+9
+00:00:40,120 --> 00:00:44,710
+Shanghai Tower’s exterior rotates about one hundred and twenty degrees along its height.
+
+10
+00:00:45,120 --> 00:00:49,701
+Gensler reported wind tunnel studies showing up to twenty-four percent savings versus a base-case tapered box.
+
+11
+00:00:50,120 --> 00:00:54,710
+The shape is part of a complete structural design, not a replacement for strong foundations.
+
+12
+00:00:55,120 --> 00:00:59,693
+The tower does not eliminate wind. It makes the wind effects easier to manage.
+

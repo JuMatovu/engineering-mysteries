@@ -1,0 +1,34 @@
+ENGINEERING MYSTERIES 42 — Why Do Some Skyscrapers Twist?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.gensler.com/uploads/document/242/file/Shanghai_Tower_Facade_Design_Process_11_10_2011.pdf
+https://global.ctbuh.org/resources/papers/download/965-design-of-sustainable-asian-supertall-buildings-for-wind.pdf
+https://www.gensler.com/uploads/document/200/file/IntegratedDelivery_09_15_2010.pdf
+https://www.som.com/projects/burj-khalifa/
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Shanghai Tower 20251126.jpg — This Photo was taken by    Supanut Arunoprayote   .. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Shanghai_Tower_20251126.jpg
+https://creativecommons.org/licenses/by/4.0
+
+• View from Shanghai Tower.webm — Codas. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:View_from_Shanghai_Tower.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• K-V Street Video 2.ogv — Work by Aerospace Engineering Students of the Pennsylvania State University, uploaded by  Mistrymp  at  English Wikipedia. Public domain.
+https://commons.wikimedia.org/wiki/File:K-V_Street_Video_2.ogv
+
+
+• Shanghai Tower (32910112532).jpg — xiquinhosilva. CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Shanghai_Tower_(32910112532).jpg
+https://creativecommons.org/licenses/by/2.0
+
+• Gentle wind after shower accompanied by thunders.ogg — CutSomeSlackenstein. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Gentle_wind_after_shower_accompanied_by_thunders.ogg
+https://creativecommons.org/licenses/by/4.0
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

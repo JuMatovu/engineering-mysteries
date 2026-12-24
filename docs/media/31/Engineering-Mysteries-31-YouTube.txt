@@ -1,0 +1,30 @@
+How Boats Fly Above the Water | Engineering Mysteries #31
+
+This passenger boat seems to fly above the water. But it has hidden wings. Hydrofoils are wing-like surfaces attached beneath a boat on supporting struts. At low speed, the boat floats normally. Its foils sit below the surface.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — How Boats Fly Above the Water
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+Illustrative recorded water ambience: Fg2, Flowing-water-100019.ogg, Public Domain, https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg. Edited beneath narration; not from the pictured vessels.
+C-7 Wikipedia.jpg — Candela Technology AB — CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Source: https://commons.wikimedia.org/wiki/File:C-7_Wikipedia.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+A Hydrofoil Ferry Docked at Port — The Instagrapher — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/a-hydrofoil-ferry-docked-at-port-10370596/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Meteor 218 in dry dock 4.jpg — Wesalius — CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+Source: https://commons.wikimedia.org/wiki/File:Meteor_218_in_dry_dock_4.jpg
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Foilcat passing slower ferry in Hong Kong.webm — Leonhard Weese — CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+Source: https://commons.wikimedia.org/wiki/File:Foilcat_passing_slower_ferry_in_Hong_Kong.webm
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+A Hydrofoil Ferry in the Ocean — The Instagrapher — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/a-hydrofoil-ferry-in-the-ocean-10370511/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Adapted CC BY-SA image/footage segments and thumbnail portions using those assets are CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source assets retain their licenses; Pexels footage retains its own license.
+Factual sources:
+https://www.artemistechnologies.co.uk/news/dnv-artemis-technologies-mou-electric-foiling-ferries/
+https://www.artemistechnologies.co.uk/efoiler-interactive-guide/
+https://www.boeing.com/features/2025/04/wings-wind-and-water

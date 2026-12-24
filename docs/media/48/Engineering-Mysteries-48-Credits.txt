@@ -1,0 +1,24 @@
+Oceanwavescrushing.ogg — Luftrum; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+
+Motrico, vista prcial del nuevo muelle de abrigo..JPG — Txo; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Motrico%2C_vista_prcial_del_nuevo_muelle_de_abrigo..JPG
+
+Motrico, vista del nuevo muelle de abrigo 1..JPG — Txo; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Motrico%2C_vista_del_nuevo_muelle_de_abrigo_1..JPG
+
+Ocean waves.webm — Matti Schneider; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Ocean_waves.webm
+
+Portrait Solo-mo Video of waves touching rocks at Thotlakonda Beach.webm — IM3847; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Portrait_Solo-mo_Video_of_waves_touching_rocks_at_Thotlakonda_Beach.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+US Department of Energy, Marine Energy Glossary (Oscillating Water Column): https://www.energy.gov/cmei/water/marine-energy-glossary
+Mutriku municipal tourism site, wave power plant: https://www.mutriku.eus/en/tourism/mutriku/olatu-planta
+Basque Energy Agency: https://www.eve.eus/en/?p=5857
+Pacific Northwest National Laboratory Tethys, Mutriku: https://tethys.pnnl.gov/project-sites/mutriku-wave-power-plant

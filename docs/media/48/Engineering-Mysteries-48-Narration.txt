@@ -1,0 +1,12 @@
+000–005s: The energy in ocean waves can make electricity without the waves ever touching a turbine.
+005–010s: Some wave power stations enclose a column of air above a column of water.
+010–015s: The chamber is open to the sea beneath the water surface. Waves raise the water inside.
+015–020s: As the water rises, it squeezes air out through an opening above.
+020–025s: When the wave retreats, the water level falls, drawing air back into the chamber.
+025–030s: That back-and-forth current of air passes through a turbine connected to a generator.
+030–035s: Special turbines, such as Wells turbines, can rotate in one direction for both air flow directions.
+035–040s: The cycle repeats with each wave, turning the changing water level into useful mechanical motion.
+040–045s: At Mutriku in Spain, oscillating water column technology is built into a harbour breakwater.
+045–050s: The original plant was equipped with sixteen turbines, supplying electricity to the grid.
+050–055s: The chamber captures the movement of the sea, while the turbine uses the movement of air.
+055–060s: That is the surprising connection: a wave moves water, water moves air, and air turns a generator.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,695
+This is water leaving a dam spillway. How do engineers manage that tremendous energy?
+
+2
+00:00:05,120 --> 00:00:09,711
+A spillway provides a controlled route for surplus water to pass downstream.
+
+3
+00:00:10,120 --> 00:00:14,710
+Water flowing downhill can gain considerable speed. That motion carries kinetic energy.
+
+4
+00:00:15,120 --> 00:00:19,693
+Fast flow can erode the downstream channel unless its energy is dissipated.
+
+5
+00:00:20,120 --> 00:00:24,691
+A useful natural phenomenon is called a hydraulic jump. This example is from a Japanese stream.
+
+6
+00:00:25,120 --> 00:00:29,691
+A shallow, rapid flow suddenly changes into a deeper, slower flow.
+
+7
+00:00:30,120 --> 00:00:34,691
+The transition churns and mixes the water, dissipating some of its mechanical energy.
+
+8
+00:00:35,120 --> 00:00:39,740
+Some spillways use a specially designed basin to contain and manage that turbulent transition.
+
+9
+00:00:40,120 --> 00:00:44,693
+Other designs use different ways of directing and dissipating energy.
+
+10
+00:00:45,120 --> 00:00:49,750
+The purpose is to manage releases while reducing erosion and protecting downstream channels.
+
+11
+00:00:50,120 --> 00:00:54,680
+The released water rejoins the river. Its movement still matters to people and ecosystems.
+
+12
+00:00:55,120 --> 00:00:59,692
+A spillway is far more than a hole in a dam. It manages powerful flowing water.
+

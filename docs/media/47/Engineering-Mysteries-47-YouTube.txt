@@ -1,0 +1,27 @@
+How Mountains Store Electricity | Engineering Mysteries #47
+
+This lake high in the Welsh mountains is part of an enormous rechargeable water battery. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+PVE Čierny Váh 1.JPG — Achernar.sk; CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:PVE_%C4%8Cierny_V%C3%A1h_1.JPG
+
+Flowing-water-100019.ogg — Fg2; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg
+
+Llyn Stwlan Ffestiniog, Gwynedd - Llyn Stwlan reservoir, Gwynedd, Wales.webm — Llywelyn2000; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Llyn_Stwlan_Ffestiniog%2C_Gwynedd_-_Llyn_Stwlan_reservoir%2C_Gwynedd%2C_Wales.webm
+
+Dlouhe strane horni nadrz.jpg — Karel Beneš; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Dlouhe_strane_horni_nadrz.jpg
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+US Department of Energy, How Pumped Storage Hydropower Works: https://www.energy.gov/cmei/water/how-pumped-storage-hydropower-works
+ENGIE, Ffestiniog Power Station: https://www.engie.co.uk/ffestiniog-power-station-en/
+Royal Commission on Ancient and Historical Monuments of Wales: https://coflein.gov.uk/en/sites/306315

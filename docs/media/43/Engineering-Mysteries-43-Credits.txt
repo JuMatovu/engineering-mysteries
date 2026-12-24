@@ -1,0 +1,51 @@
+ENGINEERING MYSTERIES 43 — Can Concrete Heal Its Own Cracks?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://doi.org/10.1038/s41598-017-15177-z
+https://www.nature.com/articles/s41598-017-15177-z
+https://www.tum.de/en/news-and-events/all-news/press-releases/details/32903
+https://basiliskconcrete.com/en/how-does-it-work/
+https://pure.tudelft.nl/ws/portalfiles/portal/158958704/1_s2.0_S0958946523003451_main.pdf
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Figure 6 from Zhang et al. (2017), Microbial network of the carbonate precipitation process induced by microbial consortia and the potential application to crack healing in concrete (cropped comparison; added day labels) — Zhang et al. (2017), Scientific Reports. CC BY 4.0.
+https://doi.org/10.1038/s41598-017-15177-z
+https://creativecommons.org/licenses/by/4.0/
+
+• Mixing of concrete.webm — Anasskoko. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Mixing_of_concrete.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Figure 6 from Zhang et al. (2017), Microbial network of the carbonate precipitation process induced by microbial consortia and the potential application to crack healing in concrete (cropped day0 panel from original Figure 6) — Zhang et al. (2017), Scientific Reports. CC BY 4.0.
+https://doi.org/10.1038/s41598-017-15177-z
+https://creativecommons.org/licenses/by/4.0/
+
+• Figure 6 from Zhang et al. (2017), Microbial network of the carbonate precipitation process induced by microbial consortia and the potential application to crack healing in concrete (cropped day7 panel from original Figure 6) — Zhang et al. (2017), Scientific Reports. CC BY 4.0.
+https://doi.org/10.1038/s41598-017-15177-z
+https://creativecommons.org/licenses/by/4.0/
+
+• Figure 6 from Zhang et al. (2017), Microbial network of the carbonate precipitation process induced by microbial consortia and the potential application to crack healing in concrete (cropped day28 panel from original Figure 6) — Zhang et al. (2017), Scientific Reports. CC BY 4.0.
+https://doi.org/10.1038/s41598-017-15177-z
+https://creativecommons.org/licenses/by/4.0/
+
+• Figure 6 from Zhang et al. (2017), Microbial network of the carbonate precipitation process induced by microbial consortia and the potential application to crack healing in concrete (cropped control panel from original Figure 6) — Zhang et al. (2017), Scientific Reports. CC BY 4.0.
+https://doi.org/10.1038/s41598-017-15177-z
+https://creativecommons.org/licenses/by/4.0/
+
+• Figure 6 from Zhang et al. (2017), Microbial network of the carbonate precipitation process induced by microbial consortia and the potential application to crack healing in concrete (cropped crystal panel from original Figure 6) — Zhang et al. (2017), Scientific Reports. CC BY 4.0.
+https://doi.org/10.1038/s41598-017-15177-z
+https://creativecommons.org/licenses/by/4.0/
+
+• Concrete Compression Testing.jpg — Xb-70  at  English Wikipedia. Public domain.
+https://commons.wikimedia.org/wiki/File:Concrete_Compression_Testing.jpg
+
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

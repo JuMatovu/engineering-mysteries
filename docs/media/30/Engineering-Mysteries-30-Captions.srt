@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,659
+Look closely. Some high-speed trains actually lean into curves instead of staying upright.
+
+2
+00:00:05,120 --> 00:00:09,637
+This is the Pendolino, a family of trains equipped with tilting technology.
+
+3
+00:00:10,120 --> 00:00:14,652
+When a conventional train goes around a curve, passengers feel pushed outward.
+
+4
+00:00:15,120 --> 00:00:19,652
+Tilting trains lean their passenger body towards the inside of the curve.
+
+5
+00:00:20,120 --> 00:00:24,636
+Like a cyclist leaning into a turn, tilting reduces the sideways sensation.
+
+6
+00:00:25,120 --> 00:00:29,710
+The wheels still follow the rails, while the body tilts relative to the bogie.
+
+7
+00:00:30,120 --> 00:00:34,652
+Controlled mechanisms adjust the carriage body's angle as the train enters a curve.
+
+8
+00:00:35,120 --> 00:00:39,654
+Certain Pendolino designs can tilt the vehicle body by up to eight degrees.
+
+9
+00:00:40,120 --> 00:00:44,637
+This can allow higher speeds on suitable curves within the railway's safety limits.
+
+10
+00:00:45,120 --> 00:00:49,645
+The tilt does not eliminate all limits. Track, signalling and train capability still matter.
+
+11
+00:00:50,120 --> 00:00:54,655
+The idea developed through decades of railway engineering, with many generations of Pendolino trains.
+
+12
+00:00:55,120 --> 00:00:59,651
+Next time a train leans into a curve, remember that the tilt is deliberate.
+

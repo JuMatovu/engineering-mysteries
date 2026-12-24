@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,637
+This passenger boat seems to fly above the water. But it has hidden wings.
+
+2
+00:00:05,120 --> 00:00:09,645
+Hydrofoils are wing-like surfaces attached beneath a boat on supporting struts.
+
+3
+00:00:10,120 --> 00:00:14,651
+At low speed, the boat floats normally. Its foils sit below the surface.
+
+4
+00:00:15,120 --> 00:00:19,633
+As the boat accelerates, water flows around the foils and creates upward lift.
+
+5
+00:00:20,120 --> 00:00:24,651
+Once the foils provide enough lift, the hull rises clear of the water.
+
+6
+00:00:25,120 --> 00:00:29,633
+With less hull submerged, the boat avoids much of the resistance from the water.
+
+7
+00:00:30,120 --> 00:00:34,710
+Notice the gap between the vessel's raised hull and the surface of the water.
+
+8
+00:00:35,120 --> 00:00:39,651
+Some modern hydrofoil craft actively control their height, pitch and roll.
+
+9
+00:00:40,120 --> 00:00:44,659
+Modern foiling boats can use electric propulsion, benefiting from lower hull drag.
+
+10
+00:00:45,120 --> 00:00:49,653
+Different boats use different foil arrangements, depending on their speed and operating conditions.
+
+11
+00:00:50,120 --> 00:00:54,632
+When the vessel slows, the foils produce less lift and the hull returns to water.
+
+12
+00:00:55,120 --> 00:00:59,640
+The secret is hidden beneath the waves. Underwater wings helping a boat fly.
+

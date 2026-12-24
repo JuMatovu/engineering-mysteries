@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,710
+This glowing tower is not on fire. Thousands of mirrors are reflecting sunlight onto it.
+
+2
+00:00:05,120 --> 00:00:09,780
+California's Ivanpah was built with over one hundred and seventy three thousand heliostats.
+
+3
+00:00:10,120 --> 00:00:14,695
+Unlike photovoltaic panels, these sun tracking mirrors reflect light instead of generating electricity directly.
+
+4
+00:00:15,120 --> 00:00:19,710
+The Sun appears to move, so the mirrors continually adjust toward a fixed receiver.
+
+5
+00:00:20,120 --> 00:00:24,780
+Many reflected rays meet at the top of the tower, concentrating the Sun's energy.
+
+6
+00:00:25,120 --> 00:00:29,694
+Inside the receiver, concentrated sunlight transfers its energy into a working fluid.
+
+7
+00:00:30,120 --> 00:00:34,711
+In a direct steam design, water is heated and becomes high energy steam.
+
+8
+00:00:35,120 --> 00:00:39,691
+That steam spins a turbine connected to a generator, producing electricity.
+
+9
+00:00:40,120 --> 00:00:44,695
+Other solar tower designs store heat in molten salt to use after sunlight fades.
+
+10
+00:00:45,120 --> 00:00:49,710
+Every individual mirror helps create one enormous solar energy collector.
+
+11
+00:00:50,120 --> 00:00:54,692
+As the Sun's position changes, the direction of every reflected beam must change too.
+
+12
+00:00:55,120 --> 00:00:59,694
+The engineering mystery is simple: gather light across a vast area, and concentrate it.
+

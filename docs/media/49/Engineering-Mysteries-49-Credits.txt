@@ -1,0 +1,10 @@
+ENGINEERING MYSTERIES #49 — WHY SOLAR TOWERS GLOW
+Original educational narration and explanatory diagrams; conceptual and not to scale. The solar-tower system is described educationally, not as design or operating instructions. Ivanpah imagery is archival; no claim is made about present-day operation or molten-salt storage at Ivanpah. Molten-salt diagram depicts another type of solar tower.
+Media assets (real drone video; all excerpts, reframed, muted, edited and overlaid):
+- EJ Merl, “Aerial View of a Solar Farm in the Mojave Desert, California,” https://www.pexels.com/video/aerial-view-of-a-solar-farm-in-the-mojave-desert-california-17577686/
+- EJ Merl, “Drone Video of a Solar Farm in the Mojave Desert, California,” https://www.pexels.com/video/drone-video-of-a-solar-farm-in-the-mojave-desert-california-17577685/
+- Kindel Media, “Mirrors in the Ivanpah Solar Power Facility,” https://www.pexels.com/video/mirrors-in-the-ivanpah-solar-power-facility-7624663/
+- Kindel Media, “Shot of a Solar Farm,” https://www.pexels.com/video/shot-of-a-solar-farm-7624656/ (thumbnail from real video frame, cropped, original titles and color adjustment).
+All four clips are under the Pexels license, https://www.pexels.com/license/. Original source licenses retain; do not redistribute unaltered stock clips. Source creators do not endorse this video.
+Audio: generic British English narrator (Kokoro ONNX v1.0, bm_george, Apache 2.0); illustrative separately licensed wind sound “Desert wind stereo,” KasDonatov, CC0 public preview https://freesound.org/people/KasDonatov/sounds/402710/ (looped and mixed low). Not recorded at the specific solar facility. No music.
+Facts: US Department of Energy, Power Tower System Concentrating Solar-Thermal Power Basics https://www.energy.gov/cmei/systems/power-tower-system-concentrating-solar-thermal-power-basics ; Solar Collectors https://www.energy.gov/cmei/systems/solar-collectors ; DOE 2014 Concentrating Solar Power report https://www.energy.gov/sites/default/files/2014/10/f18/CSP-report-final-web.pdf — direct steam power tower, optional thermal energy storage, Ivanpah designed 173,500 heliostats, each with two mirrors. 

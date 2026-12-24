@@ -1,0 +1,26 @@
+How Spillways Tame Rushing Floodwater | Engineering Mysteries #46
+
+This is water leaving a dam spillway. How do engineers manage that tremendous energy? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Water fall.ogg — Benzband; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Water_fall.ogg
+
+Rio Grande flowing through Cochiti Dam spillway.webm — Grendelkhan; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Rio_Grande_flowing_through_Cochiti_Dam_spillway.webm
+
+Hydraulic jump on Naramatagawa River's stream.ogv — aokomoriuta (青子守歌); CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Hydraulic_jump_on_Naramatagawa_River%27s_stream.ogv
+
+Upper Lake Mary dam overflow.webm — Brady Smith / Coconino National Forest; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Upper_Lake_Mary_dam_overflow.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Bureau of Reclamation, Glossary (spillway, energy dissipator and stilling basin): https://www.usbr.gov/library/glossary/
+US Bureau of Reclamation, Hydraulic Laboratory research: https://www.usbr.gov/tsc/techreferences/hydraulics_lab.html

@@ -1,0 +1,12 @@
+000–005s: This lake high in the Welsh mountains is part of an enormous rechargeable water battery.
+005–010s: Pumped storage uses an upper reservoir and a lower one, separated in elevation.
+010–015s: When electricity is available, pumps move water uphill into the higher reservoir.
+015–020s: That water stores gravitational potential energy. The electricity has effectively been stored as height.
+020–025s: Llyn Stwlan is the upper reservoir of the Ffestiniog pumped storage station.
+025–030s: The water flows downhill again, turning a turbine connected to a generator.
+030–035s: The generator produces electricity while the water collects in the lower reservoir.
+035–040s: Later, electricity powers the pumps again, returning water to the upper lake.
+040–045s: The process consumes more electricity than it returns because pumps and turbines have losses.
+045–050s: But it delivers power when needed, helping balance changes in electricity supply and demand.
+050–055s: Many pumped hydro plants use landscapes like this elevated reservoir in Czechia.
+055–060s: Instead of storing energy in chemicals, the system stores energy by lifting water.
