@@ -1,0 +1,10 @@
+Engineering Mysteries 94 — The Bridge With No Road Across It
+Technical source: UNESCO World Heritage Centre, Vizcaya Bridge https://whc.unesco.org/en/list/1217 and nomination dossier https://whc.unesco.org/uploads/nominations/1217.pdf — history, 160 m span, 45 m clearance, high trolley and hanging transporter used for vehicles/passengers. The gondola travels at bank level; the unusual high span preserves navigation clearance. Original simplified diagrams not to scale.
+Real footage: Nicolas Vigier, Puente de Vizcaya Video, 30 July 2017, CC0, https://commons.wikimedia.org/wiki/File:Puente_de_Vizcaya_Video.webm ; 480p official Wikimedia transcode; excerpted, reframed, captioned, original audio omitted.
+Photos: Zarateman, 3 January 2012, all CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ :
+https://commons.wikimedia.org/wiki/File:Portugalete_-_Puente_de_Vizcaya_03.jpg (gondola, thumbnail)
+https://commons.wikimedia.org/wiki/File:Portugalete_-_Puente_de_Vizcaya_01.jpg
+https://commons.wikimedia.org/wiki/File:Portugalete_-_Puente_de_Vizcaya_02.jpg
+Historical photograph: Santiago Perdigó i Díaz Caneja, July 1919; Centre Excursionista de Catalunya / Memòria Digital de Catalunya; public domain https://commons.wikimedia.org/wiki/File:Vista_del_transbordador_del_Puente_de_Vizcaya_i_la_ria_de_Bilbao.jpeg
+Original narration and captions: generic English documentary voice Kokoro v1.0 ONNX bm_george (Apache-2.0 model, https://huggingface.co/hexgrad/Kokoro-82M).
+Illustrative source recorded water ambience: Fg2, Flowing-water-100019.ogg, public domain https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg ; mixed low, looped, no music.

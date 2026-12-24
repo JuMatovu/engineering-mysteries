@@ -1,0 +1,12 @@
+000–005s: Drop a handful of coins into a counting machine, and somehow it knows how much money you have.
+005–010s: The machine must handle coins of different values, sizes and designs as they move through the system.
+010–015s: Different coins can have different diameters, thicknesses and surface designs, providing clues to their identity.
+015–020s: Some machines use optical sensors to recognize dimensions as the coins pass through.
+020–025s: Some sophisticated coin sorting machines also use cameras to recognize the designs on coin surfaces.
+025–030s: Other systems use electromagnetic measurements to help distinguish coins with different material properties.
+030–035s: Rather than relying on one characteristic, machines may combine several types of measurement to recognize the denomination.
+035–040s: A coin sorting machine can then direct coins into separate groups based on the recognized denomination.
+040–045s: A kiosk can add the value of the recognized coins as they are counted, updating the displayed total.
+045–050s: Automatic recognition allows hundreds or even thousands of coins to be processed quickly in specialized systems.
+050–055s: The machine displays the amounts and values it has counted, without someone sorting each coin by hand.
+055–060s: A coin machine is not guessing the value. It recognizes the physical features of money and adds them up.

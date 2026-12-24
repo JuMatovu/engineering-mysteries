@@ -1,0 +1,47 @@
+How Can a Laser Print Solid Metal? | Engineering Mysteries #95
+
+Actual NIST metal 3D printing footage. Add material instead of cutting a solid block away.
+
+Authentic media, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Science #Physics
+
+Sources and media credits:
+ENGINEERING MYSTERIES 95 — How Can a Laser Print Solid Metal?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.nist.gov/additive-manufacturing/research-areas/technologies/powder-bed-fusion
+https://www.nist.gov/additive-manufacturing/additive-manufacturing-technologies
+https://www.nist.gov/video/spreading-metal-powder-additive-manufacturing
+https://www.nist.gov/video/3d-printing-laser-and-metal-powder
+https://www.nist.gov/news-events/news/2021/05/new-research-could-help-manufacturers-avoid-3d-printing-pitfall
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• 3D Printing with a Laser and Metal Powder — National Institute of Standards and Technology (NIST). Public domain / NIST public information.
+https://www.nist.gov/video/3d-printing-laser-and-metal-powder
+https://www.nist.gov/copyrights-disclaimers
+
+• FZU 3Dprinting 3.jpg — René Volfík. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:FZU_3Dprinting_3.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+• SEM photo of 316L Stainless Steel metal powder atomized with ATO Lab Plus ultrasonic metal atomizer.jpg — Michaltoczko. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:SEM_photo_of_316L_Stainless_Steel_metal_powder_atomized_with_ATO_Lab_Plus_ultrasonic_metal_atomizer.jpg
+https://creativecommons.org/licenses/by/4.0
+
+• Spreading metal powder for additive manufacturing — National Institute of Standards and Technology (NIST). Public domain / NIST public information.
+https://www.nist.gov/video/spreading-metal-powder-additive-manufacturing
+https://www.nist.gov/copyrights-disclaimers
+
+• FZU 3Dprinting 1.jpg — René Volfík. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:FZU_3Dprinting_1.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

@@ -1,0 +1,28 @@
+ENGINEERING MYSTERIES • EPISODE 98
+How Threads Become Woven Fabric
+
+Scientific/engineering references:
+https://collection.sciencemuseumgroup.org.uk/objects/co8655018/weaving-power-loom-shuttle
+https://commons.wikimedia.org/wiki/File:WWS_Weavingmachine.ogg
+https://collection.sciencemuseumgroup.org.uk/objects/co8646678/flying-shuttle
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• hand.jpg: Piseth1 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Weaving_with_the_shuttle.jpg
+• kente.webm: MohammedT10 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:The_Weaving_Process.webm
+• loom.jpg: Imus Eus — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Webstuhl_1939_Tuchfabrik_Mueller.jpg
+• loom.webm: Work With Sounds / Central Museum of Textiles, Łódź (source channel https://www.youtube.com/user/jB-IQrc61I77sMDL_5g4Xw) — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Narrow_shuttle_loom.webm
+• shuttle.jpg: Surya Prakash.S.A. — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Weaving_shuttles.JPG
+• strap.webm: Magdalena Akerstrom; Manufacture: Robert Hall & Sons, 1939 — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Loom_for_straps_at_G%C3%B6teborgs_Remfabrik.webm
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded machinery ambience: Work With Sounds / Central Museum of Textiles, actual operating loom recording, CC BY 3.0 https://commons.wikimedia.org/wiki/File:Narrow_shuttle_loom.webm . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,610
+This bright spot is a laser building a solid metal object from a bed of powder.
+
+2
+00:00:05,120 --> 00:00:09,693
+Instead of starting with a large piece of metal and cutting material away, it builds material up.
+
+3
+00:00:10,120 --> 00:00:14,695
+Some metal printers begin with fine particles of metal, which can be fused into a solid structure.
+
+4
+00:00:15,120 --> 00:00:19,710
+Watch the thin layer of powder moving across the build surface in this high speed NIST footage.
+
+5
+00:00:20,120 --> 00:00:24,699
+A digital model is divided into thin cross sections, so the printer can build one layer at a time.
+
+6
+00:00:25,120 --> 00:00:29,710
+The focused laser moves across the powder, melting selected areas into a continuous solid layer.
+
+7
+00:00:30,120 --> 00:00:34,695
+A fresh powder layer is applied above the previous solidified layer, and the process repeats.
+
+8
+00:00:35,120 --> 00:00:39,710
+This is a real metal print chamber. The finished part takes shape within its surrounding powder.
+
+9
+00:00:40,120 --> 00:00:44,696
+This layer by layer approach can create complex forms that would be difficult to machine conventionally.
+
+10
+00:00:45,120 --> 00:00:49,692
+The quality of the finished part depends on how the material melts, cools and bonds during printing.
+
+11
+00:00:50,120 --> 00:00:54,710
+After printing, parts may require cleaning, finishing and inspection before they can be used.
+
+12
+00:00:55,120 --> 00:00:59,691
+A laser and a bed of powder can turn a digital shape into an actual solid metal object.
+

@@ -1,0 +1,10 @@
+Engineering Mysteries Episode 91 — Why Water Towers Stand So High
+Original documentary script, explanatory graphics, narration edit and thumbnail typography.
+Authentic Pexels clips under https://www.pexels.com/license/ (cropped, excerpted, captioned, source audio removed):
+Kelly, A Shot of a Water Tank from Above, Batesville: https://www.pexels.com/video/a-shot-of-a-water-tank-from-above-4404153/ (includes thumbnail source).
+Annushka Ahuja, Putting Water in to a Cup: https://www.pexels.com/video/putting-water-in-to-a-cup-8084878/ (illustrative tap, not connected to the specific towers shown).
+Jabriel, Aerial View of LSU Campus Water Tower: https://www.pexels.com/video/aerial-view-of-lsu-campus-water-tower-30973083/ (LSUA).
+EJ Merl, Aerial View of Water Tower in Lush Green Forest: https://www.pexels.com/video/aerial-view-of-water-tower-in-lush-green-forest-30510402/
+Technical references: EPA Drinking Water Handbook for Public Officials https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=20001QRL.TXT ; Anne Arundel County elevated storage FAQ https://www.aacounty.org/public-works/engineering/capital-projects/heritage-harbour-elevated-water-storage-tank/frequently ; WIKA https://blog.wika.com/us/applications/pressure-getting-water-to-where-it-needs-to-go/ . Approximate ideal pressure p=rho*g*h, 30 m of water at 1000 kg/m³, g=9.81 m/s² = 294,300 Pa = 2.943 bar gauge: ignores flow and friction losses. Diagram not to scale. No guarantee of emergency supply at any particular site.
+Narration: generic British English documentary voice, Kokoro v1.0 ONNX bm_george (Apache-2.0) as requested, https://huggingface.co/hexgrad/Kokoro-82M .
+Illustrative source recorded water ambience: Fg2, Flowing-water-100019.ogg (public domain), https://commons.wikimedia.org/wiki/File:Flowing-water-100019.ogg , trimmed, looped and mixed under narration. Not location sound. No added music.

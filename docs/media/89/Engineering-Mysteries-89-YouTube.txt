@@ -1,0 +1,26 @@
+How a Thermos Keeps Drinks Hot and Cold | Engineering Mysteries #89
+
+A thermos keeps drinks hot or cold for hours, using an extraordinary insulator: almost nothing. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Boiling water being poured into a mug for tea.ogg — cori / PDSounds; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Boiling_water_being_poured_into_a_mug_for_tea.ogg
+
+Thermochromic mug.webm — The wub; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Thermochromic_mug.webm
+
+Thermos.JPG — Denae Bedard / Dhscommtech; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Thermos.JPG
+
+Termosy-elementy.jpg — Julo; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Termosy-elementy.jpg
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+US DOE Building Science Education, Heat Flow: https://bsesc.energy.gov/energy-basics/heat-flow
+Thermos, vacuum insulation mechanism: https://thermos.com/blogs/news/how-vacuum-insulation-works-the-science-behind-thermos%C2%AE-products

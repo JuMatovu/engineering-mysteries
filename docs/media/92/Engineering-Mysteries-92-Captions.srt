@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,780
+A train has no steering wheel like a car. But it can still change direction at a railway junction.
+
+2
+00:00:05,120 --> 00:00:09,693
+At a junction, one rail route can branch away from another, creating a choice of routes.
+
+3
+00:00:10,120 --> 00:00:14,699
+Railway points are movable rails that guide the wheels onto one route or the other.
+
+4
+00:00:15,120 --> 00:00:19,689
+When correctly aligned, the points guide the wheelsets along the selected path through the junction.
+
+5
+00:00:20,120 --> 00:00:24,694
+With the route set differently, a train can follow the diverging path rather than the straight one.
+
+6
+00:00:25,120 --> 00:00:29,670
+Here a real locomotive changes tracks at a junction, moving along the route set by the railway.
+
+7
+00:00:30,120 --> 00:00:34,704
+The wheelsets stay guided by the rails. The track determines the route, not a steering wheel.
+
+8
+00:00:35,120 --> 00:00:39,691
+Rack railways have toothed rails for traction. Their switches must also accommodate those specialized rails.
+
+9
+00:00:40,120 --> 00:00:44,770
+Railway signalling coordinates train movements with the setting of routes, helping keep trains safely separated.
+
+10
+00:00:45,120 --> 00:00:49,440
+Connections between tracks allow a railway system to serve multiple routes and destinations.
+
+11
+00:00:50,120 --> 00:00:54,620
+Watch this locomotive move along the rails. It follows the track that has already been selected for it.
+
+12
+00:00:55,120 --> 00:00:59,690
+The engineering magic is not in the driver’s steering wheel. It is in the railway points.
+

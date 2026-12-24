@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,697
+Look closely at this machine. It joins a tiny metal wire using pressure and ultrasonic vibration.
+
+2
+00:00:05,120 --> 00:00:09,716
+Inside many electronic packages, fine wires connect a sensitive semiconductor device to larger electrical contacts.
+
+3
+00:00:10,120 --> 00:00:14,703
+Wire bonding creates electrical paths between small metallic pads, without using ordinary solder joints.
+
+4
+00:00:15,120 --> 00:00:19,702
+This real research demonstration uses aluminium wire between gold contacts on a board and substrate.
+
+5
+00:00:20,120 --> 00:00:24,702
+The bonding tool applies pressure and tiny rapid vibrations, helping the surfaces make a metallic bond.
+
+6
+00:00:25,120 --> 00:00:29,698
+The wire is attached at a tiny point, forming an electrical connection without melting a pool of solder.
+
+7
+00:00:30,120 --> 00:00:34,693
+The wire bridges from one contact to another, forming a little loop between them.
+
+8
+00:00:35,120 --> 00:00:39,711
+The bonding process creates a connection at the other end, so current can pass through the wire.
+
+9
+00:00:40,120 --> 00:00:44,701
+This real micrograph shows how tiny wires connect a silicon component to its surrounding electrical package.
+
+10
+00:00:45,120 --> 00:00:49,696
+The wires are not decorative. They are paths for electrical signals or power between the connected surfaces.
+
+11
+00:00:50,120 --> 00:00:54,694
+Multiple fine wire connections can carry signals between a semiconductor and the rest of the circuit.
+
+12
+00:00:55,120 --> 00:00:59,716
+A machine can create these minuscule connections using vibrations too rapid for most people to hear.
+

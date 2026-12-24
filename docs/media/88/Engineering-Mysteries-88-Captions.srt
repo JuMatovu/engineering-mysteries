@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,370
+A washing drum can spin over a thousand times a minute. But first, it must balance itself.
+
+2
+00:00:05,120 --> 00:00:09,430
+Wet clothes can clump together, moving the centre of mass away from the axis of rotation.
+
+3
+00:00:10,120 --> 00:00:14,711
+As that heavy side goes around, the unbalanced force repeatedly changes direction.
+
+4
+00:00:15,120 --> 00:00:19,711
+An unbalanced drum can produce violent vibration at high speeds. This footage shows a faulty washer.
+
+5
+00:00:20,120 --> 00:00:24,750
+For the same imbalance, the rotating force increases rapidly as the drum spins faster.
+
+6
+00:00:25,120 --> 00:00:29,640
+Many modern machines rotate slowly, stop, or change their motion to redistribute the laundry.
+
+7
+00:00:30,120 --> 00:00:34,711
+The control system checks whether the drum is running smoothly enough before increasing speed.
+
+8
+00:00:35,120 --> 00:00:39,580
+When clothes are more evenly distributed around the drum, the rotating forces largely cancel.
+
+9
+00:00:40,120 --> 00:00:44,710
+The machine can accelerate when the balance is acceptable, extracting water through holes in the drum.
+
+10
+00:00:45,120 --> 00:00:49,280
+If the load remains uneven, a washer may repeat balancing movements or limit the spin speed.
+
+11
+00:00:50,120 --> 00:00:54,580
+It is not just a motor and a drum. The controller continually manages how the load behaves.
+
+12
+00:00:55,120 --> 00:00:59,660
+That extra waiting time before the fastest spin may be the machine managing an uneven load.
+

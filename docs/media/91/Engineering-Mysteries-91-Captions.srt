@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,780
+A water tower uses an astonishingly simple power source to push water through town. Gravity.
+
+2
+00:00:05,120 --> 00:00:09,450
+When you turn on a tap, its water pressure may come from a high storage tank.
+
+3
+00:00:10,120 --> 00:00:14,710
+The tall supporting structure places the surface of the stored water high above the pipes.
+
+4
+00:00:15,120 --> 00:00:19,711
+The deeper the tap sits below that water surface, the greater its static water pressure.
+
+5
+00:00:20,120 --> 00:00:24,420
+Thirty metres of elevation creates about two point nine bar of pressure, before flow losses.
+
+6
+00:00:25,120 --> 00:00:29,610
+Pumps can refill the elevated reservoir when demand is low and electricity is available.
+
+7
+00:00:30,120 --> 00:00:34,691
+When many people need water at once, the tank can supply extra water by gravity.
+
+8
+00:00:35,120 --> 00:00:39,689
+A site already on high ground may need a shorter structure to provide useful pressure.
+
+9
+00:00:40,120 --> 00:00:44,698
+If pumps stop, stored water can keep flowing for a limited time, while supply lasts.
+
+10
+00:00:45,120 --> 00:00:49,695
+The reservoir also provides water for sudden needs, such as firefighting, where the system is designed for it.
+
+11
+00:00:50,120 --> 00:00:54,630
+Homes at different elevations need different pressure zones, because height changes the pressure they receive.
+
+12
+00:00:55,120 --> 00:00:59,580
+A water tower turns an everyday force into reliable water supply for an entire neighbourhood.
+

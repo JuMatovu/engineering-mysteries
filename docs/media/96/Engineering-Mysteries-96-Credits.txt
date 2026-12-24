@@ -1,0 +1,33 @@
+ENGINEERING MYSTERIES 96 — How Do Machines Weld Tiny Wires With Sound?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://nanofab.ucsd.edu/access-internal/
+https://www.itm.kit.edu/icovis2018/downloads/_Wallaschek_Abstract.pdf
+https://nano.nau.edu/knowledge-base/techniques/die-and-wire-bonding/
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Ultrasonic wedge bonding.webm — Holger Motzkau. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Ultrasonic_wedge_bonding.webm
+https://creativecommons.org/licenses/by-sa/3.0
+
+• Transistor-die-KSY34.jpg — Shaddack. Public domain.
+https://commons.wikimedia.org/wiki/File:Transistor-die-KSY34.jpg
+https://commons.wikimedia.org/wiki/File:Transistor-die-KSY34.jpg
+
+• SDT9204 silicon die.jpg — Mister rf. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:SDT9204_silicon_die.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• Hi-res X-Ray of Raspberry Pi Pico.jpg — Ultrapurple. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Hi-res_X-Ray_of_Raspberry_Pi_Pico.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

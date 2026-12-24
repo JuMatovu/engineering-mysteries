@@ -1,0 +1,27 @@
+How Trains Change Tracks Without Steering Wheels | Engineering Mysteries #92
+
+A train has no steering wheel like a car. But it can still change direction at a railway junction. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+Trains through a railwa.ogg — ezwa; Public domain (https://creativecommons.org/publicdomain/mark/1.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:Trains_through_a_railwa.ogg
+
+Riggenbach rack system • switch moving • shorter.webm — Geogast; CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Riggenbach_rack_system_%E2%80%A2_switch_moving_%E2%80%A2_shorter.webm
+
+MTR LRT railway switch blades.ogv — Devilreborn; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:MTR_LRT_railway_switch_blades.ogv
+
+A WAG-9 changing track at Dum Dum Junction.webm — Projjalm; CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:A_WAG-9_changing_track_at_Dum_Dum_Junction.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+Network Rail, signals and points: https://www.networkrail.co.uk/rail-travel/delays-explained/signals-and-points-failure/
+Network Rail, signals explained: https://www.networkrail.co.uk/stories/signals-explained/
+Network Rail, track maintenance: https://www.networkrail.co.uk/stories/infrastructure-insights-track-maintenance-and-renewal/

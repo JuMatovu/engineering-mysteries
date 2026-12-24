@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,710
+An air conditioner cools your room, but it also extracts water from the air. How?
+
+2
+00:00:05,120 --> 00:00:09,410
+Humid air contains water in the form of invisible gas, even when it looks completely dry.
+
+3
+00:00:10,120 --> 00:00:14,693
+Water droplets appear on the outside of a cold glass, even though the glass does not leak.
+
+4
+00:00:15,120 --> 00:00:19,340
+As humid air cools below its dew point, some of its water vapour condenses into liquid.
+
+5
+00:00:20,120 --> 00:00:24,770
+An indoor cooling coil is chilled by refrigerant. The fan moves room air across the cold surface.
+
+6
+00:00:25,120 --> 00:00:29,410
+When the coil is cold enough, condensation forms on its surface, just like the cold glass.
+
+7
+00:00:30,120 --> 00:00:34,705
+The air can leave the coil both cooler and with less water vapour than it had before.
+
+8
+00:00:35,120 --> 00:00:39,697
+The condensed water runs off the coil, collects in a pan and is carried away through a drain.
+
+9
+00:00:40,120 --> 00:00:44,691
+The outdoor unit releases heat removed from the indoor air, along with the energy used by the compressor.
+
+10
+00:00:45,120 --> 00:00:49,690
+The amount of water collected varies with humidity, temperature and how the system operates.
+
+11
+00:00:50,120 --> 00:00:54,694
+Normal condensate water comes from moisture in the room air. It is not refrigerant.
+
+12
+00:00:55,120 --> 00:00:59,710
+An air conditioner manages both temperature and moisture. That is why it can produce liquid water.
+

@@ -1,0 +1,33 @@
+How Bottling Machines Fill Every Bottle | Engineering Mysteries #99
+
+Automatic lines coordinate thousands of bottle movements. Conveyors and guide wheels position each bottle. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Bottling #Packaging #Manufacturing
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 99
+How Bottling Machines Fill Every Bottle
+
+Scientific/engineering references:
+https://www.krones.com/en/products/machines/modulfill-hrs-individually-adapted-to-the-product/
+https://www.krones.com/en/products/filling-and-packing-technology/single-machines/filling-technology/modulfill-asept-vfs/
+https://www.krones.com/en/products/filling-and-packing-technology/single-machines/filling-technology/modulfill-hes-beer/
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• brewery.ogv: Sillerkiil — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:ALeCoq_tootmisliin.ogv
+• caps.webm: Work With Sounds / La Fonderie — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Capping_machine_in_action.webm
+• rotary.jpg: Olivier Lemoine (https://Photo-Terroir.fr) — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Chaine_embouteillage.jpg
+• soda.jpg: WanderingTrad — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Ligne_de_remplissage.jpg
+• sparkling.ogv: Olivier Lemoine (https://Photo-Terroir.fr) — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Cha%C3%AEne_embouteillage_effervescent.ogv
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded machinery ambience: Work With Sounds / La Fonderie, actual capping machine recording, CC BY 3.0 https://commons.wikimedia.org/wiki/File:Capping_machine_in_action.webm . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

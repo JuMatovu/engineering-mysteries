@@ -1,0 +1,27 @@
+Why Air Conditioners Drip Water | Engineering Mysteries #90
+
+An air conditioner cools your room, but it also extracts water from the air. How? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.
+
+#EngineeringMysteries #HowThingsWork #Engineering #Science #Shorts
+
+Credits and factual sources:
+WhatsApp Ptt 2023-05-25 at 12.03.44.ogg — KarlinYFM; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Recorded ambient sound, looped and level-adjusted (illustrative; not sound from the pictured location).
+https://commons.wikimedia.org/wiki/File:WhatsApp_Ptt_2023-05-25_at_12.03.44.ogg
+
+Glass of water (8467149239).jpg — James Petts; CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Glass_of_water_%288467149239%29.jpg
+
+Ac .jpg — Mohsinister; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Ac_.jpg
+
+Air conditioner 1 2019-09-13.webm — Fastily; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Excerpted, resized/reframed, muted, with text overlays; still frame used for thumbnail where applicable.
+https://commons.wikimedia.org/wiki/File:Air_conditioner_1_2019-09-13.webm
+
+Original diagrams and narration script: Engineering Mysteries.
+Narration: user-requested alternative speech synthesis, Kokoro generic model voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M (Apache 2.0). No music generated or added.
+Edited video and thumbnail distributed under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/ . Individual source assets retain their own licenses.
+
+FACT CHECK SOURCES:
+US DOE Home Cooling 101: https://www.energy.gov/sites/prod/files/HomeCooling101-final.pdf
+US DOE, cooling coil condensate capture: https://www.energy.gov/cmei/femp/best-management-practice-14-alternative-water-sources
+US DOE, dehumidification below dew point: https://www.energy.gov/cmei/buildings/articles/novel-solar-absorption-cooling-system-reduce-peak-loads

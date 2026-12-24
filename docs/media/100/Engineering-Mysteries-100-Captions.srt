@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,680
+A single penny can change the speed of one of the world's most famous mechanical clocks.
+
+2
+00:00:05,120 --> 00:00:09,712
+Big Ben is actually the bell. The Great Clock has kept time since eighteen fifty nine.
+
+3
+00:00:10,120 --> 00:00:14,689
+Gravity pulls the weights down slowly, driving the mechanical gears.
+
+4
+00:00:15,120 --> 00:00:19,711
+Winding restores that stored energy, so the weights can slowly descend again.
+
+5
+00:00:20,120 --> 00:00:24,693
+A long pendulum gives the clock a steady rhythm. Each beat lasts two seconds.
+
+6
+00:00:25,120 --> 00:00:29,580
+An escapement allows the gear train to advance in regulated steps, instead of spinning freely.
+
+7
+00:00:30,120 --> 00:00:34,691
+A special gravity escapement protects the pendulum from forces like wind on the hands.
+
+8
+00:00:35,120 --> 00:00:39,711
+Adding a penny on the pendulum's shelf shifts its effective centre of mass upwards.
+
+9
+00:00:40,120 --> 00:00:44,430
+According to Parliament, each extra old penny makes the clock gain four tenths of a second per day.
+
+10
+00:00:45,120 --> 00:00:49,690
+The mechanism has separate gear trains for keeping time, chiming and striking the hour.
+
+11
+00:00:50,120 --> 00:00:54,698
+The maintenance team looks after the gears, keeping Victorian engineering alive.
+
+12
+00:00:55,120 --> 00:00:59,701
+One hundred engineering mysteries. The smallest detail can make the biggest machine work.
+

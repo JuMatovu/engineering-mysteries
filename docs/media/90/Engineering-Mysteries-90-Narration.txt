@@ -1,0 +1,12 @@
+000–005s: An air conditioner cools your room, but it also extracts water from the air. How?
+005–010s: Humid air contains water in the form of invisible gas, even when it looks completely dry.
+010–015s: Water droplets appear on the outside of a cold glass, even though the glass does not leak.
+015–020s: As humid air cools below its dew point, some of its water vapour condenses into liquid.
+020–025s: An indoor cooling coil is chilled by refrigerant. The fan moves room air across the cold surface.
+025–030s: When the coil is cold enough, condensation forms on its surface, just like the cold glass.
+030–035s: The air can leave the coil both cooler and with less water vapour than it had before.
+035–040s: The condensed water runs off the coil, collects in a pan and is carried away through a drain.
+040–045s: The outdoor unit releases heat removed from the indoor air, along with the energy used by the compressor.
+045–050s: The amount of water collected varies with humidity, temperature and how the system operates.
+050–055s: Normal condensate water comes from moisture in the room air. It is not refrigerant.
+055–060s: An air conditioner manages both temperature and moisture. That is why it can produce liquid water.

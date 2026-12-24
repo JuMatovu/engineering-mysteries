@@ -1,0 +1,10 @@
+Engineering Mysteries #100 — Why a Penny Can Change Big Ben's Time
+Technical sources:
+UK Parliament, Great Clock facts https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/great-clock-facts/
+UK Parliament, Big Ben and Elizabeth Tower facts https://www.parliament.uk/about/living-heritage/building/palace/big-ben/facts-figures/
+UK Parliament, The Great Clock's 160th Birthday https://www.parliament.uk/mps-lords-and-offices/offices/commons/media-relations-group/news/big-bens-great-clock-celebrates-its-160th-birthday-/
+Great Clock mechanism is distinct from Big Ben (the bell). It began keeping time in 1859, but has experienced stoppages and restoration. The pendulum's beat is 2 seconds; an added pre-decimal penny gains about 0.4 s per 24 h. Gravity escapement helps isolate pendulum from external load perturbations. Original simplified diagrams are conceptual, not scale drawings or exact Denison mechanism models.
+Real historic mechanism footage: UK Parliament, Winding the mechanism that powers Big Ben, 2 April 2009, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Winding_the_mechanism_that_powers_Big_Ben.webm ; original https://www.youtube.com/watch?v=Jz9nxzgtBaU . 480p official Wikimedia transcode visual excerpts, reframed and captioned, audio removed. Footage predates recent restoration.
+Real exterior clips: Martyn Day, https://www.pexels.com/video/the-big-ben-clock-tower-is-shown-in-this-image-27609264/ and https://www.pexels.com/video/the-big-ben-clock-tower-and-palace-of-westminster-in-london-27602661/ (Pexels License https://www.pexels.com/license/; first also thumbnail). Source clips excerpted and reframed.
+Narration: generic English documentary voice Kokoro v1.0 ONNX bm_george, Apache-2.0 model https://huggingface.co/hexgrad/Kokoro-82M.
+Recorded illustrative clock ticking by natalie, PDSounds, public domain, https://commons.wikimedia.org/wiki/File:Clock_ticking.ogg . Not an actual recording of the Great Clock: looped and mixed quietly under narration, no music.

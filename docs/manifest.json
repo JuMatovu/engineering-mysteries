@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 87,
+  "count": 100,
   "episodes": [
     {
       "number": 1,
@@ -5810,6 +5810,896 @@
       "video": "https://github.com/JuMatovu/engineering-mysteries-archive-09/releases/download/archive-v1/Engineering-Mysteries-87-Why-Your-Fridge-Is-Hot-on-the-Outside.mp4",
       "sha256": "1ed2cbd523b6faf2c4ee904311bedc2ff22ab5ad7e2dbf0df03d48464577a9b7",
       "bytes": 4618131
+    },
+    {
+      "number": 88,
+      "title": "Why Washing Machines Spin Slowly Before Spinning Fast",
+      "description": "A washing drum can spin over a thousand times a minute. But first, it must balance itself. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7845955,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-88-Captions.srt",
+          "role": "captions",
+          "size": 1514,
+          "sha256": "7b2a1f61c8cf151c2761135fd8885c32c5a70e9c16289d936f5f71d643717ace",
+          "episode": 88,
+          "zip_path": "88/Engineering-Mysteries-88-Captions.srt",
+          "url": "media/88/Engineering-Mysteries-88-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-88-Credits.txt",
+          "role": "credits",
+          "size": 1849,
+          "sha256": "a40a4f8dcb1541ddcb71a422404efdc04e8cd25d0a73d52803a9fa86e2cc4024",
+          "episode": 88,
+          "zip_path": "88/Engineering-Mysteries-88-Credits.txt",
+          "url": "media/88/Engineering-Mysteries-88-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-88-Narration.txt",
+          "role": "narration",
+          "size": 1258,
+          "sha256": "c8872067aacdc10ee01165e61807b8499298ce36ff303eb5c62e6f15d21a8527",
+          "episode": 88,
+          "zip_path": "88/Engineering-Mysteries-88-Narration.txt",
+          "url": "media/88/Engineering-Mysteries-88-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-88-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 478162,
+          "sha256": "da1a54a51abf3c332260415d7ac3bb6a49ddb41d460a148e9184441f11485307",
+          "episode": 88,
+          "zip_path": "88/Engineering-Mysteries-88-Thumbnail.jpg",
+          "url": "media/88/Engineering-Mysteries-88-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-88-Why-Washing-Machines-Spin-Slowly-Before-Spinning-Fast.mp4",
+          "role": "video",
+          "size": 7360940,
+          "sha256": "178a135d4f4d3a082a3c538061500ef76af0e08de41241ead472ebd14b7ba730",
+          "episode": 88,
+          "zip_path": "88/Engineering-Mysteries-88-Why-Washing-Machines-Spin-Slowly-Before-Spinning-Fast.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-88-Why-Washing-Machines-Spin-Slowly-Before-Spinning-Fast.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-88-YouTube.txt",
+          "role": "youtube",
+          "size": 2232,
+          "sha256": "ab122f0c39fe732d3fc98243ee398fe32bd5c6eebcbbe89688d8b1ff8c18f711",
+          "episode": 88,
+          "zip_path": "88/Engineering-Mysteries-88-YouTube.txt",
+          "url": "media/88/Engineering-Mysteries-88-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/88/Engineering-Mysteries-88-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-88-Why-Washing-Machines-Spin-Slowly-Before-Spinning-Fast.mp4",
+      "sha256": "178a135d4f4d3a082a3c538061500ef76af0e08de41241ead472ebd14b7ba730",
+      "bytes": 7360940
+    },
+    {
+      "number": 89,
+      "title": "How a Thermos Keeps Drinks Hot and Cold",
+      "description": "A thermos keeps drinks hot or cold for hours, using an extraordinary insulator: almost nothing. Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 4292155,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-89-Captions.srt",
+          "role": "captions",
+          "size": 1443,
+          "sha256": "1492bc44e496cecdb59c7c8c5a8ab43f0a0afa5d60fbbb50bc3c05ac703c7d04",
+          "episode": 89,
+          "zip_path": "89/Engineering-Mysteries-89-Captions.srt",
+          "url": "media/89/Engineering-Mysteries-89-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-89-Credits.txt",
+          "role": "credits",
+          "size": 1792,
+          "sha256": "640624de0ec9df78de6e7984eef452ce323b800c0811d7bb4139532d571ab6b3",
+          "episode": 89,
+          "zip_path": "89/Engineering-Mysteries-89-Credits.txt",
+          "url": "media/89/Engineering-Mysteries-89-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-89-How-a-Thermos-Keeps-Drinks-Hot-and-Cold.mp4",
+          "role": "video",
+          "size": 3753380,
+          "sha256": "789299817d1842f287036110cf57fae8fcdb9d4dbb2c753fbaad9418593d926d",
+          "episode": 89,
+          "zip_path": "89/Engineering-Mysteries-89-How-a-Thermos-Keeps-Drinks-Hot-and-Cold.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-89-How-a-Thermos-Keeps-Drinks-Hot-and-Cold.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-89-Narration.txt",
+          "role": "narration",
+          "size": 1187,
+          "sha256": "dfd508a6d67ca15af90329e1c55a6d18d2517a5fc7be8697a428baf9504e2109",
+          "episode": 89,
+          "zip_path": "89/Engineering-Mysteries-89-Narration.txt",
+          "url": "media/89/Engineering-Mysteries-89-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-89-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 532187,
+          "sha256": "bacb2406a19ab5a0c0095b362ee74cc2a8c2cfbfd12db9cb3115483df07971d4",
+          "episode": 89,
+          "zip_path": "89/Engineering-Mysteries-89-Thumbnail.jpg",
+          "url": "media/89/Engineering-Mysteries-89-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-89-YouTube.txt",
+          "role": "youtube",
+          "size": 2166,
+          "sha256": "0dcf27aeb12f44b5b874fc16f0b8f1990511d7fde813487e5b8aabfe307ad08c",
+          "episode": 89,
+          "zip_path": "89/Engineering-Mysteries-89-YouTube.txt",
+          "url": "media/89/Engineering-Mysteries-89-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-89-How-a-Thermos-Keeps-Drinks-Hot-and-Cold.mp4",
+      "sha256": "789299817d1842f287036110cf57fae8fcdb9d4dbb2c753fbaad9418593d926d",
+      "bytes": 3753380,
+      "thumbnail": "media/89/Engineering-Mysteries-89-Thumbnail.jpg"
+    },
+    {
+      "number": 90,
+      "title": "Why Air Conditioners Drip Water",
+      "description": "An air conditioner cools your room, but it also extracts water from the air. How? Discover the hidden mechanism in 60 seconds, with real documentary footage and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6304518,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-90-Captions.srt",
+          "role": "captions",
+          "size": 1501,
+          "sha256": "ee529dcff98a088f8adcc58a0f9b66dc4eaa5aa306cae218c109188d99991df6",
+          "episode": 90,
+          "zip_path": "90/Engineering-Mysteries-90-Captions.srt",
+          "url": "media/90/Engineering-Mysteries-90-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-90-Credits.txt",
+          "role": "credits",
+          "size": 1919,
+          "sha256": "a6b18dc3d64bb2ceff7997b1b4055a222abdfd9aa3f6152bc8fca831c73d7074",
+          "episode": 90,
+          "zip_path": "90/Engineering-Mysteries-90-Credits.txt",
+          "url": "media/90/Engineering-Mysteries-90-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-90-Narration.txt",
+          "role": "narration",
+          "size": 1245,
+          "sha256": "a55022d9d524a4cb000c06802bc99fe49d044a75e71babd24b453e89bfc7a11e",
+          "episode": 90,
+          "zip_path": "90/Engineering-Mysteries-90-Narration.txt",
+          "url": "media/90/Engineering-Mysteries-90-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-90-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 437318,
+          "sha256": "b5ca62f417d36d09daf8cef2c9f98eaaa7ee1edcb5f11df8756838378b34fdca",
+          "episode": 90,
+          "zip_path": "90/Engineering-Mysteries-90-Thumbnail.jpg",
+          "url": "media/90/Engineering-Mysteries-90-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-90-Why-Air-Conditioners-Drip-Water.mp4",
+          "role": "video",
+          "size": 5860264,
+          "sha256": "0485efa67242a5b3e75fabe819f61f40dc26d44a1200f50dc5ea24173a6c4338",
+          "episode": 90,
+          "zip_path": "90/Engineering-Mysteries-90-Why-Air-Conditioners-Drip-Water.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-90-Why-Air-Conditioners-Drip-Water.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-90-YouTube.txt",
+          "role": "youtube",
+          "size": 2271,
+          "sha256": "adca1e798f1bb58a3d3e6090bc450c2649673d39fecb3e7cbdfb7a795f4b8518",
+          "episode": 90,
+          "zip_path": "90/Engineering-Mysteries-90-YouTube.txt",
+          "url": "media/90/Engineering-Mysteries-90-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/90/Engineering-Mysteries-90-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-90-Why-Air-Conditioners-Drip-Water.mp4",
+      "sha256": "0485efa67242a5b3e75fabe819f61f40dc26d44a1200f50dc5ea24173a6c4338",
+      "bytes": 5860264
+    },
+    {
+      "number": 91,
+      "title": "Title: Why Water Towers Stand So High #Shorts #Engineering",
+      "description": "Category: Infrastructure / Water",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9166078,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-91-Captions.srt",
+          "role": "captions",
+          "size": 1501,
+          "sha256": "8958ca0b3f4d4282f4cefe200dd8490d52896b54e75b9a84abeda1e92793ca89",
+          "episode": 91,
+          "zip_path": "91/Engineering-Mysteries-91-Captions.srt",
+          "url": "media/91/Engineering-Mysteries-91-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-91-Credits.txt",
+          "role": "credits",
+          "size": 1885,
+          "sha256": "ac671e94cab1a9bea1b018df298515e7520ac6b935d6402145511d654cc8d281",
+          "episode": 91,
+          "zip_path": "91/Engineering-Mysteries-91-Credits.txt",
+          "url": "media/91/Engineering-Mysteries-91-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-91-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 433639,
+          "sha256": "fe70f5d5030b8647211212c448681e26758ee03af0209f72a221f5c3a288cc7d",
+          "episode": 91,
+          "zip_path": "91/Engineering-Mysteries-91-Thumbnail.jpg",
+          "url": "media/91/Engineering-Mysteries-91-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-91-Why-Water-Towers-Stand-So-High.mp4",
+          "role": "video",
+          "size": 8728485,
+          "sha256": "9217bcd963b9269c5863313551b444511f2ce32ef0d20dc68a4ff4e8645470cb",
+          "episode": 91,
+          "zip_path": "91/Engineering-Mysteries-91-Why-Water-Towers-Stand-So-High.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-91-Why-Water-Towers-Stand-So-High.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-91-YouTube.txt",
+          "role": "youtube",
+          "size": 568,
+          "sha256": "93fcdf1f1de11aacb6e3093d26a74ee966d149d266d2268a04bfe4a781fd32a6",
+          "episode": 91,
+          "zip_path": "91/Engineering-Mysteries-91-YouTube.txt",
+          "url": "media/91/Engineering-Mysteries-91-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/91/Engineering-Mysteries-91-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-91-Why-Water-Towers-Stand-So-High.mp4",
+      "sha256": "9217bcd963b9269c5863313551b444511f2ce32ef0d20dc68a4ff4e8645470cb",
+      "bytes": 8728485
+    },
+    {
+      "number": 92,
+      "title": "How Trains Change Tracks Without Steering Wheels",
+      "description": "A train has no steering wheel like a car. But it can still change direction at a railway junction. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8986616,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-92-Captions.srt",
+          "role": "captions",
+          "size": 1573,
+          "sha256": "6433943fb9d15b336413cb5eb405eed36f6dfd4e09d5d38c71610fbb842a067e",
+          "episode": 92,
+          "zip_path": "92/Engineering-Mysteries-92-Captions.srt",
+          "url": "media/92/Engineering-Mysteries-92-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-92-Credits.txt",
+          "role": "credits",
+          "size": 1993,
+          "sha256": "6ff9baf0b9d0166c73516b915e820c541b89a9c9d888f47f9de5a88b153b1fa1",
+          "episode": 92,
+          "zip_path": "92/Engineering-Mysteries-92-Credits.txt",
+          "url": "media/92/Engineering-Mysteries-92-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-92-How-Trains-Change-Tracks.mp4",
+          "role": "video",
+          "size": 8571042,
+          "sha256": "be04625278537618b29fa943b0e10c4f4a65bdaf800bd0a627dfda3e9313ccd5",
+          "episode": 92,
+          "zip_path": "92/Engineering-Mysteries-92-How-Trains-Change-Tracks.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-92-How-Trains-Change-Tracks.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-92-Narration.txt",
+          "role": "narration",
+          "size": 1317,
+          "sha256": "7f12c6ece297c87df53d2b3d6cf86a6887d894d36f52fadfd3a5d3b3ee88e710",
+          "episode": 92,
+          "zip_path": "92/Engineering-Mysteries-92-Narration.txt",
+          "url": "media/92/Engineering-Mysteries-92-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-92-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 408309,
+          "sha256": "7a463f4847b1a799916e31dc102271e9f1597011ade7d7d4faa25d5f23784f32",
+          "episode": 92,
+          "zip_path": "92/Engineering-Mysteries-92-Thumbnail.jpg",
+          "url": "media/92/Engineering-Mysteries-92-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-92-YouTube.txt",
+          "role": "youtube",
+          "size": 2382,
+          "sha256": "d36c6c8677a59d432f278bc506d2e4adcf788184b7af51d2027847834c7eb631",
+          "episode": 92,
+          "zip_path": "92/Engineering-Mysteries-92-YouTube.txt",
+          "url": "media/92/Engineering-Mysteries-92-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-92-How-Trains-Change-Tracks.mp4",
+      "sha256": "be04625278537618b29fa943b0e10c4f4a65bdaf800bd0a627dfda3e9313ccd5",
+      "bytes": 8571042,
+      "thumbnail": "media/92/Engineering-Mysteries-92-Thumbnail.jpg"
+    },
+    {
+      "number": 93,
+      "title": "How Coin Machines Know Which Coin You Inserted",
+      "description": "Drop a handful of coins into a counting machine, and somehow it knows how much money you have. Discover the hidden mechanism in 60 seconds, with genuine documentary imagery and original animated explanations.",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7355767,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-93-Captions.srt",
+          "role": "captions",
+          "size": 1655,
+          "sha256": "3c62d40ffa1af0fc0e57e98c6cf708e23e63962ea32ca4752e615930dfea84f1",
+          "episode": 93,
+          "zip_path": "93/Engineering-Mysteries-93-Captions.srt",
+          "url": "media/93/Engineering-Mysteries-93-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-93-Credits.txt",
+          "role": "credits",
+          "size": 1609,
+          "sha256": "3cb99d18b566af0c8eca939be424f3f5a9d8fca214261a2be7ec73f6f0ed2a91",
+          "episode": 93,
+          "zip_path": "93/Engineering-Mysteries-93-Credits.txt",
+          "url": "media/93/Engineering-Mysteries-93-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-93-How-Coin-Machines-Recognize-Coins.mp4",
+          "role": "video",
+          "size": 7030318,
+          "sha256": "ac6ff6c3242f3c496d55304fa089755cc3252108c4e19f8cbd7700f64676ed39",
+          "episode": 93,
+          "zip_path": "93/Engineering-Mysteries-93-How-Coin-Machines-Recognize-Coins.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-93-How-Coin-Machines-Recognize-Coins.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-93-Narration.txt",
+          "role": "narration",
+          "size": 1399,
+          "sha256": "8e3062704c7642b15d32ec7614d920a9afb9a045ef420798b9503f2d151036f6",
+          "episode": 93,
+          "zip_path": "93/Engineering-Mysteries-93-Narration.txt",
+          "url": "media/93/Engineering-Mysteries-93-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-93-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 318794,
+          "sha256": "480e06d82af0c717da303e8dea4a23e73b6879ff1f91e23c1aa0f3ce97286e47",
+          "episode": 93,
+          "zip_path": "93/Engineering-Mysteries-93-Thumbnail.jpg",
+          "url": "media/93/Engineering-Mysteries-93-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-93-YouTube.txt",
+          "role": "youtube",
+          "size": 1992,
+          "sha256": "1faaccae83223f25e48c2ddfd6fda78d0ec8922d9edbe8e4103fef4f83b2da88",
+          "episode": 93,
+          "zip_path": "93/Engineering-Mysteries-93-YouTube.txt",
+          "url": "media/93/Engineering-Mysteries-93-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-93-How-Coin-Machines-Recognize-Coins.mp4",
+      "sha256": "ac6ff6c3242f3c496d55304fa089755cc3252108c4e19f8cbd7700f64676ed39",
+      "bytes": 7030318,
+      "thumbnail": "media/93/Engineering-Mysteries-93-Thumbnail.jpg"
+    },
+    {
+      "number": 94,
+      "title": "Title: The Bridge With No Road Across It #Shorts #Engineering",
+      "description": "Category: Infrastructure / Bridges",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10464242,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-94-Captions.srt",
+          "role": "captions",
+          "size": 1181,
+          "sha256": "149055a7585027db7cc30d8aac1e1416eeac8a5bec013abbc1cc9fe8e5a0bfc2",
+          "episode": 94,
+          "zip_path": "94/Engineering-Mysteries-94-Captions.srt",
+          "url": "media/94/Engineering-Mysteries-94-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-94-Credits.txt",
+          "role": "credits",
+          "size": 1673,
+          "sha256": "9d2975548d5aad0336b614e3949d1668a63a94da74c9b2f230fbc9d5f4704da1",
+          "episode": 94,
+          "zip_path": "94/Engineering-Mysteries-94-Credits.txt",
+          "url": "media/94/Engineering-Mysteries-94-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-94-The-Bridge-With-No-Road-Across-It.mp4",
+          "role": "video",
+          "size": 10028636,
+          "sha256": "91f03ff3b358aa7f23890480bc6fbfe98bbcf3f6346795a253d05955b177b0b9",
+          "episode": 94,
+          "zip_path": "94/Engineering-Mysteries-94-The-Bridge-With-No-Road-Across-It.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-94-The-Bridge-With-No-Road-Across-It.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-94-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 432209,
+          "sha256": "661c8c1b40e245df5ea581a4984472aa5a1c64df144fffa18da896b8ebdac12f",
+          "episode": 94,
+          "zip_path": "94/Engineering-Mysteries-94-Thumbnail.jpg",
+          "url": "media/94/Engineering-Mysteries-94-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-94-YouTube.txt",
+          "role": "youtube",
+          "size": 543,
+          "sha256": "2b3bf94874fe238d2d8bdc741401edc6249e3e209463d29aab9dea500f149f36",
+          "episode": 94,
+          "zip_path": "94/Engineering-Mysteries-94-YouTube.txt",
+          "url": "media/94/Engineering-Mysteries-94-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-94-The-Bridge-With-No-Road-Across-It.mp4",
+      "sha256": "91f03ff3b358aa7f23890480bc6fbfe98bbcf3f6346795a253d05955b177b0b9",
+      "bytes": 10028636,
+      "thumbnail": "media/94/Engineering-Mysteries-94-Thumbnail.jpg"
+    },
+    {
+      "number": 95,
+      "title": "How Can a Laser Print Solid Metal?",
+      "description": "Actual NIST metal 3D printing footage. Add material instead of cutting a solid block away.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 6531666,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-95-Captions.srt",
+          "role": "captions",
+          "size": 1547,
+          "sha256": "f65de82d8d95f81af9b070961c743346cb5df28111fbfb4388097a3afe02ee74",
+          "episode": 95,
+          "zip_path": "95/Engineering-Mysteries-95-Captions.srt",
+          "url": "media/95/Engineering-Mysteries-95-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-95-Credits.txt",
+          "role": "credits",
+          "size": 2375,
+          "sha256": "6c92fcf772940ffe0ee70232f8550e3e8146b48a226bb7a140ad65b70e94d2c6",
+          "episode": 95,
+          "zip_path": "95/Engineering-Mysteries-95-Credits.txt",
+          "url": "media/95/Engineering-Mysteries-95-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-95-How-Lasers-Print-Solid-Metal.mp4",
+          "role": "video",
+          "size": 6224420,
+          "sha256": "3cc913f6574e7757b36b214780f65fe0ea87eb7eb7a56acb629026ae26f63da5",
+          "episode": 95,
+          "zip_path": "95/Engineering-Mysteries-95-How-Lasers-Print-Solid-Metal.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-95-How-Lasers-Print-Solid-Metal.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-95-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 300618,
+          "sha256": "55645f9e45864493caa24599886cc3e4af5615a9ff33e0465feaf8233f423394",
+          "episode": 95,
+          "zip_path": "95/Engineering-Mysteries-95-Thumbnail.jpg",
+          "url": "media/95/Engineering-Mysteries-95-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-95-YouTube.txt",
+          "role": "youtube",
+          "size": 2706,
+          "sha256": "c26680b5c1d8b283452c2bd6c2604f62d6aeb1a8720c59cab35be0f6d32f7dec",
+          "episode": 95,
+          "zip_path": "95/Engineering-Mysteries-95-YouTube.txt",
+          "url": "media/95/Engineering-Mysteries-95-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-95-How-Lasers-Print-Solid-Metal.mp4",
+      "sha256": "3cc913f6574e7757b36b214780f65fe0ea87eb7eb7a56acb629026ae26f63da5",
+      "bytes": 6224420,
+      "thumbnail": "media/95/Engineering-Mysteries-95-Thumbnail.jpg"
+    },
+    {
+      "number": 96,
+      "title": "How Do Machines Weld Tiny Wires With Sound?",
+      "description": "Actual ultrasonic wedge bonding under magnification. Ultrasound and pressure can join tiny metal wires.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8802880,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-96-Captions.srt",
+          "role": "captions",
+          "size": 1628,
+          "sha256": "5d6006f283e3b30e8ddf60178530156d653375dcae052b29436cbb0634c95cff",
+          "episode": 96,
+          "zip_path": "96/Engineering-Mysteries-96-Captions.srt",
+          "url": "media/96/Engineering-Mysteries-96-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-96-Credits.txt",
+          "role": "credits",
+          "size": 1709,
+          "sha256": "97325ce16f573b906357603ad955abf266c6e0a18aeb9d4d932184ba9b204c8d",
+          "episode": 96,
+          "zip_path": "96/Engineering-Mysteries-96-Credits.txt",
+          "url": "media/96/Engineering-Mysteries-96-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-96-Machines-Weld-Wires-With-Sound.mp4",
+          "role": "video",
+          "size": 8510982,
+          "sha256": "29dcd9073c319082cbece3ed4583151d5d51b42fb7d0660bdd2494e1ea6a0df0",
+          "episode": 96,
+          "zip_path": "96/Engineering-Mysteries-96-Machines-Weld-Wires-With-Sound.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-96-Machines-Weld-Wires-With-Sound.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-96-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 286499,
+          "sha256": "b89c29769f92297277f16583d9313920ccf811f2c86d5dfb060a13cd1fae8b12",
+          "episode": 96,
+          "zip_path": "96/Engineering-Mysteries-96-Thumbnail.jpg",
+          "url": "media/96/Engineering-Mysteries-96-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-96-YouTube.txt",
+          "role": "youtube",
+          "size": 2062,
+          "sha256": "09f024001c1a615b0e2d02e383b00780d81997192f15e40a0af16726ef123216",
+          "episode": 96,
+          "zip_path": "96/Engineering-Mysteries-96-YouTube.txt",
+          "url": "media/96/Engineering-Mysteries-96-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-96-Machines-Weld-Wires-With-Sound.mp4",
+      "sha256": "29dcd9073c319082cbece3ed4583151d5d51b42fb7d0660bdd2494e1ea6a0df0",
+      "bytes": 8510982,
+      "thumbnail": "media/96/Engineering-Mysteries-96-Thumbnail.jpg"
+    },
+    {
+      "number": 97,
+      "title": "How Sewing Machines Lock Two Threads",
+      "description": "A lockstitch machine interlocks two separate threads. The top spool and lower bobbin supply two threads. Learn the science with real footage and original animated diagrams.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7919624,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Captions.srt",
+          "role": "captions",
+          "size": 1594,
+          "sha256": "1f675b76bf270f05eba55f298e093328cc4c440ab3558b7132becd93e4695125",
+          "episode": 97,
+          "zip_path": "97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Captions.srt",
+          "url": "media/97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Credits.txt",
+          "role": "credits",
+          "size": 2120,
+          "sha256": "4f2f6b3abcedd2d8706ca8d474a9c71da5e72fac05efd7a13e1ef78bd9e4ef9c",
+          "episode": 97,
+          "zip_path": "97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Credits.txt",
+          "url": "media/97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 348779,
+          "sha256": "d540dd40669ae9b8dbeb916f7c77b5acec30a11730c904387d5ab06ad6aefe9f",
+          "episode": 97,
+          "zip_path": "97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Thumbnail.jpg",
+          "url": "media/97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-YouTube.txt",
+          "role": "youtube",
+          "size": 2483,
+          "sha256": "083d69308cc76bdd4a6cf9b1fb22a7172809cc68978b8592a66c4c5924ce8693",
+          "episode": 97,
+          "zip_path": "97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-YouTube.txt",
+          "url": "media/97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads.mp4",
+          "role": "video",
+          "size": 7564648,
+          "sha256": "559f5407988043639c55889c48c07e2380ab5bb743f4734621a59038b123cfcb",
+          "episode": 97,
+          "zip_path": "97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads.mp4"
+        }
+      ],
+      "thumbnail": "media/97/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-97-How-Sewing-Machines-Lock-Two-Threads.mp4",
+      "sha256": "559f5407988043639c55889c48c07e2380ab5bb743f4734621a59038b123cfcb",
+      "bytes": 7564648
+    },
+    {
+      "number": 98,
+      "title": "How Threads Become Woven Fabric",
+      "description": "A loom interlaces two sets of yarn. Warp runs along the cloth. Weft runs across it. Learn the science with real footage and original animated diagrams.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10561882,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Captions.srt",
+          "role": "captions",
+          "size": 1592,
+          "sha256": "12c302df343bf1d9eac43a6ec6fff88dff9e5097c417f89a5fa08640c13b4fdd",
+          "episode": 98,
+          "zip_path": "98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Captions.srt",
+          "url": "media/98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Credits.txt",
+          "role": "credits",
+          "size": 2349,
+          "sha256": "d2f88b7f0e714a2fc75637f0bd450934487fe535f97e7cfc2fee3aabdb418c11",
+          "episode": 98,
+          "zip_path": "98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Credits.txt",
+          "url": "media/98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 497987,
+          "sha256": "e2eeb74be23f8c51f861576b2eb89ca79bac5105936c608c9e2234fbcf4c41eb",
+          "episode": 98,
+          "zip_path": "98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Thumbnail.jpg",
+          "url": "media/98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-YouTube.txt",
+          "role": "youtube",
+          "size": 2671,
+          "sha256": "6326d539e96137345b80d6bf228c9af7bc33c976cd62b6761d2e332fb7a775ea",
+          "episode": 98,
+          "zip_path": "98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-YouTube.txt",
+          "url": "media/98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric.mp4",
+          "role": "video",
+          "size": 10057283,
+          "sha256": "49b68ee97180e858cb1d5eaf44abd3c7e8b33ff6cb1bc657ce7fa2d97eb1a89c",
+          "episode": 98,
+          "zip_path": "98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric.mp4"
+        }
+      ],
+      "thumbnail": "media/98/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-98-How-Threads-Become-Woven-Fabric.mp4",
+      "sha256": "49b68ee97180e858cb1d5eaf44abd3c7e8b33ff6cb1bc657ce7fa2d97eb1a89c",
+      "bytes": 10057283
+    },
+    {
+      "number": 99,
+      "title": "How Bottling Machines Fill Every Bottle",
+      "description": "Automatic lines coordinate thousands of bottle movements. Conveyors and guide wheels position each bottle. Learn the science with real footage and original animated diagrams.",
+      "category": "Manufacturing",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9750996,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Captions.srt",
+          "role": "captions",
+          "size": 1696,
+          "sha256": "96aa63392eeff7026f4913dbfd9e32cee80f614e5f234f08f1a426dd5464139b",
+          "episode": 99,
+          "zip_path": "99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Captions.srt",
+          "url": "media/99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Credits.txt",
+          "role": "credits",
+          "size": 2223,
+          "sha256": "9a204edba93dfc8b147144b798ae9d421a6090efeded127832a21fb1bdf827de",
+          "episode": 99,
+          "zip_path": "99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Credits.txt",
+          "url": "media/99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 462730,
+          "sha256": "5b2e4abc22051258001792c352b6a14112719ad15a37e5475b9e7f36ea1f3943",
+          "episode": 99,
+          "zip_path": "99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Thumbnail.jpg",
+          "url": "media/99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-YouTube.txt",
+          "role": "youtube",
+          "size": 2587,
+          "sha256": "e32d19d9b1865849f10052dab5aa08c064cd9eaee9c6d4782c7368613959ccbe",
+          "episode": 99,
+          "zip_path": "99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-YouTube.txt",
+          "url": "media/99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle.mp4",
+          "role": "video",
+          "size": 9281760,
+          "sha256": "82bb55d0cbab1540372d65a40327c563e2a5df20f698ffa335a43db32d1eb125",
+          "episode": 99,
+          "zip_path": "99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle.mp4"
+        }
+      ],
+      "thumbnail": "media/99/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-99-How-Bottling-Machines-Fill-Every-Bottle.mp4",
+      "sha256": "82bb55d0cbab1540372d65a40327c563e2a5df20f698ffa335a43db32d1eb125",
+      "bytes": 9281760
+    },
+    {
+      "number": 100,
+      "title": "Title: One Penny Changes Big Ben's Time?! #Shorts #Engineering",
+      "description": "Category: Machines / Clocks / Milestone",
+      "category": "Everyday mechanisms",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11016109,
+      "archive": "engineering-mysteries-archive-10",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-100-Captions.srt",
+          "role": "captions",
+          "size": 1425,
+          "sha256": "6001d7aa267ee17824de9de484b2cecfaae2e81dc6a65df40569e40f5cf2e9d1",
+          "episode": 100,
+          "zip_path": "100/Engineering-Mysteries-100-Captions.srt",
+          "url": "media/100/Engineering-Mysteries-100-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-100-Credits.txt",
+          "role": "credits",
+          "size": 2035,
+          "sha256": "5e183ca3f5f26d06c271343def19bbab47f6b1bb657559fe4353e3ec7afc9dd9",
+          "episode": 100,
+          "zip_path": "100/Engineering-Mysteries-100-Credits.txt",
+          "url": "media/100/Engineering-Mysteries-100-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-100-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 357743,
+          "sha256": "7cf596a8d418d2cbfa38c1bfc16c72d4ea4b0de972eee05135600e5bd31f40f3",
+          "episode": 100,
+          "zip_path": "100/Engineering-Mysteries-100-Thumbnail.jpg",
+          "url": "media/100/Engineering-Mysteries-100-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-100-Why-a-Penny-Can-Change-Big-Bens-Time.mp4",
+          "role": "video",
+          "size": 10654380,
+          "sha256": "547328bc8f4fcf5d6b4bde1fa2fc1a956d7078e5e41c0f6d23279de33c63f813",
+          "episode": 100,
+          "zip_path": "100/Engineering-Mysteries-100-Why-a-Penny-Can-Change-Big-Bens-Time.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-100-Why-a-Penny-Can-Change-Big-Bens-Time.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-100-YouTube.txt",
+          "role": "youtube",
+          "size": 526,
+          "sha256": "b8b20215d1e5bbb9395397663f1f74a868a6264f917ce029e01f3612e4ea0196",
+          "episode": 100,
+          "zip_path": "100/Engineering-Mysteries-100-YouTube.txt",
+          "url": "media/100/Engineering-Mysteries-100-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/100/Engineering-Mysteries-100-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-100-Why-a-Penny-Can-Change-Big-Bens-Time.mp4",
+      "sha256": "547328bc8f4fcf5d6b4bde1fa2fc1a956d7078e5e41c0f6d23279de33c63f813",
+      "bytes": 10654380
     }
   ],
   "archives": [
@@ -6024,6 +6914,33 @@
         85,
         86,
         87
+      ]
+    },
+    {
+      "number": 10,
+      "repo": "engineering-mysteries-archive-10",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-10.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-10/releases/download/archive-v1/Engineering-Mysteries-Archive-10.zip",
+      "zip_sha256": "6b00ff9cc751af0aaefecff4333a59fa604798cc2d2e195dbd105eb0919d237f",
+      "zip_bytes": 109045611,
+      "source_bytes": 108998488,
+      "release_bytes": 212672149,
+      "files": 70,
+      "episodes": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
       ]
     }
   ]

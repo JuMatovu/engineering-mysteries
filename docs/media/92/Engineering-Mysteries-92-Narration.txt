@@ -1,0 +1,12 @@
+000–005s: A train has no steering wheel like a car. But it can still change direction at a railway junction.
+005–010s: At a junction, one rail route can branch away from another, creating a choice of routes.
+010–015s: Railway points are movable rails that guide the wheels onto one route or the other.
+015–020s: When correctly aligned, the points guide the wheelsets along the selected path through the junction.
+020–025s: With the route set differently, a train can follow the diverging path rather than the straight one.
+025–030s: Here a real locomotive changes tracks at a junction, moving along the route set by the railway.
+030–035s: The wheelsets stay guided by the rails. The track determines the route, not a steering wheel.
+035–040s: Rack railways have toothed rails for traction. Their switches must also accommodate those specialized rails.
+040–045s: Railway signalling coordinates train movements with the setting of routes, helping keep trains safely separated.
+045–050s: Connections between tracks allow a railway system to serve multiple routes and destinations.
+050–055s: Watch this locomotive move along the rails. It follows the track that has already been selected for it.
+055–060s: The engineering magic is not in the driver’s steering wheel. It is in the railway points.

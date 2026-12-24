@@ -1,0 +1,33 @@
+How Sewing Machines Lock Two Threads | Engineering Mysteries #97
+
+A lockstitch machine interlocks two separate threads. The top spool and lower bobbin supply two threads. Learn the science with real footage and original animated diagrams.
+
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #SewingMachine #Lockstitch #Engineering
+
+Source credits for reuse: 
+ENGINEERING MYSTERIES • EPISODE 97
+How Sewing Machines Lock Two Threads
+
+Scientific/engineering references:
+https://www.americanhistory.si.edu/collections/object/nmah_1071027
+https://www.brother-usa.com/-/media/brother/product-catalog-media/documents/2018/10/25/21/14/um_sq_9000_en_2439.pdf
+https://sewing.org/files/guidelines/2_102_sewing_machine_basics.pdf
+
+Visual sources (adapted to vertical framing, cut, resized and captioned; original sound removed):
+• lock.mp4: NikolayS (ru:User:NikolayS) — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+  https://commons.wikimedia.org/wiki/File:Lockstitch.gif
+• machine.webm: Magdalena Akerstrom — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:Singer_sewing_machine_at_G%C3%B6tebortgs_Remfabrik.webm
+• needle.jpg: Dvortygirl — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+  https://commons.wikimedia.org/wiki/File:Use_sewing_machine_6.jpg
+• singer.webm: Pannini — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+  https://commons.wikimedia.org/wiki/File:Sewing_with_a_1894_Singer_sewing_machine.webm
+• slow.webm: Ubahnverleih — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+  https://commons.wikimedia.org/wiki/File:N%C3%A4hmaschine_Slow_Motion.webm
+
+Original schematic diagrams created for this episode, simplified and not scale drawings.
+
+Narration: British English generic documentary voice, Kokoro v1.0 bm_george (Apache-2.0 model), user-requested alternative while Sound unavailable. https://huggingface.co/hexgrad/Kokoro-82M ; https://github.com/thewh1teagle/kokoro-onnx .
+Recorded machinery ambience: Magdalena Åkerström / Sounds of Changes, actual Singer recording, CC BY 3.0 https://commons.wikimedia.org/wiki/File:Singer_sewing_machine_at_G%C3%B6tebortgs_Remfabrik.webm . Trimmed and looped with crossfades, mixed under narration; illustrative and not claimed to be exact site recording. No music.
+
+Edited video and thumbnail licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ . Original material retains original licenses.

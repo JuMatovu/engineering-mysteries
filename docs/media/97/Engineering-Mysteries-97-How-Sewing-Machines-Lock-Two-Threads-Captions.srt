@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,692
+A sewing machine moves its needle incredibly fast, but the real secret is hidden underneath the fabric.
+
+2
+00:00:05,120 --> 00:00:09,380
+A typical lockstitch machine uses two threads. One comes from the spool, the other from a bobbin.
+
+3
+00:00:10,120 --> 00:00:14,360
+A presser foot holds the layers against the feed mechanism, while the needle carries the top thread.
+
+4
+00:00:15,120 --> 00:00:19,716
+First, the needle descends, bringing its top thread through the fabric to the other side.
+
+5
+00:00:20,120 --> 00:00:24,080
+As the needle begins to rise, enough slack develops for a loop to form just below the fabric.
+
+6
+00:00:25,120 --> 00:00:29,380
+A precisely timed hook catches that loop and moves it around the bobbin carrying the lower thread.
+
+7
+00:00:30,120 --> 00:00:34,310
+Because the loop moves around the bobbin, it captures the lower thread instead of simply making a hole.
+
+8
+00:00:35,120 --> 00:00:39,490
+The top thread is then pulled tight by the take up mechanism, leaving the two threads interlocked.
+
+9
+00:00:40,120 --> 00:00:44,694
+With the needle clear, small feed teeth beneath the foot advance the fabric for the next stitch.
+
+10
+00:00:45,120 --> 00:00:49,691
+The whole mechanism repeats these movements in a coordinated cycle, producing a continuous line of stitches.
+
+11
+00:00:50,120 --> 00:00:54,693
+The same principle worked in many early treadle machines, long before electric motors became common.
+
+12
+00:00:55,120 --> 00:00:59,230
+The next time you see a seam, remember the hidden hook that interlocks those two ordinary threads.
+

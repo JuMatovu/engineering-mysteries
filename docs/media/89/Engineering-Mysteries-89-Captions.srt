@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,610
+A thermos keeps drinks hot or cold for hours, using an extraordinary insulator: almost nothing.
+
+2
+00:00:05,120 --> 00:00:09,694
+Watch this heat-sensitive mug change colour as hot water conducts heat through its wall.
+
+3
+00:00:10,120 --> 00:00:14,691
+A vacuum flask has an inner container and an outer wall, separated by a sealed gap.
+
+4
+00:00:15,120 --> 00:00:19,699
+Most air is removed from between the walls, creating a near vacuum.
+
+5
+00:00:20,120 --> 00:00:24,580
+With very little gas between the walls, there are far fewer molecules to transfer heat by collision.
+
+6
+00:00:25,120 --> 00:00:29,694
+There is almost no air in the gap to circulate, so convection is strongly reduced.
+
+7
+00:00:30,120 --> 00:00:34,693
+Thermal radiation can cross a vacuum. Reflective surfaces reduce the transfer of radiant heat.
+
+8
+00:00:35,120 --> 00:00:39,705
+A reflective inner surface helps reduce radiation travelling between the two walls.
+
+9
+00:00:40,120 --> 00:00:44,689
+Heat can still escape through the neck and lid, where solid parts connect the walls.
+
+10
+00:00:45,120 --> 00:00:49,692
+The same insulation slows heat escaping from a hot drink, or entering a cold drink.
+
+11
+00:00:50,120 --> 00:00:54,330
+No flask keeps temperature forever. The contents slowly approach the temperature of the surroundings.
+
+12
+00:00:55,120 --> 00:00:59,699
+A vacuum is not a source of heat or cold. It simply slows heat transfer.
+

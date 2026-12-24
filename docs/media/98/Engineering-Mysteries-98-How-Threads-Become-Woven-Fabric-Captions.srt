@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,706
+This powerful loom transforms separate threads into a continuous piece of fabric. Watch how the threads move.
+
+2
+00:00:05,120 --> 00:00:09,693
+The lengthwise threads are called warp. The crosswise threads, woven through them, are called weft.
+
+3
+00:00:10,120 --> 00:00:14,280
+The loom holds many warp threads under controlled tension, with yarn supplied from a beam.
+
+4
+00:00:15,120 --> 00:00:19,210
+Frames lift selected warp threads while others stay lower, opening a gap known as a shed.
+
+5
+00:00:20,120 --> 00:00:24,280
+A shuttle holds a supply of weft yarn, carrying it across the space between those warp threads.
+
+6
+00:00:25,120 --> 00:00:29,340
+Watch the shuttle loom working. Its moving parts insert one new crosswise thread at a time.
+
+7
+00:00:30,120 --> 00:00:34,460
+A comb like part called the reed then pushes the newest crosswise thread against the woven cloth.
+
+8
+00:00:35,120 --> 00:00:39,470
+For plain weave the two groups of warp threads switch positions before the next weft is inserted.
+
+9
+00:00:40,120 --> 00:00:44,692
+Repeated over and under interlacing produces plain weave. Other controlled thread patterns create different fabrics.
+
+10
+00:00:45,120 --> 00:00:49,380
+This basic principle works in hand weaving too, even when people move the shuttle themselves.
+
+11
+00:00:50,120 --> 00:00:54,531
+A power loom coordinates all these movements fast enough to continuously build a sheet of fabric.
+
+12
+00:00:55,120 --> 00:00:59,710
+From many loose individual yarns, carefully timed movements create a fabric with a completely new structure.
+

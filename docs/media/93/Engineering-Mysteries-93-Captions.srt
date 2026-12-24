@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,698
+Drop a handful of coins into a counting machine, and somehow it knows how much money you have.
+
+2
+00:00:05,120 --> 00:00:09,710
+The machine must handle coins of different values, sizes and designs as they move through the system.
+
+3
+00:00:10,120 --> 00:00:14,696
+Different coins can have different diameters, thicknesses and surface designs, providing clues to their identity.
+
+4
+00:00:15,120 --> 00:00:19,711
+Some machines use optical sensors to recognize dimensions as the coins pass through.
+
+5
+00:00:20,120 --> 00:00:24,699
+Some sophisticated coin sorting machines also use cameras to recognize the designs on coin surfaces.
+
+6
+00:00:25,120 --> 00:00:29,691
+Other systems use electromagnetic measurements to help distinguish coins with different material properties.
+
+7
+00:00:30,120 --> 00:00:34,698
+Rather than relying on one characteristic, machines may combine several types of measurement to recognize the denomination.
+
+8
+00:00:35,120 --> 00:00:39,692
+A coin sorting machine can then direct coins into separate groups based on the recognized denomination.
+
+9
+00:00:40,120 --> 00:00:44,710
+A kiosk can add the value of the recognized coins as they are counted, updating the displayed total.
+
+10
+00:00:45,120 --> 00:00:49,699
+Automatic recognition allows hundreds or even thousands of coins to be processed quickly in specialized systems.
+
+11
+00:00:50,120 --> 00:00:54,770
+The machine displays the amounts and values it has counted, without someone sorting each coin by hand.
+
+12
+00:00:55,120 --> 00:00:59,800
+A coin machine is not guessing the value. It recognizes the physical features of money and adds them up.
+

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,710
+These bottles move through a filling line with remarkable precision. How do they get such consistent levels?
+
+2
+00:00:05,120 --> 00:00:09,692
+Conveyors feed the empty bottles in. Guide wheels and other mechanisms position them beneath the filling valves.
+
+3
+00:00:10,120 --> 00:00:14,700
+Before filling, the bottles must be prepared appropriately for the product, including rinsing where required.
+
+4
+00:00:15,120 --> 00:00:19,690
+For many carbonated drinks, the filling head seals against the bottle neck before the liquid valve opens.
+
+5
+00:00:20,120 --> 00:00:24,730
+Gas raises the pressure in the bottle until it matches the pressure in the filling reservoir.
+
+6
+00:00:25,120 --> 00:00:29,695
+The valve opens and liquid enters smoothly. Keeping the pressure controlled helps limit excessive foaming.
+
+7
+00:00:30,120 --> 00:00:34,700
+One design uses a vent tube. When rising liquid reaches its end, gas can no longer escape.
+
+8
+00:00:35,120 --> 00:00:39,690
+The filling valve closes. Other designs measure the amount of liquid directly, using a flow meter.
+
+9
+00:00:40,120 --> 00:00:44,698
+For carbonated products, the machine releases headspace pressure carefully before separating the bottle from its filling head.
+
+10
+00:00:45,120 --> 00:00:49,430
+The filled bottle moves to a capper, where closures are applied with controlled mechanical motion.
+
+11
+00:00:50,120 --> 00:00:54,694
+The machines work together, passing each container from filling to closing and onward through the packaging line.
+
+12
+00:00:55,120 --> 00:00:59,700
+An ordinary filled bottle is the result of controlled pressure, careful measurement, and precise coordination between machines.
+
