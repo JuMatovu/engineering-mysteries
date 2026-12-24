@@ -1,0 +1,30 @@
+Engineering Mysteries 263 — How Custom Hearing Aid Shells Are 3D Printed
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+No exact rights-cleared live custom hearing aid shell manufacturing footage identified. Real hearing aid product photos, actual training impression and research control-ear figures, generic resin printer clearly labeled, and original animations. No fitting or device-building instructions.
+Fig. 3b and 3c research model image crops by Tan et al. (2022), CC BY 4.0; the model is not a finished hearing aid shell. U.S. DoD visual information does not imply or constitute DoD endorsement.
+
+VISUAL SOURCES
+HearingAid ITE.png — Cstokesrees. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/.
+https://commons.wikimedia.org/wiki/File:HearingAid_ITE.png
+Real human ear close-up — Kindel Media. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/video/extreme-close-up-shot-of-a-person-s-ear-7298066/
+Earmold impression during professional training (finished impression shown) — Kara Carrier / U.S. Air Force. Public domain U.S. government work; no DoD endorsement; https://www.dvidshub.net/about/copyright.
+https://www.dvidshub.net/image/8246550/otolaryngology-technologist-program-earmold-impression-demonstration
+Fig. 3b and 3c detail, research control-ear models, crops arranged with original labels — Charmaine Kai Ling Tan, Z.H. Goh, Kenneth Wei De Chua, et al.. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+https://doi.org/10.1016/j.matpr.2022.09.536
+Resin printer and generic printed parts, not hearing aid shells — Erik Mclean. Pexels License https://www.pexels.com/license/.
+https://www.pexels.com/photo/3d-printer-in-close-up-12268465/
+Hearing Aid inside.jpg — Laserlicht. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/.
+https://commons.wikimedia.org/wiki/File:Hearing_Aid_inside.jpg
+Oticon hearing aids receiver in the ear.jpg — ikesters. CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/.
+https://commons.wikimedia.org/wiki/File:Oticon_hearing_aids_receiver_in_the_ear.jpg
+
+FACT SOURCES
+US20050117765A1 custom hearing aid assembly and stereolithography manufacturing: https://patents.google.com/patent/US20050117765A1/en
+CA2412481A1 digitally controlled additive construction of customized in-ear hearing aid shells: https://patents.google.com/patent/CA2412481A1/en
+US20170280260A1 digital hearing device shell production: https://patents.google.com/patent/US20170280260A1/en
+Tan et al. (2022), research study on control-ear scanning and 3D printing, https://doi.org/10.1016/j.matpr.2022.09.536
+WO2005032419A2 shell post-processing: https://patents.google.com/patent/WO2005032419A2/en
+No fitting, impression-taking instructions or DIY device manufacturing instructions.

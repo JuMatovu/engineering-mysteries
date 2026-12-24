@@ -1,0 +1,136 @@
+1
+00:00:00,120 --> 00:00:02,699
+A bicycle pump looks like a metal tube
+
+2
+00:00:02,699 --> 00:00:05,278
+and a handle. But why doesn't each stroke
+
+3
+00:00:05,278 --> 00:00:06,890
+suck the air back out?
+
+4
+00:00:07,222 --> 00:00:10,290
+Here is a cyclist using a real hand
+
+5
+00:00:10,290 --> 00:00:12,590
+pump to inflate a bicycle tire.
+
+6
+00:00:12,923 --> 00:00:15,109
+Inside a conventional single-action pump,
+
+7
+00:00:15,109 --> 00:00:19,045
+a piston moves along the length of a cylinder.
+
+8
+00:00:19,378 --> 00:00:22,691
+A flexible seal helps keep air from simply
+
+9
+00:00:22,691 --> 00:00:25,176
+leaking around the piston during compression.
+
+10
+00:00:25,509 --> 00:00:28,760
+On an intake stroke, the chamber expands and
+
+11
+00:00:28,760 --> 00:00:30,386
+air enters from outside.
+
+12
+00:00:30,719 --> 00:00:34,144
+As the handle moves in the compression direction,
+
+13
+00:00:34,144 --> 00:00:36,712
+the trapped air occupies less volume.
+
+14
+00:00:37,044 --> 00:00:40,198
+Its pressure rises, while the intake path closes
+
+15
+00:00:40,198 --> 00:00:43,351
+so air does not simply escape back outside.
+
+16
+00:00:43,684 --> 00:00:47,166
+The outlet opens when pump pressure exceeds the
+
+17
+00:00:47,166 --> 00:00:49,778
+pressure on the delivery side sufficiently.
+
+18
+00:00:50,110 --> 00:00:53,003
+That allows compressed air to move through the
+
+19
+00:00:53,003 --> 00:00:54,811
+connection and into the tire.
+
+20
+00:00:55,143 --> 00:00:58,395
+A one-way valve prevents the air from escaping
+
+21
+00:00:58,395 --> 00:01:00,834
+back toward the expanding pump chamber.
+
+22
+00:01:01,166 --> 00:01:04,549
+The piston then returns, drawing in another charge
+
+23
+00:01:04,549 --> 00:01:07,931
+of air while the delivery side remains isolated.
+
+24
+00:01:08,263 --> 00:01:11,906
+This repeating cycle moves many small amounts of
+
+25
+00:01:11,906 --> 00:01:14,183
+air in one overall direction.
+
+26
+00:01:14,515 --> 00:01:18,017
+As tire pressure increases, the pump must generate
+
+27
+00:01:18,017 --> 00:01:20,644
+more pressure to deliver additional air.
+
+28
+00:01:20,976 --> 00:01:24,288
+Pump designs vary. Some use a flexible piston
+
+29
+00:01:24,288 --> 00:01:27,599
+seal as an inlet, while double-action pumps can
+
+30
+00:01:27,599 --> 00:01:29,669
+deliver air on both strokes.
+
+31
+00:01:30,001 --> 00:01:34,122
+The basic idea remains positive displacement and controlled
+
+32
+00:01:34,122 --> 00:01:37,728
+one-way flow, powered by the rider's muscles.
+
+33
+00:01:38,060 --> 00:01:41,355
+The piston compresses air, while valves make repeated
+
+34
+00:01:41,355 --> 00:01:44,650
+strokes build pressure instead of undoing each other.
+

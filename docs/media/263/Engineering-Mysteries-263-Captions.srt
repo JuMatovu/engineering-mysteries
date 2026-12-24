@@ -1,0 +1,192 @@
+1
+00:00:00,120 --> 00:00:02,016
+A custom in-ear hearing aid
+has a
+
+2
+00:00:02,016 --> 00:00:04,028
+shell shaped for an individual
+ear.
+
+3
+00:00:04,028 --> 00:00:05,407
+Many are made digitally.
+
+4
+00:00:05,728 --> 00:00:08,471
+The shell accommodates the
+device components and
+
+5
+00:00:08,471 --> 00:00:10,815
+corresponds to the intended
+ear geometry.
+
+6
+00:00:11,136 --> 00:00:13,828
+A professional records the
+shape, commonly through
+
+7
+00:00:13,828 --> 00:00:18,459
+an impression. This training
+impression illustrates
+information manufacturers
+receive.
+
+8
+00:00:18,780 --> 00:00:20,719
+The shape can be digitized
+into a
+
+9
+00:00:20,719 --> 00:00:23,715
+three-dimensional model.
+This research study used a
+
+10
+00:00:23,715 --> 00:00:26,888
+printed control ear to
+evaluate scanning
+technologies.
+
+11
+00:00:27,209 --> 00:00:29,743
+Design software creates a
+shell surface and
+
+12
+00:00:29,743 --> 00:00:32,866
+the interior volume needed
+for electronic components.
+
+13
+00:00:32,866 --> 00:00:35,164
+It is an individually designed
+housing.
+
+14
+00:00:35,486 --> 00:00:37,691
+The digital shell is divided
+into many
+
+15
+00:00:37,691 --> 00:00:40,826
+thin cross-sections. Each
+cross-section corresponds to
+
+16
+00:00:40,826 --> 00:00:42,219
+one layer of the object.
+
+17
+00:00:42,540 --> 00:00:46,461
+One manufacturing approach
+is stereolithography, where
+controlled
+
+18
+00:00:46,461 --> 00:00:49,235
+light selectively hardens a
+liquid resin. This
+
+19
+00:00:49,235 --> 00:00:51,708
+photograph shows a general
+resin printer.
+
+20
+00:00:52,030 --> 00:00:54,243
+The printer builds up
+material layer by
+
+21
+00:00:54,243 --> 00:00:56,967
+layer, reproducing the
+designed shape instead of
+
+22
+00:00:56,967 --> 00:00:58,784
+carving it out of a solid
+block.
+
+23
+00:00:59,105 --> 00:01:01,435
+The printed shell is
+processed and finished
+
+24
+00:01:01,435 --> 00:01:03,982
+according to the specified
+material and product
+
+25
+00:01:03,982 --> 00:01:06,692
+requirements before the
+electronics are assembled.
+
+26
+00:01:07,013 --> 00:01:11,343
+Microphones, processing
+electronics and
+sound-producing
+components perform
+
+27
+00:01:11,343 --> 00:01:13,859
+the hearing aid's electronic
+functions. The
+
+28
+00:01:13,859 --> 00:01:16,082
+shell protects and locates
+components.
+
+29
+00:01:16,403 --> 00:01:18,517
+Not every hearing aid uses
+the same
+
+30
+00:01:18,517 --> 00:01:21,114
+form. Other designs use an
+external housing
+
+31
+00:01:21,114 --> 00:01:23,772
+with a separate receiver or
+custom earpiece.
+
+32
+00:01:24,093 --> 00:01:27,223
+Manufacturers verify the
+finished shell and assembled
+
+33
+00:01:27,223 --> 00:01:32,301
+device against relevant
+specifications, including
+geometry and functional
+performance.
+
+34
+00:01:32,623 --> 00:01:34,267
+The shell can be produced
+from
+
+35
+00:01:34,267 --> 00:01:36,515
+a unique three-dimensional
+digital model.
+
+36
+00:01:36,836 --> 00:01:40,712
+Shape capture, digital
+design, layer-by-layer
+manufacturing and
+
+37
+00:01:40,712 --> 00:01:44,650
+quality control combine to
+create an individually shaped
+device.

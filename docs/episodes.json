@@ -17230,5 +17230,951 @@
     "sha256": "7ab9d57814f375300895020f4e98ea0a206107d5b5b9a98f112790733b67d202",
     "bytes": 22431626,
     "thumbnail": "media/255/Engineering-Mysteries-255-Thumbnail.jpg"
+  },
+  {
+    "number": 256,
+    "title": "How Acetate Eyeglass Frames Are Carved",
+    "description": "Many eyewear frames are cut from cellulose acetate sheet. A genuine image of acetate frame riveting, authentic acetate hinge detail, real finished eyewear and original diagrams reveal milling, contouring, polishing and assembly. Generic eyewear images are not represented as confirmed acetate.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11772430,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Captions.srt",
+        "role": "captions",
+        "size": 3000,
+        "sha256": "cb3801abd8933309d215612de327aa0ead1b8aed5ad966ff8daf881a476d1c1b",
+        "episode": 256,
+        "zip_path": "256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Captions.srt",
+        "url": "media/256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Credits.txt",
+        "role": "credits",
+        "size": 1855,
+        "sha256": "b3b280906ffdbb0996ae7ad13a23b5bf5378a93bb50d0dd494c8743169da1da1",
+        "episode": 256,
+        "zip_path": "256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Credits.txt",
+        "url": "media/256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 245154,
+        "sha256": "634d1f3ee7a6dfe2d0f2d07f70a8f69adeaa1222aabb7ad1926aa5bdb6e21cfb",
+        "episode": 256,
+        "zip_path": "256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Thumbnail.jpg",
+        "url": "media/256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-YouTube.txt",
+        "role": "youtube",
+        "size": 2275,
+        "sha256": "f97a48735bf98c6d2c4c7850e6f9786261bbc4230d82ce80b93d4b3494f8dc4a",
+        "episode": 256,
+        "zip_path": "256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-YouTube.txt",
+        "url": "media/256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved.mp4",
+        "role": "video",
+        "size": 11520146,
+        "sha256": "34eb337f0733190e41c323563f9c509b59c9f8d19a9f41d24d8e4d8fcf3bca54",
+        "episode": 256,
+        "zip_path": "256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved.mp4",
+    "sha256": "34eb337f0733190e41c323563f9c509b59c9f8d19a9f41d24d8e4d8fcf3bca54",
+    "bytes": 11520146,
+    "thumbnail": "media/256/Engineering-Mysteries-256-How-Acetate-Eyeglass-Frames-Are-Carved-Thumbnail.jpg"
+  },
+  {
+    "number": 257,
+    "title": "How Oil Palm Fruits Become Cooking Oil",
+    "description": "Discover how fresh oil palm fruit from Uganda and Nigeria becomes red palm oil, with real African milling footage, distinct fruit-pulp and kernel oils, and balanced environmental context.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 62062064,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-257-Captions.srt",
+        "role": "captions",
+        "size": 2688,
+        "sha256": "93dcf1257e4426f8a371126982dde7cc96ba19cf6c7b3a7cbbfff2630ea678d1",
+        "episode": 257,
+        "zip_path": "257/Engineering-Mysteries-257-Captions.srt",
+        "url": "media/257/Engineering-Mysteries-257-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-257-Credits.txt",
+        "role": "credits",
+        "size": 4289,
+        "sha256": "848aa142829b4235b2ed4c943b6301290183fb8de34753e01a46416ef5c45022",
+        "episode": 257,
+        "zip_path": "257/Engineering-Mysteries-257-Credits.txt",
+        "url": "media/257/Engineering-Mysteries-257-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-257-How-Oil-Palm-Fruits-Become-Cooking-Oil.mp4",
+        "role": "video",
+        "size": 61376674,
+        "sha256": "3cf9d96f6c6384b88dfc7250a60c628e09259ff088106f69bc65aaa275f1a34a",
+        "episode": 257,
+        "zip_path": "257/Engineering-Mysteries-257-How-Oil-Palm-Fruits-Become-Cooking-Oil.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-257-How-Oil-Palm-Fruits-Become-Cooking-Oil.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-257-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 674247,
+        "sha256": "2d309fff6c35e503dc6e7ccf7b2681cf3d21e5cf60e9d028cb75bf50ce7e4f3e",
+        "episode": 257,
+        "zip_path": "257/Engineering-Mysteries-257-Thumbnail.jpg",
+        "url": "media/257/Engineering-Mysteries-257-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-257-YouTube.txt",
+        "role": "youtube",
+        "size": 4166,
+        "sha256": "c37952302c7e081e570c64c2b2d7f7bddb651d701f07c9034b3f4c062d0468d0",
+        "episode": 257,
+        "zip_path": "257/Engineering-Mysteries-257-YouTube.txt",
+        "url": "media/257/Engineering-Mysteries-257-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-257-How-Oil-Palm-Fruits-Become-Cooking-Oil.mp4",
+    "sha256": "3cf9d96f6c6384b88dfc7250a60c628e09259ff088106f69bc65aaa275f1a34a",
+    "bytes": 61376674,
+    "thumbnail": "media/257/Engineering-Mysteries-257-Thumbnail.jpg"
+  },
+  {
+    "number": 258,
+    "title": "How Prescription Eyeglass Lenses Are Ground",
+    "description": "Prescription lens fabrication uses computer-controlled shaping, grinding, polishing and coating for optical precision. Genuine spectacle lens factory exterior, real Ghanaian optical workshop photographs and authentic eyeglasses on a chart accompany original explanatory diagrams. No generic footage is passed off as precision lens surfacing.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11978521,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Captions.srt",
+        "role": "captions",
+        "size": 3185,
+        "sha256": "864150300338ec2531a9e03a9f8529a69f911b50f1139bcbc8cc550a11fca5d6",
+        "episode": 258,
+        "zip_path": "258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Captions.srt",
+        "url": "media/258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Credits.txt",
+        "role": "credits",
+        "size": 1921,
+        "sha256": "3236c2dee1c981530e60ce24f78c270e0ba1a8ccddb59d990d03f6ed0b3a18ab",
+        "episode": 258,
+        "zip_path": "258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Credits.txt",
+        "url": "media/258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 212611,
+        "sha256": "64559155cd22f9ad11e8bbcf918677e972c11dad75ae12f570f8fcf769923246",
+        "episode": 258,
+        "zip_path": "258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Thumbnail.jpg",
+        "url": "media/258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-YouTube.txt",
+        "role": "youtube",
+        "size": 2394,
+        "sha256": "988a267c30759fb11a4bbfd78ddfd4fc73aebee3e429d1bb2375c4a11759c744",
+        "episode": 258,
+        "zip_path": "258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-YouTube.txt",
+        "url": "media/258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground.mp4",
+        "role": "video",
+        "size": 11758410,
+        "sha256": "df2d9e1d1df88d4803aa8264749559cff6ce5aca07f7a5471fd81bda4c0257ae",
+        "episode": 258,
+        "zip_path": "258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground.mp4",
+    "sha256": "df2d9e1d1df88d4803aa8264749559cff6ce5aca07f7a5471fd81bda4c0257ae",
+    "bytes": 11758410,
+    "thumbnail": "media/258/Engineering-Mysteries-258-How-Prescription-Eyeglass-Lenses-Are-Ground-Thumbnail.jpg"
+  },
+  {
+    "number": 259,
+    "title": "Why Does Tap Water Feel Soft and Look White?",
+    "description": "Actual aerator fittings photographed inside and out and authentic aerated water accompany original diagrams showing air entry, water passage and flow rate.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 23521651,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-259-Captions.srt",
+        "role": "captions",
+        "size": 2574,
+        "sha256": "31c298b5d821baa1c253148f13a9f866fbf28a949714981f336abf825bb61b8c",
+        "episode": 259,
+        "zip_path": "259/Engineering-Mysteries-259-Captions.srt",
+        "url": "media/259/Engineering-Mysteries-259-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-259-Credits.txt",
+        "role": "credits",
+        "size": 1717,
+        "sha256": "2eb93910acea3281422503003cb19f734d169a2cb7ed9e696fb53c2a2276ecc6",
+        "episode": 259,
+        "zip_path": "259/Engineering-Mysteries-259-Credits.txt",
+        "url": "media/259/Engineering-Mysteries-259-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-259-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 469125,
+        "sha256": "5d35c44d68f57cb3e03c2a1c0153b881209905f822ad23c53b60718723812ee6",
+        "episode": 259,
+        "zip_path": "259/Engineering-Mysteries-259-Thumbnail.jpg",
+        "url": "media/259/Engineering-Mysteries-259-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-259-Why-a-Faucet-Mixes-Air-Into-Water.mp4",
+        "role": "video",
+        "size": 23046222,
+        "sha256": "4d2c62b9d9ba8a8181b7562facd70884b4418c79d47837b7bd165740d476c755",
+        "episode": 259,
+        "zip_path": "259/Engineering-Mysteries-259-Why-a-Faucet-Mixes-Air-Into-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-259-Why-a-Faucet-Mixes-Air-Into-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-259-YouTube.txt",
+        "role": "youtube",
+        "size": 2013,
+        "sha256": "3902bc97f259b1ff7ad45249809786ec8d04c8e22165027e4c018d11df479234",
+        "episode": 259,
+        "zip_path": "259/Engineering-Mysteries-259-YouTube.txt",
+        "url": "media/259/Engineering-Mysteries-259-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-259-Why-a-Faucet-Mixes-Air-Into-Water.mp4",
+    "sha256": "4d2c62b9d9ba8a8181b7562facd70884b4418c79d47837b7bd165740d476c755",
+    "bytes": 23046222,
+    "thumbnail": "media/259/Engineering-Mysteries-259-Thumbnail.jpg"
+  },
+  {
+    "number": 260,
+    "title": "How Sunflower Seeds Become Golden Oil",
+    "description": "Follow real sunflower cultivation and harvesting footage, Uganda and Tanzania seed preparation, Myanmar oil press imagery, and explanatory oilseed pressing diagrams.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 40934823,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-260-Captions.srt",
+        "role": "captions",
+        "size": 2629,
+        "sha256": "4c926f86861b6e318c38f8916b8d0a6d75d44768d3b30e26c426fce2fdbf5f8e",
+        "episode": 260,
+        "zip_path": "260/Engineering-Mysteries-260-Captions.srt",
+        "url": "media/260/Engineering-Mysteries-260-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-260-Credits.txt",
+        "role": "credits",
+        "size": 3296,
+        "sha256": "9f5aa0c8b1b10d43a137b55aa0a87c32c8e3d4dbd4b5e936079b6f451386cd7b",
+        "episode": 260,
+        "zip_path": "260/Engineering-Mysteries-260-Credits.txt",
+        "url": "media/260/Engineering-Mysteries-260-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-260-How-Sunflower-Seeds-Become-Oil.mp4",
+        "role": "video",
+        "size": 40474283,
+        "sha256": "33831f593edd3406d9fa08e24df98c698a81b65f5ebbe081173594c8705d3561",
+        "episode": 260,
+        "zip_path": "260/Engineering-Mysteries-260-How-Sunflower-Seeds-Become-Oil.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-260-How-Sunflower-Seeds-Become-Oil.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-260-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 451566,
+        "sha256": "91a1077e89d902493355107b2700665f76bd8b9b972ac3405a8d4678bf187647",
+        "episode": 260,
+        "zip_path": "260/Engineering-Mysteries-260-Thumbnail.jpg",
+        "url": "media/260/Engineering-Mysteries-260-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-260-YouTube.txt",
+        "role": "youtube",
+        "size": 3049,
+        "sha256": "edc4b0296e774ccbff513168c10ca90afbe098b25f8ee260912039fbcb300205",
+        "episode": 260,
+        "zip_path": "260/Engineering-Mysteries-260-YouTube.txt",
+        "url": "media/260/Engineering-Mysteries-260-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-260-How-Sunflower-Seeds-Become-Oil.mp4",
+    "sha256": "33831f593edd3406d9fa08e24df98c698a81b65f5ebbe081173594c8705d3561",
+    "bytes": 40474283,
+    "thumbnail": "media/260/Engineering-Mysteries-260-Thumbnail.jpg"
+  },
+  {
+    "number": 261,
+    "title": "How Soft Contact Lenses Are Made in Precision Molds",
+    "description": "Soft contact lenses can be cast from carefully formulated polymers in precision molds. Actual lens photographs, a historical casting machine, licensed contact-lens and laboratory footage, and original diagrams describe commercial molding, curing, hydration, inspection and packaging. Manufacturing overview only; no eye-care or lens-use advice.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 19400922,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-261-Captions.srt",
+        "role": "captions",
+        "size": 3039,
+        "sha256": "8bfe95343d894a9fae869bfa619ac1a60d6ca0462c7301f41c625ca52cccf3ca",
+        "episode": 261,
+        "zip_path": "261/Engineering-Mysteries-261-Captions.srt",
+        "url": "media/261/Engineering-Mysteries-261-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-261-Credits.txt",
+        "role": "credits",
+        "size": 2883,
+        "sha256": "7f8b2942b3858fc7a074fe8c7b8cbbcc11e562ff2a601685a9452b82b4e73348",
+        "episode": 261,
+        "zip_path": "261/Engineering-Mysteries-261-Credits.txt",
+        "url": "media/261/Engineering-Mysteries-261-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-261-How-Soft-Contact-Lenses-Are-Made.mp4",
+        "role": "video",
+        "size": 18763152,
+        "sha256": "2831d46fe583f95bb83f3bbb219b0631f5497d6a7cafc9bfc0468ce64b6bb9b8",
+        "episode": 261,
+        "zip_path": "261/Engineering-Mysteries-261-How-Soft-Contact-Lenses-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-261-How-Soft-Contact-Lenses-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-261-Narration.txt",
+        "role": "narration",
+        "size": 1770,
+        "sha256": "4abee5169c46f16dc8e1bc38b259d1009fdcc2d4064b09cbec5716b969c12fb0",
+        "episode": 261,
+        "zip_path": "261/Engineering-Mysteries-261-Narration.txt",
+        "url": "media/261/Engineering-Mysteries-261-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-261-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 627084,
+        "sha256": "90b9ef14b997ecf85475f1a60a2f9febc15bcfd9eeff80aafab984d5c19e51ab",
+        "episode": 261,
+        "zip_path": "261/Engineering-Mysteries-261-Thumbnail.jpg",
+        "url": "media/261/Engineering-Mysteries-261-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-261-YouTube.txt",
+        "role": "youtube",
+        "size": 2994,
+        "sha256": "e58b9d9e690cd650e096cfdee83493cb7f747585518751f9f4acf95b7848ce05",
+        "episode": 261,
+        "zip_path": "261/Engineering-Mysteries-261-YouTube.txt",
+        "url": "media/261/Engineering-Mysteries-261-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-261-How-Soft-Contact-Lenses-Are-Made.mp4",
+    "sha256": "2831d46fe583f95bb83f3bbb219b0631f5497d6a7cafc9bfc0468ce64b6bb9b8",
+    "bytes": 18763152,
+    "thumbnail": "media/261/Engineering-Mysteries-261-Thumbnail.jpg"
+  },
+  {
+    "number": 262,
+    "title": "How Fresh Olives Become Virgin Olive Oil",
+    "description": "Follow fresh olives from orchard harvest to washing, crushing, mixing, centrifugation and finishing, with genuine olive oil processing photos, licensed harvest footage and industry definitions.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 56135647,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-262-Captions.srt",
+        "role": "captions",
+        "size": 2586,
+        "sha256": "3808e7f9b1c4c6726b4c09cbbb9c934e398033e8934abcb0f01f32f0ee017d4c",
+        "episode": 262,
+        "zip_path": "262/Engineering-Mysteries-262-Captions.srt",
+        "url": "media/262/Engineering-Mysteries-262-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-262-Credits.txt",
+        "role": "credits",
+        "size": 4175,
+        "sha256": "f1e9370011c766f6862467e4117aff5a31e246bbcf9286cb501d958905319af0",
+        "episode": 262,
+        "zip_path": "262/Engineering-Mysteries-262-Credits.txt",
+        "url": "media/262/Engineering-Mysteries-262-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-262-How-Fresh-Olives-Become-Olive-Oil.mp4",
+        "role": "video",
+        "size": 55591064,
+        "sha256": "fe83c225538a571779f5e2abfde7db759facbf16177d4d9349733e76b4ba7e4b",
+        "episode": 262,
+        "zip_path": "262/Engineering-Mysteries-262-How-Fresh-Olives-Become-Olive-Oil.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-262-How-Fresh-Olives-Become-Olive-Oil.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-262-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 533866,
+        "sha256": "c7b0bff71459021a7dd8f481cdc9c71dcd6ca34e7b9ef9f246bbe068f82a8c8b",
+        "episode": 262,
+        "zip_path": "262/Engineering-Mysteries-262-Thumbnail.jpg",
+        "url": "media/262/Engineering-Mysteries-262-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-262-YouTube.txt",
+        "role": "youtube",
+        "size": 3956,
+        "sha256": "64f9d65c9fbcb53b8e7de668bf9e0b0025c9677a51fa70bd1d91afc9af741043",
+        "episode": 262,
+        "zip_path": "262/Engineering-Mysteries-262-YouTube.txt",
+        "url": "media/262/Engineering-Mysteries-262-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-262-How-Fresh-Olives-Become-Olive-Oil.mp4",
+    "sha256": "fe83c225538a571779f5e2abfde7db759facbf16177d4d9349733e76b4ba7e4b",
+    "bytes": 55591064,
+    "thumbnail": "media/262/Engineering-Mysteries-262-Thumbnail.jpg"
+  },
+  {
+    "number": 263,
+    "title": "How Custom Hearing Aid Shells Are 3D Printed",
+    "description": "Many custom in-ear hearing devices have a personalized hollow shell made by digital manufacturing. Actual hearing aid photographs, a documented training impression, a CC BY research ear-model image, a general resin-printing example and original diagrams explain the digital shell workflow. Not a fitting, clinical or device-building tutorial.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 32096399,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-263-Captions.srt",
+        "role": "captions",
+        "size": 3016,
+        "sha256": "9a60b43341b40b3e50e267f3e6071ab084af61cdf179856ce7ba3440bdeb70a5",
+        "episode": 263,
+        "zip_path": "263/Engineering-Mysteries-263-Captions.srt",
+        "url": "media/263/Engineering-Mysteries-263-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-263-Credits.txt",
+        "role": "credits",
+        "size": 3293,
+        "sha256": "f7e5b58080a59a4b26db64213305dcb369e7ce2e2e39e97a93fe4c376f4aac03",
+        "episode": 263,
+        "zip_path": "263/Engineering-Mysteries-263-Credits.txt",
+        "url": "media/263/Engineering-Mysteries-263-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-263-How-Custom-Hearing-Aid-Shells-Are-Made.mp4",
+        "role": "video",
+        "size": 31714608,
+        "sha256": "54f5b20d7c6c876d163a46236d92702df08ea61f11cd7788704dff0a34810d18",
+        "episode": 263,
+        "zip_path": "263/Engineering-Mysteries-263-How-Custom-Hearing-Aid-Shells-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-263-How-Custom-Hearing-Aid-Shells-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-263-Narration.txt",
+        "role": "narration",
+        "size": 1781,
+        "sha256": "c71c0b611412a07068b4dfb8ddb0d67f2ca480445c895c6fe89e1347109b9749",
+        "episode": 263,
+        "zip_path": "263/Engineering-Mysteries-263-Narration.txt",
+        "url": "media/263/Engineering-Mysteries-263-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-263-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 370299,
+        "sha256": "e462121a43b53efaca95fba605f96b0a09890ffdaab5fe0eddb04ce514339633",
+        "episode": 263,
+        "zip_path": "263/Engineering-Mysteries-263-Thumbnail.jpg",
+        "url": "media/263/Engineering-Mysteries-263-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-263-YouTube.txt",
+        "role": "youtube",
+        "size": 3402,
+        "sha256": "1500fb8c4216552c686da327fcd067ebf908e006b9c2c195b1fc58a4533ed508",
+        "episode": 263,
+        "zip_path": "263/Engineering-Mysteries-263-YouTube.txt",
+        "url": "media/263/Engineering-Mysteries-263-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-263-How-Custom-Hearing-Aid-Shells-Are-Made.mp4",
+    "sha256": "54f5b20d7c6c876d163a46236d92702df08ea61f11cd7788704dff0a34810d18",
+    "bytes": 31714608,
+    "thumbnail": "media/263/Engineering-Mysteries-263-Thumbnail.jpg"
+  },
+  {
+    "number": 264,
+    "title": "Why Doesn’t a Bicycle Pump Suck the Air Back Out?",
+    "description": "Real footage of riders using manually operated bicycle pumps and an authentic air-pump photograph accompany conceptual diagrams of the piston, intake path, outlet valve and one-way delivery.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 32574305,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-264-Captions.srt",
+        "role": "captions",
+        "size": 2612,
+        "sha256": "17f50c4d4b7a550c9bdf5d3878814abe6010fa1d8579514dac38b35eed0fb5a9",
+        "episode": 264,
+        "zip_path": "264/Engineering-Mysteries-264-Captions.srt",
+        "url": "media/264/Engineering-Mysteries-264-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-264-Credits.txt",
+        "role": "credits",
+        "size": 1385,
+        "sha256": "a36d37c40b7c824308f4897a6f5402dea9056ff62410422038c6e9159dc38c5a",
+        "episode": 264,
+        "zip_path": "264/Engineering-Mysteries-264-Credits.txt",
+        "url": "media/264/Engineering-Mysteries-264-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-264-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 425084,
+        "sha256": "cdaf697707d8be9290540e3ccc1d5fd3069fb2c0c788770732677cee83307e80",
+        "episode": 264,
+        "zip_path": "264/Engineering-Mysteries-264-Thumbnail.jpg",
+        "url": "media/264/Engineering-Mysteries-264-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-264-Why-a-Bicycle-Pump-Does-Not-Suck-Air-Back.mp4",
+        "role": "video",
+        "size": 32143501,
+        "sha256": "e076ef0fa1eb278dc0bf06b7ce188d9513acdfacdd69949e609ccab2f267077e",
+        "episode": 264,
+        "zip_path": "264/Engineering-Mysteries-264-Why-a-Bicycle-Pump-Does-Not-Suck-Air-Back.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-264-Why-a-Bicycle-Pump-Does-Not-Suck-Air-Back.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-264-YouTube.txt",
+        "role": "youtube",
+        "size": 1723,
+        "sha256": "47f6a0234b69b4c7e5d88eaaba29448fcb91188704be28bec7f9f9ff14872e97",
+        "episode": 264,
+        "zip_path": "264/Engineering-Mysteries-264-YouTube.txt",
+        "url": "media/264/Engineering-Mysteries-264-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-264-Why-a-Bicycle-Pump-Does-Not-Suck-Air-Back.mp4",
+    "sha256": "e076ef0fa1eb278dc0bf06b7ce188d9513acdfacdd69949e609ccab2f267077e",
+    "bytes": 32143501,
+    "thumbnail": "media/264/Engineering-Mysteries-264-Thumbnail.jpg"
+  },
+  {
+    "number": 265,
+    "title": "How a Prosthetic Leg Socket Is Shaped Around a Custom Mold",
+    "description": "A prosthetic socket is the individually shaped interface connecting the wearer to a prosthesis. Genuine workshop footage and photographs, plus original diagrams, show commercial test socket forming, finishing and definitive composite fabrication. Manufacturing overview only, not a fitting or prosthesis-building guide.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 35831295,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-265-Captions.srt",
+        "role": "captions",
+        "size": 2972,
+        "sha256": "99f38c3bb5df62b28bd8f9b93fc2dfe17360eb4ed8b77abbc5c085dbd67ee948",
+        "episode": 265,
+        "zip_path": "265/Engineering-Mysteries-265-Captions.srt",
+        "url": "media/265/Engineering-Mysteries-265-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-265-Credits.txt",
+        "role": "credits",
+        "size": 2758,
+        "sha256": "75db0e1ba42ece25116938896e7a9b6990892b7400db1a12ca76d054f8afb7b0",
+        "episode": 265,
+        "zip_path": "265/Engineering-Mysteries-265-Credits.txt",
+        "url": "media/265/Engineering-Mysteries-265-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-265-How-Prosthetic-Leg-Sockets-Are-Made.mp4",
+        "role": "video",
+        "size": 35073647,
+        "sha256": "bb8c52a87f769805fa39971fced247dad52b98365783bd85ae648e56f65608a5",
+        "episode": 265,
+        "zip_path": "265/Engineering-Mysteries-265-How-Prosthetic-Leg-Sockets-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-265-How-Prosthetic-Leg-Sockets-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-265-Narration.txt",
+        "role": "narration",
+        "size": 1669,
+        "sha256": "d9eda4103d0d84f7db75f83ad56eca526d60099a027ca5918110a489cae0337e",
+        "episode": 265,
+        "zip_path": "265/Engineering-Mysteries-265-Narration.txt",
+        "url": "media/265/Engineering-Mysteries-265-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-265-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 747405,
+        "sha256": "56cb5e7443c0a6e5210b01a89240cbf91881384432ae3b8bab4af9e55e4dde85",
+        "episode": 265,
+        "zip_path": "265/Engineering-Mysteries-265-Thumbnail.jpg",
+        "url": "media/265/Engineering-Mysteries-265-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-265-YouTube.txt",
+        "role": "youtube",
+        "size": 2844,
+        "sha256": "391b960d40bb637c8cbd6d7365429822dd0c6e8c350042e86a0b5d8af4626222",
+        "episode": 265,
+        "zip_path": "265/Engineering-Mysteries-265-YouTube.txt",
+        "url": "media/265/Engineering-Mysteries-265-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-265-How-Prosthetic-Leg-Sockets-Are-Made.mp4",
+    "sha256": "bb8c52a87f769805fa39971fced247dad52b98365783bd85ae648e56f65608a5",
+    "bytes": 35073647,
+    "thumbnail": "media/265/Engineering-Mysteries-265-Thumbnail.jpg"
+  },
+  {
+    "number": 266,
+    "title": "How Tiny Sesame Seeds Become Sesame Oil",
+    "description": "See genuine sesame farming and capsules, seeds in Kampala, traditional Sudanese camel-powered and Myanmar bullock-powered mills, press cake and diagrams for modern processing.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 29030922,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-266-Captions.srt",
+        "role": "captions",
+        "size": 2451,
+        "sha256": "f378e272a3d9e39c5e0b55d1b5c9510595f7b2a5a19fa83ad185dee3a29ea709",
+        "episode": 266,
+        "zip_path": "266/Engineering-Mysteries-266-Captions.srt",
+        "url": "media/266/Engineering-Mysteries-266-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-266-Credits.txt",
+        "role": "credits",
+        "size": 4670,
+        "sha256": "7f786b91a3aef57e83ff7217e2638b6968cf1249cbfc44e77133da6cf1b81cb9",
+        "episode": 266,
+        "zip_path": "266/Engineering-Mysteries-266-Credits.txt",
+        "url": "media/266/Engineering-Mysteries-266-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-266-How-Tiny-Sesame-Seeds-Become-Oil.mp4",
+        "role": "video",
+        "size": 28610573,
+        "sha256": "04554324bc90e71c443f7f7c2943f01a3a72d9b5f77f3dbd26d0ed31b282145f",
+        "episode": 266,
+        "zip_path": "266/Engineering-Mysteries-266-How-Tiny-Sesame-Seeds-Become-Oil.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-266-How-Tiny-Sesame-Seeds-Become-Oil.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-266-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 408795,
+        "sha256": "f201bbd6ccd4a3007a8619c8c12d5b41b987bd21bc30b9d0ff3e35c5f9e173ab",
+        "episode": 266,
+        "zip_path": "266/Engineering-Mysteries-266-Thumbnail.jpg",
+        "url": "media/266/Engineering-Mysteries-266-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-266-YouTube.txt",
+        "role": "youtube",
+        "size": 4433,
+        "sha256": "0c139b200d0db4faf30beaeaf2630554b7df644a82b0ccd303da5e31557eb8b6",
+        "episode": 266,
+        "zip_path": "266/Engineering-Mysteries-266-YouTube.txt",
+        "url": "media/266/Engineering-Mysteries-266-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-266-How-Tiny-Sesame-Seeds-Become-Oil.mp4",
+    "sha256": "04554324bc90e71c443f7f7c2943f01a3a72d9b5f77f3dbd26d0ed31b282145f",
+    "bytes": 28610573,
+    "thumbnail": "media/266/Engineering-Mysteries-266-Thumbnail.jpg"
+  },
+  {
+    "number": 267,
+    "title": "How Ceramic Dental Crowns Are Designed and Milled",
+    "description": "Ceramic dental crowns may be made through digital design and computer-controlled milling. Genuine dental laboratory photographs and footage, plus original diagrams, show the design, ceramic blank, milling, material-dependent firing, finishing and inspection. Manufacturing overview only, not dental treatment or fitting advice.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 23971833,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-267-Captions.srt",
+        "role": "captions",
+        "size": 3052,
+        "sha256": "f3fa4df18e10d1b8d75dfc43fa4f8441d96e20c279a3da926954863b66962915",
+        "episode": 267,
+        "zip_path": "267/Engineering-Mysteries-267-Captions.srt",
+        "url": "media/267/Engineering-Mysteries-267-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-267-Credits.txt",
+        "role": "credits",
+        "size": 3997,
+        "sha256": "67ac85a5ddd947930cfa0fd37be10b4e7890bc07221d747d0914db49476d2c75",
+        "episode": 267,
+        "zip_path": "267/Engineering-Mysteries-267-Credits.txt",
+        "url": "media/267/Engineering-Mysteries-267-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-267-How-Ceramic-Dental-Crowns-Are-Made.mp4",
+        "role": "video",
+        "size": 23527283,
+        "sha256": "cd0309d6f9a857acab264bc9a07eb46b65dad2bbc6798c38c92f2f3e566ed0cb",
+        "episode": 267,
+        "zip_path": "267/Engineering-Mysteries-267-How-Ceramic-Dental-Crowns-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-267-How-Ceramic-Dental-Crowns-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-267-Narration.txt",
+        "role": "narration",
+        "size": 1783,
+        "sha256": "1553aa4be538d36f5e0add7afa7f4acb9fbe93d00462b14afbbc5aef54ce976b",
+        "episode": 267,
+        "zip_path": "267/Engineering-Mysteries-267-Narration.txt",
+        "url": "media/267/Engineering-Mysteries-267-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-267-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 431627,
+        "sha256": "d05e9d76c9ae4d075cf40bf8f0181bf336eb63a5e1e5532946aba4ea980fb780",
+        "episode": 267,
+        "zip_path": "267/Engineering-Mysteries-267-Thumbnail.jpg",
+        "url": "media/267/Engineering-Mysteries-267-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-267-YouTube.txt",
+        "role": "youtube",
+        "size": 4091,
+        "sha256": "345e3d0b2cd4447a5c391a7d5095e6222810ed644ccc0dde43dd3b29b144e4b2",
+        "episode": 267,
+        "zip_path": "267/Engineering-Mysteries-267-YouTube.txt",
+        "url": "media/267/Engineering-Mysteries-267-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-267-How-Ceramic-Dental-Crowns-Are-Made.mp4",
+    "sha256": "cd0309d6f9a857acab264bc9a07eb46b65dad2bbc6798c38c92f2f3e566ed0cb",
+    "bytes": 23527283,
+    "thumbnail": "media/267/Engineering-Mysteries-267-Thumbnail.jpg"
+  },
+  {
+    "number": 268,
+    "title": "Why Do Bicycle Wheels Keep Turning When You Stop Pedaling?",
+    "description": "A genuine overrunning-clutch demonstration and real disassembled freewheel and cassette photographs illustrate the one-way drive mechanism. Original conceptual diagrams distinguish pawl designs and alternate clutches.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 41818462,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-268-Captions.srt",
+        "role": "captions",
+        "size": 2662,
+        "sha256": "4f0ac8a5f547b9307cd27457874bfe34c7aa58e20f5bf292fe87bb68625811d8",
+        "episode": 268,
+        "zip_path": "268/Engineering-Mysteries-268-Captions.srt",
+        "url": "media/268/Engineering-Mysteries-268-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-268-Credits.txt",
+        "role": "credits",
+        "size": 1807,
+        "sha256": "ec7ccbd62ff7c62cf57685d500d831b47cb956d16b7272936ff300b2f8ca5d45",
+        "episode": 268,
+        "zip_path": "268/Engineering-Mysteries-268-Credits.txt",
+        "url": "media/268/Engineering-Mysteries-268-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-268-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 422259,
+        "sha256": "cafa1cd029ccbacdded0a9e36b5d04bf38f167011bc38881ccbdc889beef11f6",
+        "episode": 268,
+        "zip_path": "268/Engineering-Mysteries-268-Thumbnail.jpg",
+        "url": "media/268/Engineering-Mysteries-268-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-268-Why-Bicycle-Wheels-Keep-Rolling-Without-Pedaling.mp4",
+        "role": "video",
+        "size": 41389555,
+        "sha256": "864e0be728eb2d46fbf2c22c15fa3130a3e90b90fe73263c32701a7cbb69015e",
+        "episode": 268,
+        "zip_path": "268/Engineering-Mysteries-268-Why-Bicycle-Wheels-Keep-Rolling-Without-Pedaling.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-268-Why-Bicycle-Wheels-Keep-Rolling-Without-Pedaling.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-268-YouTube.txt",
+        "role": "youtube",
+        "size": 2179,
+        "sha256": "cf96473d7a5893f1a249db26049badc209647540caf2c4bbacc114727c25cc42",
+        "episode": 268,
+        "zip_path": "268/Engineering-Mysteries-268-YouTube.txt",
+        "url": "media/268/Engineering-Mysteries-268-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-268-Why-Bicycle-Wheels-Keep-Rolling-Without-Pedaling.mp4",
+    "sha256": "864e0be728eb2d46fbf2c22c15fa3130a3e90b90fe73263c32701a7cbb69015e",
+    "bytes": 41389555,
+    "thumbnail": "media/268/Engineering-Mysteries-268-Thumbnail.jpg"
+  },
+  {
+    "number": 269,
+    "title": "How Cocoa Beans Develop Chocolate Flavour Before Roasting",
+    "description": "See how fresh cacao pods yield pale wet beans that are fermented, dried, sorted and bagged before chocolate factory roasting. Authentic farm photographs and cocoa footage with primary ICCO sources.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 31263391,
+    "archive": "engineering-mysteries-archive-27",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-269-Captions.srt",
+        "role": "captions",
+        "size": 2500,
+        "sha256": "80acb8a4ec6ed46e4928b03ff4e80f493db7f197ee98fa1b47cc7819fd0bd419",
+        "episode": 269,
+        "zip_path": "269/Engineering-Mysteries-269-Captions.srt",
+        "url": "media/269/Engineering-Mysteries-269-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-269-Credits.txt",
+        "role": "credits",
+        "size": 3647,
+        "sha256": "a7d3250e098417da077cf6766e451ccb27df3b85b029c4e71a56cb749eec0727",
+        "episode": 269,
+        "zip_path": "269/Engineering-Mysteries-269-Credits.txt",
+        "url": "media/269/Engineering-Mysteries-269-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-269-How-Cocoa-Beans-Develop-Flavour.mp4",
+        "role": "video",
+        "size": 30538445,
+        "sha256": "7ec9f51edbf11443d8f115a2fe745ec407df411e2bc48574d06a1ed0540efa6a",
+        "episode": 269,
+        "zip_path": "269/Engineering-Mysteries-269-How-Cocoa-Beans-Develop-Flavour.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-269-How-Cocoa-Beans-Develop-Flavour.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-269-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 715367,
+        "sha256": "fba58a8b84805a408ecf58e51d8f25753736c0900da263d66b89bb24043eda91",
+        "episode": 269,
+        "zip_path": "269/Engineering-Mysteries-269-Thumbnail.jpg",
+        "url": "media/269/Engineering-Mysteries-269-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-269-YouTube.txt",
+        "role": "youtube",
+        "size": 3432,
+        "sha256": "8f99d232c5fe3352c98849a5d28a7f45bde878e9492158b54c753f5f3fe4d93f",
+        "episode": 269,
+        "zip_path": "269/Engineering-Mysteries-269-YouTube.txt",
+        "url": "media/269/Engineering-Mysteries-269-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-27/releases/download/archive-v1/Engineering-Mysteries-269-How-Cocoa-Beans-Develop-Flavour.mp4",
+    "sha256": "7ec9f51edbf11443d8f115a2fe745ec407df411e2bc48574d06a1ed0540efa6a",
+    "bytes": 30538445,
+    "thumbnail": "media/269/Engineering-Mysteries-269-Thumbnail.jpg"
   }
 ]

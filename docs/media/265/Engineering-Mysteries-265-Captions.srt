@@ -1,0 +1,192 @@
+1
+00:00:00,120 --> 00:00:02,911
+A prosthetic leg has several
+components, but
+
+2
+00:00:02,911 --> 00:00:05,766
+its most individual part is
+often the socket.
+
+3
+00:00:06,086 --> 00:00:09,212
+Trained professionals design
+the socket geometry for
+
+4
+00:00:09,212 --> 00:00:11,436
+the person's needs, rather
+than using
+
+5
+00:00:11,436 --> 00:00:12,999
+a standard one-size shape.
+
+6
+00:00:13,320 --> 00:00:15,577
+A representation of the limb
+is used
+
+7
+00:00:15,577 --> 00:00:17,582
+to develop a positive model,
+the
+
+8
+00:00:17,582 --> 00:00:19,525
+form for a conventional
+socket.
+
+9
+00:00:19,846 --> 00:00:21,782
+A common test socket is
+made from
+
+10
+00:00:21,782 --> 00:00:24,188
+a thermoplastic sheet. In the
+workshop it
+
+11
+00:00:24,188 --> 00:00:26,946
+is softened before being
+shaped over the model.
+
+12
+00:00:27,267 --> 00:00:30,503
+Vacuum forming helps the
+softened material conform
+
+13
+00:00:30,503 --> 00:00:32,833
+to the model. As the material
+cools,
+
+14
+00:00:32,833 --> 00:00:34,515
+the new shape is retained.
+
+15
+00:00:34,836 --> 00:00:38,252
+Technicians use specialized
+equipment to trim formed
+
+16
+00:00:38,252 --> 00:00:40,813
+sockets. The precise process
+depends on
+
+17
+00:00:40,813 --> 00:00:42,455
+the design and materials.
+
+18
+00:00:42,776 --> 00:00:44,920
+Once the material sets, the
+test socket
+
+19
+00:00:44,920 --> 00:00:48,164
+can be separated from the
+mold and professionally
+finished.
+
+20
+00:00:48,485 --> 00:00:51,339
+A test socket allows
+professionals to evaluate
+
+21
+00:00:51,339 --> 00:00:54,379
+the proposed form before
+producing the definitive
+
+22
+00:00:54,379 --> 00:00:57,730
+device. This is an important
+manufacturing checkpoint.
+
+23
+00:00:58,051 --> 00:01:01,375
+A definitive socket may use
+reinforced composite
+
+24
+00:01:01,375 --> 00:01:04,423
+materials such as carbon
+fiber or fiberglass
+
+25
+00:01:04,423 --> 00:01:06,362
+within a cured resin matrix.
+
+26
+00:01:06,682 --> 00:01:09,872
+A lamination process
+combines reinforcement and
+resin
+
+27
+00:01:09,872 --> 00:01:12,099
+around the model, giving the
+finished
+
+28
+00:01:12,099 --> 00:01:14,566
+shell its intended structural
+properties.
+
+29
+00:01:14,887 --> 00:01:17,705
+The technician separates the
+formed shell from
+
+30
+00:01:17,705 --> 00:01:20,462
+its model and finishes the
+part. Professional
+
+31
+00:01:20,462 --> 00:01:23,035
+verification remains essential
+before use.
+
+32
+00:01:23,356 --> 00:01:26,398
+Some manufacturers also
+use digital scanning and
+
+33
+00:01:26,398 --> 00:01:30,961
+specialized additive
+manufacturing methods for
+custom socket production.
+
+34
+00:01:31,281 --> 00:01:33,434
+The socket is one component
+of the
+
+35
+00:01:33,434 --> 00:01:35,968
+prosthesis, working with the
+other parts
+
+36
+00:01:35,968 --> 00:01:37,488
+as a coordinated system.
+
+37
+00:01:37,808 --> 00:01:39,755
+The result is not simply a
+shaped
+
+38
+00:01:39,755 --> 00:01:42,114
+piece of plastic. It is a
+professionally
+
+39
+00:01:42,114 --> 00:01:44,650
+designed interface for a
+particular wearer.

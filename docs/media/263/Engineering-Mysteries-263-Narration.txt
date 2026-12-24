@@ -1,0 +1,27 @@
+A custom in-ear hearing aid has a shell shaped for an individual ear. Many are made digitally.
+
+The shell accommodates the device components and corresponds to the intended ear geometry.
+
+A professional records the shape, commonly through an impression. This training impression illustrates information manufacturers receive.
+
+The shape can be digitized into a three-dimensional model. This research study used a printed control ear to evaluate scanning technologies.
+
+Design software creates a shell surface and the interior volume needed for electronic components. It is an individually designed housing.
+
+The digital shell is divided into many thin cross-sections. Each cross-section corresponds to one layer of the object.
+
+One manufacturing approach is stereolithography, where controlled light selectively hardens a liquid resin. This photograph shows a general resin printer.
+
+The printer builds up material layer by layer, reproducing the designed shape instead of carving it out of a solid block.
+
+The printed shell is processed and finished according to the specified material and product requirements before the electronics are assembled.
+
+Microphones, processing electronics and sound-producing components perform the hearing aid's electronic functions. The shell protects and locates components.
+
+Not every hearing aid uses the same form. Other designs use an external housing with a separate receiver or custom earpiece.
+
+Manufacturers verify the finished shell and assembled device against relevant specifications, including geometry and functional performance.
+
+The shell can be produced from a unique three-dimensional digital model.
+
+Shape capture, digital design, layer-by-layer manufacturing and quality control combine to create an individually shaped device.

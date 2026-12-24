@@ -1,0 +1,193 @@
+1
+00:00:00,120 --> 00:00:02,429
+A soft contact lens is
+remarkably thin,
+
+2
+00:00:02,429 --> 00:00:04,915
+transparent and curved. How
+does a factory
+
+3
+00:00:04,915 --> 00:00:07,402
+manufacture such a delicate
+optical shape?
+
+4
+00:00:07,723 --> 00:00:10,607
+Soft lenses use carefully
+formulated polymers. Many
+
+5
+00:00:10,607 --> 00:00:12,925
+have a hydrogel structure
+that can absorb
+
+6
+00:00:12,925 --> 00:00:15,187
+water while maintaining a
+defined shape.
+
+7
+00:00:15,508 --> 00:00:18,131
+Early soft contact lenses
+were famously made
+
+8
+00:00:18,131 --> 00:00:21,648
+using a centrifugal casting
+technique. Modern
+manufacturers
+
+9
+00:00:21,648 --> 00:00:23,675
+also use high-volume cast
+molding.
+
+10
+00:00:23,996 --> 00:00:26,503
+In cast molding, two
+precision mold surfaces
+
+11
+00:00:26,503 --> 00:00:29,066
+define the front and back
+shapes of the lens.
+
+12
+00:00:29,388 --> 00:00:31,925
+A measured amount of
+lens-forming material is
+
+13
+00:00:31,925 --> 00:00:34,632
+dispensed into one mold.
+This general laboratory
+
+14
+00:00:34,632 --> 00:00:37,225
+clip illustrates controlled
+liquid dispensing.
+
+15
+00:00:37,547 --> 00:00:39,978
+The other mold closes
+against it, forming
+
+16
+00:00:39,978 --> 00:00:41,816
+a very thin curved cavity.
+That
+
+17
+00:00:41,816 --> 00:00:43,892
+space determines the lens
+geometry.
+
+18
+00:00:44,213 --> 00:00:47,477
+Controlled light or heat can
+initiate polymerization.
+
+19
+00:00:47,477 --> 00:00:49,632
+The liquid material becomes
+a solid
+
+20
+00:00:49,632 --> 00:00:51,110
+network inside the mold.
+
+21
+00:00:51,431 --> 00:00:54,005
+After curing and release,
+many soft lenses
+
+22
+00:00:54,005 --> 00:00:57,191
+undergo hydration. Water
+enters the polymer network,
+
+23
+00:00:57,191 --> 00:00:59,643
+changing its dimensions and
+flexibility.
+
+24
+00:00:59,964 --> 00:01:02,815
+The finished hydrated lens
+retains the carefully
+
+25
+00:01:02,815 --> 00:01:06,259
+designed optical surfaces
+despite being soft and
+flexible.
+
+26
+00:01:06,580 --> 00:01:09,102
+Factories inspect the lenses
+for defects and
+
+27
+00:01:09,102 --> 00:01:13,342
+verify optical and geometric
+characteristics against their
+specifications.
+
+28
+00:01:13,663 --> 00:01:16,342
+Many disposable lenses are
+placed in individual
+
+29
+00:01:16,342 --> 00:01:19,022
+blisters with a suitable
+packaging solution and
+
+30
+00:01:19,022 --> 00:01:21,816
+sealed under controlled
+manufacturing conditions.
+
+31
+00:01:22,137 --> 00:01:25,496
+The packaged product
+undergoes validated
+sterilization and
+
+32
+00:01:25,496 --> 00:01:27,871
+quality checks appropriate to
+its design,
+
+33
+00:01:27,871 --> 00:01:29,724
+before release for
+distribution.
+
+34
+00:01:30,046 --> 00:01:32,962
+This small package contains
+a precisely manufactured
+
+35
+00:01:32,962 --> 00:01:35,486
+lens, even though the
+finished material looks
+
+36
+00:01:35,486 --> 00:01:37,056
+almost like a drop of water.
+
+37
+00:01:37,377 --> 00:01:40,984
+Molding, polymerization,
+hydration and inspection
+transform a
+
+38
+00:01:40,984 --> 00:01:44,650
+carefully controlled material
+into a delicate optical
+product.
