@@ -1,0 +1,221 @@
+1
+00:00:00,120 --> 00:00:02,632
+A liquid thermometer
+needs no batteries.
+
+2
+00:00:02,632 --> 00:00:04,395
+Its secret is a glass hole
+
+3
+00:00:04,395 --> 00:00:05,998
+almost too small to see.
+
+4
+00:00:06,321 --> 00:00:08,140
+Inside the stem
+lies a narrow
+
+5
+00:00:08,140 --> 00:00:10,464
+capillary channel,
+connected to a small
+
+6
+00:00:10,464 --> 00:00:12,384
+fluid reservoir
+called the bulb.
+
+7
+00:00:12,706 --> 00:00:15,177
+Glass makers control
+drawing conditions,
+
+8
+00:00:15,177 --> 00:00:17,808
+keeping the tiny inside
+passage consistent
+
+9
+00:00:17,808 --> 00:00:18,936
+along its length.
+
+10
+00:00:19,258 --> 00:00:21,485
+Corning's Little
+Joe tower was built
+
+11
+00:00:21,485 --> 00:00:23,866
+in nineteen twelve
+specifically to make
+
+12
+00:00:23,866 --> 00:00:26,041
+long sections of
+thermometer tubing.
+
+13
+00:00:26,363 --> 00:00:28,730
+The historic vertical
+drawing method pulled
+
+14
+00:00:28,730 --> 00:00:30,623
+up hot glass,
+which cooled before
+
+15
+00:00:30,623 --> 00:00:32,422
+being cut into
+suitable lengths.
+
+16
+00:00:32,745 --> 00:00:35,231
+Ordinary laboratory
+capillary tubes show how
+
+17
+00:00:35,231 --> 00:00:36,840
+fine these channels can be,
+
+18
+00:00:36,840 --> 00:00:39,034
+although they serve
+different purposes.
+
+19
+00:00:39,357 --> 00:00:41,499
+A thermometer has
+a specially formed
+
+20
+00:00:41,499 --> 00:00:43,991
+bulb, seamlessly
+connected to its capillary
+
+21
+00:00:43,991 --> 00:00:46,333
+and carefully shaped
+during glassworking.
+
+22
+00:00:46,655 --> 00:00:49,267
+Organic liquid
+thermometers use a suitable
+
+23
+00:00:49,267 --> 00:00:52,144
+expanding fluid. Some
+contain coloured alcohol,
+
+24
+00:00:52,144 --> 00:00:54,223
+making the column
+easier to see.
+
+25
+00:00:54,545 --> 00:00:56,841
+The glass envelope
+encloses the liquid,
+
+26
+00:00:56,841 --> 00:00:58,888
+leaving space above
+the column for
+
+27
+00:00:58,888 --> 00:01:00,185
+the temperature range.
+
+28
+00:01:00,508 --> 00:01:01,675
+When the bulb warms,
+
+29
+00:01:01,675 --> 00:01:03,589
+the liquid expands
+relative to the
+
+30
+00:01:03,589 --> 00:01:05,970
+glass and advances into
+the narrow channel.
+
+31
+00:01:06,293 --> 00:01:07,958
+A narrow bore turns a very
+
+32
+00:01:07,958 --> 00:01:09,774
+small change in
+volume into a
+
+33
+00:01:09,774 --> 00:01:11,691
+visible movement
+along the stem.
+
+34
+00:01:12,013 --> 00:01:14,323
+When temperature falls,
+the liquid contracts
+
+35
+00:01:14,323 --> 00:01:16,270
+again, making its
+visible level move
+
+36
+00:01:16,270 --> 00:01:17,492
+back down the channel.
+
+37
+00:01:17,815 --> 00:01:20,571
+Calibration compares the
+finished instrument with
+
+38
+00:01:20,571 --> 00:01:23,967
+a reference thermometer at
+carefully controlled temperatures.
+
+39
+00:01:24,290 --> 00:01:27,461
+Scale divisions correspond
+to measured temperature.
+
+40
+00:01:27,461 --> 00:01:29,812
+Accurate readings
+also depend on the
+
+41
+00:01:29,812 --> 00:01:31,671
+intended immersion
+conditions.
+
+42
+00:01:31,994 --> 00:01:34,755
+Inspectors check for
+separated liquid columns,
+
+43
+00:01:34,755 --> 00:01:37,204
+glass defects and
+incorrect scale marks.
+
+44
+00:01:37,526 --> 00:01:39,722
+Every tiny red
+line movement comes
+
+45
+00:01:39,722 --> 00:01:41,972
+from expansion,
+amplified by one of
+
+46
+00:01:41,972 --> 00:01:44,649
+the smallest passages
+in glass engineering.

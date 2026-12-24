@@ -1,0 +1,132 @@
+1
+00:00:00,120 --> 00:00:02,987
+A car tire contains pressurized air for weeks
+
+2
+00:00:02,987 --> 00:00:06,930
+or months. How can a tiny valve keep it from escaping?
+
+3
+00:00:07,250 --> 00:00:09,623
+The short stem sticking out of the wheel
+
+4
+00:00:09,623 --> 00:00:11,403
+is a passage into the tire,
+
+5
+00:00:11,403 --> 00:00:13,776
+but it is not normally an open hole.
+
+6
+00:00:14,096 --> 00:00:17,747
+Inside a typical Schrader valve is a remarkably
+
+7
+00:00:17,747 --> 00:00:19,572
+small spring-actuated valve core.
+
+8
+00:00:19,892 --> 00:00:22,876
+This authentic photograph shows the core and the
+
+9
+00:00:22,876 --> 00:00:24,741
+tiny pin at its center.
+
+10
+00:00:25,061 --> 00:00:28,178
+The moving seal sits against a sealing surface
+
+11
+00:00:28,178 --> 00:00:30,906
+inside the valve, blocking the air passage.
+
+12
+00:00:31,226 --> 00:00:34,477
+The spring and pressure from inside the tire
+
+13
+00:00:34,477 --> 00:00:38,135
+help keep that sealing surface closed under normal conditions.
+
+14
+00:00:38,455 --> 00:00:42,063
+When inflation equipment connects, its fitting can actuate
+
+15
+00:00:42,063 --> 00:00:44,318
+the central pin, permitting airflow.
+
+16
+00:00:44,638 --> 00:00:47,516
+Air can enter the tire when the pressure
+
+17
+00:00:47,516 --> 00:00:50,035
+on the supply side is sufficiently high.
+
+18
+00:00:50,355 --> 00:00:52,131
+When the fitting is removed,
+
+19
+00:00:52,131 --> 00:00:54,972
+the valve core returns to its closed position.
+
+20
+00:00:55,292 --> 00:00:58,203
+The rubber or metal valve stem also creates
+
+21
+00:00:58,203 --> 00:01:00,750
+a sealed connection through the wheel rim.
+
+22
+00:01:01,070 --> 00:01:04,188
+The core includes a separate seal against the
+
+23
+00:01:04,188 --> 00:01:08,476
+surrounding housing, so air does not simply leak around the outside.
+
+24
+00:01:08,796 --> 00:01:11,957
+The cap helps protect the valve from dirt
+
+25
+00:01:11,957 --> 00:01:15,514
+and moisture. The core is the main pressure-retaining closure.
+
+26
+00:01:15,834 --> 00:01:19,550
+Different valve attachments and stem designs suit different
+
+27
+00:01:19,550 --> 00:01:23,266
+kinds of wheels, tires and pressure monitoring systems.
+
+28
+00:01:23,586 --> 00:01:27,087
+This actual footage shows a tire pressure gauge
+
+29
+00:01:27,087 --> 00:01:31,900
+connected to a valve. The same passage supports inflation and measurement.
+
+30
+00:01:32,220 --> 00:01:36,111
+Even an apparently simple wheel depends on multiple
+
+31
+00:01:36,111 --> 00:01:38,056
+carefully designed sealing surfaces.
+
+32
+00:01:38,376 --> 00:01:41,328
+The little stem is a gateway for air,
+
+33
+00:01:41,328 --> 00:01:44,650
+but its spring-loaded core normally keeps that gateway closed.
+

@@ -1,0 +1,124 @@
+1
+00:00:00,120 --> 00:00:02,785
+Pull a seat belt gently and it moves
+
+2
+00:00:02,785 --> 00:00:04,784
+out smoothly. During a sudden pull,
+
+3
+00:00:04,784 --> 00:00:06,450
+it may lock almost instantly.
+
+4
+00:00:06,771 --> 00:00:10,422
+That behavior comes from a safety mechanism called
+
+5
+00:00:10,422 --> 00:00:14,531
+an emergency-locking retractor, hidden behind the vehicle's interior trim.
+
+6
+00:00:14,851 --> 00:00:18,308
+These genuine photographs show the small spool and
+
+7
+00:00:18,308 --> 00:00:21,332
+mechanisms of real vehicle seat belt retractors.
+
+8
+00:00:21,653 --> 00:00:24,836
+During normal movement, the belt unwinds from its spool.
+
+9
+00:00:24,836 --> 00:00:26,958
+A spring helps take up slack.
+
+10
+00:00:27,278 --> 00:00:31,897
+That lets a properly belted occupant move comfortably while remaining restrained.
+
+11
+00:00:32,217 --> 00:00:37,087
+Some designs respond to rapid acceleration of the belt webbing itself.
+
+12
+00:00:37,408 --> 00:00:40,670
+A small inertia-sensitive part cannot immediately follow the
+
+13
+00:00:40,670 --> 00:00:43,525
+rapid change in motion of the reel.
+
+14
+00:00:43,846 --> 00:00:46,331
+Its movement triggers a locking mechanism,
+
+15
+00:00:46,331 --> 00:00:50,475
+commonly involving a pawl or other locking member engaging teeth.
+
+16
+00:00:50,795 --> 00:00:54,145
+The reel is then prevented from unwinding further,
+
+17
+00:00:54,145 --> 00:00:56,657
+helping the belt restrain forward motion.
+
+18
+00:00:56,978 --> 00:01:00,736
+Other designs respond to rapid changes in the
+
+19
+00:01:00,736 --> 00:01:04,025
+vehicle's motion using a separate vehicle-sensitive mechanism.
+
+20
+00:01:04,345 --> 00:01:07,705
+Many retractors combine both types of sensing,
+
+21
+00:01:07,705 --> 00:01:10,584
+with variations between different vehicle designs.
+
+22
+00:01:10,904 --> 00:01:14,486
+During a crash, other restraint components may also act.
+
+23
+00:01:14,486 --> 00:01:16,476
+A pretensioner can remove slack.
+
+24
+00:01:16,796 --> 00:01:21,116
+Some systems use load limiters to manage belt forces,
+
+25
+00:01:21,116 --> 00:01:23,516
+separate from the emergency-locking mechanism.
+
+26
+00:01:23,837 --> 00:01:27,860
+Real crash testing uses instrumented dummies to assess
+
+27
+00:01:27,860 --> 00:01:30,375
+restraint performance, not human passengers.
+
+28
+00:01:30,695 --> 00:01:33,803
+These devices are designed to work together.
+
+29
+00:01:33,803 --> 00:01:37,355
+Never disable or modify seat belt safety mechanisms.
+
+30
+00:01:37,675 --> 00:01:40,612
+The same belt that moves easily during everyday
+
+31
+00:01:40,612 --> 00:01:44,650
+use is designed to restrain you when sudden motion demands it.
+

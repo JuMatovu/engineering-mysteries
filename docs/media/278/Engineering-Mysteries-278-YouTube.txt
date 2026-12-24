@@ -1,0 +1,14 @@
+How LED Light Bulbs Are Made | Engineering Mysteries #278
+Discover the semiconductor packages, electronic driver and optical assembly inside an LED bulb.
+#LED #LightBulb #Electronics #HowItsMade #EngineeringMysteries #Shorts
+
+Source credits:
+Actual opened LED bulb displaying 24 LED chips; thumbnail — Claudionico~commonswiki; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Lamp_LED_uncovered.jpg; https://creativecommons.org/licenses/by-sa/4.0/
+General robotic pick-and-place component feeder, not claimed as LED production factory — Peripitus; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Surface_mount_component_feeder.jpg; https://creativecommons.org/licenses/by-sa/3.0/
+Actual interior of Juki SMT pick-and-place machine, not claimed as LED production factory — Peripitus; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Pick_and_place_internals_of_surface_mount_machine.JPG; https://creativecommons.org/licenses/by-sa/3.0/
+Actual opened LED lamp system, driver visible — Dmitry G; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:LED_light_system.JPG; https://creativecommons.org/licenses/by-sa/3.0/
+Actual disassembled E14 LED light bulb, components arrayed — Dmitry G; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Disassembled_E14_LED_light_bulb.JPG; https://creativecommons.org/licenses/by-sa/3.0/
+Real disassembled COG LED filament lamp and its base — Dmitry G; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Disassembled_COG_lamp.JPG; https://creativecommons.org/licenses/by-sa/3.0/
+Genuine illuminated LED bulb motion, original audio omitted — Nothing Ahead; Pexels license; https://www.pexels.com/video/still-video-of-a-night-bub-5119259/; https://www.pexels.com/license/
+
+Visual changes: cropped/reframed, edited, captioned and muted. Original educational diagrams and original narration. CC BY-SA 4.0 adaptation (https://creativecommons.org/licenses/by-sa/4.0/) where original CC BY-SA media is adapted; original source media retain their individual licence terms, Pexels media remain under Pexels licence.

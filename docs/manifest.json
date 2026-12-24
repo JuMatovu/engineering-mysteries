@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 271,
+  "count": 279,
   "episodes": [
     {
       "number": 1,
@@ -18310,6 +18310,535 @@
       "sha256": "c0179a411465731ae6dc012d296ca4a7d666f7af4bad27937bce4ec53e415956",
       "bytes": 44875572,
       "thumbnail": "media/271/Engineering-Mysteries-271-Thumbnail.jpg"
+    },
+    {
+      "number": 272,
+      "title": "How Does a Tiny Tire Valve Keep Air From Escaping?",
+      "description": "Real tire inflation and pressure-check clips, genuine Schrader valve core and stem photos and labeled conceptual diagrams explain pressure-retaining seals. No repair instructions.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28285306,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-272-Captions.srt",
+          "role": "captions",
+          "size": 2664,
+          "sha256": "9b1169db32540345e714179c6a15898513de17bc8634d05e1351be591eccedca",
+          "episode": 272,
+          "zip_path": "272/Engineering-Mysteries-272-Captions.srt",
+          "url": "media/272/Engineering-Mysteries-272-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-272-Credits.txt",
+          "role": "credits",
+          "size": 1969,
+          "sha256": "00da746eb6897fba9ca8c788a9b4dcfc82c778f012437dcbc63da2991a8fc0aa",
+          "episode": 272,
+          "zip_path": "272/Engineering-Mysteries-272-Credits.txt",
+          "url": "media/272/Engineering-Mysteries-272-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-272-How-a-Tire-Valve-Keeps-Air-Inside.mp4",
+          "role": "video",
+          "size": 27743727,
+          "sha256": "46743f0e7b3b3066207b6a2896c47d607841b024486586ce09359cc6e202f4e5",
+          "episode": 272,
+          "zip_path": "272/Engineering-Mysteries-272-How-a-Tire-Valve-Keeps-Air-Inside.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-272-How-a-Tire-Valve-Keeps-Air-Inside.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-272-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 534651,
+          "sha256": "ea39b62c8709f479bb103c09b15af264098ca7be438ee14cba34f7f531339a45",
+          "episode": 272,
+          "zip_path": "272/Engineering-Mysteries-272-Thumbnail.jpg",
+          "url": "media/272/Engineering-Mysteries-272-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-272-YouTube.txt",
+          "role": "youtube",
+          "size": 2295,
+          "sha256": "80f68ded7b154bf068fa179f2214027d225c05c7da47f6412dc6a6d460d7ddd4",
+          "episode": 272,
+          "zip_path": "272/Engineering-Mysteries-272-YouTube.txt",
+          "url": "media/272/Engineering-Mysteries-272-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-272-How-a-Tire-Valve-Keeps-Air-Inside.mp4",
+      "sha256": "46743f0e7b3b3066207b6a2896c47d607841b024486586ce09359cc6e202f4e5",
+      "bytes": 27743727,
+      "thumbnail": "media/272/Engineering-Mysteries-272-Thumbnail.jpg"
+    },
+    {
+      "number": 273,
+      "title": "How Glass Test Tubes Are Made",
+      "description": "Follow a continuous drawn glass tube to precise round-bottom laboratory vessels.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12426384,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-273-Captions.srt",
+          "role": "captions",
+          "size": 3269,
+          "sha256": "d212d986ecb942002d78f0859d0f3342a021b1c7ef4d0b554a5c031a70c9815a",
+          "episode": 273,
+          "zip_path": "273/Engineering-Mysteries-273-Captions.srt",
+          "url": "media/273/Engineering-Mysteries-273-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-273-Credits.txt",
+          "role": "credits",
+          "size": 2985,
+          "sha256": "8e35db8e4f3212f80d841a8945093da4bdfabd2f3889538dac1cb4bcd7c46bdb",
+          "episode": 273,
+          "zip_path": "273/Engineering-Mysteries-273-Credits.txt",
+          "url": "media/273/Engineering-Mysteries-273-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-273-How-Glass-Test-Tubes-Are-Made.mp4",
+          "role": "video",
+          "size": 12161630,
+          "sha256": "21902250058851fd5e1052eb4ab85d60bb8e06695db3b8934095af0e107c2395",
+          "episode": 273,
+          "zip_path": "273/Engineering-Mysteries-273-How-Glass-Test-Tubes-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-273-How-Glass-Test-Tubes-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-273-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 256763,
+          "sha256": "6608f4417611b1cf60bc492d42c4d856e51678477d31dc83d487b43645607f65",
+          "episode": 273,
+          "zip_path": "273/Engineering-Mysteries-273-Thumbnail.jpg",
+          "url": "media/273/Engineering-Mysteries-273-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-273-YouTube.txt",
+          "role": "youtube",
+          "size": 1737,
+          "sha256": "3ba5271a22a9f8dc8394a54f93e7b692e2882ed03d7321e74cc272eb92e1fc97",
+          "episode": 273,
+          "zip_path": "273/Engineering-Mysteries-273-YouTube.txt",
+          "url": "media/273/Engineering-Mysteries-273-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-273-How-Glass-Test-Tubes-Are-Made.mp4",
+      "sha256": "21902250058851fd5e1052eb4ab85d60bb8e06695db3b8934095af0e107c2395",
+      "bytes": 12161630,
+      "thumbnail": "media/273/Engineering-Mysteries-273-Thumbnail.jpg"
+    },
+    {
+      "number": 274,
+      "title": "How an Orchid Flower Becomes Fragrant Vanilla",
+      "description": "See genuine vanilla orchid blossoms, hand pollination in Indonesia, developing green pods, Madagascar and Réunion curing images, a genuine vanilla extract use clip and source-based curing diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22526767,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-274-Captions.srt",
+          "role": "captions",
+          "size": 2512,
+          "sha256": "7aa4a867fbcd0f2964c50a1fd876bbc749a5b15d4b7e5ef1212cb997a26c4ee6",
+          "episode": 274,
+          "zip_path": "274/Engineering-Mysteries-274-Captions.srt",
+          "url": "media/274/Engineering-Mysteries-274-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-274-Credits.txt",
+          "role": "credits",
+          "size": 3973,
+          "sha256": "d36d93bbf793909b3d299d4f1315485685bcac920c4d500666baf78617329598",
+          "episode": 274,
+          "zip_path": "274/Engineering-Mysteries-274-Credits.txt",
+          "url": "media/274/Engineering-Mysteries-274-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-274-How-an-Orchid-Flower-Becomes-Vanilla.mp4",
+          "role": "video",
+          "size": 22070752,
+          "sha256": "90e829f1c28fb788b869e6c10d897f3dd9c19267bb9d3600b65ac2e0f82a4cdc",
+          "episode": 274,
+          "zip_path": "274/Engineering-Mysteries-274-How-an-Orchid-Flower-Becomes-Vanilla.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-274-How-an-Orchid-Flower-Becomes-Vanilla.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-274-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 445771,
+          "sha256": "897870129dbb7db9d36789c5378287212094820fd114f74243a33e4ca24c1234",
+          "episode": 274,
+          "zip_path": "274/Engineering-Mysteries-274-Thumbnail.jpg",
+          "url": "media/274/Engineering-Mysteries-274-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-274-YouTube.txt",
+          "role": "youtube",
+          "size": 3759,
+          "sha256": "2838963df17f469bded8104a0bca92424d4523b9c1600bfca597f96d5dceefa6",
+          "episode": 274,
+          "zip_path": "274/Engineering-Mysteries-274-YouTube.txt",
+          "url": "media/274/Engineering-Mysteries-274-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-274-How-an-Orchid-Flower-Becomes-Vanilla.mp4",
+      "sha256": "90e829f1c28fb788b869e6c10d897f3dd9c19267bb9d3600b65ac2e0f82a4cdc",
+      "bytes": 22070752,
+      "thumbnail": "media/274/Engineering-Mysteries-274-Thumbnail.jpg"
+    },
+    {
+      "number": 275,
+      "title": "How Liquid Thermometers Are Made",
+      "description": "Explore the precision narrow-bore glass and liquid expansion inside organic liquid thermometers.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11793273,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-275-Captions.srt",
+          "role": "captions",
+          "size": 3265,
+          "sha256": "a787a9d42f4d80181f02b3a7208e4293ab071145134b9fd434235a8a0ec52cfe",
+          "episode": 275,
+          "zip_path": "275/Engineering-Mysteries-275-Captions.srt",
+          "url": "media/275/Engineering-Mysteries-275-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-275-Credits.txt",
+          "role": "credits",
+          "size": 3027,
+          "sha256": "b484c571b3f058a31be663a5c8098ed8ec9dd77e05044d5ce9192ef0b137aada",
+          "episode": 275,
+          "zip_path": "275/Engineering-Mysteries-275-Credits.txt",
+          "url": "media/275/Engineering-Mysteries-275-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-275-How-Liquid-Thermometers-Are-Made.mp4",
+          "role": "video",
+          "size": 11425038,
+          "sha256": "df88262495fcfeeebb3d35d390a75f2a207edb52fd89398599dbfdcdc83a36cd",
+          "episode": 275,
+          "zip_path": "275/Engineering-Mysteries-275-How-Liquid-Thermometers-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-275-How-Liquid-Thermometers-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-275-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 360202,
+          "sha256": "9e5f18c495a5dc709ca9a49665074c0dfcd3b0695815956822dd145006ca9cab",
+          "episode": 275,
+          "zip_path": "275/Engineering-Mysteries-275-Thumbnail.jpg",
+          "url": "media/275/Engineering-Mysteries-275-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-275-YouTube.txt",
+          "role": "youtube",
+          "size": 1741,
+          "sha256": "4a4626218b7d5199c30c3476cdccda36c702c1724f9795e5eaca0d50876412c3",
+          "episode": 275,
+          "zip_path": "275/Engineering-Mysteries-275-YouTube.txt",
+          "url": "media/275/Engineering-Mysteries-275-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-275-How-Liquid-Thermometers-Are-Made.mp4",
+      "sha256": "df88262495fcfeeebb3d35d390a75f2a207edb52fd89398599dbfdcdc83a36cd",
+      "bytes": 11425038,
+      "thumbnail": "media/275/Engineering-Mysteries-275-Thumbnail.jpg"
+    },
+    {
+      "number": 276,
+      "title": "Why Does a Seat Belt Suddenly Lock?",
+      "description": "Actual seat belt fastening footage, commercially cleared real retractor photos and an authentic NHTSA crash-test dummy photograph accompany high-level safety mechanism diagrams. No bypass or repair instructions.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 28370366,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-276-Captions.srt",
+          "role": "captions",
+          "size": 2620,
+          "sha256": "eb9f0d19973e732268ebc4a7f5745590d97419e8c0291ae93b488be25fce65a8",
+          "episode": 276,
+          "zip_path": "276/Engineering-Mysteries-276-Captions.srt",
+          "url": "media/276/Engineering-Mysteries-276-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-276-Credits.txt",
+          "role": "credits",
+          "size": 1909,
+          "sha256": "c46079c0e6881139c984ec41a8a5343eecf38f6ecdd8b6beccbc68b6ca532e38",
+          "episode": 276,
+          "zip_path": "276/Engineering-Mysteries-276-Credits.txt",
+          "url": "media/276/Engineering-Mysteries-276-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-276-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 303666,
+          "sha256": "6912f95a4a520ffe063f7641bcf5945e51242d82afa585399045d1ec5f780840",
+          "episode": 276,
+          "zip_path": "276/Engineering-Mysteries-276-Thumbnail.jpg",
+          "url": "media/276/Engineering-Mysteries-276-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-276-Why-a-Seat-Belt-Locks-on-Sudden-Motion.mp4",
+          "role": "video",
+          "size": 28059919,
+          "sha256": "4f301d3db9e2a44dccbe179154fd45b27bb1def929425ab9e61626fbf4abeae3",
+          "episode": 276,
+          "zip_path": "276/Engineering-Mysteries-276-Why-a-Seat-Belt-Locks-on-Sudden-Motion.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-276-Why-a-Seat-Belt-Locks-on-Sudden-Motion.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-276-YouTube.txt",
+          "role": "youtube",
+          "size": 2252,
+          "sha256": "434efcfd64445e9155137eb88282dc7da7ad52f5cee17dab1b994bae9c6efd13",
+          "episode": 276,
+          "zip_path": "276/Engineering-Mysteries-276-YouTube.txt",
+          "url": "media/276/Engineering-Mysteries-276-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-276-Why-a-Seat-Belt-Locks-on-Sudden-Motion.mp4",
+      "sha256": "4f301d3db9e2a44dccbe179154fd45b27bb1def929425ab9e61626fbf4abeae3",
+      "bytes": 28059919,
+      "thumbnail": "media/276/Engineering-Mysteries-276-Thumbnail.jpg"
+    },
+    {
+      "number": 277,
+      "title": "How Tree Bark Becomes Cinnamon Sticks",
+      "description": "Follow Ceylon cinnamon from living trees to hand-prepared inner bark, layered quills, drying and culinary use. Real Sri Lankan and Seychelles images, comparison with Indonesian cinnamon and cooking footage.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 29162793,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-277-Captions.srt",
+          "role": "captions",
+          "size": 2603,
+          "sha256": "03741dbef5f849dbed6b3874d090bb60e09cf1b875a1cd2ce34047f15fdb9c56",
+          "episode": 277,
+          "zip_path": "277/Engineering-Mysteries-277-Captions.srt",
+          "url": "media/277/Engineering-Mysteries-277-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-277-Credits.txt",
+          "role": "credits",
+          "size": 5290,
+          "sha256": "700949cfc0863d3e4aec79ad5320fdfe852a5a7717e4cd04f65ceac5c17639e6",
+          "episode": 277,
+          "zip_path": "277/Engineering-Mysteries-277-Credits.txt",
+          "url": "media/277/Engineering-Mysteries-277-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-277-How-Tree-Bark-Becomes-Cinnamon.mp4",
+          "role": "video",
+          "size": 28681957,
+          "sha256": "78b73ccb9d843fd1ade9ee3de95ec4f83d12343993aa1604164a21ecca1bb51a",
+          "episode": 277,
+          "zip_path": "277/Engineering-Mysteries-277-How-Tree-Bark-Becomes-Cinnamon.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-277-How-Tree-Bark-Becomes-Cinnamon.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-277-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 467859,
+          "sha256": "60d523047b20ab6b5fb41a75ba0e5e1e65c78bd0ef19f6ff6208fd958aa8e7a9",
+          "episode": 277,
+          "zip_path": "277/Engineering-Mysteries-277-Thumbnail.jpg",
+          "url": "media/277/Engineering-Mysteries-277-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-277-YouTube.txt",
+          "role": "youtube",
+          "size": 5084,
+          "sha256": "5462f91d37f213adbacee9879b5f6c7ca74158afaa61d22df25a8c9b42b3c72d",
+          "episode": 277,
+          "zip_path": "277/Engineering-Mysteries-277-YouTube.txt",
+          "url": "media/277/Engineering-Mysteries-277-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-277-How-Tree-Bark-Becomes-Cinnamon.mp4",
+      "sha256": "78b73ccb9d843fd1ade9ee3de95ec4f83d12343993aa1604164a21ecca1bb51a",
+      "bytes": 28681957,
+      "thumbnail": "media/277/Engineering-Mysteries-277-Thumbnail.jpg"
+    },
+    {
+      "number": 278,
+      "title": "How LED Light Bulbs Are Made",
+      "description": "Discover the semiconductor packages, electronic driver and optical assembly inside an LED bulb.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 15411488,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-278-Captions.srt",
+          "role": "captions",
+          "size": 3368,
+          "sha256": "bf366c8fc089b74f7e33864cf6a731f9d74f40d06eb481dc48a9a9ddab7349ef",
+          "episode": 278,
+          "zip_path": "278/Engineering-Mysteries-278-Captions.srt",
+          "url": "media/278/Engineering-Mysteries-278-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-278-Credits.txt",
+          "role": "credits",
+          "size": 3081,
+          "sha256": "15e6bf9385deedbe5099202bcd68d80afe71f84a27b8eff5cfb05fdc18c8f510",
+          "episode": 278,
+          "zip_path": "278/Engineering-Mysteries-278-Credits.txt",
+          "url": "media/278/Engineering-Mysteries-278-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-278-How-LED-Light-Bulbs-Are-Made.mp4",
+          "role": "video",
+          "size": 15071670,
+          "sha256": "b8d988b1e00fbefd12207b4a5874446ef3b45e3aff331bfbd3935c672ac9e869",
+          "episode": 278,
+          "zip_path": "278/Engineering-Mysteries-278-How-LED-Light-Bulbs-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-278-How-LED-Light-Bulbs-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-278-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 331290,
+          "sha256": "91daeb141d04822ae3c96126e296c3dce911beca5dc0411c1a55fb797c88f8b5",
+          "episode": 278,
+          "zip_path": "278/Engineering-Mysteries-278-Thumbnail.jpg",
+          "url": "media/278/Engineering-Mysteries-278-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-278-YouTube.txt",
+          "role": "youtube",
+          "size": 2079,
+          "sha256": "367ca6de4f1abd9e19c16c93d8683dc616550c90b5b0f0182a31e91f33f6f05a",
+          "episode": 278,
+          "zip_path": "278/Engineering-Mysteries-278-YouTube.txt",
+          "url": "media/278/Engineering-Mysteries-278-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-278-How-LED-Light-Bulbs-Are-Made.mp4",
+      "sha256": "b8d988b1e00fbefd12207b4a5874446ef3b45e3aff331bfbd3935c672ac9e869",
+      "bytes": 15071670,
+      "thumbnail": "media/278/Engineering-Mysteries-278-Thumbnail.jpg"
+    },
+    {
+      "number": 279,
+      "title": "How Do Green Berries Become Black Peppercorns?",
+      "description": "Actual Piper nigrum vines, fresh green pepper fruits, real Kampot pepper farm processing, real drying in Munnar, authentic scanning electron micrographs of the wrinkled black pepper surface, white pepper and ground black pepper. Distinguishes true pepper from chilli. No commercially cleared moving manufacturing clip found.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 24460564,
+      "archive": "engineering-mysteries-archive-29",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-279-Captions.srt",
+          "role": "captions",
+          "size": 2635,
+          "sha256": "569024809548f6ee5c02c266f3f67bb403fa5b6d4b80f7120693ba229f6d97c1",
+          "episode": 279,
+          "zip_path": "279/Engineering-Mysteries-279-Captions.srt",
+          "url": "media/279/Engineering-Mysteries-279-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-279-Credits.txt",
+          "role": "credits",
+          "size": 3343,
+          "sha256": "dbee4198d66f533a345b0ee6b778f5a9754a055c5fec4c5bc3f70c016255dbe2",
+          "episode": 279,
+          "zip_path": "279/Engineering-Mysteries-279-Credits.txt",
+          "url": "media/279/Engineering-Mysteries-279-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-279-How-Green-Berries-Become-Black-Peppercorns.mp4",
+          "role": "video",
+          "size": 23894368,
+          "sha256": "1ead6b976abe296212a424d350364f2434c4cbcd779394bf743e9a74d9f727dc",
+          "episode": 279,
+          "zip_path": "279/Engineering-Mysteries-279-How-Green-Berries-Become-Black-Peppercorns.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-279-How-Green-Berries-Become-Black-Peppercorns.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-279-Narration.txt",
+          "role": "narration",
+          "size": 1714,
+          "sha256": "ae75dece9df397c65cd87bdb9f1822eb07bf3750f13201e4b1dde254f5b71938",
+          "episode": 279,
+          "zip_path": "279/Engineering-Mysteries-279-Narration.txt",
+          "url": "media/279/Engineering-Mysteries-279-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-279-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 555207,
+          "sha256": "e6a19287d3d5a31fb25cfb3e490c05b974e1cf384a748fe6d8ebd9d847b91240",
+          "episode": 279,
+          "zip_path": "279/Engineering-Mysteries-279-Thumbnail.jpg",
+          "url": "media/279/Engineering-Mysteries-279-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-279-YouTube.txt",
+          "role": "youtube",
+          "size": 3297,
+          "sha256": "7effce65aa1b3b4b5c06040adcb15e2eb984a9aa5c78f6d54eea7156d115fc02",
+          "episode": 279,
+          "zip_path": "279/Engineering-Mysteries-279-YouTube.txt",
+          "url": "media/279/Engineering-Mysteries-279-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-279-How-Green-Berries-Become-Black-Peppercorns.mp4",
+      "sha256": "1ead6b976abe296212a424d350364f2434c4cbcd779394bf743e9a74d9f727dc",
+      "bytes": 23894368,
+      "thumbnail": "media/279/Engineering-Mysteries-279-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -18974,6 +19503,28 @@
       "episodes": [
         270,
         271
+      ]
+    },
+    {
+      "number": 29,
+      "repo": "engineering-mysteries-archive-29",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-29.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-29/releases/download/archive-v1/Engineering-Mysteries-Archive-29.zip",
+      "zip_sha256": "d0ad28783c5f1d0edf50a55b84247b50c295fb6111d5d91fb441cc2947d20417",
+      "zip_bytes": 172473216,
+      "source_bytes": 172436941,
+      "release_bytes": 341582277,
+      "files": 41,
+      "episodes": [
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279
       ]
     }
   ]

@@ -1,0 +1,41 @@
+ENGINEERING MYSTERIES • EPISODE 278
+How LED Light Bulbs Are Made
+105 seconds • 1080 × 1920 • 60fps
+Real LED lamp internal parts and genuine general SMT machine and feeder photos labelled as general electronics equipment, not a particular lamp factory. Original manufacturing diagrams and authentic illuminated LED footage.
+
+VISUAL SOURCES — all footage and photographs are genuine; original source audio removed. Cropping, reframing, muting, captions, and edited timing are changes. No endorsement implied.
+Actual opened LED bulb displaying 24 LED chips; thumbnail — Claudionico~commonswiki
+https://commons.wikimedia.org/wiki/File:Lamp_LED_uncovered.jpg
+CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+General robotic pick-and-place component feeder, not claimed as LED production factory — Peripitus
+https://commons.wikimedia.org/wiki/File:Surface_mount_component_feeder.jpg
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+Actual interior of Juki SMT pick-and-place machine, not claimed as LED production factory — Peripitus
+https://commons.wikimedia.org/wiki/File:Pick_and_place_internals_of_surface_mount_machine.JPG
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+Actual opened LED lamp system, driver visible — Dmitry G
+https://commons.wikimedia.org/wiki/File:LED_light_system.JPG
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+Actual disassembled E14 LED light bulb, components arrayed — Dmitry G
+https://commons.wikimedia.org/wiki/File:Disassembled_E14_LED_light_bulb.JPG
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+Real disassembled COG LED filament lamp and its base — Dmitry G
+https://commons.wikimedia.org/wiki/File:Disassembled_COG_lamp.JPG
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+
+Genuine illuminated LED bulb motion, original audio omitted — Nothing Ahead
+https://www.pexels.com/video/still-video-of-a-night-bub-5119259/
+Pexels license: https://www.pexels.com/license/
+
+FACTUAL REFERENCES (not used as source video):
+DOE 2022 solid-state lighting manufacturing report, LED lamp assembly process Figure 3-47: https://www.energy.gov/sites/default/files/2022-02/2022-ssl-manufacturing-status-opportunities_0.pdf#page=97
+DOE Solid-State Lighting R&D plan, wafer processing, die package, phosphors and integration: https://www.energy.gov/sites/prod/files/2018/09/f56/ssl_rd-plan_jun2016.pdf
+DOE 2023 Critical Materials report, LED production supply chain and package mounted onto circuit board: https://www.energy.gov/sites/default/files/2023-07/doe-critical-material-assessment_07312023.pdf#page=72
+
+Original visual diagrams: labelled illustrative schematics; no synthetic images passed off as real. Narration: original English script rendered via Kokoro bm_george, user-approved synthetic voice. No music; source audio muted.
+CC BY-SA 4.0 adaptation (https://creativecommons.org/licenses/by-sa/4.0/) where original CC BY-SA media is adapted; original source media retain their individual licence terms, Pexels media remain under Pexels licence.
