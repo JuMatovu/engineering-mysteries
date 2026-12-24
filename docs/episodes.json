@@ -14912,5 +14912,478 @@
     "sha256": "145b19b4bede87005c18250a450e6bb15cb14e21fd5b61bb541b57332ea7db7b",
     "bytes": 9368971,
     "thumbnail": "media/221/Engineering-Mysteries-221-How-Violin-Strings-Are-Wound-from-Multiple-Materials-Thumbnail.jpg"
+  },
+  {
+    "number": 222,
+    "title": "Why an Oven Door Has Several Glass Panels",
+    "description": "An ordinary oven door is an engineered thermal barrier. Real cooking footage, a real thermal photograph and original cross-sections explain multilayer glazing, air gaps, heat-reflective coatings and model-dependent cooling. The outer surface can still become hot.",
+    "category": "Everyday Engineering Secrets",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 53029439,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-222-Captions.srt",
+        "role": "captions",
+        "size": 2898,
+        "sha256": "5ce1c035c4feba579c35b5dcd3cacf3a257f13c359c4d73ff546284448af9cb7",
+        "episode": 222,
+        "zip_path": "222/Engineering-Mysteries-222-Captions.srt",
+        "url": "media/222/Engineering-Mysteries-222-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-222-Credits.txt",
+        "role": "credits",
+        "size": 2217,
+        "sha256": "4c4cd6121f097dbee80cfc4b68ce839dd2d384a6f45585cedeb9c56e6a34ecc1",
+        "episode": 222,
+        "zip_path": "222/Engineering-Mysteries-222-Credits.txt",
+        "url": "media/222/Engineering-Mysteries-222-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-222-Narration.txt",
+        "role": "narration",
+        "size": 1595,
+        "sha256": "02cb08b8e03dad92ef95f0d638886a76dae4c0c5da26b8788295bb6f605f859f",
+        "episode": 222,
+        "zip_path": "222/Engineering-Mysteries-222-Narration.txt",
+        "url": "media/222/Engineering-Mysteries-222-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-222-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 469317,
+        "sha256": "16e0c891be94b4934d9c240533100697685c9111b2ef9303aed5bd31c5e2a42d",
+        "episode": 222,
+        "zip_path": "222/Engineering-Mysteries-222-Thumbnail.jpg",
+        "url": "media/222/Engineering-Mysteries-222-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-222-Why-Oven-Doors-Have-Multiple-Glass-Panes.mp4",
+        "role": "video",
+        "size": 52551165,
+        "sha256": "1c93cb2e4d77b6a6aa6c437a9cb1d970cd304d0cf9ad65e8eb0ae8ace16d7f98",
+        "episode": 222,
+        "zip_path": "222/Engineering-Mysteries-222-Why-Oven-Doors-Have-Multiple-Glass-Panes.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-222-Why-Oven-Doors-Have-Multiple-Glass-Panes.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-222-YouTube.txt",
+        "role": "youtube",
+        "size": 2247,
+        "sha256": "f74529a369442608a262dcc812afd1978621bf1e130e51d5c50f3ba7372bd713",
+        "episode": 222,
+        "zip_path": "222/Engineering-Mysteries-222-YouTube.txt",
+        "url": "media/222/Engineering-Mysteries-222-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-222-Why-Oven-Doors-Have-Multiple-Glass-Panes.mp4",
+    "sha256": "1c93cb2e4d77b6a6aa6c437a9cb1d970cd304d0cf9ad65e8eb0ae8ace16d7f98",
+    "bytes": 52551165,
+    "thumbnail": "media/222/Engineering-Mysteries-222-Thumbnail.jpg"
+  },
+  {
+    "number": 223,
+    "title": "How Pine Tree Resin Becomes Rosin and Turpentine",
+    "description": "Discover how resin tapped from living pine trees yields two different industrial products: solid rosin and volatile turpentine. Genuine tree tapping photographs, historic equipment and explanation diagrams.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 79821725,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-223-Captions.srt",
+        "role": "captions",
+        "size": 2598,
+        "sha256": "db0b275cdd62ca4105c118925009ef617a14119760f4b5416a407cc573890f8c",
+        "episode": 223,
+        "zip_path": "223/Engineering-Mysteries-223-Captions.srt",
+        "url": "media/223/Engineering-Mysteries-223-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-223-Credits.txt",
+        "role": "credits",
+        "size": 4232,
+        "sha256": "c3d27a1f4e6efbf17cdb5a53a8f41443c5e24fa3ce781ae7c50a9bc42ab63ca2",
+        "episode": 223,
+        "zip_path": "223/Engineering-Mysteries-223-Credits.txt",
+        "url": "media/223/Engineering-Mysteries-223-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-223-How-Pine-Resin-Becomes-Rosin.mp4",
+        "role": "video",
+        "size": 79201361,
+        "sha256": "6d4f858536c20348b67f6b08912031b4dc2ba149e7e27d09771039bbe328f3ee",
+        "episode": 223,
+        "zip_path": "223/Engineering-Mysteries-223-How-Pine-Resin-Becomes-Rosin.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-223-How-Pine-Resin-Becomes-Rosin.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-223-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 609508,
+        "sha256": "bb61ea4572e963c5771866fb5afd7abd0beee11b6bf22733ed2a432e5019dd46",
+        "episode": 223,
+        "zip_path": "223/Engineering-Mysteries-223-Thumbnail.jpg",
+        "url": "media/223/Engineering-Mysteries-223-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-223-YouTube.txt",
+        "role": "youtube",
+        "size": 4026,
+        "sha256": "692ba40977b19bd6828447b8cf4148c30bfb45fe232560317a1f0b8459d82fde",
+        "episode": 223,
+        "zip_path": "223/Engineering-Mysteries-223-YouTube.txt",
+        "url": "media/223/Engineering-Mysteries-223-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-223-How-Pine-Resin-Becomes-Rosin.mp4",
+    "sha256": "6d4f858536c20348b67f6b08912031b4dc2ba149e7e27d09771039bbe328f3ee",
+    "bytes": 79201361,
+    "thumbnail": "media/223/Engineering-Mysteries-223-Thumbnail.jpg"
+  },
+  {
+    "number": 224,
+    "title": "How Paintbrush Bristles Stay in the Handle",
+    "description": "A paintbrush is engineered for bristle retention and controlled paint delivery. Real historical artisan brushmaking film, authentic brush images and original construction diagrams reveal the filament bundle, ferrule, paint reservoir, handle and finishing.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18775736,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Captions.srt",
+        "role": "captions",
+        "size": 2963,
+        "sha256": "24c7263a0bbfcf2d23a2f837ab359620869657ab35c9fa97cfdbd3d368cf12c9",
+        "episode": 224,
+        "zip_path": "224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Captions.srt",
+        "url": "media/224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Credits.txt",
+        "role": "credits",
+        "size": 2197,
+        "sha256": "7d790aaaef8cd9c032cb4eab2c44ea3c1b2986dba88faa88b9d240947a0e6623",
+        "episode": 224,
+        "zip_path": "224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Credits.txt",
+        "url": "media/224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 258463,
+        "sha256": "8bc31c914d6545cf162f9bcf65eea1a515a92a71bf14249dfffb3692327b5445",
+        "episode": 224,
+        "zip_path": "224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Thumbnail.jpg",
+        "url": "media/224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-YouTube.txt",
+        "role": "youtube",
+        "size": 2583,
+        "sha256": "b50ea636c9495eb6357be10652fa84ac5f813a58b54d42b2dfaf6babbfd2e53c",
+        "episode": 224,
+        "zip_path": "224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-YouTube.txt",
+        "url": "media/224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle.mp4",
+        "role": "video",
+        "size": 18509530,
+        "sha256": "5504ab7b06eae9d037f3944a15388c58340d8ca8de437f2a705aba384f0528ee",
+        "episode": 224,
+        "zip_path": "224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle.mp4",
+    "sha256": "5504ab7b06eae9d037f3944a15388c58340d8ca8de437f2a705aba384f0528ee",
+    "bytes": 18509530,
+    "thumbnail": "media/224/Engineering-Mysteries-224-How-Paintbrush-Bristles-Stay-in-the-Handle-Thumbnail.jpg"
+  },
+  {
+    "number": 225,
+    "title": "How Maple Tree Sap Becomes Maple Syrup",
+    "description": "Follow authentic maple harvesting photographs and USDA production documentation, from cold-season sap collection and concentration to bottling and maple syrup on pancakes.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 33837442,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-225-Captions.srt",
+        "role": "captions",
+        "size": 2470,
+        "sha256": "6bbbd647b26c3c47bc9817614f9280b522ca45a6982137e5b16679608b3ca61a",
+        "episode": 225,
+        "zip_path": "225/Engineering-Mysteries-225-Captions.srt",
+        "url": "media/225/Engineering-Mysteries-225-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-225-Credits.txt",
+        "role": "credits",
+        "size": 5492,
+        "sha256": "5dfd9bf66fdd0e4cbb92769c842b92dd37d38428fb331cbec8b0e324a37f1ccd",
+        "episode": 225,
+        "zip_path": "225/Engineering-Mysteries-225-Credits.txt",
+        "url": "media/225/Engineering-Mysteries-225-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-225-How-Maple-Sap-Becomes-Syrup.mp4",
+        "role": "video",
+        "size": 33087291,
+        "sha256": "8309171062548c3d8b762844f96fe0d0699020ecadca0b40af9110f2d2318eea",
+        "episode": 225,
+        "zip_path": "225/Engineering-Mysteries-225-How-Maple-Sap-Becomes-Syrup.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-225-How-Maple-Sap-Becomes-Syrup.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-225-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 736938,
+        "sha256": "ef71338f0ee35f0485a78358639577c3495a8ac89c884eee2627515f95a26960",
+        "episode": 225,
+        "zip_path": "225/Engineering-Mysteries-225-Thumbnail.jpg",
+        "url": "media/225/Engineering-Mysteries-225-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-225-YouTube.txt",
+        "role": "youtube",
+        "size": 5251,
+        "sha256": "46e6dd99faf1ac75179d5235286d1a38716809d3051a9c3e3f1aab33c66656f0",
+        "episode": 225,
+        "zip_path": "225/Engineering-Mysteries-225-YouTube.txt",
+        "url": "media/225/Engineering-Mysteries-225-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-225-How-Maple-Sap-Becomes-Syrup.mp4",
+    "sha256": "8309171062548c3d8b762844f96fe0d0699020ecadca0b40af9110f2d2318eea",
+    "bytes": 33087291,
+    "thumbnail": "media/225/Engineering-Mysteries-225-Thumbnail.jpg"
+  },
+  {
+    "number": 226,
+    "title": "How Paint Rollers Get Their Fuzzy Sleeve",
+    "description": "A paint roller is more than a fuzzy cylinder. Authentic photographs and real painting footage plus original explanatory diagrams describe the fibre pile, plastic core, thermofusion, alternate sewn covers and rotating frame.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11970267,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Captions.srt",
+        "role": "captions",
+        "size": 2981,
+        "sha256": "f57753838a0a00efd27fd48d713f67d9964ba03a0da1d55a0e52c94e83732174",
+        "episode": 226,
+        "zip_path": "226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Captions.srt",
+        "url": "media/226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Credits.txt",
+        "role": "credits",
+        "size": 1554,
+        "sha256": "1ad6b31d0246b6e79197882a9f14823ac7986ebc976ce1a737a9ac765c57a5b5",
+        "episode": 226,
+        "zip_path": "226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Credits.txt",
+        "url": "media/226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 377202,
+        "sha256": "d3b99daa4ba3d7eaff77c6e153b52828278c97750775aa17843ef933ec05ede6",
+        "episode": 226,
+        "zip_path": "226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Thumbnail.jpg",
+        "url": "media/226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-YouTube.txt",
+        "role": "youtube",
+        "size": 1906,
+        "sha256": "ea44f5ecbf71e086c1328f0bd4eace1a31ea83cd51a6ff7053548a9a3189e79e",
+        "episode": 226,
+        "zip_path": "226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-YouTube.txt",
+        "url": "media/226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve.mp4",
+        "role": "video",
+        "size": 11586624,
+        "sha256": "41c42c931b7768e1aef0ed7ab260582bfc6352c98fed1a3c2b0b45db628e68a8",
+        "episode": 226,
+        "zip_path": "226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve.mp4",
+    "sha256": "41c42c931b7768e1aef0ed7ab260582bfc6352c98fed1a3c2b0b45db628e68a8",
+    "bytes": 11586624,
+    "thumbnail": "media/226/Engineering-Mysteries-226-How-Paint-Rollers-Get-Their-Fuzzy-Sleeve-Thumbnail.jpg"
+  },
+  {
+    "number": 227,
+    "title": "Why Microwave Oven Windows Have Tiny Metal Holes",
+    "description": "The dark perforated layer in a microwave window helps contain microwave energy while visible light can transmit through its openings. Actual window macro photograph, consumer-use footage and conceptual wave animations explain the principle without construction, adjustment, testing or bypass instructions.",
+    "category": "Everyday Engineering Secrets",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 33399131,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-227-Captions.srt",
+        "role": "captions",
+        "size": 2908,
+        "sha256": "b2f0234368eed5ec1519946b8ab8ecf0862e4b7b7adce5f69942bf7bd7fc7f0c",
+        "episode": 227,
+        "zip_path": "227/Engineering-Mysteries-227-Captions.srt",
+        "url": "media/227/Engineering-Mysteries-227-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-227-Credits.txt",
+        "role": "credits",
+        "size": 2453,
+        "sha256": "c1e194ed580afc07306e1cb796da20a6e6e64e5da229941016cae1510c5382c7",
+        "episode": 227,
+        "zip_path": "227/Engineering-Mysteries-227-Credits.txt",
+        "url": "media/227/Engineering-Mysteries-227-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-227-Narration.txt",
+        "role": "narration",
+        "size": 1639,
+        "sha256": "be06caa8f4f903caf3a1b73e041641eea789986b8ac05adce0533a079a667171",
+        "episode": 227,
+        "zip_path": "227/Engineering-Mysteries-227-Narration.txt",
+        "url": "media/227/Engineering-Mysteries-227-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-227-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 524612,
+        "sha256": "cf23a09295e3ab3561f05e1b162ef601e19f769ca10342a1f359c62eca938e72",
+        "episode": 227,
+        "zip_path": "227/Engineering-Mysteries-227-Thumbnail.jpg",
+        "url": "media/227/Engineering-Mysteries-227-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-227-Why-Microwave-Ovens-Have-Metal-Mesh-Windows.mp4",
+        "role": "video",
+        "size": 32864994,
+        "sha256": "fb08cbb86820d32ffffe43b9244914afb65c66b69b25a0079482257ab9098980",
+        "episode": 227,
+        "zip_path": "227/Engineering-Mysteries-227-Why-Microwave-Ovens-Have-Metal-Mesh-Windows.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-227-Why-Microwave-Ovens-Have-Metal-Mesh-Windows.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-227-YouTube.txt",
+        "role": "youtube",
+        "size": 2525,
+        "sha256": "725eca9ad53a74b566fe88d5126da2371babbd1eb3adad1231e00facad1785e1",
+        "episode": 227,
+        "zip_path": "227/Engineering-Mysteries-227-YouTube.txt",
+        "url": "media/227/Engineering-Mysteries-227-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-227-Why-Microwave-Ovens-Have-Metal-Mesh-Windows.mp4",
+    "sha256": "fb08cbb86820d32ffffe43b9244914afb65c66b69b25a0079482257ab9098980",
+    "bytes": 32864994,
+    "thumbnail": "media/227/Engineering-Mysteries-227-Thumbnail.jpg"
+  },
+  {
+    "number": 228,
+    "title": "How Palm Flower Sap Becomes Palm Sugar",
+    "description": "Discover how sugar palm flowers provide sweet sap for concentrated palm sugar, with genuine Indonesian and Cambodian traditional production photographs and real palm jaggery footage if available.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 46027510,
+    "archive": "engineering-mysteries-archive-21",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-228-Captions.srt",
+        "role": "captions",
+        "size": 2639,
+        "sha256": "6462a5cb46a71756eb33a45108d7ab8e6696c6b59b76abe5273695477d69c6d2",
+        "episode": 228,
+        "zip_path": "228/Engineering-Mysteries-228-Captions.srt",
+        "url": "media/228/Engineering-Mysteries-228-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-228-Credits.txt",
+        "role": "credits",
+        "size": 4353,
+        "sha256": "3e50ab5e34e20c2248b610e7f22f159a0f86dcaf19093d329066db6b3bdb8091",
+        "episode": 228,
+        "zip_path": "228/Engineering-Mysteries-228-Credits.txt",
+        "url": "media/228/Engineering-Mysteries-228-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-228-How-Palm-Flower-Sap-Becomes-Sugar.mp4",
+        "role": "video",
+        "size": 45347802,
+        "sha256": "27074959a962a76e5d01911760b0b196e58e8cd402d884c1f48a75dd222294d6",
+        "episode": 228,
+        "zip_path": "228/Engineering-Mysteries-228-How-Palm-Flower-Sap-Becomes-Sugar.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-228-How-Palm-Flower-Sap-Becomes-Sugar.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-228-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 668580,
+        "sha256": "df2bd2ffcfea47be36042304f17c24f3fd52794ae26b8f165664aba092b8797f",
+        "episode": 228,
+        "zip_path": "228/Engineering-Mysteries-228-Thumbnail.jpg",
+        "url": "media/228/Engineering-Mysteries-228-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-228-YouTube.txt",
+        "role": "youtube",
+        "size": 4136,
+        "sha256": "4e6975e9253c112a2002b8fc4b7c9ccd99a8987d5980c28052c986c0cddd0be3",
+        "episode": 228,
+        "zip_path": "228/Engineering-Mysteries-228-YouTube.txt",
+        "url": "media/228/Engineering-Mysteries-228-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-21/releases/download/archive-v1/Engineering-Mysteries-228-How-Palm-Flower-Sap-Becomes-Sugar.mp4",
+    "sha256": "27074959a962a76e5d01911760b0b196e58e8cd402d884c1f48a75dd222294d6",
+    "bytes": 45347802,
+    "thumbnail": "media/228/Engineering-Mysteries-228-Thumbnail.jpg"
   }
 ]
