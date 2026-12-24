@@ -1,0 +1,39 @@
+The Train That Eats Snow | Engineering Mysteries #64
+
+A rotary snowplow cuts through deep snow. An extraordinary tool for extreme winter conditions.
+
+Real footage, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Infrastructure #CivilEngineering
+
+Sources and media credits:
+ENGINEERING MYSTERIES 64 — The Train That Eats Snow
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.up.com/news/people/sierra-snow-fighters-it-230203
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• RhB Xrotd 9213 am Lago Bianco 4.jpg — Kabelleger  / David Gubler ( http://www.bahnbilder.ch ). CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:RhB_Xrotd_9213_am_Lago_Bianco_4.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+• Rotary snowplow (front view) - Lucerne, Switzerland.jpg — Nelson Minar  from San Francisco, USA. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Rotary_snowplow_(front_view)_-_Lucerne,_Switzerland.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• Schmidt Supra 5002 im Einsatz.webm — Ralf Baechle. CC BY 3.0.
+https://commons.wikimedia.org/wiki/File:Schmidt_Supra_5002_im_Einsatz.webm
+https://creativecommons.org/licenses/by/3.0/
+
+• Rotating snowplow on Bergensbanen.jpeg — Anders Beer Wilse. Public domain.
+https://commons.wikimedia.org/wiki/File:Rotating_snowplow_on_Bergensbanen.jpeg
+
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

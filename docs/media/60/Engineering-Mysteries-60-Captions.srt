@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,653
+Have you noticed these strange gaps across bridges? They serve an important engineering purpose.
+
+2
+00:00:05,120 --> 00:00:09,636
+A bridge may appear fixed, but its materials expand and contract as temperatures change.
+
+3
+00:00:10,120 --> 00:00:14,651
+When a bridge deck gets hotter, the material usually becomes a little longer.
+
+4
+00:00:15,120 --> 00:00:19,638
+When temperatures drop, the same material contracts and its length decreases.
+
+5
+00:00:20,120 --> 00:00:24,641
+Different joint types exist. These steel fingers were photographed following an earthquake in Japan.
+
+6
+00:00:25,120 --> 00:00:29,633
+As the deck expands, the gap can become narrower. When it contracts, the gap widens.
+
+7
+00:00:30,120 --> 00:00:34,652
+Engineers design the joint to accommodate movement while allowing vehicles to cross the opening.
+
+8
+00:00:35,120 --> 00:00:39,639
+Many joint systems include a flexible seal to help protect the structure below from water.
+
+9
+00:00:40,120 --> 00:00:44,651
+Joints can be damaged. This example was photographed after an earthquake and required attention.
+
+10
+00:00:45,120 --> 00:00:49,651
+Some bridges are designed without conventional deck joints, accommodating movement differently.
+
+11
+00:00:50,120 --> 00:00:54,658
+The little bump you feel while driving may be part of a carefully engineered joint.
+
+12
+00:00:55,120 --> 00:00:59,656
+That gap is not necessarily a crack. It is often an intentional feature.
+

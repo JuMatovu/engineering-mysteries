@@ -1,0 +1,32 @@
+ENGINEERING MYSTERIES 65 — The Machine That Eats Roads
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.wirtgen-group.com/ocs/en-us/wirtgen/cold-milling-machines-61-c/
+https://www.wirtgen-group.com/binary/full/o353426v77_Cold_Milling_Machines_Brochure_ENGB.pdf
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• 2b Asphaltfräse Film 2 big 4 min low quality.ogv — Bin im Garten. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:2b_Asphaltfr%C3%A4se_Film_2_big_4_min_low_quality.ogv
+https://creativecommons.org/licenses/by-sa/3.0/
+
+• Wirtgen W210i Milling Machine.webm — Dschwen. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Wirtgen_W210i_Milling_Machine.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+• 2018 in Berlin Wedding + cold milling machine.jpg — Spielvogel. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:2018_in_Berlin_Wedding_%2B_cold_milling_machine.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+• Las Vegas, Nevada - Paving the road with asphalt, Weiler E2850B.webm — Alexis Jazz. CC BY 4.0.
+https://commons.wikimedia.org/wiki/File:Las_Vegas%2C_Nevada_-_Paving_the_road_with_asphalt%2C_Weiler_E2850B.webm
+https://creativecommons.org/licenses/by/4.0/
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

@@ -1,0 +1,25 @@
+ENGINEERING MYSTERIES 62 — The Train That Rebuilds Its Own Tracks
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.plassertheurer.com/en/machine/track-renewal-and-track-laying/assembly-line-method/ru-800-s
+https://www.plassertheurer.com/en/today/stories/upgrade-from-the-assembly-line-the-ecological-procedure
+https://technology.plassertheurer.com/en/gleisumbau/die-geschichte-unserer-gleisumbauz%C3%BCge-eine-beeindruckende-leistungsbilanz
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Gleisbaumaschine RU 800-S.webm — Raimond Spekking. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Gleisbaumaschine_RU_800-S.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Track laying and renewal train 5.jpg — Sergeev Pavel. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Track_laying_and_renewal_train_5.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.

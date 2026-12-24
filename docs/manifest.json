@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 57,
+  "count": 65,
   "episodes": [
     {
       "number": 1,
@@ -3779,6 +3779,526 @@
       "video": "https://github.com/JuMatovu/engineering-mysteries-archive-06/releases/download/archive-v1/Engineering-Mysteries-57-The-Bacteria-That-Clean-Sewage.mp4",
       "sha256": "d2e988ef768d0e0116fcd0b7aca7785a75b7188314f80a5c9c1f7354e5e8690e",
       "bytes": 11339133
+    },
+    {
+      "number": 58,
+      "title": "The Machines That See and Sort Your Rubbish",
+      "description": "These machines can recognise different materials in rubbish and separate them in seconds. Within a recycling plant, mixed materials travel through a series of sorting stages. A conveyor presents a stream of separate objects so sensors can inspect them.",
+      "category": "Environmental engineering",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 7654807,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-58-Captions.srt",
+          "role": "captions",
+          "size": 1421,
+          "sha256": "a1871cc951e28d358553b8c822c42cb2026acf9f50e9cdc4b0c97bc7bdda374d",
+          "episode": 58,
+          "zip_path": "58/Engineering-Mysteries-58-Captions.srt",
+          "url": "media/58/Engineering-Mysteries-58-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-58-Credits.txt",
+          "role": "credits",
+          "size": 2182,
+          "sha256": "4aeac5e48412366fccf00980353f8baf731e344a9007e71bde2696ff9772c9aa",
+          "episode": 58,
+          "zip_path": "58/Engineering-Mysteries-58-Credits.txt",
+          "url": "media/58/Engineering-Mysteries-58-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-58-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 360713,
+          "sha256": "a07a0b9fc0e3bc0f89e72b12914a56cb71efbfe722658d7036a1d5ee9da047d1",
+          "episode": 58,
+          "zip_path": "58/Engineering-Mysteries-58-Thumbnail.jpg",
+          "url": "media/58/Engineering-Mysteries-58-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-58-YouTube.txt",
+          "role": "youtube",
+          "size": 2565,
+          "sha256": "427a8047ab52388347f69bcc2390928f485a7034a4862904172f64557999f873",
+          "episode": 58,
+          "zip_path": "58/Engineering-Mysteries-58-YouTube.txt",
+          "url": "media/58/Engineering-Mysteries-58-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-58.mp4",
+          "role": "video",
+          "size": 7287926,
+          "sha256": "e265dc9a489b709ddab05b5de396e53694e0d2448ebd96607e25d08e323883ae",
+          "episode": 58,
+          "zip_path": "58/Engineering-Mysteries-58.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-58.mp4"
+        }
+      ],
+      "thumbnail": "media/58/Engineering-Mysteries-58-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-58.mp4",
+      "sha256": "e265dc9a489b709ddab05b5de396e53694e0d2448ebd96607e25d08e323883ae",
+      "bytes": 7287926
+    },
+    {
+      "number": 59,
+      "title": "The Roads That Drink Rainwater",
+      "description": "This pavement is designed to let water disappear into its surface. It is real engineering. Most conventional pavement prevents rainwater from passing directly through the surface. Porous pavement uses connected openings that allow rainwater to flow into the material.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8051420,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-59-Captions.srt",
+          "role": "captions",
+          "size": 1472,
+          "sha256": "e97fcf5d41d94a47a2a943c8120a9ea4d9f2bbac52967e32319ff1734228de7e",
+          "episode": 59,
+          "zip_path": "59/Engineering-Mysteries-59-Captions.srt",
+          "url": "media/59/Engineering-Mysteries-59-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-59-Credits.txt",
+          "role": "credits",
+          "size": 2942,
+          "sha256": "5acd4b9d219f16f17e3f13e992e5dafa675dbbadb35cb68aac9aed4c1d6076a3",
+          "episode": 59,
+          "zip_path": "59/Engineering-Mysteries-59-Credits.txt",
+          "url": "media/59/Engineering-Mysteries-59-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-59-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 443397,
+          "sha256": "b4a2f07eef2b978a675570ab969e55ff86ef9e950cf7ef99256da05ee8bb5c2c",
+          "episode": 59,
+          "zip_path": "59/Engineering-Mysteries-59-Thumbnail.jpg",
+          "url": "media/59/Engineering-Mysteries-59-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-59-YouTube.txt",
+          "role": "youtube",
+          "size": 3325,
+          "sha256": "e85b227a86c2dff7b3a0e144b19298d8c586dc66ef4f70d4116c6bc51c16cf14",
+          "episode": 59,
+          "zip_path": "59/Engineering-Mysteries-59-YouTube.txt",
+          "url": "media/59/Engineering-Mysteries-59-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-59.mp4",
+          "role": "video",
+          "size": 7600284,
+          "sha256": "e776eae2bb2b7e194d49aa412d9d1dfe70d6bdfbb920fd404596ef0b36c012b5",
+          "episode": 59,
+          "zip_path": "59/Engineering-Mysteries-59.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-59.mp4"
+        }
+      ],
+      "thumbnail": "media/59/Engineering-Mysteries-59-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-59.mp4",
+      "sha256": "e776eae2bb2b7e194d49aa412d9d1dfe70d6bdfbb920fd404596ef0b36c012b5",
+      "bytes": 7600284
+    },
+    {
+      "number": 60,
+      "title": "Why Bridges Have Gaps Across the Road",
+      "description": "Have you noticed these strange gaps across bridges? They serve an important engineering purpose. A bridge may appear fixed, but its materials expand and contract as temperatures change. When a bridge deck gets hotter, the material usually becomes a little longer.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9141376,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-60-Captions.srt",
+          "role": "captions",
+          "size": 1465,
+          "sha256": "12ff9ed4b70fded881e2a510cb5863626096b4844741138a01a3d384002a8061",
+          "episode": 60,
+          "zip_path": "60/Engineering-Mysteries-60-Captions.srt",
+          "url": "media/60/Engineering-Mysteries-60-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-60-Credits.txt",
+          "role": "credits",
+          "size": 2176,
+          "sha256": "d460bf347f76bfe7365bffed98a16d45a7068c8c80efbb7d097840c52677a469",
+          "episode": 60,
+          "zip_path": "60/Engineering-Mysteries-60-Credits.txt",
+          "url": "media/60/Engineering-Mysteries-60-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-60-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 416099,
+          "sha256": "91c9a8e322a02f8f5451e65cac31d13299d7885968d87eb9dd6ff447c5534bac",
+          "episode": 60,
+          "zip_path": "60/Engineering-Mysteries-60-Thumbnail.jpg",
+          "url": "media/60/Engineering-Mysteries-60-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-60-YouTube.txt",
+          "role": "youtube",
+          "size": 2564,
+          "sha256": "1db14fb3ffaecef8fc379143be7d1dbb83c0a324f3d3391f7357671b9c7ce7ec",
+          "episode": 60,
+          "zip_path": "60/Engineering-Mysteries-60-YouTube.txt",
+          "url": "media/60/Engineering-Mysteries-60-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-60.mp4",
+          "role": "video",
+          "size": 8719072,
+          "sha256": "b45add44528f91629adb18957e75effd205f92f98f0e200f9745dce65c81e3f7",
+          "episode": 60,
+          "zip_path": "60/Engineering-Mysteries-60.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-60.mp4"
+        }
+      ],
+      "thumbnail": "media/60/Engineering-Mysteries-60-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-60.mp4",
+      "sha256": "b45add44528f91629adb18957e75effd205f92f98f0e200f9745dce65c81e3f7",
+      "bytes": 8719072
+    },
+    {
+      "number": 61,
+      "title": "Why Railway Tracks Sit on Piles of Stones",
+      "description": "You have probably seen stones under railway tracks. They are there for a very good reason. A moving train places enormous loads on the rails, sleepers and the ground underneath. The steel rails rest on sleepers, which are supported by a bed of crushed stone.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 9486375,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-61-Captions.srt",
+          "role": "captions",
+          "size": 1455,
+          "sha256": "d56a9c48b7f509a40c9aa3f8030eea407e039483386ce30fc68c59e3a7c9d606",
+          "episode": 61,
+          "zip_path": "61/Engineering-Mysteries-61-Captions.srt",
+          "url": "media/61/Engineering-Mysteries-61-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-61-Credits.txt",
+          "role": "credits",
+          "size": 2409,
+          "sha256": "efc69f9b65607ffa30d3ff049acaf3bf6ec14ea22125d42f16c7639325712798",
+          "episode": 61,
+          "zip_path": "61/Engineering-Mysteries-61-Credits.txt",
+          "url": "media/61/Engineering-Mysteries-61-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-61-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 457478,
+          "sha256": "7968c9eb0d9451c2d1f20acf67b37ba3a68571d14b9e7ec932bdc2ddebdd1f8e",
+          "episode": 61,
+          "zip_path": "61/Engineering-Mysteries-61-Thumbnail.jpg",
+          "url": "media/61/Engineering-Mysteries-61-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-61-YouTube.txt",
+          "role": "youtube",
+          "size": 2796,
+          "sha256": "9f32688153d09139dac116dbfa8b914e8f0c4be0a99aa965a0a390e1295729e9",
+          "episode": 61,
+          "zip_path": "61/Engineering-Mysteries-61-YouTube.txt",
+          "url": "media/61/Engineering-Mysteries-61-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-61.mp4",
+          "role": "video",
+          "size": 9022237,
+          "sha256": "ca8a16b5ef4b06aa9d49b8b4707937f5a9e252e1e8d0549f23a849b95eafce09",
+          "episode": 61,
+          "zip_path": "61/Engineering-Mysteries-61.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-61.mp4"
+        }
+      ],
+      "thumbnail": "media/61/Engineering-Mysteries-61-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-61.mp4",
+      "sha256": "ca8a16b5ef4b06aa9d49b8b4707937f5a9e252e1e8d0549f23a849b95eafce09",
+      "bytes": 9022237
+    },
+    {
+      "number": 62,
+      "title": "The Train That Rebuilds Its Own Tracks",
+      "description": "This train replaces the railway beneath it. Renewal reduces the disruption from separate tasks.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11276711,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-62-Captions.srt",
+          "role": "captions",
+          "size": 1487,
+          "sha256": "9825f37386a26efa46a529179e7bc48104688b82fe51dbef1d9d446f6a6cc74b",
+          "episode": 62,
+          "zip_path": "62/Engineering-Mysteries-62-Captions.srt",
+          "url": "media/62/Engineering-Mysteries-62-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-62-Credits.txt",
+          "role": "credits",
+          "size": 1506,
+          "sha256": "4e75b22516060d41f31a36e8dbca263f3b307de5e9fe56c861321125704ff497",
+          "episode": 62,
+          "zip_path": "62/Engineering-Mysteries-62-Credits.txt",
+          "url": "media/62/Engineering-Mysteries-62-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-62-The-Train-That-Rebuilds-Its-Own-Tracks.mp4",
+          "role": "video",
+          "size": 10948901,
+          "sha256": "62e47b5ec937768379a05bd7fdf0c052e1f13764a440b9f67cdb49a839790369",
+          "episode": 62,
+          "zip_path": "62/Engineering-Mysteries-62-The-Train-That-Rebuilds-Its-Own-Tracks.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-62-The-Train-That-Rebuilds-Its-Own-Tracks.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-62-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 322958,
+          "sha256": "8634ff2f125470b55b192a872c0f9ad96c2347575b10b49563a6e3ba3b89e14f",
+          "episode": 62,
+          "zip_path": "62/Engineering-Mysteries-62-Thumbnail.jpg",
+          "url": "media/62/Engineering-Mysteries-62-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-62-YouTube.txt",
+          "role": "youtube",
+          "size": 1859,
+          "sha256": "46a2e3649ae298fa079ef99904ecbe6e903f951816a51120aa34789e17c2d270",
+          "episode": 62,
+          "zip_path": "62/Engineering-Mysteries-62-YouTube.txt",
+          "url": "media/62/Engineering-Mysteries-62-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-62-The-Train-That-Rebuilds-Its-Own-Tracks.mp4",
+      "sha256": "62e47b5ec937768379a05bd7fdf0c052e1f13764a440b9f67cdb49a839790369",
+      "bytes": 10948901,
+      "thumbnail": "media/62/Engineering-Mysteries-62-Thumbnail.jpg"
+    },
+    {
+      "number": 63,
+      "title": "Why Do Modern Railway Tracks Have So Few Gaps?",
+      "description": "Lengths of steel can be welded together. A continuous running surface means fewer ordinary joints.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17358569,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-63-Captions.srt",
+          "role": "captions",
+          "size": 1526,
+          "sha256": "b977f063aed9d841f3ec9741851f7faccf39ea7b34aa8160bbabbfa9f97dec18",
+          "episode": 63,
+          "zip_path": "63/Engineering-Mysteries-63-Captions.srt",
+          "url": "media/63/Engineering-Mysteries-63-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-63-Credits.txt",
+          "role": "credits",
+          "size": 2303,
+          "sha256": "e61854bf4f1d2d5695f560f3480df4d278f28112d954ab75c7bdb27af25345d6",
+          "episode": 63,
+          "zip_path": "63/Engineering-Mysteries-63-Credits.txt",
+          "url": "media/63/Engineering-Mysteries-63-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-63-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 533476,
+          "sha256": "d6ff36aa767893dd6124cdc95aa2bc7cd882acbaf4688313ac793780c60317b6",
+          "episode": 63,
+          "zip_path": "63/Engineering-Mysteries-63-Thumbnail.jpg",
+          "url": "media/63/Engineering-Mysteries-63-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-63-Why-Railway-Tracks-Have-No-Gaps.mp4",
+          "role": "video",
+          "size": 16818597,
+          "sha256": "d8a4cacd8bc804c78bda77b66a2404c586347dc9d3a7bc2bc585b80a07a68c90",
+          "episode": 63,
+          "zip_path": "63/Engineering-Mysteries-63-Why-Railway-Tracks-Have-No-Gaps.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-63-Why-Railway-Tracks-Have-No-Gaps.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-63-YouTube.txt",
+          "role": "youtube",
+          "size": 2667,
+          "sha256": "42511f810b6e870dd4aff4b6c88b24f616e405e06819f8911289c5c423ea2d80",
+          "episode": 63,
+          "zip_path": "63/Engineering-Mysteries-63-YouTube.txt",
+          "url": "media/63/Engineering-Mysteries-63-YouTube.txt"
+        }
+      ],
+      "thumbnail": "media/63/Engineering-Mysteries-63-Thumbnail.jpg",
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-63-Why-Railway-Tracks-Have-No-Gaps.mp4",
+      "sha256": "d8a4cacd8bc804c78bda77b66a2404c586347dc9d3a7bc2bc585b80a07a68c90",
+      "bytes": 16818597
+    },
+    {
+      "number": 64,
+      "title": "The Train That Eats Snow",
+      "description": "A rotary snowplow cuts through deep snow. An extraordinary tool for extreme winter conditions.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11344072,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-64-Captions.srt",
+          "role": "captions",
+          "size": 1504,
+          "sha256": "c2cb584934a8f278f8772392ca0677e70a896de8f910d3dda40f7efc41dd66d3",
+          "episode": 64,
+          "zip_path": "64/Engineering-Mysteries-64-Captions.srt",
+          "url": "media/64/Engineering-Mysteries-64-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-64-Credits.txt",
+          "role": "credits",
+          "size": 1678,
+          "sha256": "906bf35f32dc874ff66266a5efc4af4c5c383894cce5123d49d9a1f299fac030",
+          "episode": 64,
+          "zip_path": "64/Engineering-Mysteries-64-Credits.txt",
+          "url": "media/64/Engineering-Mysteries-64-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-64-The-Train-That-Eats-Snow.mp4",
+          "role": "video",
+          "size": 10983392,
+          "sha256": "38da13573e573ebf16f12d1a20a49d649ba35f1b4b35e22e99d3ca9226ce83b5",
+          "episode": 64,
+          "zip_path": "64/Engineering-Mysteries-64-The-Train-That-Eats-Snow.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-64-The-Train-That-Eats-Snow.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-64-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 355482,
+          "sha256": "caa91af4d71238d53e9dcd91ac65c18309116138c83d6d12f38fdc594c84cf0e",
+          "episode": 64,
+          "zip_path": "64/Engineering-Mysteries-64-Thumbnail.jpg",
+          "url": "media/64/Engineering-Mysteries-64-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-64-YouTube.txt",
+          "role": "youtube",
+          "size": 2016,
+          "sha256": "c5748499f52fd43e3c04f5207a3ca0d2d511b987ac31aa955bed7898991e7697",
+          "episode": 64,
+          "zip_path": "64/Engineering-Mysteries-64-YouTube.txt",
+          "url": "media/64/Engineering-Mysteries-64-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-64-The-Train-That-Eats-Snow.mp4",
+      "sha256": "38da13573e573ebf16f12d1a20a49d649ba35f1b4b35e22e99d3ca9226ce83b5",
+      "bytes": 10983392,
+      "thumbnail": "media/64/Engineering-Mysteries-64-Thumbnail.jpg"
+    },
+    {
+      "number": 65,
+      "title": "The Machine That Eats Roads",
+      "description": "A cold milling machine removes old asphalt. Cutting, loading and material recovery in one process.",
+      "category": "Transport",
+      "duration": 60,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10690238,
+      "archive": "engineering-mysteries-archive-07",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-65-Captions.srt",
+          "role": "captions",
+          "size": 1475,
+          "sha256": "3eeda92c62374f568dcf17452be52c6aff690a44137223570354f801027eb023",
+          "episode": 65,
+          "zip_path": "65/Engineering-Mysteries-65-Captions.srt",
+          "url": "media/65/Engineering-Mysteries-65-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-65-Credits.txt",
+          "role": "credits",
+          "size": 1842,
+          "sha256": "512e52e780b235a206837df3a7b5dd76ae7050f3408ad7fb41b060d1013ea091",
+          "episode": 65,
+          "zip_path": "65/Engineering-Mysteries-65-Credits.txt",
+          "url": "media/65/Engineering-Mysteries-65-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-65-The-Machine-That-Eats-Roads.mp4",
+          "role": "video",
+          "size": 10268713,
+          "sha256": "97f57ad814b0b22c37562655dcf11d42cb717607cfffde950a3de057ec76d4ca",
+          "episode": 65,
+          "zip_path": "65/Engineering-Mysteries-65-The-Machine-That-Eats-Roads.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-65-The-Machine-That-Eats-Roads.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-65-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 416021,
+          "sha256": "65bd057e26cfa9d5a9aa6a8644d003253ca554edd994dd9c7c83cf0c196591c6",
+          "episode": 65,
+          "zip_path": "65/Engineering-Mysteries-65-Thumbnail.jpg",
+          "url": "media/65/Engineering-Mysteries-65-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-65-YouTube.txt",
+          "role": "youtube",
+          "size": 2187,
+          "sha256": "6af327185fe1fc2e7844c22b75158d6dab9c1ff7931dae167c5148341067e1b8",
+          "episode": 65,
+          "zip_path": "65/Engineering-Mysteries-65-YouTube.txt",
+          "url": "media/65/Engineering-Mysteries-65-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-65-The-Machine-That-Eats-Roads.mp4",
+      "sha256": "97f57ad814b0b22c37562655dcf11d42cb717607cfffde950a3de057ec76d4ca",
+      "bytes": 10268713,
+      "thumbnail": "media/65/Engineering-Mysteries-65-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -3921,6 +4441,28 @@
         55,
         56,
         57
+      ]
+    },
+    {
+      "number": 7,
+      "repo": "engineering-mysteries-archive-07",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-07.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-07/releases/download/archive-v1/Engineering-Mysteries-Archive-07.zip",
+      "zip_sha256": "57079ffec9bc9b2a3ea0e38431d7044e2609c048de60d9d019d26fcf723d9664",
+      "zip_bytes": 85028243,
+      "source_bytes": 85003568,
+      "release_bytes": 166677365,
+      "files": 40,
+      "episodes": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
       ]
     }
   ]

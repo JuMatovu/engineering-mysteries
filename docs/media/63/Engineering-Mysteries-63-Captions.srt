@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,693
+Modern railway tracks often have no visible gaps for long distances. How is that possible?
+
+2
+00:00:05,120 --> 00:00:09,715
+Traditional jointed rail has many separate lengths, which wheels must cross again and again.
+
+3
+00:00:10,120 --> 00:00:14,697
+Joining lengths of rail into long continuous strings removes many bumps at ordinary joints.
+
+4
+00:00:15,120 --> 00:00:19,696
+One method is flash butt welding, which uses electrical heating and mechanical pressure to join steel.
+
+5
+00:00:20,120 --> 00:00:24,695
+The important thing is that two steel ends become a metallurgically bonded piece of rail.
+
+6
+00:00:25,120 --> 00:00:29,696
+The finished connection must meet stringent railway quality requirements before it carries trains.
+
+7
+00:00:30,120 --> 00:00:34,700
+Railway engineers also use aluminothermic welding for joining rails at some work sites.
+
+8
+00:00:35,120 --> 00:00:39,790
+But here is the mystery. Steel still naturally expands when it gets hot.
+
+9
+00:00:40,120 --> 00:00:44,726
+In continuous welded rail, fastenings and ballast help restrain the sideways movement of the track.
+
+10
+00:00:45,120 --> 00:00:49,698
+So temperature changes produce forces within the rail, rather than simply opening and closing every joint.
+
+11
+00:00:50,120 --> 00:00:54,704
+Engineers manage stresses and inspect track condition to help prevent heat related buckling.
+
+12
+00:00:55,120 --> 00:00:59,706
+The result is fewer ordinary joints and a smoother journey, not steel that has stopped expanding.
+

@@ -1,0 +1,48 @@
+1
+00:00:00,120 --> 00:00:04,652
+These machines can recognise different materials in rubbish and separate them in seconds.
+
+2
+00:00:05,120 --> 00:00:09,653
+Within a recycling plant, mixed materials travel through a series of sorting stages.
+
+3
+00:00:10,120 --> 00:00:14,638
+A conveyor presents a stream of separate objects so sensors can inspect them.
+
+4
+00:00:15,120 --> 00:00:19,647
+Some optical sorters use near infrared light to distinguish different types of material.
+
+5
+00:00:20,120 --> 00:00:24,659
+These research images show how optical systems can detect and classify individual plastic pellets.
+
+6
+00:00:25,120 --> 00:00:29,657
+A computer uses the sensor readings to decide which passing objects to separate.
+
+7
+00:00:30,120 --> 00:00:34,652
+Here is the clever part. Precisely timed jets of air push selected items aside.
+
+8
+00:00:35,120 --> 00:00:39,636
+The chosen objects land in one collection stream, while the others fall elsewhere.
+
+9
+00:00:40,120 --> 00:00:44,653
+After sorting, recovered materials can be compressed into bales for further processing.
+
+10
+00:00:45,120 --> 00:00:49,647
+Workers may still remove unwanted items and help improve the quality of recovered material.
+
+11
+00:00:50,120 --> 00:00:54,634
+Sorting is only one part of recycling. Not every material can be recovered.
+
+12
+00:00:55,120 --> 00:00:59,638
+The next time you recycle a bottle, remember the machines that help identify it.
+

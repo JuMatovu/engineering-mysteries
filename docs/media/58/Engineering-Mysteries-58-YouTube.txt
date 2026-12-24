@@ -1,0 +1,27 @@
+The Machines That See and Sort Your Rubbish | Engineering Mysteries #58
+
+These machines can recognise different materials in rubbish and separate them in seconds. Within a recycling plant, mixed materials travel through a series of sorting stages. A conveyor presents a stream of separate objects so sensors can inspect them.
+
+#EngineeringMysteries #Engineering #Science #HowItWorks #Shorts
+
+Engineering Mysteries — The Machines That See and Sort Your Rubbish
+Narration: Kokoro v1.0 (bm_george, local British English voice), Apache 2.0. https://github.com/thewh1teagle/kokoro-onnx
+Original explanatory diagrams by the video production team. Motion simplified and not an engineering simulation.
+Illustrative industrial machinery field recording: Work With Sounds / Technical Museum of Slovenia; Boštjan Troha, WWS Turningonalathe.ogg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:WWS_Turningonalathe.ogg. Not recorded at the recycling facility.
+Trash on Industry Line — Emre Vonal — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/trash-on-industry-line-14210989/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Industrial Recycling Process at Waste Facility — Usman AbdulrasheedGambo — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/industrial-recycling-process-at-waste-facility-32268487/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Workers Sorting Out Trash In A Conveyor In A Recycling Plant — Pressmaster — Pexels License (https://www.pexels.com/license/)
+Source: https://www.pexels.com/video/workers-sorting-out-trash-in-a-conveyor-in-a-recycling-plant-3195440/
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Image processing operations, Figure 3, Vision-Based Sorting Systems for Transparent Plastic Granulate (real laboratory sample images and processed results) — Tadej Peršak, Branka Viltužnik, Jernej Hernavs and Simon Klančnik (2020) — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Source: https://doi.org/10.3390/app10124269
+Changes: trimmed, cropped, resized and overlaid with captions; original audio not used.
+Factual sources:
+https://www.tomra.com/waste-metal-recycling/media-center/news/2023/maintain-your-optical-sorters-for-optimum-efficiency
+https://www.tomra.com/waste-metal-recycling/media-center/news/2023/what-ai-doing-for-you
+https://www.mdpi.com/2313-4321/7/2/11
+https://doi.org/10.3390/app10124269

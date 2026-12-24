@@ -1,0 +1,54 @@
+Why Do Modern Railway Tracks Have So Few Gaps? | Engineering Mysteries #63
+
+Lengths of steel can be welded together. A continuous running surface means fewer ordinary joints.
+
+Real footage, original educational animation and narrated explanation.
+#EngineeringMysteries #Engineering #HowItWorks #Shorts #Infrastructure #CivilEngineering
+
+Sources and media credits:
+ENGINEERING MYSTERIES 63 — Why Do Modern Railway Tracks Have So Few Gaps?
+
+Narration: user-requested local Kokoro v1.0 TTS, bm_george British-English voice (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+No original music added. Real field audio where indicated, illustrative not necessarily synchronous.
+Original animated diagrams: simplified conceptual illustrations, not to scale.
+
+Research:
+https://www.networkrail.co.uk/our-work/our-routes/wessex/heart-of-wessex-line-upgrades/
+https://www.networkrail.co.uk/wp-content/uploads/2019/06/Welding-Process-v1.pdf
+https://www.networkrail.co.uk/stories/upgrading-railway-track-and-signals-in-anglia-this-easter/
+https://www.networkrail.co.uk/campaigns/hot-weather-and-the-railway
+
+Media assets (cropped/framed, edited, and overlaid; source audio muted unless specifically credited):
+• Continuous welded rail track.JPG — Glucke. CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Continuous_welded_rail_track.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+• Track joint.jpg — G-Man. Public domain.
+https://commons.wikimedia.org/wiki/File:Track_joint.jpg
+
+
+• Redbridge-04.jpg — Man_Beach. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Redbridge-04.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• Welded rail joint - geograph.org.uk - 7810640.jpg — Adrian Taylor. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Welded_rail_joint_-_geograph.org.uk_-_7810640.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+
+• Welding rail joints.jpg — Phil Sangwell. CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Welding_rail_joints.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+• Gleisbaumaschine RU 800-S.webm — Raimond Spekking. CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Gleisbaumaschine_RU_800-S.webm
+https://creativecommons.org/licenses/by-sa/4.0
+
+• Redbridge-06.jpg — Man_Beach. CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Redbridge-06.jpg
+https://creativecommons.org/licenses/by-sa/2.0
+
+• Construction.ogg — Dsw4. Public domain.
+https://commons.wikimedia.org/wiki/File:Construction.ogg
+
+
+Video and thumbnail adaptations licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Source media retain their respective licenses. No endorsement implied.
