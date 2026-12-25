@@ -1,0 +1,28 @@
+Engineering-Mysteries-474 — Why Airport Luggage Gets a Unique Number
+Edited video and thumbnail CC BY-SA 4.0; original sources retain individual licenses.
+
+Visual sources:
+- User:Mattes: VTBS-Check-In-baggage tags.JPG
+  https://commons.wikimedia.org/wiki/File:VTBS-Check-In-baggage_tags.JPG
+  Public domain ; cropped/panned, source audio omitted
+- Lufthansa: Lufthansa baggage identification tag.jpg (personal details, routing details and barcode obscured)
+  https://commons.wikimedia.org/wiki/File:Lufthansa_baggage_identification_tag.jpg
+  Public domain ; cropped/panned, source audio omitted
+- Wolfmann: Bag drop self service Luggage check-in Baggage registration Conveyor belt (selvbetjent bagasjeinnlevering innsjekking automat rullebånd) Avinor SAS Norwegian Wideroe Bergen Airport Flesland, Norway 2019-11-29 DSC01302.jpg
+  https://commons.wikimedia.org/wiki/File:Bag_drop_self_service_Luggage_check-in_Baggage_registration_Conveyor_belt_(selvbetjent_bagasjeinnlevering_innsjekking_automat_rulleb%C3%A5nd)_Avinor_SAS_Norwegian_Wideroe_Bergen_Airport_Flesland,_Norway_2019-11-29_DSC01302.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- User:Ravik: BaggageCarousel.jpg
+  https://commons.wikimedia.org/wiki/File:BaggageCarousel.jpg
+  Public domain ; cropped/panned, source audio omitted
+- Silver Dovelet: Baggage claim carousel 2 at Terminal 3 of Toronto Pearson International Airport (YYZ).jpg
+  https://commons.wikimedia.org/wiki/File:Baggage_claim_carousel_2_at_Terminal_3_of_Toronto_Pearson_International_Airport_(YYZ).jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Benoît Prieur: Aéroport international Sir-Seewoosagur-Ramgoolam (bagages).webm
+  https://commons.wikimedia.org/wiki/File:A%C3%A9roport_international_Sir-Seewoosagur-Ramgoolam_(bagages).webm
+  CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en; cropped/panned, source audio omitted
+
+Primary sources used for narration (not footage):
+https://www.iata.org/en/programs/ops-infra/baggage/baggage-tracking/
+https://www.iata.org/contentassets/5c4aa8b8b3b1432697d2bf3301450684/reso753-implementation-guide---2023_issue-4.0.pdf
+https://www.iata.org/en/programs/ops-infra/baggage/electronic-baggage-tags/
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.

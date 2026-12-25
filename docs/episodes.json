@@ -31488,5 +31488,931 @@
     "sha256": "f46f2ae4002a53cbd9aecb10285a10a501a2cabec8602c470a2fe5012292447d",
     "bytes": 21317342,
     "thumbnail": "media/463/Engineering-Mysteries-463-Thumbnail.jpg"
+  },
+  {
+    "number": 464,
+    "title": "How Huge Container Ports Move Cargo Without Drivers",
+    "description": "How Huge Container Ports Move Cargo Without Drivers — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "Transport",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 37964403,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-464-Captions.srt",
+        "role": "captions",
+        "size": 3032,
+        "sha256": "6a8e465aee1b374bf6548f7a89e6f6ff2ba73b07a232a532c3f99703b3a3f2ef",
+        "episode": 464,
+        "zip_path": "464/Engineering-Mysteries-464-Captions.srt",
+        "url": "media/464/Engineering-Mysteries-464-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-464-Credits.txt",
+        "role": "credits",
+        "size": 2747,
+        "sha256": "b132f6b68aab7b2fbc621c65669bc070093331dc59772433369e1975c01a5a52",
+        "episode": 464,
+        "zip_path": "464/Engineering-Mysteries-464-Credits.txt",
+        "url": "media/464/Engineering-Mysteries-464-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-464-How-Driverless-Port-Container-Carriers-Work.mp4",
+        "role": "video",
+        "size": 37305648,
+        "sha256": "a04c15542518d196c17632fb3a59c153e5c1271b8ec34ed0420956742fbd7a04",
+        "episode": 464,
+        "zip_path": "464/Engineering-Mysteries-464-How-Driverless-Port-Container-Carriers-Work.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-464-How-Driverless-Port-Container-Carriers-Work.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-464-Narration.txt",
+        "role": "narration",
+        "size": 1831,
+        "sha256": "8e41cb039912f22b2ad8ebab6202e9374a3c3622be1724149cb503376ae7dcae",
+        "episode": 464,
+        "zip_path": "464/Engineering-Mysteries-464-Narration.txt",
+        "url": "media/464/Engineering-Mysteries-464-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-464-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 648636,
+        "sha256": "1e36fc8b9f54095a36895e658acaceb5dd36213717a8d85fae629e4bc41d7d91",
+        "episode": 464,
+        "zip_path": "464/Engineering-Mysteries-464-Thumbnail.jpg",
+        "url": "media/464/Engineering-Mysteries-464-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-464-YouTube.txt",
+        "role": "youtube",
+        "size": 2509,
+        "sha256": "2ed819dfdfe91229999eaef0441c4e97295fda828fd1195202de918f23f4dc2d",
+        "episode": 464,
+        "zip_path": "464/Engineering-Mysteries-464-YouTube.txt",
+        "url": "media/464/Engineering-Mysteries-464-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-464-How-Driverless-Port-Container-Carriers-Work.mp4",
+    "sha256": "a04c15542518d196c17632fb3a59c153e5c1271b8ec34ed0420956742fbd7a04",
+    "bytes": 37305648,
+    "thumbnail": "media/464/Engineering-Mysteries-464-Thumbnail.jpg"
+  },
+  {
+    "number": 465,
+    "title": "Norway: The Bridge That Connects Directly Into Mountains",
+    "description": "Norway: The Bridge That Connects Directly Into Mountains — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "Impossible Structures",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17707693,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-465-Captions.srt",
+        "role": "captions",
+        "size": 2798,
+        "sha256": "53d0a1dfc75f079f46139f14163818f71df927ffb6aaffbe5486c12ed6f2dbca",
+        "episode": 465,
+        "zip_path": "465/Engineering-Mysteries-465-Captions.srt",
+        "url": "media/465/Engineering-Mysteries-465-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-465-Credits.txt",
+        "role": "credits",
+        "size": 3643,
+        "sha256": "705858a80167fdbdd48d7760cc9b58b011537a68d2584224d8ce79acda4c4e89",
+        "episode": 465,
+        "zip_path": "465/Engineering-Mysteries-465-Credits.txt",
+        "url": "media/465/Engineering-Mysteries-465-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-465-Narration.txt",
+        "role": "narration",
+        "size": 1699,
+        "sha256": "7afce9a9ef587bd0f98ad89fe7fc44a4f805c9d4ca8845e70c003deddb55e778",
+        "episode": 465,
+        "zip_path": "465/Engineering-Mysteries-465-Narration.txt",
+        "url": "media/465/Engineering-Mysteries-465-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-465-Norway-Hardanger-Bridge-Tunnel-Connections.mp4",
+        "role": "video",
+        "size": 17007934,
+        "sha256": "2cd9e9b430a7fdac07e981a3d9d64403ac0288d10fa0266bec3ff524bf2558a2",
+        "episode": 465,
+        "zip_path": "465/Engineering-Mysteries-465-Norway-Hardanger-Bridge-Tunnel-Connections.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-465-Norway-Hardanger-Bridge-Tunnel-Connections.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-465-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 688106,
+        "sha256": "5ba8a27c46ecfe7a2b95e94077eb345803e98291a801f4a8f9e1d4b6a46b651d",
+        "episode": 465,
+        "zip_path": "465/Engineering-Mysteries-465-Thumbnail.jpg",
+        "url": "media/465/Engineering-Mysteries-465-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-465-YouTube.txt",
+        "role": "youtube",
+        "size": 3513,
+        "sha256": "bd087a22bab5c7c25be1606e49d1fa0540bdd8bfc2a7d0a8f9d386a1e532b047",
+        "episode": 465,
+        "zip_path": "465/Engineering-Mysteries-465-YouTube.txt",
+        "url": "media/465/Engineering-Mysteries-465-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-465-Norway-Hardanger-Bridge-Tunnel-Connections.mp4",
+    "sha256": "2cd9e9b430a7fdac07e981a3d9d64403ac0288d10fa0266bec3ff524bf2558a2",
+    "bytes": 17007934,
+    "thumbnail": "media/465/Engineering-Mysteries-465-Thumbnail.jpg"
+  },
+  {
+    "number": 466,
+    "title": "Why Calculators Can Display Every Digit Using Seven Segments",
+    "description": "Why Calculators Can Display Every Digit Using Seven Segments — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 42782163,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-466-Captions.srt",
+        "role": "captions",
+        "size": 2716,
+        "sha256": "0affb7df88b1d7787ef81cff2602ac384f03479f6fed513376dae7ae22499c39",
+        "episode": 466,
+        "zip_path": "466/Engineering-Mysteries-466-Captions.srt",
+        "url": "media/466/Engineering-Mysteries-466-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-466-Credits.txt",
+        "role": "credits",
+        "size": 3076,
+        "sha256": "2bad30e2da80cb3df3cf0902b44c18422b39af11f7f7106a686443ae2ed87ad0",
+        "episode": 466,
+        "zip_path": "466/Engineering-Mysteries-466-Credits.txt",
+        "url": "media/466/Engineering-Mysteries-466-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-466-Narration.txt",
+        "role": "narration",
+        "size": 1651,
+        "sha256": "6600f2349df7c51cdef5f1114ac7e364b72a1917f41fccb84aea2d434ab15fae",
+        "episode": 466,
+        "zip_path": "466/Engineering-Mysteries-466-Narration.txt",
+        "url": "media/466/Engineering-Mysteries-466-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-466-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 365683,
+        "sha256": "e01da9f6938b8d2251776aacb70a655d5d5b9890ca2e1320a0daa4f19c2764ed",
+        "episode": 466,
+        "zip_path": "466/Engineering-Mysteries-466-Thumbnail.jpg",
+        "url": "media/466/Engineering-Mysteries-466-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-466-Why-Calculators-Use-Seven-Segments.mp4",
+        "role": "video",
+        "size": 42406088,
+        "sha256": "6f4b71d63d89b682245a46cfc0f2e9fdba10b338f364dfffa4dfa69ee5f4dbd1",
+        "episode": 466,
+        "zip_path": "466/Engineering-Mysteries-466-Why-Calculators-Use-Seven-Segments.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-466-Why-Calculators-Use-Seven-Segments.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-466-YouTube.txt",
+        "role": "youtube",
+        "size": 2949,
+        "sha256": "1558aefe18f84606b67d7fe6d7c2c5abc36d5fd7d8c094af4096bbaf9424d7a0",
+        "episode": 466,
+        "zip_path": "466/Engineering-Mysteries-466-YouTube.txt",
+        "url": "media/466/Engineering-Mysteries-466-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-466-Why-Calculators-Use-Seven-Segments.mp4",
+    "sha256": "6f4b71d63d89b682245a46cfc0f2e9fdba10b338f364dfffa4dfa69ee5f4dbd1",
+    "bytes": 42406088,
+    "thumbnail": "media/466/Engineering-Mysteries-466-Thumbnail.jpg"
+  },
+  {
+    "number": 467,
+    "title": "Why Camping Tent Poles Fold Into a Tiny Bag",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 47264085,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-467-Camping-Tent-Poles-Shock-Cord.mp4",
+        "role": "video",
+        "size": 46668347,
+        "sha256": "02517799e0b9486d57c1e4f2f01144f928fe76f0d0748fe84a66d36b0ca3b090",
+        "episode": 467,
+        "zip_path": "467/Engineering-Mysteries-467-Camping-Tent-Poles-Shock-Cord.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-467-Camping-Tent-Poles-Shock-Cord.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-467-Captions.srt",
+        "role": "captions",
+        "size": 2760,
+        "sha256": "8ec7bc6eb82df3dd6b9c7f5279ecc7fea4e1b7293191eff97aa20cc92e165d7d",
+        "episode": 467,
+        "zip_path": "467/Engineering-Mysteries-467-Captions.srt",
+        "url": "media/467/Engineering-Mysteries-467-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-467-Credits.txt",
+        "role": "credits",
+        "size": 2875,
+        "sha256": "44e7f446c20d43eb51fdee09e5634870841e922404c5c72292164f34d7eb8b07",
+        "episode": 467,
+        "zip_path": "467/Engineering-Mysteries-467-Credits.txt",
+        "url": "media/467/Engineering-Mysteries-467-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-467-Narration.txt",
+        "role": "narration",
+        "size": 1729,
+        "sha256": "57437012b1d24f66c5cea1b691d24654f088e4b13e6ee84bcabee35c060e19a8",
+        "episode": 467,
+        "zip_path": "467/Engineering-Mysteries-467-Narration.txt",
+        "url": "media/467/Engineering-Mysteries-467-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-467-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 585799,
+        "sha256": "7aacfae11326018b97cf2b44d98b09aa72f5bde2cb8b026b115deebc61e78a3b",
+        "episode": 467,
+        "zip_path": "467/Engineering-Mysteries-467-Thumbnail.jpg",
+        "url": "media/467/Engineering-Mysteries-467-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-467-YouTube.txt",
+        "role": "youtube",
+        "size": 2575,
+        "sha256": "257d14008f8000808969b051ccdde96344f3b810aca838941b1d3a46f2af0920",
+        "episode": 467,
+        "zip_path": "467/Engineering-Mysteries-467-YouTube.txt",
+        "url": "media/467/Engineering-Mysteries-467-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-467-Camping-Tent-Poles-Shock-Cord.mp4",
+    "sha256": "02517799e0b9486d57c1e4f2f01144f928fe76f0d0748fe84a66d36b0ca3b090",
+    "bytes": 46668347,
+    "thumbnail": "media/467/Engineering-Mysteries-467-Thumbnail.jpg"
+  },
+  {
+    "number": 468,
+    "title": "How Oat Grains Become Flat Rolled Oats",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 20658828,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-468-Captions.srt",
+        "role": "captions",
+        "size": 2864,
+        "sha256": "cebbb4f2a6290adbe55a0e04ab70727e4fbe08e452b5073d0d1ded44e615ad4a",
+        "episode": 468,
+        "zip_path": "468/Engineering-Mysteries-468-Captions.srt",
+        "url": "media/468/Engineering-Mysteries-468-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-468-Credits.txt",
+        "role": "credits",
+        "size": 3273,
+        "sha256": "194adefd1f2345d39a283cea420eb51a06977507b0c59778333a8d91d29f60c0",
+        "episode": 468,
+        "zip_path": "468/Engineering-Mysteries-468-Credits.txt",
+        "url": "media/468/Engineering-Mysteries-468-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-468-How-Rolled-Oats-Are-Processed.mp4",
+        "role": "video",
+        "size": 20238734,
+        "sha256": "602dfbe19ee6b3288acc23a2d5608716cb7f1dc078a688cd2c14a5a1e47d95ed",
+        "episode": 468,
+        "zip_path": "468/Engineering-Mysteries-468-How-Rolled-Oats-Are-Processed.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-468-How-Rolled-Oats-Are-Processed.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-468-Narration.txt",
+        "role": "narration",
+        "size": 1765,
+        "sha256": "4007575f3facf9aa2f0a2a30a2172d33fa900c3faed3a9efc5cc139d821731aa",
+        "episode": 468,
+        "zip_path": "468/Engineering-Mysteries-468-Narration.txt",
+        "url": "media/468/Engineering-Mysteries-468-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-468-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 409120,
+        "sha256": "7dccde5a4ab20102aab825c218ee50b4bec0a28eee6b112638520d82b0a4e466",
+        "episode": 468,
+        "zip_path": "468/Engineering-Mysteries-468-Thumbnail.jpg",
+        "url": "media/468/Engineering-Mysteries-468-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-468-YouTube.txt",
+        "role": "youtube",
+        "size": 3072,
+        "sha256": "722b26d925f20c128776edaa3e192e5b61d8fe4c8e7e5282875f619e8586ab43",
+        "episode": 468,
+        "zip_path": "468/Engineering-Mysteries-468-YouTube.txt",
+        "url": "media/468/Engineering-Mysteries-468-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-468-How-Rolled-Oats-Are-Processed.mp4",
+    "sha256": "602dfbe19ee6b3288acc23a2d5608716cb7f1dc078a688cd2c14a5a1e47d95ed",
+    "bytes": 20238734,
+    "thumbnail": "media/468/Engineering-Mysteries-468-Thumbnail.jpg"
+  },
+  {
+    "number": 469,
+    "title": "Why Airport Runways and Taxiways Use Different Colours",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "Transport",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16300624,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-469-Captions.srt",
+        "role": "captions",
+        "size": 2875,
+        "sha256": "262cd7e6e981f9fc3cf756e137c33ecc7ddfa43b0a9331e825b104b5128c9044",
+        "episode": 469,
+        "zip_path": "469/Engineering-Mysteries-469-Captions.srt",
+        "url": "media/469/Engineering-Mysteries-469-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-469-Credits.txt",
+        "role": "credits",
+        "size": 3067,
+        "sha256": "4eed1d19200242352a92cbe69e332e90ea3bdc7cf3bebb88f563c54645d259b0",
+        "episode": 469,
+        "zip_path": "469/Engineering-Mysteries-469-Credits.txt",
+        "url": "media/469/Engineering-Mysteries-469-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-469-Narration.txt",
+        "role": "narration",
+        "size": 1776,
+        "sha256": "d14d46e38495e01f6490f78c92fefcb1ec492f62482403f2b572a6440c018a79",
+        "episode": 469,
+        "zip_path": "469/Engineering-Mysteries-469-Narration.txt",
+        "url": "media/469/Engineering-Mysteries-469-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-469-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 492900,
+        "sha256": "c69d98e85a2b62ffa16b5069955ab5d9a15014840b8a4e320a94c8627d265a01",
+        "episode": 469,
+        "zip_path": "469/Engineering-Mysteries-469-Thumbnail.jpg",
+        "url": "media/469/Engineering-Mysteries-469-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-469-Why-Airport-Lighting-Uses-Colour.mp4",
+        "role": "video",
+        "size": 15797138,
+        "sha256": "f059f16a6e2f891e4107d8557a3624f763e94ad9dc504d74b8552634d6cb9074",
+        "episode": 469,
+        "zip_path": "469/Engineering-Mysteries-469-Why-Airport-Lighting-Uses-Colour.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-469-Why-Airport-Lighting-Uses-Colour.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-469-YouTube.txt",
+        "role": "youtube",
+        "size": 2868,
+        "sha256": "c236a71bb891db68a3e18c9ba919dada25431e792752cfeb58a66030bf4e815d",
+        "episode": 469,
+        "zip_path": "469/Engineering-Mysteries-469-YouTube.txt",
+        "url": "media/469/Engineering-Mysteries-469-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-469-Why-Airport-Lighting-Uses-Colour.mp4",
+    "sha256": "f059f16a6e2f891e4107d8557a3624f763e94ad9dc504d74b8552634d6cb9074",
+    "bytes": 15797138,
+    "thumbnail": "media/469/Engineering-Mysteries-469-Thumbnail.jpg"
+  },
+  {
+    "number": 470,
+    "title": "Wales: How an Iron Canal Carries Boats High Above a River",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "Impossible Structures",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 26006552,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-470-Captions.srt",
+        "role": "captions",
+        "size": 2890,
+        "sha256": "0972aeff16f5d9ce2bccbc25af256f453d3015462c40ba72ed830553cec75681",
+        "episode": 470,
+        "zip_path": "470/Engineering-Mysteries-470-Captions.srt",
+        "url": "media/470/Engineering-Mysteries-470-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-470-Credits.txt",
+        "role": "credits",
+        "size": 4224,
+        "sha256": "5602771b7dadc44c1565aa10615854f203c137a59f39003ca427aaa4e05ede08",
+        "episode": 470,
+        "zip_path": "470/Engineering-Mysteries-470-Credits.txt",
+        "url": "media/470/Engineering-Mysteries-470-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-470-Narration.txt",
+        "role": "narration",
+        "size": 1791,
+        "sha256": "9b65a05308d9cd31b5162cd36dec2e26ff8a9424b47683d6c36137c4357877e6",
+        "episode": 470,
+        "zip_path": "470/Engineering-Mysteries-470-Narration.txt",
+        "url": "media/470/Engineering-Mysteries-470-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-470-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 1052086,
+        "sha256": "41ecd646e6b955e8d75a4b2c1a626fbf9543588f405c7b4654d5e0de39364d07",
+        "episode": 470,
+        "zip_path": "470/Engineering-Mysteries-470-Thumbnail.jpg",
+        "url": "media/470/Engineering-Mysteries-470-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-470-Wales-Pontcysyllte-Aqueduct-Iron-Canal.mp4",
+        "role": "video",
+        "size": 24941531,
+        "sha256": "cd1e855184e4c306b6232b353dd7b88022eaadfbe1cb85f6cd53691a97865f26",
+        "episode": 470,
+        "zip_path": "470/Engineering-Mysteries-470-Wales-Pontcysyllte-Aqueduct-Iron-Canal.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-470-Wales-Pontcysyllte-Aqueduct-Iron-Canal.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-470-YouTube.txt",
+        "role": "youtube",
+        "size": 4030,
+        "sha256": "497e5c6965972f962f3244adae801d4f543c696277c1be8c96840f194235cb77",
+        "episode": 470,
+        "zip_path": "470/Engineering-Mysteries-470-YouTube.txt",
+        "url": "media/470/Engineering-Mysteries-470-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-470-Wales-Pontcysyllte-Aqueduct-Iron-Canal.mp4",
+    "sha256": "cd1e855184e4c306b6232b353dd7b88022eaadfbe1cb85f6cd53691a97865f26",
+    "bytes": 24941531,
+    "thumbnail": "media/470/Engineering-Mysteries-470-Thumbnail.jpg"
+  },
+  {
+    "number": 471,
+    "title": "Why Quartz Clocks Count Crystal Vibrations",
+    "description": "Actual quartz clock faces, disassembled clock movements, tuning-fork quartz resonators and original explanatory diagrams.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 38361134,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-471-Captions.srt",
+        "role": "captions",
+        "size": 2660,
+        "sha256": "7f1f06b5b80ffe21c38e643d2598293f6da4101ab946817e5cff471a089e3018",
+        "episode": 471,
+        "zip_path": "471/Engineering-Mysteries-471-Captions.srt",
+        "url": "media/471/Engineering-Mysteries-471-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-471-Credits.txt",
+        "role": "credits",
+        "size": 2325,
+        "sha256": "a88cfbbee300a8488185d6bd355d9319be8384d92a8326b619ed5e4306b430a7",
+        "episode": 471,
+        "zip_path": "471/Engineering-Mysteries-471-Credits.txt",
+        "url": "media/471/Engineering-Mysteries-471-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-471-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 598869,
+        "sha256": "6293cf0cab9ad957dcf472ceeae9a43aac160f097c5858998eab7992a4e29134",
+        "episode": 471,
+        "zip_path": "471/Engineering-Mysteries-471-Thumbnail.jpg",
+        "url": "media/471/Engineering-Mysteries-471-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-471-Why-Quartz-Clocks-Tick.mp4",
+        "role": "video",
+        "size": 37754694,
+        "sha256": "e38d3153ac6a303f6306be9aa391007853f78403f83cd3eb9144bc3f46e73fd1",
+        "episode": 471,
+        "zip_path": "471/Engineering-Mysteries-471-Why-Quartz-Clocks-Tick.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-471-Why-Quartz-Clocks-Tick.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-471-YouTube.txt",
+        "role": "youtube",
+        "size": 2586,
+        "sha256": "704a3bc15133c8a7723cacb7c2d89cb1d0f7c859416bd7b43e5b2cca7b62b395",
+        "episode": 471,
+        "zip_path": "471/Engineering-Mysteries-471-YouTube.txt",
+        "url": "media/471/Engineering-Mysteries-471-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-471-Why-Quartz-Clocks-Tick.mp4",
+    "sha256": "e38d3153ac6a303f6306be9aa391007853f78403f83cd3eb9144bc3f46e73fd1",
+    "bytes": 37754694,
+    "thumbnail": "media/471/Engineering-Mysteries-471-Thumbnail.jpg"
+  },
+  {
+    "number": 472,
+    "title": "How Interlocking Clay Roof Tiles Are Made",
+    "description": "Actual clay interlocking tile profiles and installed roofs, modern tile works context, traditional drying/firing comparisons and conceptual press diagrams.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 35029091,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-472-Captions.srt",
+        "role": "captions",
+        "size": 2702,
+        "sha256": "7aea73b82183dd6b6fdba5c2935be7abe29fd5cf7203805adef86d0ce809a400",
+        "episode": 472,
+        "zip_path": "472/Engineering-Mysteries-472-Captions.srt",
+        "url": "media/472/Engineering-Mysteries-472-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-472-Credits.txt",
+        "role": "credits",
+        "size": 2520,
+        "sha256": "86ae54d48eb9c259418f8f3130868e968bfafa79d5c19c2b1cf63cfdf9d6655b",
+        "episode": 472,
+        "zip_path": "472/Engineering-Mysteries-472-Credits.txt",
+        "url": "media/472/Engineering-Mysteries-472-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-472-How-Interlocking-Clay-Roof-Tiles-Are-Made.mp4",
+        "role": "video",
+        "size": 34707760,
+        "sha256": "80eadb217701f64766d7cabad2f19734fd96f182bba0113ad19bf1de0f82e193",
+        "episode": 472,
+        "zip_path": "472/Engineering-Mysteries-472-How-Interlocking-Clay-Roof-Tiles-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-472-How-Interlocking-Clay-Roof-Tiles-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-472-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 313295,
+        "sha256": "be13f1d38149444c54fd8c72506be7b458dfa4d746549a1544b00d7981264aaa",
+        "episode": 472,
+        "zip_path": "472/Engineering-Mysteries-472-Thumbnail.jpg",
+        "url": "media/472/Engineering-Mysteries-472-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-472-YouTube.txt",
+        "role": "youtube",
+        "size": 2814,
+        "sha256": "5b8e085ad64c0f557742bcb899a31216c5a4d51be2f1f65857be6ec399890795",
+        "episode": 472,
+        "zip_path": "472/Engineering-Mysteries-472-YouTube.txt",
+        "url": "media/472/Engineering-Mysteries-472-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-472-How-Interlocking-Clay-Roof-Tiles-Are-Made.mp4",
+    "sha256": "80eadb217701f64766d7cabad2f19734fd96f182bba0113ad19bf1de0f82e193",
+    "bytes": 34707760,
+    "thumbnail": "media/472/Engineering-Mysteries-472-Thumbnail.jpg"
+  },
+  {
+    "number": 473,
+    "title": "How Quinoa Loses Its Bitter Coating",
+    "description": "Authentic quinoa plants, grains, traditional processing and licensed research microscopy of pearling, with original process diagrams.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 51216708,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-473-Captions.srt",
+        "role": "captions",
+        "size": 2833,
+        "sha256": "b1993a7c4a358930d5afeda7e40617f9cd784119b6b72f0877254f959f92484a",
+        "episode": 473,
+        "zip_path": "473/Engineering-Mysteries-473-Captions.srt",
+        "url": "media/473/Engineering-Mysteries-473-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-473-Credits.txt",
+        "role": "credits",
+        "size": 2722,
+        "sha256": "0751acab34ffea0d48d6cad4329d52d97f396984cbd69129a440ecd1890c5736",
+        "episode": 473,
+        "zip_path": "473/Engineering-Mysteries-473-Credits.txt",
+        "url": "media/473/Engineering-Mysteries-473-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-473-How-Quinoa-Loses-Its-Bitter-Coating.mp4",
+        "role": "video",
+        "size": 50958957,
+        "sha256": "9239e19500e57e9e43851d2729e0dd123f8e483c26ed5d800f23a16af18abfab",
+        "episode": 473,
+        "zip_path": "473/Engineering-Mysteries-473-How-Quinoa-Loses-Its-Bitter-Coating.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-473-How-Quinoa-Loses-Its-Bitter-Coating.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-473-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 249208,
+        "sha256": "40e971520f2bdd50b1abe32c645274f7811a903bdcbb8942b5012e673b4d0954",
+        "episode": 473,
+        "zip_path": "473/Engineering-Mysteries-473-Thumbnail.jpg",
+        "url": "media/473/Engineering-Mysteries-473-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-473-YouTube.txt",
+        "role": "youtube",
+        "size": 2988,
+        "sha256": "8f2f9c2c421f628a5b394379d13a33ef718cde073caa9e2fdc37684d31aad262",
+        "episode": 473,
+        "zip_path": "473/Engineering-Mysteries-473-YouTube.txt",
+        "url": "media/473/Engineering-Mysteries-473-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-473-How-Quinoa-Loses-Its-Bitter-Coating.mp4",
+    "sha256": "9239e19500e57e9e43851d2729e0dd123f8e483c26ed5d800f23a16af18abfab",
+    "bytes": 50958957,
+    "thumbnail": "media/473/Engineering-Mysteries-473-Thumbnail.jpg"
+  },
+  {
+    "number": 474,
+    "title": "Why Airport Luggage Gets a Unique Number",
+    "description": "Actual check-in, privacy-redacted bag tag and arrival carousel footage and photographs; conceptual luggage record diagrams. No operational security instructions.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 22923222,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-474-Captions.srt",
+        "role": "captions",
+        "size": 2696,
+        "sha256": "8f19a544d0808c661e0cbde5e28250f5da4407f4a233b96635bda1d277ea943b",
+        "episode": 474,
+        "zip_path": "474/Engineering-Mysteries-474-Captions.srt",
+        "url": "media/474/Engineering-Mysteries-474-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-474-Credits.txt",
+        "role": "credits",
+        "size": 2538,
+        "sha256": "0e82257bc959013a3c6b6ddfe9064caf0d111f6ec6f4a4624aa800897323f3d8",
+        "episode": 474,
+        "zip_path": "474/Engineering-Mysteries-474-Credits.txt",
+        "url": "media/474/Engineering-Mysteries-474-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-474-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 383737,
+        "sha256": "1e40111b00b79a165d96942c050142a4159317c3b0418ac483d9a6b4937b9f44",
+        "episode": 474,
+        "zip_path": "474/Engineering-Mysteries-474-Thumbnail.jpg",
+        "url": "media/474/Engineering-Mysteries-474-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-474-Why-Airport-Luggage-Gets-A-Unique-Number.mp4",
+        "role": "video",
+        "size": 22531414,
+        "sha256": "6ec06a5a600e0f35ee4b763d30fd83bc89e211c277c9125307e9b48128bd98e9",
+        "episode": 474,
+        "zip_path": "474/Engineering-Mysteries-474-Why-Airport-Luggage-Gets-A-Unique-Number.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-474-Why-Airport-Luggage-Gets-A-Unique-Number.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-474-YouTube.txt",
+        "role": "youtube",
+        "size": 2837,
+        "sha256": "a5a62718aaf3d7dc75020a5aa1b23780da4d046a4d23262f0530e9ce654ddcac",
+        "episode": 474,
+        "zip_path": "474/Engineering-Mysteries-474-YouTube.txt",
+        "url": "media/474/Engineering-Mysteries-474-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-474-Why-Airport-Luggage-Gets-A-Unique-Number.mp4",
+    "sha256": "6ec06a5a600e0f35ee4b763d30fd83bc89e211c277c9125307e9b48128bd98e9",
+    "bytes": 22531414,
+    "thumbnail": "media/474/Engineering-Mysteries-474-Thumbnail.jpg"
+  },
+  {
+    "number": 475,
+    "title": "Britain and France: The Three Tunnels Beneath the Sea",
+    "description": "Britain and France: The Three Tunnels Beneath the Sea — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "Impossible Structures",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18797580,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-475-Britain-France-Three-Channel-Tunnels.mp4",
+        "role": "video",
+        "size": 18269185,
+        "sha256": "74840fd0412e145c3851d794e3c54f386df15bfd44fd46181d01d827e896b765",
+        "episode": 475,
+        "zip_path": "475/Engineering-Mysteries-475-Britain-France-Three-Channel-Tunnels.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-475-Britain-France-Three-Channel-Tunnels.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-475-Captions.srt",
+        "role": "captions",
+        "size": 2872,
+        "sha256": "2e36288bf23a0a968942ae2772e51a24e527e1282b1ed4585c1a2bfdc4821729",
+        "episode": 475,
+        "zip_path": "475/Engineering-Mysteries-475-Captions.srt",
+        "url": "media/475/Engineering-Mysteries-475-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-475-Credits.txt",
+        "role": "credits",
+        "size": 3285,
+        "sha256": "eebec5a0e31531df5ad8f2cf1e5c2eec713087079beb9edd019959d0e9727baa",
+        "episode": 475,
+        "zip_path": "475/Engineering-Mysteries-475-Credits.txt",
+        "url": "media/475/Engineering-Mysteries-475-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-475-Narration.txt",
+        "role": "narration",
+        "size": 1773,
+        "sha256": "870f25a1baa31fc54506f17880615060090ac8c1dce319ecfc2d699dcce65759",
+        "episode": 475,
+        "zip_path": "475/Engineering-Mysteries-475-Narration.txt",
+        "url": "media/475/Engineering-Mysteries-475-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-475-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 517313,
+        "sha256": "3118cc811311f1587f5d345144b1754e393f49c762246b275c2047b5ebed1f7f",
+        "episode": 475,
+        "zip_path": "475/Engineering-Mysteries-475-Thumbnail.jpg",
+        "url": "media/475/Engineering-Mysteries-475-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-475-YouTube.txt",
+        "role": "youtube",
+        "size": 3152,
+        "sha256": "ef414db65b93974bd29819e327d41e4ce548bb06423d0af485ec5d9c5a598b5d",
+        "episode": 475,
+        "zip_path": "475/Engineering-Mysteries-475-YouTube.txt",
+        "url": "media/475/Engineering-Mysteries-475-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-475-Britain-France-Three-Channel-Tunnels.mp4",
+    "sha256": "74840fd0412e145c3851d794e3c54f386df15bfd44fd46181d01d827e896b765",
+    "bytes": 18269185,
+    "thumbnail": "media/475/Engineering-Mysteries-475-Thumbnail.jpg"
+  },
+  {
+    "number": 476,
+    "title": "Why Window Blinds Can Block Sunlight Without Darkening Everything",
+    "description": "Why Window Blinds Can Block Sunlight Without Darkening Everything — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 31004609,
+    "archive": "engineering-mysteries-archive-43",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-476-Captions.srt",
+        "role": "captions",
+        "size": 2497,
+        "sha256": "0232f37ebc58575185df234439c81bcfc0f527a34948f3a40417b6d27a4b858a",
+        "episode": 476,
+        "zip_path": "476/Engineering-Mysteries-476-Captions.srt",
+        "url": "media/476/Engineering-Mysteries-476-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-476-Credits.txt",
+        "role": "credits",
+        "size": 2455,
+        "sha256": "f4185bbac6c1929ab7b84384f3602ca7416d7d7b85e21e70b991f0279f859c47",
+        "episode": 476,
+        "zip_path": "476/Engineering-Mysteries-476-Credits.txt",
+        "url": "media/476/Engineering-Mysteries-476-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-476-Narration.txt",
+        "role": "narration",
+        "size": 1568,
+        "sha256": "b507c969306ebaa03896d20fcc0b4a654b22f224f2661b953ff354aa012a39c1",
+        "episode": 476,
+        "zip_path": "476/Engineering-Mysteries-476-Narration.txt",
+        "url": "media/476/Engineering-Mysteries-476-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-476-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 255236,
+        "sha256": "684e8eac9de0a962bed3b86e94550af176782dfd4deee9222a806c538405408a",
+        "episode": 476,
+        "zip_path": "476/Engineering-Mysteries-476-Thumbnail.jpg",
+        "url": "media/476/Engineering-Mysteries-476-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-476-Why-Window-Blinds-Control-Sunlight.mp4",
+        "role": "video",
+        "size": 30740622,
+        "sha256": "e440c33cf3e0a4b54d0e6dee33fe5acfd677d8e1222b03db9dd400b20777317d",
+        "episode": 476,
+        "zip_path": "476/Engineering-Mysteries-476-Why-Window-Blinds-Control-Sunlight.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-476-Why-Window-Blinds-Control-Sunlight.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-476-YouTube.txt",
+        "role": "youtube",
+        "size": 2231,
+        "sha256": "37a5464dbaa83486e50700e41fbc1a68c16ae6cff552f0773a6c6ef994005d5d",
+        "episode": 476,
+        "zip_path": "476/Engineering-Mysteries-476-YouTube.txt",
+        "url": "media/476/Engineering-Mysteries-476-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-476-Why-Window-Blinds-Control-Sunlight.mp4",
+    "sha256": "e440c33cf3e0a4b54d0e6dee33fe5acfd677d8e1222b03db9dd400b20777317d",
+    "bytes": 30740622,
+    "thumbnail": "media/476/Engineering-Mysteries-476-Thumbnail.jpg"
   }
 ]

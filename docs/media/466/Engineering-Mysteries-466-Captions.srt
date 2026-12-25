@@ -1,0 +1,168 @@
+1
+00:00:00,040 --> 00:00:03,429
+A calculator shows your
+answer, but a simple digital
+
+2
+00:00:03,429 --> 00:00:06,773
+display does not need a
+screen full of tiny pixels.
+
+3
+00:00:06,918 --> 00:00:10,100
+Look closely at this real
+calculator. Each digit
+
+4
+00:00:10,100 --> 00:00:14,257
+is made from a particular
+arrangement of seven
+individual bars.
+
+5
+00:00:14,392 --> 00:00:17,645
+Three horizontal bars and
+four vertical bars form
+
+6
+00:00:17,645 --> 00:00:21,173
+a pattern. Each bar can be
+made visible or invisible.
+
+7
+00:00:21,314 --> 00:00:24,368
+The number one uses just
+two vertical bars on the
+
+8
+00:00:24,368 --> 00:00:26,857
+right. All the other
+segments stay off.
+
+9
+00:00:26,989 --> 00:00:29,763
+To show two, the controller
+selects the top,
+
+10
+00:00:29,763 --> 00:00:33,040
+middle and bottom bars,
+plus two opposite side bars.
+
+11
+00:00:33,178 --> 00:00:36,295
+When every segment is
+activated, the display forms
+
+12
+00:00:36,295 --> 00:00:40,623
+eight. Other digits use
+different combinations of
+those same segments.
+
+13
+00:00:40,766 --> 00:00:44,212
+A fixed arrangement of
+seven bars can therefore
+create
+
+14
+00:00:44,212 --> 00:00:47,257
+all ten decimal digits, from
+zero through nine.
+
+15
+00:00:47,392 --> 00:00:50,870
+This Texas Instruments
+calculator from around
+nineteen
+
+16
+00:00:50,870 --> 00:00:53,897
+seventy nine used luminous
+seven segment digits,
+
+17
+00:00:53,897 --> 00:00:56,107
+rather than a reflective
+display.
+
+18
+00:00:56,240 --> 00:00:59,459
+In a reflective liquid crystal
+display, electrical
+
+19
+00:00:59,459 --> 00:01:01,368
+signals alter how light
+passes
+
+20
+00:01:01,368 --> 00:01:04,423
+through selected segments,
+making bars visible.
+
+21
+00:01:04,564 --> 00:01:07,771
+Each position of a multi
+digit calculator display
+
+22
+00:01:07,771 --> 00:01:11,022
+contains its own segments,
+allowing several numbers
+
+23
+00:01:11,022 --> 00:01:12,307
+to form an answer.
+
+24
+00:01:12,452 --> 00:01:16,082
+Some segment displays use
+multiplexing, sharing
+electrical
+
+25
+00:01:16,082 --> 00:01:20,990
+connections among groups
+of segments to reduce the
+required driver connections.
+
+26
+00:01:21,137 --> 00:01:24,485
+These early calculator
+display assemblies show
+how
+
+27
+00:01:24,485 --> 00:01:26,663
+repeated seven segment
+digits can
+
+28
+00:01:26,663 --> 00:01:29,640
+be built onto compact
+electronic components.
+
+29
+00:01:29,788 --> 00:01:32,976
+The approach is efficient for
+numbers and some simple
+
+30
+00:01:32,976 --> 00:01:36,990
+letters, but cannot
+reproduce arbitrary pictures
+or detailed fonts.
+
+31
+00:01:37,131 --> 00:01:40,356
+That is why a basic
+calculator shows many
+different
+
+32
+00:01:40,356 --> 00:01:44,940
+answers using the same
+seven carefully arranged
+shapes for each digit.

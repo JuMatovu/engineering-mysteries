@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:03,093
+A quartz wall clock hides an incredibly fast vibration.
+
+2
+00:00:03,093 --> 00:00:05,735
+How does that become a measure of time?
+
+3
+00:00:06,058 --> 00:00:08,757
+Inside many quartz clocks is a tiny piece
+
+4
+00:00:08,757 --> 00:00:12,467
+of quartz cut into a shape resembling a miniature tuning fork.
+
+5
+00:00:12,790 --> 00:00:15,803
+This genuine resonator has two thin arms.
+
+6
+00:00:15,803 --> 00:00:20,536
+Their vibration frequency depends largely on the quartz dimensions and shape.
+
+7
+00:00:20,859 --> 00:00:23,519
+Quartz has a property called piezoelectricity.
+
+8
+00:00:23,519 --> 00:00:26,179
+Mechanical strain can generate electric charge,
+
+9
+00:00:26,179 --> 00:00:29,725
+and an electric field can produce mechanical strain.
+
+10
+00:00:30,048 --> 00:00:33,480
+An electronic oscillator circuit supplies the energy needed
+
+11
+00:00:33,480 --> 00:00:38,199
+to maintain the quartz vibration and produces a regular electrical signal.
+
+12
+00:00:38,522 --> 00:00:41,688
+A common timekeeping quartz crystal vibrates thirty two
+
+13
+00:00:41,688 --> 00:00:45,250
+thousand seven hundred and sixty eight times each second.
+
+14
+00:00:45,573 --> 00:00:48,430
+This frequency is useful because it can be
+
+15
+00:00:48,430 --> 00:00:52,359
+divided by two fifteen times to produce one cycle every second.
+
+16
+00:00:52,681 --> 00:00:55,515
+This dismantled quartz clock movement shows the gears
+
+17
+00:00:55,515 --> 00:00:58,703
+and motor that turn the timing signal into motion.
+
+18
+00:00:59,025 --> 00:01:01,977
+This real stepping motor uses an electrical pulse
+
+19
+00:01:01,977 --> 00:01:05,668
+to move a small rotor through a carefully controlled step.
+
+20
+00:01:05,990 --> 00:01:09,332
+The gear train translates rotor movement into the
+
+21
+00:01:09,332 --> 00:01:12,256
+slower rotations needed for analogue clock hands.
+
+22
+00:01:12,579 --> 00:01:15,475
+A digital quartz clock can instead use the
+
+23
+00:01:15,475 --> 00:01:18,372
+divided timing signal to update an electronic display
+
+24
+00:01:18,372 --> 00:01:19,820
+of the current time.
+
+25
+00:01:20,142 --> 00:01:24,287
+Quartz oscillators can drift with temperature and other influences.
+
+26
+00:01:24,287 --> 00:01:29,353
+The electronic circuit and chosen crystal affect the clock’s overall accuracy.
+
+27
+00:01:29,676 --> 00:01:33,093
+Almost all the visible movement happens far more
+
+28
+00:01:33,093 --> 00:01:37,364
+slowly than the crystal vibration occurring inside the timekeeping mechanism.
+
+29
+00:01:37,686 --> 00:01:40,781
+That little piece of vibrating quartz turns a
+
+30
+00:01:40,781 --> 00:01:44,650
+repetitive electrical signal into the seconds displayed on your wall.
+

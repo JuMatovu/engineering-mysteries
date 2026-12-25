@@ -1,0 +1,27 @@
+After a crane unloads a container, it still needs to move across the port. Some terminals do this without drivers.
+
+This actual automated guided vehicle at Rotterdam is a flat carrier built to support large containers without a driver’s cab.
+
+A container gantry crane can place a container onto a waiting automated guided vehicle, transferring the load to ground transport.
+
+This historical photograph shows driverless vehicles working at Hamburg’s Container Terminal Altenwerder in two thousand eight.
+
+The carrier moves containers between the quay and storage yard, following movements coordinated by the terminal’s control system.
+
+Terminal software coordinates automated cranes and vehicles, assigning movements and organizing how containers travel between handling areas.
+
+This photograph from Hamburg’s port operator shows an actual automated guided vehicle at the container terminal.
+
+At the storage area, a yard crane can receive the container and place it into the appropriate stack.
+
+Rotterdam’s Maasvlakte Two terminal uses electrically powered lift automated guided vehicles as part of its container handling system.
+
+Hamburg’s Altenwerder terminal reported converting from diesel powered automated guided vehicles to a fully battery powered fleet in two thousand twenty three.
+
+Electric carriers need charging or other battery management, so their power supply becomes part of terminal operations planning.
+
+Large container terminals ultimately transfer cargo to ships, road vehicles, trains or barges, depending on its destination.
+
+The real achievement is coordination. Cranes lift containers, while driverless carriers move them through a controlled operating environment.
+
+That low vehicle carries massive boxes between handling machines, performing a crucial transport task without a driver on board.

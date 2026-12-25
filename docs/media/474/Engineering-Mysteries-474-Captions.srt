@@ -1,0 +1,124 @@
+1
+00:00:00,120 --> 00:00:02,192
+Among thousands of similar suitcases,
+
+2
+00:00:02,192 --> 00:00:05,093
+airlines need to identify your particular bag.
+
+3
+00:00:05,093 --> 00:00:07,579
+The answer is a separate identity.
+
+4
+00:00:07,900 --> 00:00:10,655
+A baggage tag carries identifying information,
+
+5
+00:00:10,655 --> 00:00:15,248
+normally printed in forms readable by people and automated equipment.
+
+6
+00:00:15,569 --> 00:00:18,342
+The industry uses a ten digit baggage tag number,
+
+7
+00:00:18,342 --> 00:00:19,883
+often called the license plate.
+
+8
+00:00:19,883 --> 00:00:22,657
+Think of it as a reference for the bag.
+
+9
+00:00:22,978 --> 00:00:26,561
+Information systems associate that number with a baggage
+
+10
+00:00:26,561 --> 00:00:29,696
+record containing relevant information for the journey.
+
+11
+00:00:30,017 --> 00:00:33,445
+A machine readable barcode can represent the number.
+
+12
+00:00:33,445 --> 00:00:36,873
+This diagram uses an imaginary non scannable sample.
+
+13
+00:00:37,194 --> 00:00:40,635
+Human readable information on tags can include destination
+
+14
+00:00:40,635 --> 00:00:44,075
+airport codes. Three letter codes offer a compact
+
+15
+00:00:44,075 --> 00:00:45,795
+way to identify airports.
+
+16
+00:00:46,116 --> 00:00:48,923
+At check in, the baggage information enters the
+
+17
+00:00:48,923 --> 00:00:52,783
+airline’s handling process. This is a real airport bag drop area.
+
+18
+00:00:53,104 --> 00:00:56,285
+That identity can be associated with tracking events.
+
+19
+00:00:56,285 --> 00:01:00,659
+The industry standard specifies four principal points for tracking a bag.
+
+20
+00:01:00,980 --> 00:01:04,611
+Tracking records can help link events when responsibility
+
+21
+00:01:04,611 --> 00:01:09,150
+for baggage changes during its journey, including transfers between airlines.
+
+22
+00:01:09,471 --> 00:01:12,696
+Participating systems need to refer to the same item,
+
+23
+00:01:12,696 --> 00:01:15,921
+even when the suitcase looks like hundreds of others.
+
+24
+00:01:16,242 --> 00:01:18,939
+The final delivery to the passenger is also
+
+25
+00:01:18,939 --> 00:01:22,648
+part of the journey. This is a real baggage reclaim area.
+
+26
+00:01:22,969 --> 00:01:26,449
+Tracking events provide information about the bag’s journey;
+
+27
+00:01:26,449 --> 00:01:30,798
+that does not necessarily mean continuous real time location tracking.
+
+28
+00:01:31,119 --> 00:01:34,479
+The physical tag and associated electronic information connect
+
+29
+00:01:34,479 --> 00:01:38,679
+an individual object to the relevant record for its journey.
+
+30
+00:01:39,000 --> 00:01:42,013
+Your baggage tag gives a familiar object a
+
+31
+00:01:42,013 --> 00:01:44,650
+distinct identity within a much larger system.
+

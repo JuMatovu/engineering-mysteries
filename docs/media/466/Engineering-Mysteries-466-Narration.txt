@@ -1,0 +1,27 @@
+A calculator shows your answer, but a simple digital display does not need a screen full of tiny pixels.
+
+Look closely at this real calculator. Each digit is made from a particular arrangement of seven individual bars.
+
+Three horizontal bars and four vertical bars form a pattern. Each bar can be made visible or invisible.
+
+The number one uses just two vertical bars on the right. All the other segments stay off.
+
+To show two, the controller selects the top, middle and bottom bars, plus two opposite side bars.
+
+When every segment is activated, the display forms eight. Other digits use different combinations of those same segments.
+
+A fixed arrangement of seven bars can therefore create all ten decimal digits, from zero through nine.
+
+This Texas Instruments calculator from around nineteen seventy nine used luminous seven segment digits, rather than a reflective display.
+
+In a reflective liquid crystal display, electrical signals alter how light passes through selected segments, making bars visible.
+
+Each position of a multi digit calculator display contains its own segments, allowing several numbers to form an answer.
+
+Some segment displays use multiplexing, sharing electrical connections among groups of segments to reduce the required driver connections.
+
+These early calculator display assemblies show how repeated seven segment digits can be built onto compact electronic components.
+
+The approach is efficient for numbers and some simple letters, but cannot reproduce arbitrary pictures or detailed fonts.
+
+That is why a basic calculator shows many different answers using the same seven carefully arranged shapes for each digit.

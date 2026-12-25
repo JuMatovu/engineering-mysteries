@@ -1049,5 +1049,32 @@
       462,
       463
     ]
+  },
+  {
+    "number": 43,
+    "repo": "engineering-mysteries-archive-43",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-43.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-43/releases/download/archive-v1/Engineering-Mysteries-Archive-43.zip",
+    "zip_sha256": "8700f5372c06a53bc6939358b28d799410d0da3a62b24eda4bfe8480d11ed530",
+    "zip_bytes": 406080285,
+    "source_bytes": 406016692,
+    "release_bytes": 805408337,
+    "files": 74,
+    "episodes": [
+      464,
+      465,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476
+    ]
   }
 ]

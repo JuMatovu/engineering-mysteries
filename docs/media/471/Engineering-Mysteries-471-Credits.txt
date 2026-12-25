@@ -1,0 +1,33 @@
+Engineering-Mysteries-471 — Why Quartz Clocks Count Crystal Vibrations
+Edited video and thumbnail CC BY-SA 4.0; original sources retain individual licenses.
+
+Visual sources:
+- Kskhh: Dojana Wall Clock.jpg
+  https://commons.wikimedia.org/wiki/File:Dojana_Wall_Clock.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Chribbe76: Inside QuartzCrystal-Tuningfork.jpg
+  https://commons.wikimedia.org/wiki/File:Inside_QuartzCrystal-Tuningfork.jpg
+  Public domain ; cropped/panned, source audio omitted
+- Mister rf: 32768 Hz quartz crystal resonator.jpg
+  https://commons.wikimedia.org/wiki/File:32768_Hz_quartz_crystal_resonator.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Medvedev: Quartz Clockwork (disassembled).jpg
+  https://commons.wikimedia.org/wiki/File:Quartz_Clockwork_(disassembled).jpg
+  CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/panned, source audio omitted
+- Medvedev: Quartz Clock Motor.jpg
+  https://commons.wikimedia.org/wiki/File:Quartz_Clock_Motor.jpg
+  CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/panned, source audio omitted
+- Deutsches-uhrenmuseum: Quarzuhrwerk CQ 2000.jpg
+  https://commons.wikimedia.org/wiki/File:Quarzuhrwerk_CQ_2000.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Alain Le Rille: QuartzDiapason.JPG
+  https://commons.wikimedia.org/wiki/File:QuartzDiapason.JPG
+  CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5; cropped/panned, source audio omitted
+- Islam90: White-Clock-with-white-wall.jpg
+  https://commons.wikimedia.org/wiki/File:White-Clock-with-white-wall.jpg
+  CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/panned, source audio omitted
+
+Primary sources used for narration (not footage):
+https://www.nist.gov/pml/time-and-frequency-division/timekeeping-and-clocks-faqs
+https://www.nist.gov/pml/time-and-frequency-division/popular-links/walk-through-time/walk-through-time-revolution
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.

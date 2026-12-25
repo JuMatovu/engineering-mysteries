@@ -1,0 +1,30 @@
+ENGINEERING MYSTERIES EPISODE 466 — Why Calculators Can Display Every Digit Using Seven Segments
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Typing the calculation for "8 times 6" into a pocket calculator HP-32SII which uses RPN logic.webm — Pittigrilli — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Typing_the_calculation_for_%228_times_6%22_into_a_pocket_calculator_HP-32SII_which_uses_RPN_logic.webm
+Typing the steps for the calculation "8 times 6 (8 x 6)" into a pocket calculator HP-32SII (1991). As the device uses the RPN system (Reverse Polish notation), the pressed keys are (in this order) 8 - enter key - 6 - x  --> display of result 48. Note that there is no pressing of "=", as the RPN logi
+
+Aurora electronic calculator DT210 08.jpg — Coyau / Wikimedia Commons — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_08.jpg
+8 digit fixed  display
+
+TI-30-LED-Display-3650c.jpg — Loadmaster (David R. Tribble) — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:TI-30-LED-Display-3650c.jpg
+Seven-segment display digits of an original Texas Instruments TI-30 scientific calculator (circa 1979).
+
+Aurora electronic calculator DT210 07.jpg — Coyau / Wikimedia Commons — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_07.jpg
+8 digit fixed  display
+
+Texas Instruments TI-2500 Datamath Version 1 Seven segment LED display.jpg — Mister rf — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Texas_Instruments_TI-2500_Datamath_Version_1_Seven_segment_LED_display.jpg
+Texas Instruments introduced  a multidigit display specially designed for calculators. On the left side, the DIS40 common-cathode display contains five digits, from left to right they are digit, blank, digit, digit, digit, and digit. This display will be used for the four most significant digits on 
+
+FACT SOURCES
+Microchip segment LCD driver mapping: https://onlinedocs.microchip.com/oxy/GUID-2A8AADED-413E-4021-AF0C-D99E61B8160D-en-US-4/GUID-73FA0832-B1D7-4E1C-8859-069690BA1DCA.html
+Microchip how to drive 7 segment display: https://developerhelp.microchip.com/xwiki/bin/view/products/mcu-mpu/8-bit-mcu-tips-tricks/configurable-logic-block/7-segment/
+Microchip LCD biasing and multiplex application note: https://ww1.microchip.com/downloads/en/Appnotes/01428a.pdf
+NXP reflective segment LCD application note: https://www.nxp.com/docs/en/application-note/AN14860.pdf

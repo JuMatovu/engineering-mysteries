@@ -1,0 +1,189 @@
+1
+00:00:00,040 --> 00:00:02,881
+After a crane unloads a
+container, it still needs
+
+2
+00:00:02,881 --> 00:00:06,573
+to move across the port.
+Some terminals do this
+without drivers.
+
+3
+00:00:06,709 --> 00:00:09,559
+This actual automated
+guided vehicle at Rotterdam
+
+4
+00:00:09,559 --> 00:00:12,439
+is a flat carrier built to
+support large containers
+
+5
+00:00:12,439 --> 00:00:13,873
+without a driver’s cab.
+
+6
+00:00:14,008 --> 00:00:16,994
+A container gantry crane
+can place a container onto
+
+7
+00:00:16,994 --> 00:00:19,957
+a waiting automated guided
+vehicle, transferring the
+
+8
+00:00:19,957 --> 00:00:21,507
+load to ground transport.
+
+9
+00:00:21,649 --> 00:00:25,079
+This historical photograph
+shows driverless vehicles
+working
+
+10
+00:00:25,079 --> 00:00:28,857
+at Hamburg’s Container
+Terminal Altenwerder in two
+thousand eight.
+
+11
+00:00:28,998 --> 00:00:31,790
+The carrier moves
+containers between the
+quay and
+
+12
+00:00:31,790 --> 00:00:34,286
+storage yard, following
+movements coordinated
+
+13
+00:00:34,286 --> 00:00:36,223
+by the terminal’s control
+system.
+
+14
+00:00:36,370 --> 00:00:39,932
+Terminal software
+coordinates automated
+cranes and vehicles,
+
+15
+00:00:39,932 --> 00:00:42,158
+assigning movements and
+organizing how
+
+16
+00:00:42,158 --> 00:00:44,657
+containers travel between
+handling areas.
+
+17
+00:00:44,795 --> 00:00:47,664
+This photograph from
+Hamburg’s port operator
+shows
+
+18
+00:00:47,664 --> 00:00:51,157
+an actual automated guided
+vehicle at the container
+terminal.
+
+19
+00:00:51,293 --> 00:00:54,012
+At the storage area, a yard
+crane can receive the
+
+20
+00:00:54,012 --> 00:00:56,807
+container and place it into
+the appropriate stack.
+
+21
+00:00:56,943 --> 00:01:00,611
+Rotterdam’s Maasvlakte
+Two terminal uses
+electrically powered
+
+22
+00:01:00,611 --> 00:01:04,940
+lift automated guided
+vehicles as part of its
+container handling system.
+
+23
+00:01:05,074 --> 00:01:08,663
+Hamburg’s Altenwerder
+terminal reported
+converting from diesel
+
+24
+00:01:08,663 --> 00:01:11,616
+powered automated guided
+vehicles to a fully battery
+
+25
+00:01:11,616 --> 00:01:14,173
+powered fleet in two
+thousand twenty three.
+
+26
+00:01:14,305 --> 00:01:17,078
+Electric carriers need
+charging or other battery
+
+27
+00:01:17,078 --> 00:01:18,947
+management, so their
+power supply
+
+28
+00:01:18,947 --> 00:01:21,573
+becomes part of terminal
+operations planning.
+
+29
+00:01:21,713 --> 00:01:25,012
+Large container terminals
+ultimately transfer cargo to
+
+30
+00:01:25,012 --> 00:01:29,207
+ships, road vehicles, trains
+or barges, depending on its
+destination.
+
+31
+00:01:29,348 --> 00:01:32,139
+The real achievement is
+coordination. Cranes lift
+
+32
+00:01:32,139 --> 00:01:35,175
+containers, while driverless
+carriers move them through
+
+33
+00:01:35,175 --> 00:01:37,223
+a controlled operating
+environment.
+
+34
+00:01:37,366 --> 00:01:40,573
+That low vehicle carries
+massive boxes between
+handling
+
+35
+00:01:40,573 --> 00:01:43,589
+machines, performing a
+crucial transport task
+without
+
+36
+00:01:43,589 --> 00:01:44,940
+a driver on board.
