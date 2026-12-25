@@ -1,0 +1,203 @@
+1
+00:00:00,120 --> 00:00:02,909
+The sails of Sydney Opera House appear to
+
+2
+00:00:02,909 --> 00:00:05,349
+be different shapes, yet they share one
+
+3
+00:00:05,349 --> 00:00:06,395
+elegant geometric idea.
+
+4
+00:00:06,719 --> 00:00:10,094
+Architect Jørn Utzon and his team faced a
+
+5
+00:00:10,094 --> 00:00:12,204
+difficult problem: building enormous curved
+
+6
+00:00:12,204 --> 00:00:13,047
+roofs economically.
+
+7
+00:00:13,371 --> 00:00:15,661
+Early studies explored parabolic and
+
+8
+00:00:15,661 --> 00:00:17,493
+elliptical shapes, but constructing
+
+9
+00:00:17,493 --> 00:00:19,783
+different curves would demand extensive
+
+10
+00:00:19,783 --> 00:00:20,699
+special formwork.
+
+11
+00:00:21,023 --> 00:00:23,317
+The team developed a common spherical
+
+12
+00:00:23,317 --> 00:00:25,612
+geometry, creating a single underlying rule
+
+13
+00:00:25,612 --> 00:00:27,142
+for the roof surfaces.
+
+14
+00:00:27,466 --> 00:00:29,258
+Imagine cutting different curved sections
+
+15
+00:00:29,258 --> 00:00:31,768
+from one sphere. They can vary in
+
+16
+00:00:31,768 --> 00:00:33,560
+appearance while sharing the same
+
+17
+00:00:33,560 --> 00:00:33,919
+curvature.
+
+18
+00:00:34,243 --> 00:00:36,431
+Each shell could therefore be assembled
+
+19
+00:00:36,431 --> 00:00:38,984
+from a family of curved structural ribs
+
+20
+00:00:38,984 --> 00:00:40,079
+with compatible geometry.
+
+21
+00:00:40,403 --> 00:00:42,276
+Contemporary construction photographs show
+
+22
+00:00:42,276 --> 00:00:45,087
+these concrete elements taking shape above
+
+23
+00:00:45,087 --> 00:00:46,492
+the building's podium.
+
+24
+00:00:46,816 --> 00:00:49,305
+The rib pieces were precast as smaller
+
+25
+00:00:49,305 --> 00:00:51,084
+concrete segments, rather than pouring
+
+26
+00:00:51,084 --> 00:00:52,506
+every shape in place.
+
+27
+00:00:52,830 --> 00:00:55,299
+Using similar curvature made it possible to
+
+28
+00:00:55,299 --> 00:00:58,119
+repeat the geometry of the forms used in
+
+29
+00:00:58,119 --> 00:00:58,472
+casting.
+
+30
+00:00:58,796 --> 00:01:00,892
+Construction equipment then lifted the
+
+31
+00:01:00,892 --> 00:01:03,407
+heavy precast pieces to their required
+
+32
+00:01:03,407 --> 00:01:03,827
+positions.
+
+33
+00:01:04,151 --> 00:01:06,519
+Once assembled, the segmented ribs created
+
+34
+00:01:06,519 --> 00:01:08,887
+the striking curved roof structure seen
+
+35
+00:01:08,887 --> 00:01:10,071
+from Sydney Harbour.
+
+36
+00:01:10,395 --> 00:01:12,714
+Here is the developing roof in nineteen
+
+37
+00:01:12,714 --> 00:01:15,033
+sixty eight, before all its surfaces were
+
+38
+00:01:15,033 --> 00:01:15,364
+finished.
+
+39
+00:01:15,688 --> 00:01:18,199
+The exterior tiling formed another part of
+
+40
+00:01:18,199 --> 00:01:19,993
+the construction system, following the
+
+41
+00:01:19,993 --> 00:01:21,427
+geometry of the shells.
+
+42
+00:01:21,751 --> 00:01:24,451
+The light ceramic tiles give the completed
+
+43
+00:01:24,451 --> 00:01:26,379
+roof its distinctive patterned surface.
+
+44
+00:01:26,703 --> 00:01:29,309
+The curved ribs carry roof loads down into
+
+45
+00:01:29,309 --> 00:01:31,264
+the supporting structure of the building.
+
+46
+00:01:31,588 --> 00:01:33,479
+Different roof sections produce the
+
+47
+00:01:33,479 --> 00:01:35,370
+familiar silhouette, but their shapes
+
+48
+00:01:35,370 --> 00:01:37,640
+belong to the same geometric family.
+
+49
+00:01:37,964 --> 00:01:40,192
+That spherical solution turned a
+
+50
+00:01:40,192 --> 00:01:42,421
+complicated architectural vision into a
+
+51
+00:01:42,421 --> 00:01:44,650
+system of buildable, repeatable pieces.
