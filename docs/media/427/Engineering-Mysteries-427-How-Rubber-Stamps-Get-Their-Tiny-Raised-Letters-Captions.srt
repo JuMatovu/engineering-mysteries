@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,938
+A rubber stamp reproduces a tiny design. Why are its letters raised and printed in reverse?
+
+2
+00:00:06,259 --> 00:00:12,014
+The printing face is a relief: portions making the impression stand above the surrounding surface.
+
+3
+00:00:12,335 --> 00:00:18,934
+To print readable text onto paper, the actual text on a conventional stamp's contact surface must be reversed.
+
+4
+00:00:19,255 --> 00:00:26,847
+Modern custom stamp manufacturers can prepare artwork digitally and transform it into a relief using laser engraving.
+
+5
+00:00:27,169 --> 00:00:34,339
+Stamp production software can automatically mirror and invert the design so the finished stamp has the correct orientation.
+
+6
+00:00:34,660 --> 00:00:40,587
+The starting material for this method is a sheet of rubber specifically manufactured for laser processing.
+
+7
+00:00:40,908 --> 00:00:47,661
+A controlled engraving operation removes the areas around the design, lowering them relative to the characters.
+
+8
+00:00:47,982 --> 00:00:53,340
+The parts intended to carry the ink remain raised, while spaces between the letters sit below them.
+
+9
+00:00:53,661 --> 00:01:00,667
+Many engraving processes leave sloped shoulders underneath the raised details, giving delicate shapes better support.
+
+10
+00:01:00,989 --> 00:01:07,557
+Multiple small designs can share one sheet before individual stamp faces are separated and cleaned.
+
+11
+00:01:07,878 --> 00:01:14,165
+The completed rubber printing plate is attached to a suitable holder that allows pressure to be applied evenly.
+
+12
+00:01:14,486 --> 00:01:21,124
+A conventional rubber stamp receives ink from a separate pad. Other designs incorporate an inking mechanism.
+
+13
+00:01:21,446 --> 00:01:26,468
+When the stamp contacts paper, the raised, inked letters transfer the design to the surface.
+
+14
+00:01:26,790 --> 00:01:32,309
+Lifting the stamp reveals the readable image, despite the mirrored letters on its printing face.
+
+15
+00:01:32,631 --> 00:01:39,100
+Stamp styles differ, and some use molded rather than engraved reliefs. The transfer principle remains similar.
+
+16
+00:01:39,421 --> 00:01:44,649
+A tiny relief turns a simple downward movement into a repeatable printing operation.

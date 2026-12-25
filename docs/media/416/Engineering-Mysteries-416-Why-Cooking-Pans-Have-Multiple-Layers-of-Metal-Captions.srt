@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,835
+A metal cooking pan may look solid, yet its wall can hide a precisely engineered sandwich of different metals.
+
+2
+00:00:07,155 --> 00:00:13,794
+Stainless steel offers a durable cooking surface, but it does not conduct heat as readily as aluminum.
+
+3
+00:00:14,114 --> 00:00:20,690
+A burner delivers heat mainly where it contacts the base. Temperature can vary across the cooking surface.
+
+4
+00:00:21,010 --> 00:00:27,405
+One approach is to place a highly conductive metal inside the pan to help distribute that energy.
+
+5
+00:00:27,725 --> 00:00:33,965
+One common clad construction has a layer of aluminum bonded between two layers of stainless steel.
+
+6
+00:00:34,285 --> 00:00:41,198
+The inner steel layer provides a hard and relatively nonreactive surface in direct contact with the food.
+
+7
+00:00:41,518 --> 00:00:47,238
+The aluminum core conducts heat across the base, helping reduce localized hot regions.
+
+8
+00:00:47,558 --> 00:00:53,084
+The outer steel layer protects the softer aluminum core and completes the bonded structure.
+
+9
+00:00:53,404 --> 00:01:00,189
+Some cookware instead incorporates copper or uses several layers of different aluminum and steel alloys.
+
+10
+00:01:00,509 --> 00:01:06,112
+Cladding joins metal sheets together so the different materials behave as a single piece.
+
+11
+00:01:06,432 --> 00:01:12,307
+The intimate contact between layers provides a path for heat to travel through the composite wall.
+
+12
+00:01:12,627 --> 00:01:18,540
+Some pans have a layered disk attached to the bottom, rather than layers extending up the sides.
+
+13
+00:01:18,860 --> 00:01:25,070
+Other designs extend the layered construction into the walls, spreading heat through more of the body.
+
+14
+00:01:25,389 --> 00:01:31,581
+Performance depends on the materials, their thickness, and arrangement, not only on the number of layers.
+
+15
+00:01:31,900 --> 00:01:38,064
+A composite pan can combine an easy to maintain surface with a highly conductive interior.
+
+16
+00:01:38,384 --> 00:01:44,650
+The humble pan is an example of materials engineering designed to move heat where it is needed.

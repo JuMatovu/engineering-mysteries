@@ -1,0 +1,187 @@
+1
+00:00:00,120 --> 00:00:02,886
+A bicycle wheel spins
+smoothly while supporting
+
+2
+00:00:02,886 --> 00:00:05,828
+a load, thanks in part to
+hidden rolling bearings.
+
+3
+00:00:06,151 --> 00:00:08,537
+A ball bearing has small balls
+arranged
+
+4
+00:00:08,537 --> 00:00:11,474
+between ring surfaces. The
+balls allow different
+
+5
+00:00:11,474 --> 00:00:13,860
+parts to rotate relative to
+each other.
+
+6
+00:00:14,183 --> 00:00:17,029
+Two surfaces sliding against
+each other create
+
+7
+00:00:17,029 --> 00:00:19,812
+friction. Rolling elements
+change the way the
+
+8
+00:00:19,812 --> 00:00:21,915
+surfaces move and transfer
+forces.
+
+9
+00:00:22,238 --> 00:00:24,863
+This illustration shows rings,
+balls and the
+
+10
+00:00:24,863 --> 00:00:27,428
+cage that keeps the rolling
+elements apart.
+
+11
+00:00:27,751 --> 00:00:29,993
+When one ring rotates
+relative to the
+
+12
+00:00:29,993 --> 00:00:32,720
+other, the balls travel along
+shaped surfaces
+
+13
+00:00:32,720 --> 00:00:35,205
+called raceways. That is
+rolling contact.
+
+14
+00:00:35,528 --> 00:00:37,930
+The small contacts between
+the balls and
+
+15
+00:00:37,930 --> 00:00:40,693
+the raceways can provide
+low rolling friction,
+
+16
+00:00:40,693 --> 00:00:43,575
+helping rotational machines
+operate efficiently.
+
+17
+00:00:43,899 --> 00:00:45,896
+The bearing does more than
+let parts
+
+18
+00:00:45,896 --> 00:00:48,394
+spin. Loads pass through the
+rolling elements
+
+19
+00:00:48,394 --> 00:00:50,614
+and rings into the supporting
+structure.
+
+20
+00:00:50,937 --> 00:00:53,513
+Bicycle wheel hubs have
+used ball bearings
+
+21
+00:00:53,513 --> 00:00:56,151
+in different configurations
+for many years,
+
+22
+00:00:56,151 --> 00:00:58,482
+as this historical illustration
+shows.
+
+23
+00:00:58,805 --> 00:01:01,022
+In many bearings a cage
+separates and
+
+24
+00:01:01,022 --> 00:01:03,239
+guides the balls. This helps
+keep the
+
+25
+00:01:03,239 --> 00:01:06,295
+elements distributed through
+the rotating assembly.
+
+26
+00:01:06,618 --> 00:01:09,600
+Precision surfaces help the
+balls and raceways
+
+27
+00:01:09,600 --> 00:01:14,008
+support repeated rotation.
+Friction is reduced but never
+eliminated.
+
+28
+00:01:14,331 --> 00:01:17,317
+Lubricants help reduce wear
+and friction between
+
+29
+00:01:17,317 --> 00:01:20,675
+contacting surfaces. The
+bearing also needs
+protection
+
+30
+00:01:20,675 --> 00:01:23,660
+from contamination for its
+intended application.
+
+31
+00:01:23,984 --> 00:01:26,673
+Ball bearings use small
+contact areas. Roller
+
+32
+00:01:26,673 --> 00:01:29,542
+bearings have different
+contact geometry and may
+
+33
+00:01:29,542 --> 00:01:32,113
+suit different load and speed
+requirements.
+
+34
+00:01:32,436 --> 00:01:35,416
+Smooth rotation depends
+partly on the small
+
+35
+00:01:35,416 --> 00:01:37,772
+rolling interfaces inside the
+hub.
+
+36
+00:01:38,095 --> 00:01:41,130
+The bearing solves a
+mechanical challenge:
+support
+
+37
+00:01:41,130 --> 00:01:44,650
+a load while allowing relative
+rotation with low friction.

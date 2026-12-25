@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,965
+How can a bridge survive moving sea ice pushing against its supports? Canada has an extraordinary example.
+
+2
+00:00:07,287 --> 00:00:14,761
+Confederation Bridge spans twelve point nine kilometres of water between Prince Edward Island and New Brunswick.
+
+3
+00:00:15,084 --> 00:00:19,029
+In winter, currents and winds move sea ice across the strait.
+
+4
+00:00:19,351 --> 00:00:25,878
+Look closely at the supports. Near the water, the pier widens into a sloped structure called an ice shield.
+
+5
+00:00:26,200 --> 00:00:31,625
+Moving ice can exert large horizontal forces against a vertical obstruction.
+
+6
+00:00:31,948 --> 00:00:38,250
+The shield encourages ice to ride upwards rather than crushing directly against a vertical face.
+
+7
+00:00:38,572 --> 00:00:43,023
+As the sheet moves up the slope, it bends and may fracture into pieces.
+
+8
+00:00:43,346 --> 00:00:49,402
+Breaking ice in bending can reduce horizontal loads compared with crushing the approaching sheet.
+
+9
+00:00:49,724 --> 00:00:56,941
+The shields are integrated into piers designed for harsh exposure to water, ice and repeated seasonal freezing.
+
+10
+00:00:57,263 --> 00:01:03,542
+Engineers prefabricated major structural elements on shore under more controlled conditions.
+
+11
+00:01:03,864 --> 00:01:09,379
+Marine construction equipment transported and placed precast components in the strait.
+
+12
+00:01:09,701 --> 00:01:17,442
+The main bridge uses massive gravity piers supported on foundations designed to transmit loads into the seabed.
+
+13
+00:01:17,764 --> 00:01:23,465
+Long spans reduce additional supports in the water and provide navigational clearance.
+
+14
+00:01:23,787 --> 00:01:30,268
+When the bridge opened in nineteen ninety seven, it provided a fixed road crossing to Prince Edward Island.
+
+15
+00:01:30,590 --> 00:01:36,065
+The unusual shape was developed to change how moving ice interacts with the support.
+
+16
+00:01:36,387 --> 00:01:44,650
+The Confederation Bridge shows how civil engineers can address harsh environments through carefully chosen forms and materials.

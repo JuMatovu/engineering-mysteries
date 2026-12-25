@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:07,424
+Every toothbrush contains tiny flexible filaments. Their shape comes from several precise manufacturing operations.
+
+2
+00:00:07,746 --> 00:00:14,859
+Older brushes used animal hair, while many modern toothbrushes use durable synthetic filaments such as nylon.
+
+3
+00:00:15,180 --> 00:00:21,477
+A brush factory receives long filaments from a material supplier and checks their physical characteristics.
+
+4
+00:00:21,798 --> 00:00:26,856
+The filaments are cut into shorter lengths and prepared for feeding into the tufting machine.
+
+5
+00:00:27,177 --> 00:00:32,337
+The brush handle and head are manufactured separately before the filaments are fitted into them.
+
+6
+00:00:32,658 --> 00:00:38,093
+The tufting process assembles a group of filaments into a little bundle, known as a tuft.
+
+7
+00:00:38,414 --> 00:00:44,877
+In one conventional design, a small anchoring piece secures each folded tuft inside a hole in the head.
+
+8
+00:00:45,198 --> 00:00:51,393
+The operation repeats many times, creating an organized array of bristles across the toothbrush head.
+
+9
+00:00:51,714 --> 00:00:57,824
+After tufting, cutting equipment forms the desired profile by trimming the filaments to selected heights.
+
+10
+00:00:58,145 --> 00:01:03,729
+Some brushes have a flat bristle profile, while others use varying heights and shaped arrangements.
+
+11
+00:01:04,050 --> 00:01:10,801
+Cut filament ends can have sharp edges. Manufacturers can use finishing equipment to smooth and round the tips.
+
+12
+00:01:11,122 --> 00:01:17,032
+The intention of end rounding is to avoid leaving sharp cut edges that could irritate soft tissues.
+
+13
+00:01:17,354 --> 00:01:24,908
+Researchers use microscopes to inspect actual filament ends, where small variations in the finished shape become visible.
+
+14
+00:01:25,229 --> 00:01:31,939
+Finished brushes are inspected to verify the quality of their tufting, trimming and other manufacturing operations.
+
+15
+00:01:32,260 --> 00:01:39,584
+Different designs use different filaments and anchoring systems, but each must hold the bristles in the intended arrangement.
+
+16
+00:01:39,905 --> 00:01:44,649
+There is a remarkable amount of precision in the little brush you use every day.

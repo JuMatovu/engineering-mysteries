@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,942
+Why does this German railway circle around before crossing a canal? The answer is height.
+
+2
+00:00:06,264 --> 00:00:12,198
+The Kiel Canal connects the North Sea with the Baltic, and ships need room beneath railway crossings.
+
+3
+00:00:12,520 --> 00:00:19,268
+At Rendsburg, the high bridge provides approximately forty two metres of clearance above canal water level.
+
+4
+00:00:19,590 --> 00:00:25,142
+A new high crossing had to preserve access to the existing station near ground level.
+
+5
+00:00:25,464 --> 00:00:31,765
+Trains cannot simply climb a steep ramp over a short distance like pedestrians walking upstairs.
+
+6
+00:00:32,087 --> 00:00:38,900
+A railway can gain the same vertical height more gradually if its approach extends over a longer distance.
+
+7
+00:00:39,222 --> 00:00:45,216
+On the canal's northern side, engineers planned a long looping route that crosses over itself.
+
+8
+00:00:45,538 --> 00:00:53,268
+The German waterways administration describes a four and a half kilometre loop linking the station to the high crossing.
+
+9
+00:00:53,590 --> 00:01:00,215
+The track passes above its own earlier path, extending the railway without requiring a separate junction.
+
+10
+00:01:00,537 --> 00:01:06,420
+The loop carries the train upward until it reaches the elevation required for the canal crossing.
+
+11
+00:01:06,742 --> 00:01:13,765
+Engineer Friedrich Voss designed the bridge, which was constructed between nineteen eleven and nineteen thirteen.
+
+12
+00:01:14,087 --> 00:01:18,982
+Its steel truss system supports the railway deck above the navigable channel.
+
+13
+00:01:19,304 --> 00:01:25,262
+The bridge separates two different transport paths: trains above and maritime traffic below.
+
+14
+00:01:25,584 --> 00:01:32,647
+This historic crossing combines the challenge of a tall bridge with the geometry of a long railway approach.
+
+15
+00:01:32,969 --> 00:01:39,850
+The loop was not built to turn trains around. It allows a line to change height while serving the nearby station.
+
+16
+00:01:40,173 --> 00:01:44,649
+What looks like a detour is a solution to a three dimensional problem.
