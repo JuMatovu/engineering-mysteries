@@ -1,0 +1,27 @@
+A simple metal antenna can help information cross empty space. How does an electrical signal become a radio wave?
+
+A transmitter produces a changing electrical signal. When connected to a suitable transmitting antenna, this produces changing electromagnetic fields.
+
+This slowed-down scientific animation illustrates electric field lines spreading outward from a transmitting antenna. Real radio frequencies are much faster.
+
+Radio waves are part of the electromagnetic spectrum, like visible light. They can travel through space without a material medium.
+
+By changing properties of the radio signal, a communication system can represent speech, music, pictures or digital information.
+
+Broadcast transmitters use antennas to radiate their signals. The antenna shape is not always the familiar straight metal rod.
+
+A receiving antenna performs the other part of the process. An arriving radio wave can induce a small electrical signal.
+
+The receiving equipment processes that electrical signal to recover the information carried by the wave, rather than simply hearing the wave itself.
+
+Antennas have many shapes and purposes. Some are designed to receive television signals, others for radio communications.
+
+Different antennas have different patterns, describing how they send or receive radio energy.
+
+The transmitting and receiving equipment have related but different jobs. Electromagnetic waves connect the two sides through space.
+
+A radio wave cannot be seen directly by human eyes. Our drawings and animations explain the fields conceptually.
+
+From television reception to wireless devices, antennas make electronic communication possible without needing a continuous connecting wire.
+
+An antenna links electrical signals with electromagnetic waves. That remarkable transformation is at the heart of radio communication.

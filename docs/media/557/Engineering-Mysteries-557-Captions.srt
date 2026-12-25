@@ -1,0 +1,207 @@
+1
+00:00:00,120 --> 00:00:02,632
+When you open a
+popular video, its data
+
+2
+00:00:02,632 --> 00:00:05,144
+may not travel all the
+way from the
+
+3
+00:00:05,144 --> 00:00:05,772
+original publisher.
+
+4
+00:00:06,094 --> 00:00:09,166
+Web content starts at a
+source, often called
+
+5
+00:00:09,166 --> 00:00:12,239
+an origin server, which
+provides the original
+content.
+
+6
+00:00:12,561 --> 00:00:16,034
+Data takes time to travel
+through networks, even
+
+7
+00:00:16,034 --> 00:00:19,508
+though signals move
+extremely quickly.
+Distance and other
+
+8
+00:00:19,508 --> 00:00:20,376
+delays matter.
+
+9
+00:00:20,698 --> 00:00:23,660
+A content delivery
+network, or C D N,
+
+10
+00:00:23,660 --> 00:00:26,622
+can keep copies of
+frequently requested
+files closer
+
+11
+00:00:26,622 --> 00:00:28,103
+to groups of viewers.
+
+12
+00:00:28,425 --> 00:00:31,401
+These are examples of
+actual servers set up
+
+13
+00:00:31,401 --> 00:00:34,377
+for a caching data
+centre. Nearby copies
+can
+
+14
+00:00:34,377 --> 00:00:35,864
+help deliver web
+content.
+
+15
+00:00:36,186 --> 00:00:38,858
+Caching is the practice of
+storing a copy
+
+16
+00:00:38,858 --> 00:00:41,530
+for later use. A cache is
+different from
+
+17
+00:00:41,530 --> 00:00:42,531
+the original source.
+
+18
+00:00:42,853 --> 00:00:45,726
+When another viewer
+asks for content that is
+
+19
+00:00:45,726 --> 00:00:48,598
+already cached, the
+network may serve the
+available
+
+20
+00:00:48,598 --> 00:00:49,317
+nearby copy.
+
+21
+00:00:49,638 --> 00:00:52,701
+This reduces the need to
+move the same
+
+22
+00:00:52,701 --> 00:00:55,765
+content repeatedly over
+longer routes, and can
+reduce
+
+23
+00:00:55,765 --> 00:00:56,530
+some delays.
+
+24
+00:00:56,852 --> 00:00:59,995
+The infrastructure
+consists of computer
+systems and network
+
+25
+00:00:59,995 --> 00:01:03,138
+connections. It is not a
+second internet, but
+
+26
+00:01:03,138 --> 00:01:05,103
+part of the existing one.
+
+27
+00:01:05,424 --> 00:01:08,707
+Streaming can deliver
+portions of a video
+progressively.
+
+28
+00:01:08,707 --> 00:01:11,990
+The player can begin
+playback before
+receiving the
+
+29
+00:01:11,990 --> 00:01:12,811
+whole recording.
+
+30
+00:01:13,133 --> 00:01:16,108
+A cache may discard or
+refresh a copy
+
+31
+00:01:16,108 --> 00:01:19,083
+when appropriate.
+Content that is not
+cached must
+
+32
+00:01:19,083 --> 00:01:20,199
+be obtained elsewhere.
+
+33
+00:01:20,520 --> 00:01:23,784
+The chosen server is not
+necessarily the
+physically
+
+34
+00:01:23,784 --> 00:01:27,047
+closest one. Delivery
+depends on the network
+and
+
+35
+00:01:27,047 --> 00:01:28,271
+the content service.
+
+36
+00:01:28,593 --> 00:01:32,286
+Serving shared content
+from distributed caches
+can reduce
+
+37
+00:01:32,286 --> 00:01:35,980
+how often distant
+systems have to send
+identical
+
+38
+00:01:35,980 --> 00:01:36,441
+data.
+
+39
+00:01:36,763 --> 00:01:40,268
+So your phone's video
+playback may depend on
+
+40
+00:01:40,268 --> 00:01:43,773
+copies held in
+distributed computer
+systems, quietly bringing
+
+41
+00:01:43,773 --> 00:01:44,650
+content closer.

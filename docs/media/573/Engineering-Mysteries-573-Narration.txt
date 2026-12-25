@@ -1,0 +1,27 @@
+A tiny fibre cable plug has a hidden job: letting optical signals pass between glass fibres.
+
+An optical fibre contains a transparent core that guides light, surrounded by another glass region with different optical properties.
+
+When separate optical fibres meet, the intended light path must continue from the first fibre into the next.
+
+This is an ordinary optical fibre connector. Its body is much larger than the glass fibre it holds inside.
+
+A conventional fibre connector aligns optical cores so useful light can continue across their interface.
+
+A small support called a ferrule holds the fibre in many connector designs, providing a means of maintaining alignment.
+
+These are other types of optical connectors. The outside shapes may be different, while the optical purpose remains similar.
+
+The outer body provides a mechanical connection and handling support. The optical path itself remains much smaller.
+
+The goal is efficient transfer of light between the optical paths, rather than converting the information into electricity at the joint.
+
+An optical connection is valuable when it passes useful light efficiently and preserves the quality of the signal being transported.
+
+Unlike a permanent fibre splice, a connector provides a joint designed to be connectable and separable as appropriate.
+
+Both can create an optical path between fibres, but their mechanical purposes differ, and engineers select the appropriate approach.
+
+An optical connector looks like an ordinary plug, yet its precise construction supports reliable optical communication.
+
+A tiny joining interface can preserve a light path, helping separate components become part of a larger optical system.

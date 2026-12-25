@@ -1,0 +1,176 @@
+1
+00:00:00,040 --> 00:00:03,217
+Suddenly an online
+conversation breaks up. The
+picture
+
+2
+00:00:03,217 --> 00:00:05,957
+freezes, or both people
+speak over each other.
+
+3
+00:00:06,105 --> 00:00:09,317
+Unlike a download, a
+conversation needs newly
+recorded
+
+4
+00:00:09,317 --> 00:00:11,973
+sound to arrive quickly
+enough to be useful.
+
+5
+00:00:12,122 --> 00:00:15,345
+Latency describes the time
+information takes to move
+
+6
+00:00:15,345 --> 00:00:17,361
+from one point to another.
+Longer
+
+7
+00:00:17,361 --> 00:00:20,073
+delays can make
+conversations feel
+awkward.
+
+8
+00:00:20,212 --> 00:00:23,601
+This real NASA video link
+shows researchers working
+
+9
+00:00:23,601 --> 00:00:28,607
+with astronauts. Live
+communication depends on
+information arriving in time.
+
+10
+00:00:28,744 --> 00:00:32,229
+Imagine sound arriving at
+uneven intervals. Variation
+
+11
+00:00:32,229 --> 00:00:35,423
+in the timing of arriving
+data is called jitter.
+
+12
+00:00:35,562 --> 00:00:38,859
+A short playback buffer
+holds arriving sound briefly,
+
+13
+00:00:38,859 --> 00:00:42,590
+letting it play more evenly
+despite irregular arrival
+times.
+
+14
+00:00:42,735 --> 00:00:45,874
+A larger buffer can smooth
+more variation but can
+
+15
+00:00:45,874 --> 00:00:50,257
+also add delay. Interactive
+communication has to
+balance these needs.
+
+16
+00:00:50,400 --> 00:00:53,398
+When information arrives
+too late or never arrives,
+
+17
+00:00:53,398 --> 00:00:56,423
+a live call may continue
+without the missing piece.
+
+18
+00:00:56,558 --> 00:01:00,167
+Missing or unusably late
+sound can cause
+interruptions.
+
+19
+00:01:00,167 --> 00:01:03,040
+Applications may try to
+conceal small gaps.
+
+20
+00:01:03,181 --> 00:01:06,866
+Several activities may share
+available network capacity.
+
+21
+00:01:06,866 --> 00:01:10,344
+Periods of congestion can
+make some information
+arrive
+
+22
+00:01:10,344 --> 00:01:12,223
+later or less consistently.
+
+23
+00:01:12,357 --> 00:01:15,517
+Some communication
+systems change video
+quality to
+
+24
+00:01:15,517 --> 00:01:18,537
+better match available
+capacity, helping keep the
+
+25
+00:01:18,537 --> 00:01:21,107
+conversation going when
+conditions vary.
+
+26
+00:01:21,255 --> 00:01:24,263
+Not every call problem is
+caused by the Internet.
+
+27
+00:01:24,263 --> 00:01:27,543
+Microphones, device
+performance and the
+environment can
+
+28
+00:01:27,543 --> 00:01:29,290
+also affect the experience.
+
+29
+00:01:29,425 --> 00:01:32,490
+A live conversation cannot
+wait indefinitely for
+
+30
+00:01:32,490 --> 00:01:35,475
+every part to arrive. Sound
+and pictures need to
+
+31
+00:01:35,475 --> 00:01:37,157
+keep moving in real time.
+
+32
+00:01:37,302 --> 00:01:40,010
+The challenge is not just
+sending information.
+
+33
+00:01:40,010 --> 00:01:42,469
+Sound and pictures must
+arrive soon enough,
+
+34
+00:01:42,469 --> 00:01:44,940
+and smoothly enough, for
+conversation.

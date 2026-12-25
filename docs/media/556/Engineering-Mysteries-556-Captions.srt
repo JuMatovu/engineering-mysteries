@@ -1,0 +1,191 @@
+1
+00:00:00,040 --> 00:00:02,943
+Instead of sending a long
+internet message as one
+
+2
+00:00:02,943 --> 00:00:06,090
+enormous block, networks
+carry smaller units of data.
+
+3
+00:00:06,235 --> 00:00:08,943
+These smaller units are
+commonly called packets.
+
+4
+00:00:08,943 --> 00:00:11,786
+Each carries a portion of the
+information along with
+
+5
+00:00:11,786 --> 00:00:13,707
+information used to
+transport it.
+
+6
+00:00:13,852 --> 00:00:16,709
+Think of a digital envelope
+containing some data
+
+7
+00:00:16,709 --> 00:00:19,431
+and addressing information.
+This is an analogy,
+
+8
+00:00:19,431 --> 00:00:21,007
+not a real packet format.
+
+9
+00:00:21,147 --> 00:00:24,572
+Packet switching lets pieces
+of many different
+communications
+
+10
+00:00:24,572 --> 00:00:27,269
+use shared network
+capacity, instead of
+reserving
+
+11
+00:00:27,269 --> 00:00:29,790
+an entire connection for
+every conversation.
+
+12
+00:00:29,939 --> 00:00:33,149
+This museum photograph
+shows an early ARPANET
+interface
+
+13
+00:00:33,149 --> 00:00:35,273
+message processor, part of
+pioneering
+
+14
+00:00:35,273 --> 00:00:37,773
+work in packet switched
+computer networks.
+
+15
+00:00:37,919 --> 00:00:41,009
+Network equipment
+forwards data toward its
+intended
+
+16
+00:00:41,009 --> 00:00:44,077
+destination. The details
+depend on the
+communication
+
+17
+00:00:44,077 --> 00:00:46,723
+technology and
+organization of the
+network.
+
+18
+00:00:46,867 --> 00:00:50,217
+This shows ordinary modern
+networking equipment.
+Networks
+
+19
+00:00:50,217 --> 00:00:52,973
+use many kinds of devices
+to move information.
+
+20
+00:00:53,109 --> 00:00:56,381
+A shared link can carry
+units associated with
+different
+
+21
+00:00:56,381 --> 00:01:00,757
+conversations. Each piece is
+handled as part of the
+communication process.
+
+22
+00:01:00,899 --> 00:01:04,401
+Communication systems can
+combine received
+information to
+
+23
+00:01:04,401 --> 00:01:08,340
+recreate a larger message
+or file, depending on the
+application.
+
+24
+00:01:08,479 --> 00:01:11,595
+Some communication
+methods accommodate
+pieces arriving in
+
+25
+00:01:11,595 --> 00:01:14,318
+a different order, so that the
+original information
+
+26
+00:01:14,318 --> 00:01:16,207
+can still be presented
+correctly.
+
+27
+00:01:16,340 --> 00:01:18,978
+When you stream a video,
+data is received over time
+
+28
+00:01:18,978 --> 00:01:21,940
+and processed so that the
+device can produce the
+picture.
+
+29
+00:01:22,074 --> 00:01:24,823
+Experiments with packet
+switching helped lay the
+
+30
+00:01:24,823 --> 00:01:27,493
+foundations for the modern
+internet, long before
+
+31
+00:01:27,493 --> 00:01:30,973
+smartphones and streaming
+video became everyday
+technologies.
+
+32
+00:01:31,114 --> 00:01:34,501
+Today this idea helps people
+exchange digital
+information
+
+33
+00:01:34,501 --> 00:01:38,073
+through shared networks
+when browsing, learning or
+chatting.
+
+34
+00:01:38,221 --> 00:01:41,182
+Internet communication
+relies on moving smaller
+units
+
+35
+00:01:41,182 --> 00:01:44,940
+of information and bringing
+their contents together
+when needed.

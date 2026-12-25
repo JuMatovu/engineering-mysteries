@@ -1,0 +1,15 @@
+Why Wi-Fi Signals Weaken Behind Walls #InvisibleInfrastructure #EngineeringMysteries #Shorts
+
+Have you noticed Wi Fi can feel different in another room? Buildings interact with radio waves in several ways. So Wi Fi is not mysteriously vanishing. Ordinary physical interactions between electromagnetic waves and building materials affect what arrives.
+
+Visual sources:
+https://commons.wikimedia.org/wiki/File:Linksys_EA7300.jpg — Kent Madsen; CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Textured_Concrete_Wall.jpg — Barry haynes; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Concrete_wall.jpg — Oula Lehtinen; CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Google_Nest_Wifi_Router_and_Point.jpg — TaurusEmerald; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Router_1.jpg — Encryptedruler; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); cropped/resized or excerpted, source audio removed.
+Original labelled conceptual diagrams created for this episode.
+Research:
+https://www.nist.gov/publications/radiowave-propagation-urban-environments-application-public-safety-communications
+https://www.nist.gov/publications/radio-wave-signal-propagation-large-building-structures-part-1-cw-signal-attenuation
+Narration only; no original source audio. Video and thumbnail adaptation: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).

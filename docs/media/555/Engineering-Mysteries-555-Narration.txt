@@ -1,0 +1,27 @@
+When you visit a website, you usually remember its name. But computers also need an address to exchange information.
+
+Internet Protocol addresses identify network interfaces for communication. The numerical forms are less convenient for humans to remember than words.
+
+A domain name provides a recognizable label for an internet resource, so people need not memorize its numerical network address.
+
+When a device needs to reach an online resource by name, it may look up the associated information.
+
+The domain name system, called DNS, is a distributed system that associates internet names with information such as addresses.
+
+At the conceptual level, DNS helps translate a name into address information a device can use for communication.
+
+Rather than relying on one giant local list, the naming system distributes responsibility for names and records.
+
+Domain names are organized into a hierarchy. Different parts of the naming system are managed by different responsible organizations.
+
+Systems may remember previously obtained answers, so it is not always necessary to look up every name from scratch.
+
+A useful feature is that the address information associated with a name can change while the name stays the same.
+
+This separation helps organizations change systems behind online services without changing the names customers recognize.
+
+The naming system provides information needed to find services. The device then uses other communication methods for the service.
+
+Most people simply type a name or tap a link. Much of the coordination happens without them needing to notice.
+
+The next time you open a website, remember the invisible directory that helps connect human readable names to internet addressing.

@@ -1,0 +1,27 @@
+You are using your phone on a moving train. How does the conversation continue without an antenna following you?
+
+The cellular network uses many radio antennas rather than trying to serve everyone from a single central location.
+
+A cell is an area in which a radio service is provided. These areas can overlap and have irregular shapes.
+
+Cell antennas may be mounted on rooftops, towers and other structures across towns and countryside.
+
+As your phone moves from one coverage area into another, surrounding radio conditions can change.
+
+An active connection can move between cells through a process called handover or handoff.
+
+The network and the device cooperate to support a change in the radio connection while the application continues using its service.
+
+One physical site may support multiple cells. A handover does not always mean moving to an entirely different tower.
+
+Engineers design mobility systems so calls, video and other applications can keep working with changes that are usually hardly noticeable.
+
+This means mobile connectivity can serve travellers in many different places, as individual radio links change.
+
+The diagrams are simplified. Real radio coverage depends on the surroundings and network design, not on perfect geometrical boundaries.
+
+A handover is designed to minimise interruption, but the actual experience depends on many conditions.
+
+It takes cooperation across a wider communications network to give the user the experience of a single continuing connection.
+
+What feels like one conversation may involve a changing radio link as you travel. That is cellular mobility.

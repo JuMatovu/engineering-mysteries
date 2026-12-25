@@ -1,0 +1,178 @@
+1
+00:00:00,040 --> 00:00:03,009
+When you visit a website,
+you usually remember its
+
+2
+00:00:03,009 --> 00:00:06,857
+name. But computers also
+need an address to
+exchange information.
+
+3
+00:00:06,990 --> 00:00:10,740
+Internet Protocol addresses
+identify network interfaces
+for
+
+4
+00:00:10,740 --> 00:00:14,104
+communication. The
+numerical forms are less
+convenient
+
+5
+00:00:14,104 --> 00:00:16,340
+for humans to remember
+than words.
+
+6
+00:00:16,487 --> 00:00:19,524
+A domain name provides a
+recognizable label for an
+
+7
+00:00:19,524 --> 00:00:24,140
+internet resource, so people
+need not memorize its
+numerical network address.
+
+8
+00:00:24,289 --> 00:00:27,189
+When a device needs to
+reach an online resource by
+
+9
+00:00:27,189 --> 00:00:30,007
+name, it may look up the
+associated information.
+
+10
+00:00:30,142 --> 00:00:33,462
+The domain name system,
+called DNS, is a distributed
+
+11
+00:00:33,462 --> 00:00:35,785
+system that associates
+internet names
+
+12
+00:00:35,785 --> 00:00:38,090
+with information such as
+addresses.
+
+13
+00:00:38,228 --> 00:00:41,535
+At the conceptual level,
+DNS helps translate a name
+
+14
+00:00:41,535 --> 00:00:45,423
+into address information a
+device can use for
+communication.
+
+15
+00:00:45,562 --> 00:00:48,401
+Rather than relying on one
+giant local list,
+
+16
+00:00:48,401 --> 00:00:52,673
+the naming system
+distributes responsibility
+for names and records.
+
+17
+00:00:52,813 --> 00:00:55,487
+Domain names are
+organized into a hierarchy.
+
+18
+00:00:55,487 --> 00:00:58,311
+Different parts of the
+naming system are
+managed
+
+19
+00:00:58,311 --> 00:01:00,723
+by different responsible
+organizations.
+
+20
+00:01:00,858 --> 00:01:03,970
+Systems may remember
+previously obtained
+answers, so
+
+21
+00:01:03,970 --> 00:01:07,673
+it is not always necessary to
+look up every name from
+scratch.
+
+22
+00:01:07,815 --> 00:01:10,685
+A useful feature is that the
+address information
+
+23
+00:01:10,685 --> 00:01:14,490
+associated with a name can
+change while the name
+stays the same.
+
+24
+00:01:14,628 --> 00:01:18,439
+This separation helps
+organizations change
+systems behind
+
+25
+00:01:18,439 --> 00:01:22,657
+online services without
+changing the names
+customers recognize.
+
+26
+00:01:22,797 --> 00:01:25,723
+The naming system
+provides information
+needed to
+
+27
+00:01:25,723 --> 00:01:28,976
+find services. The device
+then uses other
+communication
+
+28
+00:01:28,976 --> 00:01:30,523
+methods for the service.
+
+29
+00:01:30,670 --> 00:01:33,413
+Most people simply type a
+name or tap a link.
+
+30
+00:01:33,413 --> 00:01:37,273
+Much of the coordination
+happens without them
+needing to notice.
+
+31
+00:01:37,418 --> 00:01:39,354
+The next time you open a
+website,
+
+32
+00:01:39,354 --> 00:01:42,193
+remember the invisible
+directory that helps connect
+
+33
+00:01:42,193 --> 00:01:44,940
+human readable names to
+internet addressing.

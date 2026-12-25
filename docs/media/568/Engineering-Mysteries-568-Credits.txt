@@ -1,0 +1,28 @@
+ENGINEERING MYSTERIES EPISODE 568 — Why Data Centres Separate Hot and Cold Air
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Datacenter cold aisle.jpg — ItsNyoty — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Datacenter_cold_aisle.jpg
+Datacenter cold aisle
+
+Energy Efficient Processors.jpg — Intel Free Press — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Energy_Efficient_Processors.jpg
+Inside Facebook's Prineville data center, you can literally feel the energy efficiency of the processors with your hands. Intel's Sven Haugan (right) and Ritchie Rice are standing inside what is sometimes called the "hot aisle" of a server room -- the back of the racks where fans vent warm (or even 
+
+Cern datacenter.jpg — Hugovanmeijeren — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Cern_datacenter.jpg
+The CERN datacenter with World Wide Web and Mail servers. The rear of the equipment racks are exposed to the room, indicating cold aisle containment is being practiced.
+
+Data center 1.jpg — Cly22 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Data_center_1.jpg
+MSI Data Center room B40 Walter Library
+
+Rack Servers Fujitsu Primergy.jpg — Trique303 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Rack_Servers_Fujitsu_Primergy.jpg
+A 1U server, 2U server and a KVM console
+
+FACT SOURCES
+US Department of Energy — Best Practices Guide for Energy-Efficient Data Center Design (2024): https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf
+US DOE — Data Center Toolkit Helps Save Energy: https://www.energy.gov/cmei/buildings/articles/new-toolkit-helps-save-energy-two-data-centers-and-potentially-many-more

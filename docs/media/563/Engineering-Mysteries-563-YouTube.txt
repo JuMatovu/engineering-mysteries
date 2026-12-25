@@ -1,0 +1,39 @@
+Why Ground Station Dishes Track Moving Satellites
+
+Why Ground Station Dishes Track Moving Satellites | The science behind everyday connectivity, authentic credited images and original educational schematics.
+
+#EngineeringMysteries #InvisibleInfrastructure #CommunicationEngineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Cebreros antenna ESA231119.jpg — ESA — CC BY-SA 3.0 igo https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
+https://commons.wikimedia.org/wiki/File:Cebreros_antenna_ESA231119.jpg
+Rear view of the dish antenna on ESA's 35 m-diameter tracking station at Cebreros, Spain.
+
+Awarua Tracking Station.jpg — Robin McNeill — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Awarua_Tracking_Station.jpg
+Awarua Tracking Station of the European Space Agency near Invercargill, New Zealand, with dish-shaped 3.5m diameter tracking antenna deployed. Photo by Robin McNeill. Please credit "Photo by Robin McNeill" when using this photo. Date uncertain during March 2008 (nominally recorded below as 1 March),
+
+Satellite Tracker NOAA 18 40x OWVYkT2ZNFw.webm — Paul Schow — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Satellite_Tracker_NOAA_18_40x_OWVYkT2ZNFw.webm
+Tracking NOAA 18, video sped up 40x. Gpredict was set with a tolerance of 5 degrees, so it looks a bit clunky.
+
+ESA tracking antenna Malindi ESA15581697.jpeg — ESA -, CC BY-SA 3.0 IGO — CC BY-SA 3.0 igo https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en
+https://commons.wikimedia.org/wiki/File:ESA_tracking_antenna_Malindi_ESA15581697.jpeg
+For the launch of LISA Pathfinder (LPF), the injection strategy imposed by the Vega launcher requires an independent tracking terminal for X-band communications support at an equatorial region, in addition to Kourou’s 15 m ESTRACK station. A 2-m X-band terminal (MAL-X) was developed under a contract
+
+COMMUNICATION TECHNOLOGY SATELLITE CTS GROUND STATION TRACKING ANTENNA AT THE 8X6 FOOT WIND TUNNEL - NARA - 17425530.jpg — Martin Brown — Public domain 
+https://commons.wikimedia.org/wiki/File:COMMUNICATION_TECHNOLOGY_SATELLITE_CTS_GROUND_STATION_TRACKING_ANTENNA_AT_THE_8X6_FOOT_WIND_TUNNEL_-_NARA_-_17425530.jpg
+Scope and content:  The original finding aid described this as:
+Capture Date: 1/13/1975
+Photographer: MARTIN BROWN
+Keywords: Larsen Scan
+
+Location Building No: 54
+
+FACT SOURCES
+NASA, Space Communications: 7 Things You Need to Know: https://www.nasa.gov/missions/tech-demonstration/space-communications-7-things-you-need-to-know/
+ESA, Types of orbits: https://www.esa.int/articles/about-us/directorates/space-transportation/types-of-orbits
+NASA, Communications with spacecraft: https://www.nasa.gov/general/how-do-we-communicate-with-spacecraft-we-asked-a-nasa-technologist-episode-37/

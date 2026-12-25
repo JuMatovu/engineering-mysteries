@@ -1,0 +1,219 @@
+1
+00:00:00,120 --> 00:00:02,830
+Have you noticed Wi Fi
+can feel different
+
+2
+00:00:02,830 --> 00:00:05,540
+in another room?
+Buildings interact with
+radio waves
+
+3
+00:00:05,540 --> 00:00:06,557
+in several ways.
+
+4
+00:00:06,878 --> 00:00:10,299
+Wi Fi sends information
+using electromagnetic
+waves. Devices
+
+5
+00:00:10,299 --> 00:00:13,720
+receive them without a
+physical connection to
+the
+
+6
+00:00:13,720 --> 00:00:14,575
+access point.
+
+7
+00:00:14,896 --> 00:00:17,564
+As waves move away
+from a source, their
+
+8
+00:00:17,564 --> 00:00:20,233
+energy spreads across
+space. The received
+signal may
+
+9
+00:00:20,233 --> 00:00:21,567
+become weaker with
+distance.
+
+10
+00:00:21,888 --> 00:00:24,740
+A building contains solid
+materials between
+rooms. Radio
+
+11
+00:00:24,740 --> 00:00:27,593
+waves can interact with
+parts of the wall
+
+12
+00:00:27,593 --> 00:00:28,662
+as they travel.
+
+13
+00:00:28,983 --> 00:00:31,662
+At a boundary, some
+energy may continue
+onwards,
+
+14
+00:00:31,662 --> 00:00:34,342
+some may be reflected
+and some can be
+
+15
+00:00:34,342 --> 00:00:35,346
+absorbed by material.
+
+16
+00:00:35,667 --> 00:00:38,832
+This reduction in
+received signal strength
+is called
+
+17
+00:00:38,832 --> 00:00:41,996
+attenuation. It depends
+on conditions, including
+the materials
+
+18
+00:00:41,996 --> 00:00:43,183
+in the path.
+
+19
+00:00:43,504 --> 00:00:46,825
+Brick, concrete and other
+wall materials have
+different
+
+20
+00:00:46,825 --> 00:00:50,145
+electromagnetic
+properties. Their effects
+are not identical in
+
+21
+00:00:50,145 --> 00:00:50,976
+every building.
+
+22
+00:00:51,296 --> 00:00:54,108
+Signals can also reflect
+and scatter off surfaces.
+
+23
+00:00:54,108 --> 00:00:56,920
+That can create multiple
+paths between the
+access
+
+24
+00:00:56,920 --> 00:00:58,326
+point and the receiver.
+
+25
+00:00:58,647 --> 00:01:01,578
+At a receiver, radio
+waves arriving by
+different
+
+26
+00:01:01,578 --> 00:01:04,508
+paths can combine. This
+affects the received
+signal
+
+27
+00:01:04,508 --> 00:01:05,607
+in complex ways.
+
+28
+00:01:05,928 --> 00:01:08,836
+Even with the same
+wireless equipment,
+different rooms
+
+29
+00:01:08,836 --> 00:01:11,744
+can have different signal
+conditions because their
+surroundings
+
+30
+00:01:11,744 --> 00:01:13,197
+are not the same.
+
+31
+00:01:13,518 --> 00:01:16,812
+The physical route
+between devices
+matters, and other
+
+32
+00:01:16,812 --> 00:01:20,107
+radio activity and
+network conditions may
+also affect
+
+33
+00:01:20,107 --> 00:01:20,518
+performance.
+
+34
+00:01:20,839 --> 00:01:23,837
+The radio connection is
+only part of the
+
+35
+00:01:23,837 --> 00:01:26,834
+journey. Internet service,
+devices and the remote
+service
+
+36
+00:01:26,834 --> 00:01:27,958
+can influence playback.
+
+37
+00:01:28,279 --> 00:01:31,421
+Wireless access points
+and phones use radio
+signals
+
+38
+00:01:31,421 --> 00:01:34,562
+to communicate. Their
+surroundings can shape
+the quality
+
+39
+00:01:34,562 --> 00:01:35,348
+of reception.
+
+40
+00:01:35,669 --> 00:01:39,450
+So Wi Fi is not
+mysteriously vanishing.
+Ordinary
+
+41
+00:01:39,450 --> 00:01:43,232
+physical interactions
+between electromagnetic
+waves and building
+materials
+
+42
+00:01:43,232 --> 00:01:44,650
+affect what arrives.

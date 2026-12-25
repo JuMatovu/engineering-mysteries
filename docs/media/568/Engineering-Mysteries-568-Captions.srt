@@ -1,0 +1,174 @@
+1
+00:00:00,040 --> 00:00:02,306
+This is a cold aisle in a data
+centre.
+
+2
+00:00:02,306 --> 00:00:05,773
+The nearby computers need
+cooling air while releasing
+heat.
+
+3
+00:00:05,910 --> 00:00:09,571
+Computers consume
+electrical energy to perform
+computations.
+
+4
+00:00:09,571 --> 00:00:13,423
+Much of that energy
+becomes heat within the
+physical equipment.
+
+5
+00:00:13,567 --> 00:00:16,503
+An air cooled computer
+transfers heat into the air
+
+6
+00:00:16,503 --> 00:00:20,240
+moving through it. Warmer
+air leaves after collecting
+that heat.
+
+7
+00:00:20,384 --> 00:00:23,399
+This archive photograph
+shows engineers in a data
+
+8
+00:00:23,399 --> 00:00:27,790
+centre hot aisle, the space
+receiving warmer exhaust
+air from equipment.
+
+9
+00:00:27,924 --> 00:00:30,386
+When warm and cool air mix
+unnecessarily,
+
+10
+00:00:30,386 --> 00:00:33,222
+it becomes harder to deliver
+suitable cooling air
+
+11
+00:00:33,222 --> 00:00:35,023
+to the equipment efficiently.
+
+12
+00:00:35,163 --> 00:00:38,658
+This archived photograph
+shows racks containing
+computing
+
+13
+00:00:38,658 --> 00:00:43,173
+equipment. Large numbers
+of computers create a
+substantial cooling demand.
+
+14
+00:00:43,313 --> 00:00:46,145
+The concept is to keep
+cooler supply air separate
+
+15
+00:00:46,145 --> 00:00:49,923
+from heated exhaust air,
+rather than treating them
+as one mixture.
+
+16
+00:00:50,072 --> 00:00:53,062
+Equipment receives cooling
+air and releases warmer
+
+17
+00:00:53,062 --> 00:00:56,990
+air. Thermal energy moves
+from the computers into the
+passing air.
+
+18
+00:00:57,124 --> 00:01:00,470
+This genuine cold aisle
+illustrates supplying
+suitable
+
+19
+00:01:00,470 --> 00:01:04,957
+air to groups of computing
+equipment. Actual facility
+designs can differ.
+
+20
+00:01:05,103 --> 00:01:08,318
+Some facilities use
+containment barriers to
+separate
+
+21
+00:01:08,318 --> 00:01:11,216
+air streams. These barriers
+help reduce unwanted
+
+22
+00:01:11,216 --> 00:01:13,807
+mixing between warmer and
+cooler regions.
+
+23
+00:01:13,941 --> 00:01:16,999
+This archive photograph
+shows equipment arranged
+in
+
+24
+00:01:16,999 --> 00:01:20,034
+racks. Building cooling
+systems must accommodate
+the
+
+25
+00:01:20,034 --> 00:01:22,190
+heat from their installed
+hardware.
+
+26
+00:01:22,336 --> 00:01:25,534
+Reducing unnecessary air
+mixing can improve cooling
+
+27
+00:01:25,534 --> 00:01:30,423
+efficiency. The goal is
+effective heat removal while
+minimizing cooling energy.
+
+28
+00:01:30,570 --> 00:01:33,489
+These genuine rack servers
+are examples of equipment
+
+29
+00:01:33,489 --> 00:01:36,435
+requiring cooling airflow.
+Different types of hardware
+
+30
+00:01:36,435 --> 00:01:38,140
+have different cooling
+needs.
+
+31
+00:01:38,283 --> 00:01:41,242
+The surprising idea is that
+air in a data centre
+
+32
+00:01:41,242 --> 00:01:44,940
+does not need to have one
+uniform temperature
+everywhere.

@@ -1,0 +1,27 @@
+Suddenly an online conversation breaks up. The picture freezes, or both people speak over each other.
+
+Unlike a download, a conversation needs newly recorded sound to arrive quickly enough to be useful.
+
+Latency describes the time information takes to move from one point to another. Longer delays can make conversations feel awkward.
+
+This real NASA video link shows researchers working with astronauts. Live communication depends on information arriving in time.
+
+Imagine sound arriving at uneven intervals. Variation in the timing of arriving data is called jitter.
+
+A short playback buffer holds arriving sound briefly, letting it play more evenly despite irregular arrival times.
+
+A larger buffer can smooth more variation but can also add delay. Interactive communication has to balance these needs.
+
+When information arrives too late or never arrives, a live call may continue without the missing piece.
+
+Missing or unusably late sound can cause interruptions. Applications may try to conceal small gaps.
+
+Several activities may share available network capacity. Periods of congestion can make some information arrive later or less consistently.
+
+Some communication systems change video quality to better match available capacity, helping keep the conversation going when conditions vary.
+
+Not every call problem is caused by the Internet. Microphones, device performance and the environment can also affect the experience.
+
+A live conversation cannot wait indefinitely for every part to arrive. Sound and pictures need to keep moving in real time.
+
+The challenge is not just sending information. Sound and pictures must arrive soon enough, and smoothly enough, for conversation.

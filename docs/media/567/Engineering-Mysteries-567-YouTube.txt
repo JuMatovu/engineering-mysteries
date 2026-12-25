@@ -1,0 +1,33 @@
+How Liquid Cooling Helps Powerful Computers
+
+How Liquid Cooling Helps Powerful Computers — everyday digital infrastructure explained with credited genuine photographs and original conceptual illustrations.
+
+#EngineeringMysteries #InvisibleInfrastructure #DigitalEngineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Summit (supercomputer).jpg — Carlos Jones/ORNL — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Summit_(supercomputer).jpg
+The Summit Supercomputer
+
+Water Cooled PC.jpg — Dave Monk — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Water_Cooled_PC.jpg
+Orange liquid cooled PC
+
+Watercool Heatkiller IV GPU waterblock.jpg — Phiarc — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Watercool_Heatkiller_IV_GPU_waterblock.jpg
+Coldplate of a Heatkiller IV GPU waterblock made from nickel-plated copper.
+
+Watercool Heatkiller IV GPU waterblock Fins.jpg — Phiarc — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Watercool_Heatkiller_IV_GPU_waterblock_Fins.jpg
+Close-up of the cooling fins and channels of a GPU waterblock
+
+Watercool Heatkiller IV waterblock for Titan X mounted on 1080 Ti.jpg — Phiarc — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Watercool_Heatkiller_IV_waterblock_for_Titan_X_mounted_on_1080_Ti.jpg
+A 1080 Ti GPU with a Heatkiller IV waterblock mounted. This particular variant uses a solid black POM top, so none of the water channels are visible when mounted. The coldplate of the waterblock is machined from solid copper and nickel plated.
+
+FACT SOURCES
+US Department of Energy — Best Practices Guide for Energy-Efficient Data Center Design (2024): https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf
+US DOE — Oak Ridge Leadership Computing Facility case study: https://betterbuildingssolutioncenter.energy.gov/showcase-projects/oak-ridge-national-lab-ornl-oak-ridge-leadership-computing-facility/printpdf

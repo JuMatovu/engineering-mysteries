@@ -1,0 +1,176 @@
+1
+00:00:00,040 --> 00:00:02,844
+This small antenna can
+connect a remote building
+
+2
+00:00:02,844 --> 00:00:05,567
+to the internet by
+communicating with
+spacecraft
+
+3
+00:00:05,567 --> 00:00:07,223
+travelling far above Earth.
+
+4
+00:00:07,365 --> 00:00:10,501
+Places beyond ordinary
+ground network
+connections may
+
+5
+00:00:10,501 --> 00:00:12,923
+still have a suitable satellite
+service.
+
+6
+00:00:13,063 --> 00:00:16,902
+A satellite communications
+system carries information
+using
+
+7
+00:00:16,902 --> 00:00:19,721
+electromagnetic signals
+between equipment on
+
+8
+00:00:19,721 --> 00:00:21,707
+Earth and equipment in
+orbit.
+
+9
+00:00:21,842 --> 00:00:25,008
+This historic Intelsat
+spacecraft shows the long
+
+10
+00:00:25,008 --> 00:00:27,690
+history of satellite
+telecommunications.
+
+11
+00:00:27,831 --> 00:00:31,248
+Satellite internet uses
+spacecraft as part of a
+much
+
+12
+00:00:31,248 --> 00:00:33,892
+wider communications
+system. The internet
+
+13
+00:00:33,892 --> 00:00:36,440
+itself involves ground based
+networks.
+
+14
+00:00:36,589 --> 00:00:39,921
+A geostationary satellite
+goes around Earth in step
+
+15
+00:00:39,921 --> 00:00:42,986
+with its rotation, so from
+the ground it appears
+
+16
+00:00:42,986 --> 00:00:45,090
+to occupy one place in the
+sky.
+
+17
+00:00:45,229 --> 00:00:48,490
+This rural satellite internet
+dish represents one
+
+18
+00:00:48,490 --> 00:00:51,798
+familiar form of satellite
+terminal. Fixed antennas
+
+19
+00:00:51,798 --> 00:00:55,590
+can be used with
+geostationary
+communications satellites.
+
+20
+00:00:55,730 --> 00:00:59,108
+Low Earth orbit satellites
+move across the sky
+relative
+
+21
+00:00:59,108 --> 00:01:03,507
+to an observer on the
+ground. Many can work
+together to provide service.
+
+22
+00:01:03,648 --> 00:01:06,875
+This modern satellite
+internet terminal has a
+different
+
+23
+00:01:06,875 --> 00:01:10,573
+shape from the familiar
+round dish. Terminal
+technology varies.
+
+24
+00:01:10,713 --> 00:01:13,908
+Signals travel very fast, but
+not instantaneously.
+
+25
+00:01:13,908 --> 00:01:18,657
+A shorter space path can
+help reduce part of the total
+communication delay.
+
+26
+00:01:18,791 --> 00:01:21,717
+Signals may travel through
+ground equipment or via
+
+27
+00:01:21,717 --> 00:01:23,990
+other satellites to the wider
+network.
+
+28
+00:01:24,135 --> 00:01:27,113
+Higher and lower orbits
+involve different coverage
+
+29
+00:01:27,113 --> 00:01:31,240
+and design considerations.
+Their equipment and
+performance can differ.
+
+30
+00:01:31,388 --> 00:01:34,684
+A connection can be
+available in places where
+terrestrial
+
+31
+00:01:34,684 --> 00:01:36,890
+connections are difficult to
+provide.
+
+32
+00:01:37,033 --> 00:01:40,248
+The remarkable part is that
+orbiting infrastructure
+
+33
+00:01:40,248 --> 00:01:44,940
+can make Earth based
+internet services accessible
+across vast distances.

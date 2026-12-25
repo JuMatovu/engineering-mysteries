@@ -1,0 +1,169 @@
+1
+00:00:00,040 --> 00:00:02,916
+You probably use GPS to
+find a location.
+
+2
+00:00:02,916 --> 00:00:05,712
+But navigation satellites
+also broadcast
+
+3
+00:00:05,712 --> 00:00:09,090
+extraordinarily precise
+information about time.
+
+4
+00:00:09,229 --> 00:00:12,624
+GPS satellites carry atomic
+clocks. These provide
+
+5
+00:00:12,624 --> 00:00:15,973
+precise timing information
+in satellite signals.
+
+6
+00:00:16,117 --> 00:00:19,250
+This prototype for Galileo, a
+different navigation
+
+7
+00:00:19,250 --> 00:00:22,707
+system, illustrates precise
+satellite clock technology.
+
+8
+00:00:22,847 --> 00:00:26,062
+Equipment on Earth can use
+the timing information
+
+9
+00:00:26,062 --> 00:00:30,107
+carried by GPS signals as a
+reference for its own
+timekeeping.
+
+10
+00:00:30,256 --> 00:00:33,809
+This computer time card
+combines a satellite
+navigation
+
+11
+00:00:33,809 --> 00:00:38,307
+receiver with a miniature
+atomic clock. It serves
+timing applications.
+
+12
+00:00:38,455 --> 00:00:41,814
+Devices in different places
+can share a time reference
+
+13
+00:00:41,814 --> 00:00:44,540
+instead of relying only on
+separate clocks.
+
+14
+00:00:44,680 --> 00:00:47,620
+Imagine two musicians
+keeping time from a shared
+
+15
+00:00:47,620 --> 00:00:50,537
+rhythm. Their actions can
+be synchronised even if
+
+16
+00:00:50,537 --> 00:00:52,323
+they are in separate places.
+
+17
+00:00:52,473 --> 00:00:55,578
+Wireless telephone and
+data networks use precise
+
+18
+00:00:55,578 --> 00:00:57,863
+timing to help coordinate
+operations
+
+19
+00:00:57,863 --> 00:01:00,623
+and communication
+between their equipment.
+
+20
+00:01:00,761 --> 00:01:04,001
+Synchronisation helps
+equipment agree about
+when events
+
+21
+00:01:04,001 --> 00:01:07,440
+happen. That helps
+communications equipment
+work together.
+
+22
+00:01:07,575 --> 00:01:11,383
+Scientists have developed
+increasingly precise atomic
+clocks
+
+23
+00:01:11,383 --> 00:01:14,377
+for decades. This
+photograph shows an
+example of
+
+24
+00:01:14,377 --> 00:01:16,673
+a national laboratory atomic
+clock.
+
+25
+00:01:16,821 --> 00:01:20,850
+GPS is one means of
+providing a precise timing
+reference.
+
+26
+00:01:20,850 --> 00:01:25,107
+Systems may also use other
+time references and local
+clocks.
+
+27
+00:01:25,247 --> 00:01:28,489
+A timing receiver can use
+information from satellites
+
+28
+00:01:28,489 --> 00:01:30,940
+without displaying a route
+or location.
+
+29
+00:01:31,075 --> 00:01:33,626
+Specialised equipment
+helps maintain and
+
+30
+00:01:33,626 --> 00:01:36,440
+distribute accurate time for
+communications.
+
+31
+00:01:36,583 --> 00:01:40,198
+GPS has made precise
+satellite time a useful
+resource
+
+32
+00:01:40,198 --> 00:01:44,940
+on Earth, helping
+communication equipment
+share a common reference.

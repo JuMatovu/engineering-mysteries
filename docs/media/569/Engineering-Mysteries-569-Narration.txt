@@ -1,0 +1,27 @@
+Information you use online may exist in several places. Keeping copies deliberately is called data replication.
+
+Servers provide services and data. These museum exhibits come from the early history of the Internet.
+
+A replica is another copy of data maintained on a separate system. Software helps keep the copies coordinated.
+
+Imagine a shared digital calendar. When an event changes, a service may need to update more than one copy.
+
+Moving information takes time. Replication designs differ in when they consider an update complete.
+
+Data lives on actual equipment. This museum exhibit illustrates multiple computers used to provide online services.
+
+Some designs wait for copies to be coordinated before confirming an update. Others allow copies to catch up later.
+
+Asynchronous replication means an update can reach one copy before another. This introduces a possible period when copies differ.
+
+Maintaining copies can help a service remain available during ordinary equipment problems, depending on how the full system is designed.
+
+Each additional copy needs computing resources and storage. Engineers consider availability, performance, costs and the consistency that an application requires.
+
+A backup preserves a separate recovery copy. Replication and backup serve related purposes, but are not automatically interchangeable.
+
+A separately retained historical version can help recover older information when current data changes.
+
+Not every Internet service stores the same number of copies, or uses the same approach to coordinating them.
+
+Behind one digital view can be several carefully coordinated copies. That is data replication.

@@ -1,0 +1,33 @@
+How GPS Time Keeps Communications in Sync
+
+How GPS Time Keeps Communications in Sync | The science behind everyday connectivity, authentic credited images and original educational schematics.
+
+#EngineeringMysteries #InvisibleInfrastructure #CommunicationEngineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Atomic Clock020.jpg — National Institute of Standards and Technology — Public domain 
+https://commons.wikimedia.org/wiki/File:Atomic_Clock020.jpg
+Physicist David Glaze with atomic clock NBS-6
+
+Rb atomic clock Galileo satellite.jpg — Science Museum Group Images — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Rb_atomic_clock_Galileo_satellite.jpg
+Prototype atomic clock for use with the Galileo communications satellite, manufactured by Temex Neuchâtel Time SA, Swizerland, 2002
+
+Time Card.png — Ahmadexp — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Time_Card.png
+Time Card. "Microchip MAC-SA5X miniaturized rubidium atomic clock produces a stable time and frequency reference that maintains a high degree of synchronization to a reference clock, such as a GNSS-derived signal, despite static g-forces or other factors. PCIe x1 (18 pins) generation 1.0 or above on
+
+Smartphone use at railway station.jpg — Rawpixel.com — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Smartphone_use_at_railway_station.jpg
+People using smartphones at a railway station
+
+Nist-f1.jpg — National Institute of Standards and Technology - Physics Laboratory: Time and Frequency Division — Public domain 
+https://commons.wikimedia.org/wiki/File:Nist-f1.jpg
+Atomic Clock NIST-F1 (1999)
+
+FACT SOURCES
+GPS.gov, GPS and Telling Time: https://www.gps.gov/gps-and-telling-time
+GPS.gov, Business Efficiency: https://www.gps.gov/gps-and-business-efficiency

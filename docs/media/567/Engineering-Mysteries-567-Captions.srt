@@ -1,0 +1,187 @@
+1
+00:00:00,040 --> 00:00:03,096
+This is the Summit
+supercomputer in twenty
+eighteen.
+
+2
+00:00:03,096 --> 00:00:06,340
+It used liquid to remove
+heat from computing
+equipment.
+
+3
+00:00:06,479 --> 00:00:09,601
+Electronic processors
+release heat as they
+operate.
+
+4
+00:00:09,601 --> 00:00:13,157
+In powerful computers, heat
+concentrates in limited
+space.
+
+5
+00:00:13,292 --> 00:00:16,155
+Traditional air cooling
+transfers heat from warm
+
+6
+00:00:16,155 --> 00:00:19,166
+electronic components to
+passing air. That heat must
+
+7
+00:00:19,166 --> 00:00:21,773
+ultimately leave the
+computing environment.
+
+8
+00:00:21,905 --> 00:00:24,939
+This real liquid cooled
+desktop shows the principle
+
+9
+00:00:24,939 --> 00:00:28,840
+is not limited to large
+computers. The scale of
+equipment differs.
+
+10
+00:00:28,985 --> 00:00:31,907
+Liquid can absorb heat and
+transport it elsewhere.
+
+11
+00:00:31,907 --> 00:00:34,637
+This ability makes
+circulating liquid useful for
+
+12
+00:00:34,637 --> 00:00:36,690
+high power computing
+applications.
+
+13
+00:00:36,827 --> 00:00:39,609
+This graphics processor
+cooling plate is metal.
+
+14
+00:00:39,609 --> 00:00:42,690
+Metal can transfer heat
+from a warm chip to
+coolant.
+
+15
+00:00:42,831 --> 00:00:45,884
+A cold plate makes thermal
+contact with an electronic
+
+16
+00:00:45,884 --> 00:00:50,007
+component. Coolant carries
+the transferred heat away
+from the component.
+
+17
+00:00:50,142 --> 00:00:53,203
+This close-up shows fins
+inside a desktop graphics
+
+18
+00:00:53,203 --> 00:00:57,390
+cooling block. These details
+illustrate a real heat
+transfer surface.
+
+19
+00:00:57,534 --> 00:01:00,499
+The liquid does not destroy
+heat. After collecting
+
+20
+00:01:00,499 --> 00:01:03,271
+thermal energy, the system
+transfers that energy
+
+21
+00:01:03,271 --> 00:01:05,240
+outside the computing
+equipment.
+
+22
+00:01:05,377 --> 00:01:08,773
+This genuine graphics card
+has a cooling block
+attached.
+
+23
+00:01:08,773 --> 00:01:10,984
+It illustrates a desktop
+application,
+
+24
+00:01:10,984 --> 00:01:13,473
+not the construction of a
+supercomputer.
+
+25
+00:01:13,609 --> 00:01:16,823
+Liquid can cool certain
+components while other
+equipment
+
+26
+00:01:16,823 --> 00:01:18,692
+still uses air cooling.
+Different
+
+27
+00:01:18,692 --> 00:01:21,157
+systems have different heat
+removal needs.
+
+28
+00:01:21,296 --> 00:01:24,292
+Liquid cooling can help
+reduce cooling energy in
+
+29
+00:01:24,292 --> 00:01:27,446
+suitable systems. Its
+advantages depend on
+equipment
+
+30
+00:01:27,446 --> 00:01:29,507
+design and operating
+conditions.
+
+31
+00:01:29,650 --> 00:01:32,992
+Summit used cold plates to
+collect heat from processing
+
+32
+00:01:32,992 --> 00:01:35,147
+units. Large scale
+computing creates
+
+33
+00:01:35,147 --> 00:01:37,640
+a serious thermal
+engineering challenge.
+
+34
+00:01:37,774 --> 00:01:40,751
+The essential secret is
+transporting thermal
+energy
+
+35
+00:01:40,751 --> 00:01:44,940
+away from chips. Liquid
+carries heat, and another
+process rejects it.

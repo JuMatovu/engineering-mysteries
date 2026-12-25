@@ -1,0 +1,190 @@
+1
+00:00:00,040 --> 00:00:03,318
+Computers produce heat
+whenever they operate. A
+building
+
+2
+00:00:03,318 --> 00:00:06,557
+can still require cooling
+when outside weather is
+cool.
+
+3
+00:00:06,700 --> 00:00:10,074
+Electronic equipment uses
+electricity and releases
+heat.
+
+4
+00:00:10,074 --> 00:00:12,038
+Removing that heat helps
+maintain
+
+5
+00:00:12,038 --> 00:00:14,573
+conditions appropriate for
+the equipment.
+
+6
+00:00:14,705 --> 00:00:17,784
+When outside air is
+suitable, its lower
+temperature
+
+7
+00:00:17,784 --> 00:00:20,784
+can provide useful cooling.
+This is called air-side
+
+8
+00:00:20,784 --> 00:00:22,607
+economizing, or free
+cooling.
+
+9
+00:00:22,754 --> 00:00:25,911
+This is general air handling
+equipment, not a specific
+
+10
+00:00:25,911 --> 00:00:28,523
+data centre. It moves air
+through buildings.
+
+11
+00:00:28,669 --> 00:00:31,598
+The concept is simple.
+Cooler air can absorb heat
+
+12
+00:00:31,598 --> 00:00:35,407
+from inside, and warmer air
+can ultimately carry that
+heat away.
+
+13
+00:00:35,541 --> 00:00:38,327
+Mechanical cooling uses
+energy to move heat.
+
+14
+00:00:38,327 --> 00:00:41,874
+Suitable outdoor conditions
+can reduce how much
+mechanical
+
+15
+00:00:41,874 --> 00:00:43,540
+cooling a building needs.
+
+16
+00:00:43,677 --> 00:00:46,848
+This authentic computer
+room cooling cabinet
+illustrates
+
+17
+00:00:46,848 --> 00:00:48,475
+equipment that helps
+maintain
+
+18
+00:00:48,475 --> 00:00:51,123
+suitable temperatures for
+computing equipment.
+
+19
+00:00:51,263 --> 00:00:54,055
+Outdoor air is not always
+suitable. Humidity,
+
+20
+00:00:54,055 --> 00:00:57,238
+contamination and
+temperature must be
+considered when
+
+21
+00:00:57,238 --> 00:00:59,523
+engineers choose cooling
+approaches.
+
+22
+00:00:59,659 --> 00:01:02,992
+This genuine air handling
+equipment includes an
+intake.
+
+23
+00:01:02,992 --> 00:01:07,390
+It illustrates some of the
+technology used to
+condition air in buildings.
+
+24
+00:01:07,530 --> 00:01:10,410
+Cooler weather may be
+helpful at some times of
+year,
+
+25
+00:01:10,410 --> 00:01:13,790
+while hotter or more humid
+conditions can limit free
+cooling.
+
+26
+00:01:13,927 --> 00:01:17,072
+Free does not mean zero
+electricity. Moving air still
+
+27
+00:01:17,072 --> 00:01:20,290
+takes energy, and other
+equipment may need to
+operate.
+
+28
+00:01:20,434 --> 00:01:23,421
+This general air handling
+photograph shows
+equipment
+
+29
+00:01:23,421 --> 00:01:26,273
+used to move air. Different
+buildings use different
+
+30
+00:01:26,273 --> 00:01:28,240
+designs depending on their
+needs.
+
+31
+00:01:28,378 --> 00:01:31,817
+Many facilities combine
+cooling approaches.
+Outdoor air
+
+32
+00:01:31,817 --> 00:01:36,473
+is one opportunity to reduce
+reliance on mechanical
+cooling when practical.
+
+33
+00:01:36,617 --> 00:01:39,972
+Although computing and
+weather seem unrelated,
+suitable
+
+34
+00:01:39,972 --> 00:01:42,837
+outdoor conditions can help
+a data centre reject
+
+35
+00:01:42,837 --> 00:01:44,940
+heat with less cooling
+energy.

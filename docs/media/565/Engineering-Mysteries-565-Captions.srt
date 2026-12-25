@@ -1,0 +1,190 @@
+1
+00:00:00,040 --> 00:00:03,307
+These shelves are not
+storing books. They hold
+computers
+
+2
+00:00:03,307 --> 00:00:07,657
+which perform calculations,
+host information, and
+provide digital services.
+
+3
+00:00:07,799 --> 00:00:11,160
+Even digital information
+relies on physical
+equipment.
+
+4
+00:00:11,160 --> 00:00:14,144
+Separate computers need to
+fit into rooms without
+
+5
+00:00:14,144 --> 00:00:15,973
+taking up unnecessary
+space.
+
+6
+00:00:16,116 --> 00:00:18,994
+A server rack is a
+supporting framework
+designed
+
+7
+00:00:18,994 --> 00:00:23,723
+for equipment. This genuine
+photograph shows several
+devices stacked vertically.
+
+8
+00:00:23,862 --> 00:00:26,560
+Unlike a typical desktop
+tower, many rack servers
+
+9
+00:00:26,560 --> 00:00:30,123
+have a broad flat shape,
+well suited to being stacked
+vertically.
+
+10
+00:00:30,259 --> 00:00:33,086
+These genuine servers
+differ in height. Compatible
+
+11
+00:00:33,086 --> 00:00:35,833
+equipment can be organized
+vertically while making
+
+12
+00:00:35,833 --> 00:00:36,957
+good use of space.
+
+13
+00:00:37,099 --> 00:00:39,925
+Common equipment heights
+follow a modular system.
+
+14
+00:00:39,925 --> 00:00:42,671
+Different devices can
+occupy different amounts of
+
+15
+00:00:42,671 --> 00:00:44,257
+space in compatible racks.
+
+16
+00:00:44,397 --> 00:00:47,094
+This historical photo shows
+a computer chassis.
+
+17
+00:00:47,094 --> 00:00:50,039
+Racks provide structural
+support for equipment
+rather
+
+18
+00:00:50,039 --> 00:00:51,940
+than performing computing
+tasks.
+
+19
+00:00:52,082 --> 00:00:55,114
+The computers need
+electricity and produce heat
+when
+
+20
+00:00:55,114 --> 00:00:58,723
+running. The rack is part of
+a larger physical
+infrastructure.
+
+21
+00:00:58,867 --> 00:01:02,551
+Organized equipment helps
+engineers manage physical
+resources,
+
+22
+00:01:02,551 --> 00:01:06,490
+compared with placing
+many individual computers
+throughout a room.
+
+23
+00:01:06,626 --> 00:01:09,422
+This authentic blade server
+chassis shows another
+
+24
+00:01:09,422 --> 00:01:12,138
+form of compact computer
+hardware. Equipment does
+
+25
+00:01:12,138 --> 00:01:13,873
+not all have the same
+design.
+
+26
+00:01:14,010 --> 00:01:16,809
+A modular physical
+arrangement can make
+servicing
+
+27
+00:01:16,809 --> 00:01:20,990
+or replacing compatible
+equipment more practical,
+depending on its design.
+
+28
+00:01:21,131 --> 00:01:24,196
+Fitting more computing
+capacity into limited space
+
+29
+00:01:24,196 --> 00:01:27,473
+also concentrates heat.
+Buildings need cooling
+designed
+
+30
+00:01:27,473 --> 00:01:29,623
+around equipment and
+power demand.
+
+31
+00:01:29,763 --> 00:01:32,982
+A rack may contain multiple
+computers and other
+devices.
+
+32
+00:01:32,982 --> 00:01:36,557
+The metal frame is their
+shared physical supporting
+structure.
+
+33
+00:01:36,694 --> 00:01:39,653
+Behind an apparently
+weightless internet service
+are
+
+34
+00:01:39,653 --> 00:01:42,749
+real objects taking up real
+space. Server racks
+organize
+
+35
+00:01:42,749 --> 00:01:44,940
+this physical computing
+equipment.

@@ -1,0 +1,14 @@
+Why Popular Videos Can Load From a Nearby City #InvisibleInfrastructure #EngineeringMysteries #Shorts
+
+When you open a popular video, its data may not travel all the way from the original publisher. So your phone's video playback may depend on copies held in distributed computer systems, quietly bringing content closer.
+
+Visual sources:
+https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg — Abigor; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Wikimedia_racks_ULSFO_2013_06_06_11.jpg — Mutante; CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg — Carl Lender from Sunrise, USA; CC BY 2.0 (https://creativecommons.org/licenses/by/2.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2042_A_row_of_computer_servers_in_a_server_rack.jpg — , CSIRO; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0); cropped/resized or excerpted, source audio removed.
+Original labelled conceptual diagrams created for this episode.
+Research:
+https://www.cloudflare.com/learning/cdn/what-is-a-cdn/
+https://www.cloudflare.com/learning/video/what-is-video-cdn/
+Narration only; no original source audio. Video and thumbnail adaptation: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).

@@ -1,0 +1,28 @@
+ENGINEERING MYSTERIES EPISODE 566 — How Data Centres Use Outside Air for Cooling
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+A view of the server room at The National Archives.jpg — The National Archives (UK) — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg
+The server room at The National Archives
+
+HVAC Air Handler Unit, pic1.JPG — Alf van Beem — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:HVAC_Air_Handler_Unit,_pic1.JPG
+HVAC Air Handler Unit
+
+CRAC Cabinet 1.jpg — Robert.Harker — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:CRAC_Cabinet_1.jpg
+Data Center CRAC cooling
+
+Air Handler Unit aanzuiging.JPG — Alf van Beem — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Air_Handler_Unit_aanzuiging.JPG
+Air Handler Unit aanzuiging.
+
+HVAC Air Handler Unit, pic2.JPG — Alf van Beem — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:HVAC_Air_Handler_Unit,_pic2.JPG
+HVAC Air Handler Unit
+
+FACT SOURCES
+US Department of Energy — Best Practices Guide for Energy-Efficient Data Center Design (2024): https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf
+US DOE — Cooling Water Efficiency Opportunities for Federal Data Centers: https://www.energy.gov/cmei/femp/cooling-water-efficiency-opportunities-federal-data-centers

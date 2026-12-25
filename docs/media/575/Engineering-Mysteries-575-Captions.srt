@@ -1,0 +1,200 @@
+1
+00:00:00,040 --> 00:00:02,572
+A radio presenter can speak
+into a microphone,
+
+2
+00:00:02,572 --> 00:00:05,181
+and listeners far away can
+hear the voice without
+
+3
+00:00:05,181 --> 00:00:06,373
+a wire between them.
+
+4
+00:00:06,518 --> 00:00:09,449
+The microphone converts
+variations in sound pressure
+
+5
+00:00:09,449 --> 00:00:11,169
+into a corresponding
+electrical
+
+6
+00:00:11,169 --> 00:00:13,423
+signal representing the
+changing sound.
+
+7
+00:00:13,562 --> 00:00:16,507
+For over the air
+broadcasting, the audio
+information
+
+8
+00:00:16,507 --> 00:00:19,912
+can be represented by
+controlled changes to an
+electromagnetic
+
+9
+00:00:19,912 --> 00:00:21,257
+wave called a carrier.
+
+10
+00:00:21,396 --> 00:00:23,752
+One method, amplitude
+modulation or A M,
+
+11
+00:00:23,752 --> 00:00:26,749
+represents sound
+information by changing the
+strength
+
+12
+00:00:26,749 --> 00:00:28,023
+of the carrier wave.
+
+13
+00:00:28,156 --> 00:00:30,839
+Another method, frequency
+modulation or F M,
+
+14
+00:00:30,839 --> 00:00:34,483
+represents information by
+changing the instantaneous
+frequency
+
+15
+00:00:34,483 --> 00:00:35,807
+of the carrier wave.
+
+16
+00:00:35,939 --> 00:00:38,802
+The broadcast begins with
+sound information captured
+
+17
+00:00:38,802 --> 00:00:41,166
+in a studio or other
+production environment.
+
+18
+00:00:41,166 --> 00:00:44,257
+The transmission carries a
+representation of that
+sound.
+
+19
+00:00:44,401 --> 00:00:47,797
+The broadcasting antenna
+radiates electromagnetic
+waves into
+
+20
+00:00:47,797 --> 00:00:50,570
+the surroundings, rather
+than sending the original
+
+21
+00:00:50,570 --> 00:00:52,690
+sound pressure wave across
+the city.
+
+22
+00:00:52,823 --> 00:00:55,825
+A radio receiver captures
+electromagnetic signals and
+
+23
+00:00:55,825 --> 00:01:00,090
+the receiving electronics
+recover the information
+intended for the listener.
+
+24
+00:01:00,232 --> 00:01:03,176
+This vintage radio
+demonstrates how people
+received
+
+25
+00:01:03,176 --> 00:01:06,479
+broadcasts before digital
+streaming became familiar.
+Modern
+
+26
+00:01:06,479 --> 00:01:08,673
+receivers use different
+technologies.
+
+27
+00:01:08,813 --> 00:01:11,532
+The process of recovering
+useful information from
+
+28
+00:01:11,532 --> 00:01:14,487
+the carrier is called
+demodulation. Different
+broadcast
+
+29
+00:01:14,487 --> 00:01:16,857
+systems represent
+information differently.
+
+30
+00:01:16,997 --> 00:01:19,907
+The audio output of the
+receiver is converted back
+
+31
+00:01:19,907 --> 00:01:23,557
+into variations of air
+pressure by a loudspeaker
+or headphones.
+
+32
+00:01:23,699 --> 00:01:26,425
+Many receivers can
+independently recover the
+same
+
+33
+00:01:26,425 --> 00:01:30,440
+transmitted broadcast,
+producing sound for
+listeners in different places.
+
+34
+00:01:30,582 --> 00:01:32,358
+So when you listen to a
+radio,
+
+35
+00:01:32,358 --> 00:01:35,039
+the distant voice is
+reconstructed locally using
+
+36
+00:01:35,039 --> 00:01:37,873
+the information carried by
+electromagnetic waves.
+
+37
+00:01:38,016 --> 00:01:41,189
+The remarkable journey is
+sound to electrical
+information,
+
+38
+00:01:41,189 --> 00:01:44,940
+then through radio waves,
+and finally back to sound in
+your room.

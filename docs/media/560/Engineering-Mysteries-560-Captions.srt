@@ -1,0 +1,219 @@
+1
+00:00:00,120 --> 00:00:02,941
+A simple metal antenna
+can help information
+cross
+
+2
+00:00:02,941 --> 00:00:05,762
+empty space. How does
+an electrical signal
+become
+
+3
+00:00:05,762 --> 00:00:06,820
+a radio wave?
+
+4
+00:00:07,144 --> 00:00:10,702
+A transmitter produces a
+changing electrical
+signal. When
+
+5
+00:00:10,702 --> 00:00:14,260
+connected to a suitable
+transmitting antenna,
+this produces
+
+6
+00:00:14,260 --> 00:00:15,595
+changing
+electromagnetic fields.
+
+7
+00:00:15,919 --> 00:00:19,433
+This slowed-down
+scientific animation
+illustrates electric field
+lines
+
+8
+00:00:19,433 --> 00:00:22,947
+spreading outward from
+a transmitting antenna.
+Real radio
+
+9
+00:00:22,947 --> 00:00:24,703
+frequencies are much
+faster.
+
+10
+00:00:25,028 --> 00:00:27,807
+Radio waves are part of
+the electromagnetic
+spectrum,
+
+11
+00:00:27,807 --> 00:00:30,586
+like visible light. They
+can travel through space
+
+12
+00:00:30,586 --> 00:00:31,976
+without a material
+medium.
+
+13
+00:00:32,300 --> 00:00:35,579
+By changing properties
+of the radio signal, a
+
+14
+00:00:35,579 --> 00:00:38,859
+communication system
+can represent speech,
+music, pictures or
+
+15
+00:00:38,859 --> 00:00:39,679
+digital information.
+
+16
+00:00:40,003 --> 00:00:42,882
+Broadcast transmitters
+use antennas to radiate
+their signals.
+
+17
+00:00:42,882 --> 00:00:45,761
+The antenna shape is not
+always the familiar
+
+18
+00:00:45,761 --> 00:00:46,841
+straight metal rod.
+
+19
+00:00:47,165 --> 00:00:49,824
+A receiving antenna
+performs the other part
+of
+
+20
+00:00:49,824 --> 00:00:52,482
+the process. An arriving
+radio wave can induce
+
+21
+00:00:52,482 --> 00:00:53,812
+a small electrical signal.
+
+22
+00:00:54,136 --> 00:00:56,958
+The receiving equipment
+processes that electrical
+signal to
+
+23
+00:00:56,958 --> 00:00:59,781
+recover the information
+carried by the wave,
+rather
+
+24
+00:00:59,781 --> 00:01:01,897
+than simply hearing the
+wave itself.
+
+25
+00:01:02,221 --> 00:01:05,357
+Antennas have many
+shapes and purposes.
+Some are
+
+26
+00:01:05,357 --> 00:01:08,493
+designed to receive
+television signals, others
+for radio
+
+27
+00:01:08,493 --> 00:01:08,885
+communications.
+
+28
+00:01:09,209 --> 00:01:12,297
+Different antennas have
+different patterns,
+describing how they
+
+29
+00:01:12,297 --> 00:01:14,228
+send or receive radio
+energy.
+
+30
+00:01:14,552 --> 00:01:17,703
+The transmitting and
+receiving equipment
+have related but
+
+31
+00:01:17,703 --> 00:01:20,855
+different jobs.
+Electromagnetic waves
+connect the two sides
+
+32
+00:01:20,855 --> 00:01:21,643
+through space.
+
+33
+00:01:21,967 --> 00:01:24,945
+A radio wave cannot be
+seen directly by
+
+34
+00:01:24,945 --> 00:01:27,924
+human eyes. Our
+drawings and animations
+explain the
+
+35
+00:01:27,924 --> 00:01:28,668
+fields conceptually.
+
+36
+00:01:28,992 --> 00:01:32,615
+From television
+reception to wireless
+devices, antennas make
+
+37
+00:01:32,615 --> 00:01:36,237
+electronic
+communication possible
+without needing a
+continuous connecting
+
+38
+00:01:36,237 --> 00:01:36,689
+wire.
+
+39
+00:01:37,014 --> 00:01:40,407
+An antenna links
+electrical signals with
+electromagnetic waves.
+
+40
+00:01:40,407 --> 00:01:43,801
+That remarkable
+transformation is at the
+heart of
+
+41
+00:01:43,801 --> 00:01:44,650
+radio communication.

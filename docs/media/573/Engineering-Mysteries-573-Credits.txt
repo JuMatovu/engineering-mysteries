@@ -1,0 +1,21 @@
+ENGINEERING MYSTERIES EPISODE 573 — How Fibre Connectors Join Tiny Strands of Glass
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Lc-sc-fiber-connectors.jpg — Poil — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Lc-sc-fiber-connectors.jpg
+Lc-sc-fiber-connectors.jpg
+
+Connectique fibre optique LC (Lucent Connector).jpg — NVRB — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Connectique_fibre_optique_LC_%28Lucent_Connector%29.jpg
+Connectique fibre optique LC (Lucent Connector).jpg
+
+St-sc-fiber-connectors.jpg — Poil — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:St-sc-fiber-connectors.jpg
+St-sc-fiber-connectors.jpg
+
+FACT SOURCES
+Fiber Optic Association: https://www.thefoa.org/tech/ref/Management/jargon-illustrated.html
+Fiber Optic Association: https://www.thefoa.org/tech/ref/basic/term.html
+Fiber Optic Association: https://www.thefoa.org/tech/connID.htm

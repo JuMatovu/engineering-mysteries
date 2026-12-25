@@ -1,0 +1,27 @@
+How Internet Data Travels in Little Packets
+
+How Internet Data Travels in Little Packets — discover the hidden engineering of everyday communications with credited real photographs and original conceptual diagrams.
+
+#EngineeringMysteries #InvisibleInfrastructure #Communications #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Typing on a laptop (Unsplash).jpg — Simon Hattinga Verschure — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_%28Unsplash%29.jpg
+Typing on a laptop (Unsplash).jpg
+
+ARPANET first router.jpg — Steve Jurvetson — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:ARPANET_first_router.jpg
+ARPANET first router.jpg
+
+EthernetSwitch2.jpg — Raysonho @ Open Grid Scheduler / Grid Engine — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:EthernetSwitch2.jpg
+EthernetSwitch2.jpg
+
+FACT SOURCES
+Internet Society: https://www.internetsociety.org/blog/2022/04/common-internet-network-interconnection-and-charging-practices/
+Computer History Museum: https://www.computerhistory.org/revolution/story/407
+ICANN glossary: https://www.icann.org/resources/en/glossary.138
+ICANN DNS infographic: https://www.icann.org/en/system/files/files/dns-infographic-13sep22-en.pdf

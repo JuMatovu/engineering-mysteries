@@ -1,0 +1,21 @@
+ENGINEERING MYSTERIES EPISODE 570 — Why Computer Drives Are Sometimes Grouped Together
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Too much or too little? (3219157599).jpg — Kenny Louie — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Too_much_or_too_little%3F_%283219157599%29.jpg
+Stack of removed computer hard drives, not a demonstrated array
+
+Hard disk.jpg — Inklein — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Hard_disk.jpg
+Opened storage drive showing head and platter
+
+Last and next-generation storage media.jpg — Daniel Aleksandersen — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Last_and_next-generation_storage_media.jpg
+Storage media examples: solid state and hard disk drives
+
+FACT SOURCES
+IBM, About RAID — https://cloud.ibm.com/docs/bare-metal?locale=en&topic=bare-metal-bm-raid-levels
+IBM DB2 Administration Guide, disk arrays overview — https://public.dhe.ibm.com/ps/products/db2/info/vr7/html/db2d0/db2d015.htm
+IBM, Storage protection overview — https://www.ibm.com/docs/en/cmofm/10.1.0?topic=protection-overview

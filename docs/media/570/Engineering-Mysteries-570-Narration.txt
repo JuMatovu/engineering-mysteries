@@ -1,0 +1,27 @@
+A storage system can combine multiple physical drives so software sees one logical storage unit.
+
+A hard disk stores digital information magnetically on spinning platters. Solid state drives instead store data electronically.
+
+One visible storage location can represent multiple physical devices. This grouping is called a storage array.
+
+For some arrays, a file is represented as several blocks of information. These blocks can be distributed across multiple drives.
+
+The arrangement of distributing blocks across devices is called striping. Separate devices may handle some storage operations in parallel.
+
+Arrays may use hard disks or solid state drives. Their performance differs, but the grouping idea is similar.
+
+Parallel activity can improve storage performance. Results depend on the equipment and the kind of work.
+
+Other arrangements keep extra information or copies to provide resilience. Extra storage capacity is needed for this protection.
+
+Some designs mirror data, and others use additional calculated information called parity. They are different approaches to redundancy.
+
+Grouping drives alone does not necessarily make information safer. The characteristics depend on the type of storage arrangement.
+
+A system designed primarily for performance may make different choices from one designed primarily for data durability.
+
+Even when an array provides redundancy, separately retained backups remain important for protecting information from other forms of loss.
+
+All these arrangements rely on actual storage media rather than creating unlimited space.
+
+The clever part is that several physical drives can be organised behind one logical storage view. It is a useful abstraction.

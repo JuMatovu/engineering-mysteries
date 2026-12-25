@@ -1,0 +1,26 @@
+Why Video Calls Sound Bad When the Internet Gets Busy
+
+Understand delay, jitter, missing data and short playback buffers in real-time voice and video, without network testing or attack details.
+
+#EngineeringMysteries #InvisibleInfrastructure #Engineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Video Conference Using Laptop.jpg — Project Kei — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Video_Conference_Using_Laptop.jpg
+Laptop video conference, generic example not a demonstrated failure
+
+NASA Working Remotely: How Astronauts Upgraded a Complex Experiment in Space — NASA / JPL-Caltech — Public domain (NASA) https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:NASA_Working_Remotely-_How_Astronauts_Upgraded_a_Complex_Experiment_in_Space.webm
+Real remote video-linked scientific teamwork, January 2020; not a demonstration of call malfunction
+
+Zoom call with invited speakers.jpg — Актилек Мундузбаев — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:Zoom_call_with_invited_speakers.jpg
+Public conference video-call example, not a demonstrated failure
+
+FACT SOURCES
+ITU-T P.341, Transmission characteristics — https://www.itu.int/epublications/publication/itu-t-p-341-2011-03-transmission-characteristics-for-wideband-digital-loudspeaking-and-hands-free-telephony-terminals
+IETF RFC 8836, Congestion Control Requirements for Interactive Real-Time Media — https://www.ietf.org/ietf-ftp/rfc/rfc8836.html
+Microsoft Teams, Media Quality and Network Connectivity Performance — https://learn.microsoft.com/en-us/previous-versions/skypeforbusiness/optimizing-your-network/media-quality-and-network-connectivity-performance

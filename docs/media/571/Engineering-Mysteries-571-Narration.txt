@@ -1,0 +1,27 @@
+Two images can have identical pixel dimensions, yet one file can occupy much less storage.
+
+This genuine photograph contains pixels with different colours and brightness values. Storing these values efficiently is the purpose of image compression.
+
+Neighbouring pixels often have related colours. Compression can represent recurring patterns more efficiently.
+
+Lossless compression represents information in a compact way. When decoded, the original image data can be reconstructed exactly.
+
+Common JPEG compression can discard some image information while retaining the overall appearance. This makes the stored file smaller.
+
+This demonstration uses the same source photograph at identical pixel dimensions. We encoded it twice, using different JPEG compression settings.
+
+With stronger lossy compression, small details and subtle colour variations can change. Image quality and file size are not identical measurements.
+
+Here we magnify the same area. Strong compression makes some fine detail less distinct and introduces visible differences.
+
+This published example shows blocky artifacts. Such distortions become more noticeable when heavily compressed images are enlarged.
+
+A smaller file does not necessarily mean fewer pixels. Compression can reduce file size while preserving dimensions.
+
+A photo for quick sharing may use different compression from a high quality image kept for editing or archival purposes.
+
+There is no universal best compression setting. File size, image detail, contents and intended use all matter.
+
+Keeping high fidelity originals alongside smaller shared copies helps preserve information lost through lossy encoding.
+
+A photograph can look almost unchanged at ordinary viewing size, while its file takes far less space.

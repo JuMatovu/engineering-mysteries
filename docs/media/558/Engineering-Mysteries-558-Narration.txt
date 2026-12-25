@@ -1,0 +1,27 @@
+An undersea communications cable carries many data streams together. The secret can be different wavelengths of light.
+
+Visible colours correspond to different wavelengths. Telecommunications commonly uses invisible infrared light, so our coloured diagrams are only a visual metaphor.
+
+Optical fibre guides light through a tiny glass core. This photograph demonstrates light in a different kind of optical cable.
+
+Imagine different light sources carrying separate streams of information. Each stream occupies its own optical wavelength channel.
+
+A device called a multiplexer combines optical channels so their signals can travel through the same fibre at the same time.
+
+This equipment is used in wavelength division multiplexing. Its purpose differs from the protective cable surrounding the fibres.
+
+Along the fibre, the different wavelength channels travel together. They remain distinguishable by their optical characteristics.
+
+At the receiving end, equipment separates the channels so their individual information can be recovered by optical receivers.
+
+This component is an example of a multiplexer and demultiplexer module. It illustrates the technology, not a particular submarine installation.
+
+Sharing a fibre makes better use of available transmission capacity than relying on just one wavelength channel.
+
+The coloured lines represent separate optical channels. Actual telecommunications wavelengths are often outside the range visible to our eyes.
+
+Optical components work with transmission and receiving equipment to deliver information. The fibre alone does not perform every task.
+
+Real submarine cables contain protective materials around their delicate optical fibres. Multiple wavelength channels can share those fibres.
+
+The invisible wavelengths let many distinct information streams coexist on a slender glass path across long distances.

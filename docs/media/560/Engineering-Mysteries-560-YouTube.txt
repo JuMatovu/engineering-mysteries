@@ -1,0 +1,17 @@
+How Antennas Make Radio Signals From Electricity #InvisibleInfrastructure #EngineeringMysteries #Shorts
+
+A simple metal antenna can help information cross empty space. How does an electrical signal become a radio wave? An antenna links electrical signals with electromagnetic waves. That remarkable transformation is at the heart of radio communication.
+
+Visual sources:
+https://commons.wikimedia.org/wiki/File:OTA_antenna.jpeg — Kcida10; CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:FM_broadcasting_antenna_Willans_Hill.jpg — Derived work: Chetvorno
+Original work: Bidgee; CC BY-SA 2.5 au (https://creativecommons.org/licenses/by-sa/2.5/au/deed.en); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Antena_RTV.jpg — ABX; CC BY 3.0 (https://creativecommons.org/licenses/by/3.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Dipole_xmting_antenna_animation_4_continuous_HD_1080_12_fps.webm — DutchTreat and Chetvorno; CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0); cropped/resized or excerpted, source audio removed.
+https://commons.wikimedia.org/wiki/File:Antenna_%26_receiver.jpg — Michaelgraaf; CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en); cropped/resized or excerpted, source audio removed.
+Original labelled conceptual diagrams created for this episode.
+Research:
+https://www.nasa.gov/general/what-is-an-antenna/
+https://radiojove.gsfc.nasa.gov/citizen_science/training/TM2.0_Basic_Radio_Telescope_Operation.pdf
+https://www.nasa.gov/directorates/somd/space-communications-navigation-program/radio-vs-optical-spectrum/
+Narration only; no original source audio. Video and thumbnail adaptation: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).

@@ -1,0 +1,29 @@
+ENGINEERING MYSTERIES EPISODE 565 — Why Internet Servers Are Stacked in Racks
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+CSIRO ScienceImage 2042 A row of computer servers in a server rack.jpg — CSIRO — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2042_A_row_of_computer_servers_in_a_server_rack.jpg
+Numerous computers and servers housed in server racks.
+
+Servers in a Rack.jpg — Abigor — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+Servers in a rack
+
+Rack Servers Fujitsu Primergy 2.jpg — Trique303 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Rack_Servers_Fujitsu_Primergy_2.jpg
+View inside a rack cabinet with different form factors of servers.
+
+IBM server rack chassis - IMG 0426.jpg — Jemimus — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:IBM_server_rack_chassis_-_IMG_0426.jpg
+IBM server rack chassis
+
+Blade Server Chassis Fujitsu Primergy 3.jpg — Trique303 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Blade_Server_Chassis_Fujitsu_Primergy_3.jpg
+Rack mounted blade server chassis Primergy BX400
+
+FACT SOURCES
+IBM — Power Systems glossary: https://www.ibm.com/docs/en/power6?topic=glossary-power-systems
+IBM — What is a blade server? https://www.ibm.com/think/topics/blade-server
+US Department of Energy — Best Practices Guide for Energy-Efficient Data Center Design (2024): https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf

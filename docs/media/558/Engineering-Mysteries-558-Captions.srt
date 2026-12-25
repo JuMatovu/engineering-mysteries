@@ -1,0 +1,219 @@
+1
+00:00:00,120 --> 00:00:03,100
+An undersea
+communications cable
+carries many data
+streams
+
+2
+00:00:03,100 --> 00:00:06,081
+together. The secret can
+be different wavelengths
+of
+
+3
+00:00:06,081 --> 00:00:06,453
+light.
+
+4
+00:00:06,774 --> 00:00:10,196
+Visible colours
+correspond to different
+wavelengths.
+Telecommunications
+commonly
+
+5
+00:00:10,196 --> 00:00:13,617
+uses invisible infrared
+light, so our coloured
+diagrams
+
+6
+00:00:13,617 --> 00:00:15,755
+are only a visual
+metaphor.
+
+7
+00:00:16,077 --> 00:00:18,787
+Optical fibre guides light
+through a tiny glass
+
+8
+00:00:18,787 --> 00:00:21,497
+core. This photograph
+demonstrates light in a
+different
+
+9
+00:00:21,497 --> 00:00:22,853
+kind of optical cable.
+
+10
+00:00:23,174 --> 00:00:26,404
+Imagine different light
+sources carrying
+separate streams of
+
+11
+00:00:26,404 --> 00:00:29,635
+information. Each stream
+occupies its own optical
+wavelength
+
+12
+00:00:29,635 --> 00:00:30,039
+channel.
+
+13
+00:00:30,360 --> 00:00:32,961
+A device called a
+multiplexer combines
+optical channels
+
+14
+00:00:32,961 --> 00:00:35,563
+so their signals can
+travel through the same
+
+15
+00:00:35,563 --> 00:00:37,188
+fibre at the same time.
+
+16
+00:00:37,510 --> 00:00:40,707
+This equipment is used
+in wavelength division
+multiplexing.
+
+17
+00:00:40,707 --> 00:00:43,904
+Its purpose differs from
+the protective cable
+surrounding
+
+18
+00:00:43,904 --> 00:00:44,704
+the fibres.
+
+19
+00:00:45,025 --> 00:00:48,216
+Along the fibre, the
+different wavelength
+channels travel
+
+20
+00:00:48,216 --> 00:00:51,408
+together. They remain
+distinguishable by their
+optical characteristics.
+
+21
+00:00:51,729 --> 00:00:54,705
+At the receiving end,
+equipment separates the
+channels
+
+22
+00:00:54,705 --> 00:00:57,681
+so their individual
+information can be
+recovered by
+
+23
+00:00:57,681 --> 00:00:58,425
+optical receivers.
+
+24
+00:00:58,746 --> 00:01:01,983
+This component is an
+example of a multiplexer
+
+25
+00:01:01,983 --> 00:01:05,220
+and demultiplexer
+module. It illustrates the
+technology, not
+
+26
+00:01:05,220 --> 00:01:06,838
+a particular submarine
+installation.
+
+27
+00:01:07,160 --> 00:01:10,095
+Sharing a fibre makes
+better use of available
+
+28
+00:01:10,095 --> 00:01:13,030
+transmission capacity
+than relying on just one
+wavelength
+
+29
+00:01:13,030 --> 00:01:13,397
+channel.
+
+30
+00:01:13,718 --> 00:01:17,008
+The coloured lines
+represent separate
+optical channels. Actual
+
+31
+00:01:17,008 --> 00:01:20,297
+telecommunications
+wavelengths are often
+outside the range visible
+
+32
+00:01:20,297 --> 00:01:21,531
+to our eyes.
+
+33
+00:01:21,852 --> 00:01:24,914
+Optical components work
+with transmission and
+receiving equipment
+
+34
+00:01:24,914 --> 00:01:27,975
+to deliver information.
+The fibre alone does not
+
+35
+00:01:27,975 --> 00:01:29,124
+perform every task.
+
+36
+00:01:29,445 --> 00:01:33,009
+Real submarine cables
+contain protective
+materials around their
+
+37
+00:01:33,009 --> 00:01:36,573
+delicate optical fibres.
+Multiple wavelength
+channels can share
+
+38
+00:01:36,573 --> 00:01:37,464
+those fibres.
+
+39
+00:01:37,785 --> 00:01:41,016
+The invisible
+wavelengths let many
+distinct information
+streams
+
+40
+00:01:41,016 --> 00:01:44,246
+coexist on a slender
+glass path across long
+
+41
+00:01:44,246 --> 00:01:44,650
+distances.

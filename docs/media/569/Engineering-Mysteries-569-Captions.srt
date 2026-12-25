@@ -1,0 +1,168 @@
+1
+00:00:00,040 --> 00:00:03,686
+Information you use online
+may exist in several places.
+
+2
+00:00:03,686 --> 00:00:07,357
+Keeping copies deliberately
+is called data replication.
+
+3
+00:00:07,495 --> 00:00:11,049
+Servers provide services
+and data. These museum
+exhibits
+
+4
+00:00:11,049 --> 00:00:13,890
+come from the early history
+of the Internet.
+
+5
+00:00:14,033 --> 00:00:17,243
+A replica is another copy of
+data maintained on a
+
+6
+00:00:17,243 --> 00:00:21,157
+separate system. Software
+helps keep the copies
+coordinated.
+
+7
+00:00:21,304 --> 00:00:24,250
+Imagine a shared digital
+calendar. When an event
+
+8
+00:00:24,250 --> 00:00:27,740
+changes, a service may
+need to update more than
+one copy.
+
+9
+00:00:27,884 --> 00:00:31,492
+Moving information takes
+time. Replication designs
+differ
+
+10
+00:00:31,492 --> 00:00:34,140
+in when they consider an
+update complete.
+
+11
+00:00:34,289 --> 00:00:37,774
+Data lives on actual
+equipment. This museum
+exhibit
+
+12
+00:00:37,774 --> 00:00:42,073
+illustrates multiple
+computers used to provide
+online services.
+
+13
+00:00:42,207 --> 00:00:45,575
+Some designs wait for
+copies to be coordinated
+before
+
+14
+00:00:45,575 --> 00:00:49,390
+confirming an update.
+Others allow copies to catch
+up later.
+
+15
+00:00:49,531 --> 00:00:52,740
+Asynchronous replication
+means an update can reach
+
+16
+00:00:52,740 --> 00:00:55,932
+one copy before another.
+This introduces a possible
+
+17
+00:00:55,932 --> 00:00:57,690
+period when copies differ.
+
+18
+00:00:57,831 --> 00:01:01,132
+Maintaining copies can help
+a service remain available
+
+19
+00:01:01,132 --> 00:01:04,235
+during ordinary equipment
+problems, depending on
+how
+
+20
+00:01:04,235 --> 00:01:06,040
+the full system is designed.
+
+21
+00:01:06,176 --> 00:01:09,460
+Each additional copy needs
+computing resources and
+
+22
+00:01:09,460 --> 00:01:13,543
+storage. Engineers consider
+availability, performance,
+costs and
+
+23
+00:01:13,543 --> 00:01:16,540
+the consistency that an
+application requires.
+
+24
+00:01:16,674 --> 00:01:19,461
+A backup preserves a
+separate recovery copy.
+
+25
+00:01:19,461 --> 00:01:22,529
+Replication and backup
+serve related purposes, but
+
+26
+00:01:22,529 --> 00:01:24,973
+are not automatically
+interchangeable.
+
+27
+00:01:25,117 --> 00:01:28,202
+A separately retained
+historical version can help
+
+28
+00:01:28,202 --> 00:01:31,490
+recover older information
+when current data changes.
+
+29
+00:01:31,630 --> 00:01:34,686
+Not every Internet service
+stores the same number
+
+30
+00:01:34,686 --> 00:01:38,290
+of copies, or uses the same
+approach to coordinating
+them.
+
+31
+00:01:38,439 --> 00:01:41,681
+Behind one digital view can
+be several carefully
+
+32
+00:01:41,681 --> 00:01:44,940
+coordinated copies. That is
+data replication.

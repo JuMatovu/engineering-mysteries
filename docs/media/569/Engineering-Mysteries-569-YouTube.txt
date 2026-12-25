@@ -1,0 +1,26 @@
+How Internet Services Keep Multiple Copies of Data
+
+Data replication, synchronized copies, storage tradeoffs and why separate backups still matter. No network access or configuration detail.
+
+#EngineeringMysteries #InvisibleInfrastructure #Engineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+NeXTcube first webserver.JPG — Geni — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:NeXTcube_first_webserver.JPG
+Historic first web server exhibited in museum, illustrative example only
+
+Server 'Alibaba' van De Digitale Stad, objectnr 4017.jpg — Amsterdam Museum — CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Server_%27Alibaba%27_van_De_Digitale_Stad%2C_objectnr_4017.jpg
+Museum archive photograph of a separate historical server Historic contact and network label text obscured.
+
+GoogleRack ComputerHistoryMuseum.jpg — James Fry — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:GoogleRack_ComputerHistoryMuseum.jpg
+Historically exhibited server computing hardware, not current facility
+
+FACT SOURCES
+Amazon Web Services, What Is Data Replication? — https://aws.amazon.com/what-is/data-replication/
+Amazon Web Services, What Is a Distributed Database? — https://aws.amazon.com/what-is/distributed-database/
+Amazon Web Services, What Is Data Transfer? — https://aws.amazon.com/what-is/data-transfer/

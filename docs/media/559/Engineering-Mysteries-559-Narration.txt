@@ -1,0 +1,27 @@
+Have you noticed Wi Fi can feel different in another room? Buildings interact with radio waves in several ways.
+
+Wi Fi sends information using electromagnetic waves. Devices receive them without a physical connection to the access point.
+
+As waves move away from a source, their energy spreads across space. The received signal may become weaker with distance.
+
+A building contains solid materials between rooms. Radio waves can interact with parts of the wall as they travel.
+
+At a boundary, some energy may continue onwards, some may be reflected and some can be absorbed by material.
+
+This reduction in received signal strength is called attenuation. It depends on conditions, including the materials in the path.
+
+Brick, concrete and other wall materials have different electromagnetic properties. Their effects are not identical in every building.
+
+Signals can also reflect and scatter off surfaces. That can create multiple paths between the access point and the receiver.
+
+At a receiver, radio waves arriving by different paths can combine. This affects the received signal in complex ways.
+
+Even with the same wireless equipment, different rooms can have different signal conditions because their surroundings are not the same.
+
+The physical route between devices matters, and other radio activity and network conditions may also affect performance.
+
+The radio connection is only part of the journey. Internet service, devices and the remote service can influence playback.
+
+Wireless access points and phones use radio signals to communicate. Their surroundings can shape the quality of reception.
+
+So Wi Fi is not mysteriously vanishing. Ordinary physical interactions between electromagnetic waves and building materials affect what arrives.

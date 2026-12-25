@@ -1,0 +1,27 @@
+This small antenna can connect a remote building to the internet by communicating with spacecraft travelling far above Earth.
+
+Places beyond ordinary ground network connections may still have a suitable satellite service.
+
+A satellite communications system carries information using electromagnetic signals between equipment on Earth and equipment in orbit.
+
+This historic Intelsat spacecraft shows the long history of satellite telecommunications.
+
+Satellite internet uses spacecraft as part of a much wider communications system. The internet itself involves ground based networks.
+
+A geostationary satellite goes around Earth in step with its rotation, so from the ground it appears to occupy one place in the sky.
+
+This rural satellite internet dish represents one familiar form of satellite terminal. Fixed antennas can be used with geostationary communications satellites.
+
+Low Earth orbit satellites move across the sky relative to an observer on the ground. Many can work together to provide service.
+
+This modern satellite internet terminal has a different shape from the familiar round dish. Terminal technology varies.
+
+Signals travel very fast, but not instantaneously. A shorter space path can help reduce part of the total communication delay.
+
+Signals may travel through ground equipment or via other satellites to the wider network.
+
+Higher and lower orbits involve different coverage and design considerations. Their equipment and performance can differ.
+
+A connection can be available in places where terrestrial connections are difficult to provide.
+
+The remarkable part is that orbiting infrastructure can make Earth based internet services accessible across vast distances.

@@ -1,0 +1,22 @@
+ENGINEERING MYSTERIES EPISODE 556 — How Internet Data Travels in Little Packets
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Typing on a laptop (Unsplash).jpg — Simon Hattinga Verschure — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_%28Unsplash%29.jpg
+Typing on a laptop (Unsplash).jpg
+
+ARPANET first router.jpg — Steve Jurvetson — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:ARPANET_first_router.jpg
+ARPANET first router.jpg
+
+EthernetSwitch2.jpg — Raysonho @ Open Grid Scheduler / Grid Engine — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:EthernetSwitch2.jpg
+EthernetSwitch2.jpg
+
+FACT SOURCES
+Internet Society: https://www.internetsociety.org/blog/2022/04/common-internet-network-interconnection-and-charging-practices/
+Computer History Museum: https://www.computerhistory.org/revolution/story/407
+ICANN glossary: https://www.icann.org/resources/en/glossary.138
+ICANN DNS infographic: https://www.icann.org/en/system/files/files/dns-infographic-13sep22-en.pdf

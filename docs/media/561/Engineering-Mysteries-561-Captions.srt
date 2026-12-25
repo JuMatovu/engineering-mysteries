@@ -1,0 +1,166 @@
+1
+00:00:00,040 --> 00:00:02,664
+You are using your phone
+on a moving train.
+
+2
+00:00:02,664 --> 00:00:06,757
+How does the conversation
+continue without an
+antenna following you?
+
+3
+00:00:06,895 --> 00:00:10,357
+The cellular network uses
+many radio antennas rather
+
+4
+00:00:10,357 --> 00:00:14,407
+than trying to serve
+everyone from a single
+central location.
+
+5
+00:00:14,554 --> 00:00:17,439
+A cell is an area in which a
+radio service
+
+6
+00:00:17,439 --> 00:00:21,707
+is provided. These areas
+can overlap and have
+irregular shapes.
+
+7
+00:00:21,854 --> 00:00:24,548
+Cell antennas may be
+mounted on rooftops,
+
+8
+00:00:24,548 --> 00:00:28,257
+towers and other structures
+across towns and
+countryside.
+
+9
+00:00:28,398 --> 00:00:32,071
+As your phone moves from
+one coverage area into
+another,
+
+10
+00:00:32,071 --> 00:00:34,757
+surrounding radio
+conditions can change.
+
+11
+00:00:34,896 --> 00:00:38,027
+An active connection can
+move between cells through
+
+12
+00:00:38,027 --> 00:00:40,357
+a process called handover
+or handoff.
+
+13
+00:00:40,497 --> 00:00:43,494
+The network and the device
+cooperate to support a
+
+14
+00:00:43,494 --> 00:00:46,586
+change in the radio
+connection while the
+application
+
+15
+00:00:46,586 --> 00:00:48,373
+continues using its service.
+
+16
+00:00:48,519 --> 00:00:51,500
+One physical site may
+support multiple cells.
+
+17
+00:00:51,500 --> 00:00:56,073
+A handover does not always
+mean moving to an entirely
+different tower.
+
+18
+00:00:56,218 --> 00:00:59,508
+Engineers design mobility
+systems so calls, video
+
+19
+00:00:59,508 --> 00:01:02,911
+and other applications can
+keep working with changes
+
+20
+00:01:02,911 --> 00:01:05,323
+that are usually hardly
+noticeable.
+
+21
+00:01:05,463 --> 00:01:08,972
+This means mobile
+connectivity can serve
+travellers
+
+22
+00:01:08,972 --> 00:01:13,023
+in many different places, as
+individual radio links
+change.
+
+23
+00:01:13,169 --> 00:01:16,472
+The diagrams are simplified.
+Real radio coverage
+
+24
+00:01:16,472 --> 00:01:19,630
+depends on the
+surroundings and network
+design,
+
+25
+00:01:19,630 --> 00:01:22,290
+not on perfect geometrical
+boundaries.
+
+26
+00:01:22,437 --> 00:01:25,612
+A handover is designed to
+minimise interruption,
+
+27
+00:01:25,612 --> 00:01:29,123
+but the actual experience
+depends on many
+conditions.
+
+28
+00:01:29,263 --> 00:01:32,510
+It takes cooperation across
+a wider communications
+
+29
+00:01:32,510 --> 00:01:37,273
+network to give the user
+the experience of a single
+continuing connection.
+
+30
+00:01:37,407 --> 00:01:41,167
+What feels like one
+conversation may involve a
+changing
+
+31
+00:01:41,167 --> 00:01:44,940
+radio link as you travel.
+That is cellular mobility.

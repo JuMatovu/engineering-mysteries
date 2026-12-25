@@ -1,0 +1,27 @@
+You probably use GPS to find a location. But navigation satellites also broadcast extraordinarily precise information about time.
+
+GPS satellites carry atomic clocks. These provide precise timing information in satellite signals.
+
+This prototype for Galileo, a different navigation system, illustrates precise satellite clock technology.
+
+Equipment on Earth can use the timing information carried by GPS signals as a reference for its own timekeeping.
+
+This computer time card combines a satellite navigation receiver with a miniature atomic clock. It serves timing applications.
+
+Devices in different places can share a time reference instead of relying only on separate clocks.
+
+Imagine two musicians keeping time from a shared rhythm. Their actions can be synchronised even if they are in separate places.
+
+Wireless telephone and data networks use precise timing to help coordinate operations and communication between their equipment.
+
+Synchronisation helps equipment agree about when events happen. That helps communications equipment work together.
+
+Scientists have developed increasingly precise atomic clocks for decades. This photograph shows an example of a national laboratory atomic clock.
+
+GPS is one means of providing a precise timing reference. Systems may also use other time references and local clocks.
+
+A timing receiver can use information from satellites without displaying a route or location.
+
+Specialised equipment helps maintain and distribute accurate time for communications.
+
+GPS has made precise satellite time a useful resource on Earth, helping communication equipment share a common reference.

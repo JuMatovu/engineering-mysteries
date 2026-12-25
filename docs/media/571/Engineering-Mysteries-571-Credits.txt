@@ -1,0 +1,30 @@
+ENGINEERING MYSTERIES EPISODE 571 — How Digital Photos Become Smaller Without Looking Smaller
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Camedia-C-820L-05.jpg — Hubert Berberich (HubiB) — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Camedia-C-820L-05.jpg
+Vintage digital camera displaying a photo
+
+Flower (7714145510).jpg — Jennifer C. — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Flower_%287714145510%29.jpg
+Digital photograph, source of explicitly labelled re-encoding demonstration
+
+Flower (7714145510).jpg (re-encoding demonstration) — Jennifer C. — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Flower_%287714145510%29.jpg
+Same licensed digital photo, independently encoded twice at fixed dimensions 1200×900; measured JPEG file sizes before presentation.
+
+Flower (7714145510).jpg (re-encoding demonstration) — Jennifer C. — CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://commons.wikimedia.org/wiki/File:Flower_%287714145510%29.jpg
+Same licensed digital photo, independently encoded twice at fixed dimensions 1200×900; measured JPEG file sizes before presentation. Detail view is an identical crop from the decoded copies.
+
+Compression.artifacts.jpg — Bautsch — CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Compression.artifacts.jpg
+Published before/after example of frame compression artifacts
+
+FACT SOURCES
+Library of Congress, JPEG Image Encoding Family — https://www.loc.gov/preservation/digital/formats/fdd/fdd000017.shtml
+Library of Congress, JPEG DCT Baseline — https://loc.gov/preservation/digital/formats/fdd/fdd000149.shtml
+JPEG Committee, JPEG LS — https://jpeg.org/jpegls/
+Library of Congress, personal digital archiving — https://blogs.loc.gov/thesignal/2013/06/what-people-are-asking-about-personal-digital-archiving/

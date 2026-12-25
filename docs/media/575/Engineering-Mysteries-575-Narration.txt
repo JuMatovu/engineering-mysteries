@@ -1,0 +1,27 @@
+A radio presenter can speak into a microphone, and listeners far away can hear the voice without a wire between them.
+
+The microphone converts variations in sound pressure into a corresponding electrical signal representing the changing sound.
+
+For over the air broadcasting, the audio information can be represented by controlled changes to an electromagnetic wave called a carrier.
+
+One method, amplitude modulation or A M, represents sound information by changing the strength of the carrier wave.
+
+Another method, frequency modulation or F M, represents information by changing the instantaneous frequency of the carrier wave.
+
+The broadcast begins with sound information captured in a studio or other production environment. The transmission carries a representation of that sound.
+
+The broadcasting antenna radiates electromagnetic waves into the surroundings, rather than sending the original sound pressure wave across the city.
+
+A radio receiver captures electromagnetic signals and the receiving electronics recover the information intended for the listener.
+
+This vintage radio demonstrates how people received broadcasts before digital streaming became familiar. Modern receivers use different technologies.
+
+The process of recovering useful information from the carrier is called demodulation. Different broadcast systems represent information differently.
+
+The audio output of the receiver is converted back into variations of air pressure by a loudspeaker or headphones.
+
+Many receivers can independently recover the same transmitted broadcast, producing sound for listeners in different places.
+
+So when you listen to a radio, the distant voice is reconstructed locally using the information carried by electromagnetic waves.
+
+The remarkable journey is sound to electrical information, then through radio waves, and finally back to sound in your room.

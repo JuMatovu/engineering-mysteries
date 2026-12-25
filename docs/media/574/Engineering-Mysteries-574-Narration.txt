@@ -1,0 +1,27 @@
+A printed square can link visitors to information about an exhibit. How does a camera recognize its pattern?
+
+A QR code represents information using a two dimensional grid. Individual dark or light squares form the visible pattern.
+
+Traditional linear barcodes mainly arrange information along one direction. QR codes use space across both dimensions of the square.
+
+Museum photographs show how printed codes accompany objects. The actual code is obscured here.
+
+Both dimensions allow a compact image to represent letters, numbers and other encoded data.
+
+Those three large squares help a reader identify the code and its orientation, even when the camera is held differently.
+
+Reading software can interpret the photographed pattern and recover the digital information represented within it.
+
+QR code design also includes error correction information that can help the reader recover data if some parts are damaged.
+
+Not every damaged code can be read. Recovery depends on the damage and available error correction.
+
+The reader turns the pattern into data a device can interpret, such as text or an internet reference.
+
+A code can represent many different kinds of information. Its printed appearance alone does not establish whether the information is trustworthy.
+
+Museum labels are one example of everyday codes connecting physical objects with information.
+
+The Japanese company Denso Wave developed the QR code in nineteen ninety four, building on the need for compact machine readable patterns.
+
+The secret is information arranged across two dimensions, recognizable by a camera and interpreted by software.

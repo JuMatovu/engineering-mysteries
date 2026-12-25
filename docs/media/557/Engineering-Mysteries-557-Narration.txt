@@ -1,0 +1,27 @@
+When you open a popular video, its data may not travel all the way from the original publisher.
+
+Web content starts at a source, often called an origin server, which provides the original content.
+
+Data takes time to travel through networks, even though signals move extremely quickly. Distance and other delays matter.
+
+A content delivery network, or C D N, can keep copies of frequently requested files closer to groups of viewers.
+
+These are examples of actual servers set up for a caching data centre. Nearby copies can help deliver web content.
+
+Caching is the practice of storing a copy for later use. A cache is different from the original source.
+
+When another viewer asks for content that is already cached, the network may serve the available nearby copy.
+
+This reduces the need to move the same content repeatedly over longer routes, and can reduce some delays.
+
+The infrastructure consists of computer systems and network connections. It is not a second internet, but part of the existing one.
+
+Streaming can deliver portions of a video progressively. The player can begin playback before receiving the whole recording.
+
+A cache may discard or refresh a copy when appropriate. Content that is not cached must be obtained elsewhere.
+
+The chosen server is not necessarily the physically closest one. Delivery depends on the network and the content service.
+
+Serving shared content from distributed caches can reduce how often distant systems have to send identical data.
+
+So your phone's video playback may depend on copies held in distributed computer systems, quietly bringing content closer.

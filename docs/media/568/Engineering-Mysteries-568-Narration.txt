@@ -1,0 +1,27 @@
+This is a cold aisle in a data centre. The nearby computers need cooling air while releasing heat.
+
+Computers consume electrical energy to perform computations. Much of that energy becomes heat within the physical equipment.
+
+An air cooled computer transfers heat into the air moving through it. Warmer air leaves after collecting that heat.
+
+This archive photograph shows engineers in a data centre hot aisle, the space receiving warmer exhaust air from equipment.
+
+When warm and cool air mix unnecessarily, it becomes harder to deliver suitable cooling air to the equipment efficiently.
+
+This archived photograph shows racks containing computing equipment. Large numbers of computers create a substantial cooling demand.
+
+The concept is to keep cooler supply air separate from heated exhaust air, rather than treating them as one mixture.
+
+Equipment receives cooling air and releases warmer air. Thermal energy moves from the computers into the passing air.
+
+This genuine cold aisle illustrates supplying suitable air to groups of computing equipment. Actual facility designs can differ.
+
+Some facilities use containment barriers to separate air streams. These barriers help reduce unwanted mixing between warmer and cooler regions.
+
+This archive photograph shows equipment arranged in racks. Building cooling systems must accommodate the heat from their installed hardware.
+
+Reducing unnecessary air mixing can improve cooling efficiency. The goal is effective heat removal while minimizing cooling energy.
+
+These genuine rack servers are examples of equipment requiring cooling airflow. Different types of hardware have different cooling needs.
+
+The surprising idea is that air in a data centre does not need to have one uniform temperature everywhere.

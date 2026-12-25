@@ -1,0 +1,168 @@
+1
+00:00:00,040 --> 00:00:03,153
+A printed square can link
+visitors to information
+
+2
+00:00:03,153 --> 00:00:06,840
+about an exhibit. How does
+a camera recognize its
+pattern?
+
+3
+00:00:06,973 --> 00:00:10,838
+A QR code represents
+information using a two
+dimensional
+
+4
+00:00:10,838 --> 00:00:15,257
+grid. Individual dark or light
+squares form the visible
+pattern.
+
+5
+00:00:15,395 --> 00:00:19,599
+Traditional linear barcodes
+mainly arrange information
+along
+
+6
+00:00:19,599 --> 00:00:24,573
+one direction. QR codes use
+space across both
+dimensions of the square.
+
+7
+00:00:24,709 --> 00:00:28,250
+Museum photographs show
+how printed codes
+accompany
+
+8
+00:00:28,250 --> 00:00:31,207
+objects. The actual code is
+obscured here.
+
+9
+00:00:31,354 --> 00:00:34,798
+Both dimensions allow a
+compact image to represent
+
+10
+00:00:34,798 --> 00:00:37,607
+letters, numbers and other
+encoded data.
+
+11
+00:00:37,744 --> 00:00:40,828
+Those three large squares
+help a reader identify
+
+12
+00:00:40,828 --> 00:00:45,340
+the code and its orientation,
+even when the camera is
+held differently.
+
+13
+00:00:45,485 --> 00:00:48,820
+Reading software can
+interpret the photographed
+pattern
+
+14
+00:00:48,820 --> 00:00:52,357
+and recover the digital
+information represented
+within it.
+
+15
+00:00:52,492 --> 00:00:56,125
+QR code design also
+includes error correction
+information
+
+16
+00:00:56,125 --> 00:01:00,207
+that can help the reader
+recover data if some parts
+are damaged.
+
+17
+00:01:00,349 --> 00:01:02,631
+Not every damaged code
+can be read.
+
+18
+00:01:02,631 --> 00:01:06,590
+Recovery depends on the
+damage and available error
+correction.
+
+19
+00:01:06,726 --> 00:01:09,932
+The reader turns the
+pattern into data a device
+can
+
+20
+00:01:09,932 --> 00:01:13,040
+interpret, such as text or an
+internet reference.
+
+21
+00:01:13,178 --> 00:01:16,629
+A code can represent many
+different kinds of
+information.
+
+22
+00:01:16,629 --> 00:01:19,884
+Its printed appearance
+alone does not establish
+whether
+
+23
+00:01:19,884 --> 00:01:21,840
+the information is
+trustworthy.
+
+24
+00:01:21,986 --> 00:01:25,822
+Museum labels are one
+example of everyday codes
+connecting
+
+25
+00:01:25,822 --> 00:01:28,157
+physical objects with
+information.
+
+26
+00:01:28,292 --> 00:01:31,448
+The Japanese company
+Denso Wave developed the
+QR
+
+27
+00:01:31,448 --> 00:01:34,649
+code in nineteen ninety
+four, building on the need
+
+28
+00:01:34,649 --> 00:01:37,190
+for compact machine
+readable patterns.
+
+29
+00:01:37,338 --> 00:01:41,163
+The secret is information
+arranged across two
+dimensions,
+
+30
+00:01:41,163 --> 00:01:44,940
+recognizable by a camera
+and interpreted by
+software.

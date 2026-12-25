@@ -1,0 +1,27 @@
+Instead of sending a long internet message as one enormous block, networks carry smaller units of data.
+
+These smaller units are commonly called packets. Each carries a portion of the information along with information used to transport it.
+
+Think of a digital envelope containing some data and addressing information. This is an analogy, not a real packet format.
+
+Packet switching lets pieces of many different communications use shared network capacity, instead of reserving an entire connection for every conversation.
+
+This museum photograph shows an early ARPANET interface message processor, part of pioneering work in packet switched computer networks.
+
+Network equipment forwards data toward its intended destination. The details depend on the communication technology and organization of the network.
+
+This shows ordinary modern networking equipment. Networks use many kinds of devices to move information.
+
+A shared link can carry units associated with different conversations. Each piece is handled as part of the communication process.
+
+Communication systems can combine received information to recreate a larger message or file, depending on the application.
+
+Some communication methods accommodate pieces arriving in a different order, so that the original information can still be presented correctly.
+
+When you stream a video, data is received over time and processed so that the device can produce the picture.
+
+Experiments with packet switching helped lay the foundations for the modern internet, long before smartphones and streaming video became everyday technologies.
+
+Today this idea helps people exchange digital information through shared networks when browsing, learning or chatting.
+
+Internet communication relies on moving smaller units of information and bringing their contents together when needed.
