@@ -1,0 +1,186 @@
+1
+00:00:00,120 --> 00:00:02,930
+Beijing’s Water Cube looks
+like randomly packed
+
+2
+00:00:02,930 --> 00:00:06,696
+bubbles. But its irregular
+pattern follows a
+mathematical idea.
+
+3
+00:00:07,019 --> 00:00:10,025
+The National Aquatics Centre
+was created for
+
+4
+00:00:10,025 --> 00:00:13,304
+the 2008 Beijing Olympics.
+Its distinctive shape
+
+5
+00:00:13,304 --> 00:00:15,080
+was inspired by soap foam.
+
+6
+00:00:15,404 --> 00:00:17,860
+Physicists asked how equal
+volume cells could
+
+7
+00:00:17,860 --> 00:00:20,479
+fill space while minimizing
+their shared surface
+
+8
+00:00:20,479 --> 00:00:22,388
+area, like bubbles packed
+together.
+
+9
+00:00:22,712 --> 00:00:25,393
+Denis Weaire and Robert
+Phelan found an
+
+10
+00:00:25,393 --> 00:00:28,417
+ordered foam arrangement,
+published in 1994,
+
+11
+00:00:28,417 --> 00:00:31,716
+improving Kelvin’s
+previously proposed
+solution.
+
+12
+00:00:32,040 --> 00:00:34,735
+The arrangement repeats in
+three dimensions. Yet
+
+13
+00:00:34,735 --> 00:00:36,813
+a section through the foam
+can reveal
+
+14
+00:00:36,813 --> 00:00:39,283
+an irregular looking
+collection of polygons.
+
+15
+00:00:39,607 --> 00:00:42,039
+The walls translate this
+geometry into a
+
+16
+00:00:42,039 --> 00:00:46,051
+repeating but seemingly
+unpredictable network of
+structural cells.
+
+17
+00:00:46,375 --> 00:00:49,248
+Steel members represent the
+edges between cells.
+
+18
+00:00:49,248 --> 00:00:52,480
+The three dimensional
+framework gives the
+architecture
+
+19
+00:00:52,480 --> 00:00:55,233
+its distinctive foam inspired
+structural form.
+
+20
+00:00:55,557 --> 00:00:58,520
+The complex geometry was
+adapted into fabricable
+
+21
+00:00:58,520 --> 00:01:02,594
+and buildable components,
+despite appearing
+organically irregular.
+
+22
+00:01:02,918 --> 00:01:05,578
+Lightweight ETFE film
+cushions cover the surface
+
+23
+00:01:05,578 --> 00:01:08,128
+of the structure. Their
+translucent appearance
+
+24
+00:01:08,128 --> 00:01:10,178
+reinforces the impression of
+bubbles.
+
+25
+00:01:10,502 --> 00:01:13,094
+Translucent skin admits
+daylight. It is an
+
+26
+00:01:13,094 --> 00:01:15,871
+engineered envelope, not
+actual soap bubbles.
+
+27
+00:01:16,195 --> 00:01:19,162
+A mathematical foam
+becomes a structural
+topology,
+
+28
+00:01:19,162 --> 00:01:21,713
+which is then adapted into
+fabricable steel
+
+29
+00:01:21,713 --> 00:01:23,849
+members and a lightweight
+enclosure.
+
+30
+00:01:24,173 --> 00:01:26,551
+At night the glowing surfaces
+highlight the
+
+31
+00:01:26,551 --> 00:01:28,542
+remarkable geometry of the
+building.
+
+32
+00:01:28,866 --> 00:01:31,564
+Unlike a geodesic
+greenhouse dome, the Water
+
+33
+00:01:31,564 --> 00:01:33,711
+Cube uses a section through
+a three
+
+34
+00:01:33,711 --> 00:01:37,330
+dimensional foam topology
+to organize its rectangular
+form.
+
+35
+00:01:37,654 --> 00:01:40,669
+This Olympic landmark
+turned a scientific question
+
+36
+00:01:40,669 --> 00:01:44,650
+about bubbles into a
+demonstration of
+mathematics in architecture.

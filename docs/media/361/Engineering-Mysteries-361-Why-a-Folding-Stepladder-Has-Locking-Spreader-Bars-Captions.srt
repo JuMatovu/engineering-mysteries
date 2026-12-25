@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,327
+A folding stepladder stands on its own, relying on a small part many overlook.
+
+2
+00:00:05,654 --> 00:00:10,752
+Unlike a straight ladder, two supporting sections hinge together so they can fold.
+
+3
+00:00:11,080 --> 00:00:15,610
+Opened, the sections form an A shaped structure with a supportive footprint.
+
+4
+00:00:15,937 --> 00:00:23,257
+Inclined sections carry forces toward the feet. Without constraints, the geometry might change under load.
+
+5
+00:00:23,584 --> 00:00:29,264
+A vertical load on an inclined frame can create forces tending to spread its legs.
+
+6
+00:00:29,592 --> 00:00:35,335
+Spreader bars connect the front and rear sections, limiting movement when correctly opened.
+
+7
+00:00:35,663 --> 00:00:42,661
+A locking mechanism holds the sections open, resisting unwanted changes in frame geometry.
+
+8
+00:00:42,989 --> 00:00:48,345
+The spreader is not a step. It is a structural link between sections of the ladder.
+
+9
+00:00:48,673 --> 00:00:53,288
+The hinge lets the ladder occupy much less space when not in use.
+
+10
+00:00:53,616 --> 00:00:59,858
+A folded ladder fits a narrow storage space and opens into its supporting shape when needed.
+
+11
+00:01:00,186 --> 00:01:07,201
+Its feet also matter. A firm, level surface allows the working structure to maintain stable support.
+
+12
+00:01:07,529 --> 00:01:15,142
+Wooden and metal ladders may use different connecting parts, but their supporting geometry follows a similar idea.
+
+13
+00:01:15,469 --> 00:01:24,124
+Workplace safety rules in the United States require a locking device or spreader to securely hold stepladder sections open.
+
+14
+00:01:24,452 --> 00:01:31,078
+Follow the maker's instructions: damaged or unlocked parts can compromise the intended structure.
+
+15
+00:01:31,405 --> 00:01:38,810
+The small spreader turns a changing shape into a fixed arrangement, helping the ladder perform its designed task.
+
+16
+00:01:39,137 --> 00:01:44,650
+That modest connection helps maintain the configuration the designers intended.

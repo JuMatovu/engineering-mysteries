@@ -1,0 +1,193 @@
+1
+00:00:00,120 --> 00:00:02,291
+An electric train can draw
+power from
+
+2
+00:00:02,291 --> 00:00:04,520
+a wire while moving along
+the railway.
+
+3
+00:00:04,520 --> 00:00:05,987
+How does it keep contact?
+
+4
+00:00:06,310 --> 00:00:08,506
+The raised mechanism on the
+roof is
+
+5
+00:00:08,506 --> 00:00:11,016
+called a pantograph. It
+collects current
+
+6
+00:00:11,016 --> 00:00:13,275
+from the overhead electrical
+system.
+
+7
+00:00:13,598 --> 00:00:16,387
+A collector head meets the
+contact wire.
+
+8
+00:00:16,387 --> 00:00:19,733
+Specialized strip materials
+allow electricity to
+
+9
+00:00:19,733 --> 00:00:21,616
+pass as the surfaces slide.
+
+10
+00:00:21,938 --> 00:00:24,428
+The pantograph links a
+moving vehicle to
+
+11
+00:00:24,428 --> 00:00:27,726
+a stationary supply system,
+without a trailing cable.
+
+12
+00:00:28,049 --> 00:00:30,870
+The articulated frame can
+change height. This
+
+13
+00:00:30,870 --> 00:00:33,566
+allows the collector head to
+follow gradual
+
+14
+00:00:33,566 --> 00:00:36,074
+differences in the overhead
+line height.
+
+15
+00:00:36,396 --> 00:00:39,442
+Pantographs have different
+shapes, but their broad
+
+16
+00:00:39,442 --> 00:00:41,756
+purpose is the same: keeping
+a sliding
+
+17
+00:00:41,756 --> 00:00:43,888
+electrical contact with the
+supply.
+
+18
+00:00:44,210 --> 00:00:46,819
+A pantograph is biased
+upward toward the
+
+19
+00:00:46,819 --> 00:00:48,841
+wire. The contact force must
+be
+
+20
+00:00:48,841 --> 00:00:50,993
+managed by the engineered
+system.
+
+21
+00:00:51,316 --> 00:00:54,164
+Some railways use a rigid
+overhead conductor
+
+22
+00:00:54,164 --> 00:00:56,882
+instead of a suspended wire.
+The collector
+
+23
+00:00:56,882 --> 00:00:58,953
+still meets the conductor
+above.
+
+24
+00:00:59,275 --> 00:01:02,298
+Carbon based contact strips
+are commonly used.
+
+25
+00:01:02,298 --> 00:01:05,387
+Their material properties
+help support reliable
+
+26
+00:01:05,387 --> 00:01:06,964
+contact and manage wear.
+
+27
+00:01:07,286 --> 00:01:09,748
+The overhead supply runs
+along the train
+
+28
+00:01:09,748 --> 00:01:13,317
+route. Supporting
+infrastructure holds the
+conductor where
+
+29
+00:01:13,317 --> 00:01:15,716
+a compatible vehicle can
+collect power.
+
+30
+00:01:16,039 --> 00:01:18,553
+Electric power enters the
+train and is
+
+31
+00:01:18,553 --> 00:01:22,125
+managed by equipment that
+supplies motors to drive it.
+
+32
+00:01:22,448 --> 00:01:25,077
+The contact system is
+engineered for each
+
+33
+00:01:25,077 --> 00:01:28,733
+railway. Never approach or
+touch live overhead
+equipment.
+
+34
+00:01:29,055 --> 00:01:31,415
+The train and its overhead
+supply have
+
+35
+00:01:31,415 --> 00:01:34,271
+to function together, despite
+motion, changing
+
+36
+00:01:34,271 --> 00:01:36,319
+weather and normal material
+wear.
+
+37
+00:01:36,642 --> 00:01:40,158
+A pantograph solves a
+remarkable problem:
+transferring
+
+38
+00:01:40,158 --> 00:01:43,087
+electrical power continuously
+through a small
+
+39
+00:01:43,087 --> 00:01:44,650
+moving point of contact.

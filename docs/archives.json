@@ -849,5 +849,42 @@
       346,
       347
     ]
+  },
+  {
+    "number": 37,
+    "repo": "engineering-mysteries-archive-37",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-37.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-37/releases/download/archive-v1/Engineering-Mysteries-Archive-37.zip",
+    "zip_sha256": "d8ad22d0c05e7a5fc9b391380200529a05c38cd36d1b3c67b979b6bd9c75e267",
+    "zip_bytes": 411067966,
+    "source_bytes": 410946827,
+    "release_bytes": 810151270,
+    "files": 127,
+    "episodes": [
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370
+    ]
   }
 ]

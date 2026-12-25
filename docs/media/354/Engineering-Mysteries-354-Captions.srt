@@ -1,0 +1,172 @@
+1
+00:00:00,040 --> 00:00:02,721
+Look out of an airliner
+window on approach.
+
+2
+00:00:02,721 --> 00:00:06,007
+Wing sections slide out and
+down, changing its shape.
+
+3
+00:00:06,153 --> 00:00:09,783
+A wing changes the motion
+and pressure of the
+surrounding
+
+4
+00:00:09,783 --> 00:00:14,290
+airflow, creating an
+aerodynamic force that
+helps support the aircraft.
+
+5
+00:00:14,430 --> 00:00:17,012
+Those moving panels at the
+back of a wing are
+
+6
+00:00:17,012 --> 00:00:20,857
+called flaps. They can
+increase the effective
+curvature of the wing.
+
+7
+00:00:21,004 --> 00:00:24,402
+Some flaps also extend
+backwards, increasing wing
+
+8
+00:00:24,402 --> 00:00:27,719
+area. These changes allow
+the wing to create more
+
+9
+00:00:27,719 --> 00:00:29,273
+lift at lower speeds.
+
+10
+00:00:29,419 --> 00:00:32,974
+This genuine cabin
+photograph shows extended
+trailing
+
+11
+00:00:32,974 --> 00:00:36,873
+edge flaps on a passenger
+aircraft configured for
+landing.
+
+12
+00:00:37,011 --> 00:00:39,235
+At the front of many airliner
+wings,
+
+13
+00:00:39,235 --> 00:00:42,363
+other movable sections are
+called leading edge slats.
+
+14
+00:00:42,363 --> 00:00:44,257
+They extend ahead of the
+wing.
+
+15
+00:00:44,399 --> 00:00:47,907
+When deployed, many slats
+open a space near the front
+
+16
+00:00:47,907 --> 00:00:51,823
+edge that allows airflow to
+stay attached more
+effectively.
+
+17
+00:00:51,955 --> 00:00:55,262
+Leading edge and trailing
+edge devices often work
+
+18
+00:00:55,262 --> 00:00:57,328
+together, as this
+photograph of
+
+19
+00:00:57,328 --> 00:01:00,590
+an airliner shortly after
+departure illustrates.
+
+20
+00:01:00,730 --> 00:01:03,971
+Together, these changes
+help the wing create
+enough
+
+21
+00:01:03,971 --> 00:01:06,990
+lift during the lower speed
+phases of a flight.
+
+22
+00:01:07,129 --> 00:01:10,589
+Extending flaps can also
+increase aerodynamic drag,
+
+23
+00:01:10,589 --> 00:01:14,590
+which is useful when an
+aircraft is approaching the
+runway.
+
+24
+00:01:14,728 --> 00:01:17,935
+At cruising speed, airliners
+normally retract the
+
+25
+00:01:17,935 --> 00:01:20,998
+movable high lift devices,
+returning the wing to
+
+26
+00:01:20,998 --> 00:01:22,340
+a lower drag shape.
+
+27
+00:01:22,488 --> 00:01:25,686
+After touching down, many
+aircraft raise panels on
+
+28
+00:01:25,686 --> 00:01:28,682
+the upper wing called
+spoilers. They reduce lift
+
+29
+00:01:28,682 --> 00:01:30,440
+rather than increasing it.
+
+30
+00:01:30,572 --> 00:01:33,787
+The wing is not a rigid
+shape optimized for one
+
+31
+00:01:33,787 --> 00:01:37,290
+speed. It changes
+configuration through the
+flight.
+
+32
+00:01:37,421 --> 00:01:41,012
+Those moving panels make
+it possible for one
+passenger
+
+33
+00:01:41,012 --> 00:01:44,940
+aircraft wing to serve very
+different aerodynamic
+needs.

@@ -1,0 +1,204 @@
+1
+00:00:00,120 --> 00:00:02,556
+A single continuous spiral
+can hold a
+
+2
+00:00:02,556 --> 00:00:05,387
+thick notebook together,
+without gluing the
+
+3
+00:00:05,387 --> 00:00:07,362
+individual pages to its spine.
+
+4
+00:00:07,683 --> 00:00:11,226
+Notebook manufacturing
+starts with paper sheets,
+often
+
+5
+00:00:11,226 --> 00:00:13,784
+printed with lines, grids or
+other page
+
+6
+00:00:13,784 --> 00:00:16,670
+designs, and suitable front
+and back covers.
+
+7
+00:00:16,992 --> 00:00:19,340
+The sheets and covers are
+prepared to
+
+8
+00:00:19,340 --> 00:00:22,576
+their finished dimensions.
+Machines align the edges
+
+9
+00:00:22,576 --> 00:00:24,162
+so the pages remain neat.
+
+10
+00:00:24,484 --> 00:00:26,818
+A row of small, evenly
+spaced holes
+
+11
+00:00:26,818 --> 00:00:29,353
+is punched along the binding
+edge. The
+
+12
+00:00:29,353 --> 00:00:31,688
+holes must match the coil
+geometry.
+
+13
+00:00:32,009 --> 00:00:34,087
+This close up shows how
+each coil
+
+14
+00:00:34,087 --> 00:00:36,606
+turn passes through the
+paper. The pages
+
+15
+00:00:36,606 --> 00:00:38,999
+are free to rotate around the
+binding.
+
+16
+00:00:39,320 --> 00:00:41,812
+Page sheets and covers are
+aligned for
+
+17
+00:00:41,812 --> 00:00:43,975
+binding. If the holes are
+offset,
+
+18
+00:00:43,975 --> 00:00:46,532
+inserting the spiral becomes
+difficult.
+
+19
+00:00:46,854 --> 00:00:49,971
+Some commercial machines
+form coated metal wire
+
+20
+00:00:49,971 --> 00:00:52,093
+into a continuous spiral as
+part
+
+21
+00:00:52,093 --> 00:00:53,618
+of the binding process.
+
+22
+00:00:53,939 --> 00:00:56,663
+The spinning coil travels
+through the aligned
+
+23
+00:00:56,663 --> 00:00:59,265
+hole pattern, one turn after
+another, until
+
+24
+00:00:59,265 --> 00:01:01,020
+it connects the entire stack.
+
+25
+00:01:01,342 --> 00:01:03,211
+The wire is cut and its ends
+
+26
+00:01:03,211 --> 00:01:05,013
+shaped so the coil stays in
+
+27
+00:01:05,013 --> 00:01:07,484
+place instead of gradually
+unwinding.
+
+28
+00:01:07,805 --> 00:01:10,466
+The result is a flexible
+connection. These
+
+29
+00:01:10,466 --> 00:01:12,873
+closely spaced loops support
+the pages
+
+30
+00:01:12,873 --> 00:01:14,267
+near the binding edge.
+
+31
+00:01:14,589 --> 00:01:18,042
+Each sheet turns
+independently around a
+mechanical
+
+32
+00:01:18,042 --> 00:01:20,529
+binding. This example shows
+how wire
+
+33
+00:01:20,529 --> 00:01:22,601
+bound notebooks can open
+flat.
+
+34
+00:01:22,922 --> 00:01:25,394
+Different types of paper and
+dividers can
+
+35
+00:01:25,394 --> 00:01:27,203
+be combined with the covers
+in
+
+36
+00:01:27,203 --> 00:01:29,253
+the same mechanically
+bound stack.
+
+37
+00:01:29,574 --> 00:01:32,267
+Single spirals differ from
+twin loop wire
+
+38
+00:01:32,267 --> 00:01:35,419
+bindings, shown here, and
+plastic comb bindings,
+
+39
+00:01:35,419 --> 00:01:37,324
+though all use punched
+pages.
+
+40
+00:01:37,645 --> 00:01:40,397
+The ordinary notebook is a
+clever mechanical
+
+41
+00:01:40,397 --> 00:01:42,649
+hinge, formed from paper
+holes and a
+
+42
+00:01:42,649 --> 00:01:44,650
+carefully shaped length of
+wire.

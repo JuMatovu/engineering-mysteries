@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,259
+This Chinese railway carries passengers above a guideway without ordinary contact between wheels and rails.
+
+2
+00:00:06,580 --> 00:00:13,160
+Shanghai's Maglev uses a dedicated guideway connecting Longyang Road Station to Pudong International Airport.
+
+3
+00:00:13,480 --> 00:00:21,739
+This particular system uses electromagnetic attraction. Support magnets beneath the guideway pull upward toward steel structures above them.
+
+4
+00:00:22,060 --> 00:00:27,390
+The supporting framework extends around the beam, placing magnets where attraction lifts the vehicle.
+
+5
+00:00:27,711 --> 00:00:34,657
+Electronic controls maintain a nominal ten millimetre clearance between support magnets and corresponding guideway parts.
+
+6
+00:00:34,978 --> 00:00:40,391
+Sensors and electronics continually adjust magnetic attraction to preserve that clearance.
+
+7
+00:00:40,712 --> 00:00:45,729
+Separate guidance magnets keep the vehicle laterally aligned along the dedicated track.
+
+8
+00:00:46,050 --> 00:00:50,572
+Magnetic forces support and guide the train without ordinary rolling contact.
+
+9
+00:00:50,893 --> 00:00:56,849
+A linear motor provides propulsion. Its stationary electrical windings extend along the guideway.
+
+10
+00:00:57,170 --> 00:01:04,751
+Alternating electrical current produces a travelling magnetic field that pulls the vehicle forward in synchronisation with the field.
+
+11
+00:01:05,073 --> 00:01:11,259
+This makes the guideway far more than a concrete route. It also carries important electrical and magnetic equipment.
+
+12
+00:01:11,580 --> 00:01:18,999
+This approximately thirty kilometre airport connection demonstrates an unconventional system operating as a passenger railway.
+
+13
+00:01:19,320 --> 00:01:24,934
+Here is an actual Shanghai Maglev train departing its station, running along the dedicated track.
+
+14
+00:01:25,255 --> 00:01:31,551
+Passengers sit inside an ordinary looking cabin even though the vehicle's supporting physics are completely different.
+
+15
+00:01:31,872 --> 00:01:38,948
+The vehicle stays suspended through a combination of magnetic attraction, a small clearance and continuously controlled forces.
+
+16
+00:01:39,269 --> 00:01:44,650
+The invention is not merely a fast train. It is a railway designed around magnetic forces.

@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,496
+Every click feeds a tiny piece of graphite. So why does it never slide freely?
+
+2
+00:00:05,826 --> 00:00:12,657
+Inside many push button pencils, a miniature mechanism grips and releases the writing rod.
+
+3
+00:00:12,987 --> 00:00:18,129
+The lead is often less than a millimetre across, so control is vital.
+
+4
+00:00:18,459 --> 00:00:25,318
+Many designs use a split component called a collet chuck, with jaws that open and close.
+
+5
+00:00:25,648 --> 00:00:32,533
+A collar surrounds the chuck. When they engage, the collar pushes the jaws together, gripping the lead.
+
+6
+00:00:32,863 --> 00:00:39,458
+Your finger drives the assembly towards the tip, initially taking the gripped lead forward with it.
+
+7
+00:00:39,788 --> 00:00:47,262
+After a limited distance, the collar encounters a stop and the chuck moves relative to it, releasing the lead.
+
+8
+00:00:47,592 --> 00:00:54,216
+A small friction element near the tip helps keep the lead in position while the mechanism returns.
+
+9
+00:00:54,546 --> 00:01:01,044
+Release the button and a spring draws the feed mechanism back, ready to engage the lead again.
+
+10
+00:01:01,374 --> 00:01:08,103
+The collar and chuck engage again, preventing the lead from retreating when you press it against paper.
+
+11
+00:01:08,433 --> 00:01:13,610
+Each press repeats the sequence, moving the lead outward in controlled steps.
+
+12
+00:01:13,940 --> 00:01:20,733
+The thin tube near the point guides the exposed lead, supporting it close to the writing surface.
+
+13
+00:01:21,063 --> 00:01:26,318
+As graphite wears away, another press supplies more without sharpening anything.
+
+14
+00:01:26,648 --> 00:01:31,072
+Designs vary, but this push button feed principle is common.
+
+15
+00:01:31,402 --> 00:01:37,513
+Your thumb's movement becomes a precise forward step through controlled gripping and release.
+
+16
+00:01:37,843 --> 00:01:44,649
+That satisfying click is a miniature machine performing its job inside an ordinary pencil.

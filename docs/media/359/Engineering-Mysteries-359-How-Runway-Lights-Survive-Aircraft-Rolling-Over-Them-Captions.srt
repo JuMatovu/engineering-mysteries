@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,846
+Look closely. A light is built directly into this runway surface, where aircraft can roll.
+
+2
+00:00:06,167 --> 00:00:13,486
+Airfield lights provide guidance at night and in reduced visibility, including lights along some runway centrelines.
+
+3
+00:00:13,807 --> 00:00:19,119
+Where wheels may pass, the light has to protrude very little above the surrounding pavement.
+
+4
+00:00:19,440 --> 00:00:24,967
+An inset fixture resembles a metal disc, with most of its housing below the surface.
+
+5
+00:00:25,288 --> 00:00:30,563
+A reinforced cover protects internal parts while withstanding the expected loads.
+
+6
+00:00:30,884 --> 00:00:37,592
+Rather than relying on a fragile exposed bulb, this design places the light behind a protected cover.
+
+7
+00:00:37,914 --> 00:00:44,255
+A supporting base installed within the pavement provides a firm mounting for the complete lighting assembly.
+
+8
+00:00:44,576 --> 00:00:51,623
+Inside, a lamp or light emitting diode produces light that leaves through a specially designed optical window.
+
+9
+00:00:51,944 --> 00:00:58,437
+Prisms shape the light toward the intended viewing direction, without requiring a tall lamp on the roadway.
+
+10
+00:00:58,758 --> 00:01:05,615
+Different inset fixtures serve different purposes, including bright runway guidance and separate red warning lights.
+
+11
+00:01:05,936 --> 00:01:11,413
+Other aviation lights are elevated where they do not need to be crossed by aircraft wheels.
+
+12
+00:01:11,734 --> 00:01:18,586
+The low profile reduces the disturbance to an aircraft's landing gear and helps protect the fixture itself.
+
+13
+00:01:18,907 --> 00:01:23,967
+The assembly also needs protection from water and dirt that could affect performance.
+
+14
+00:01:24,289 --> 00:01:32,468
+Airfield lighting specifications include mechanical and optical requirements, with different designs for different airfield functions.
+
+15
+00:01:32,789 --> 00:01:38,081
+These fixtures belong to a carefully designed network of aviation visual aids.
+
+16
+00:01:38,402 --> 00:01:44,650
+The remarkable thing is that such a small window can shine from a surface carrying enormous aircraft.

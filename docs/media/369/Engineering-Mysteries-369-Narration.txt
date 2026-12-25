@@ -1,0 +1,27 @@
+An electric train can draw power from a wire while moving along the railway. How does it keep contact?
+
+The raised mechanism on the roof is called a pantograph. It collects current from the overhead electrical system.
+
+A collector head meets the contact wire. Specialized strip materials allow electricity to pass as the surfaces slide.
+
+The pantograph links a moving vehicle to a stationary supply system, without a trailing cable.
+
+The articulated frame can change height. This allows the collector head to follow gradual differences in the overhead line height.
+
+Pantographs have different shapes, but their broad purpose is the same: keeping a sliding electrical contact with the supply.
+
+A pantograph is biased upward toward the wire. The contact force must be managed by the engineered system.
+
+Some railways use a rigid overhead conductor instead of a suspended wire. The collector still meets the conductor above.
+
+Carbon based contact strips are commonly used. Their material properties help support reliable contact and manage wear.
+
+The overhead supply runs along the train route. Supporting infrastructure holds the conductor where a compatible vehicle can collect power.
+
+Electric power enters the train and is managed by equipment that supplies motors to drive it.
+
+The contact system is engineered for each railway. Never approach or touch live overhead equipment.
+
+The train and its overhead supply have to function together, despite motion, changing weather and normal material wear.
+
+A pantograph solves a remarkable problem: transferring electrical power continuously through a small moving point of contact.

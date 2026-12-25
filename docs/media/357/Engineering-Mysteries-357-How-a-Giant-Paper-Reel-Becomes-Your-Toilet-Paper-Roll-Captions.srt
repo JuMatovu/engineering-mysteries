@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,287
+Your small toilet roll started as a massive reel needing industrial machinery to convert it.
+
+2
+00:00:06,609 --> 00:00:12,634
+A tissue mill makes wide webs of thin paper, then winds them into parent reels for converting.
+
+3
+00:00:12,956 --> 00:00:18,835
+The machine controls the moving sheet as it unwinds, protecting fragile tissue from tearing.
+
+4
+00:00:19,156 --> 00:00:24,265
+Some products combine multiple layers of tissue, called plies, before winding.
+
+5
+00:00:24,587 --> 00:00:29,634
+Patterned embossing rollers press raised shapes into the travelling tissue web.
+
+6
+00:00:29,956 --> 00:00:35,270
+Embossing gives tissue a recognisable appearance and changes its physical feel.
+
+7
+00:00:35,592 --> 00:00:40,454
+The converter can join tissue layers at chosen points so they travel together.
+
+8
+00:00:40,776 --> 00:00:48,588
+A perforator repeatedly makes small interruptions across the sheet, leaving connections rather than cutting it apart completely.
+
+9
+00:00:48,910 --> 00:00:56,343
+Those remaining connections hold the paper in one continuous length but make separation easier at regular intervals.
+
+10
+00:00:56,665 --> 00:01:03,215
+A rewinder wraps the wide web around a cardboard core, forming an elongated cylinder called a log.
+
+11
+00:01:03,537 --> 00:01:12,175
+Machines synchronize unwinding, embossing, perforating and rewinding, with designs adapted to different products and production scales.
+
+12
+00:01:12,497 --> 00:01:18,935
+A separate log saw can slice this long cylinder into the narrow units that fit a bathroom holder.
+
+13
+00:01:19,257 --> 00:01:26,247
+Automated rewinders transfer the travelling paper to start the next roll while maintaining consistent production.
+
+14
+00:01:26,568 --> 00:01:30,636
+Rolls are checked and packaged, ready for their journey to the shop.
+
+15
+00:01:30,958 --> 00:01:38,273
+The result is a stack of small, convenient rolls made by turning a wide continuous web into separate pieces.
+
+16
+00:01:38,595 --> 00:01:44,650
+Even the perforations and texture that you barely notice are made by carefully timed machinery.
