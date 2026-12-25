@@ -32414,5 +32414,1117 @@
     "sha256": "e440c33cf3e0a4b54d0e6dee33fe5acfd677d8e1222b03db9dd400b20777317d",
     "bytes": 30740622,
     "thumbnail": "media/476/Engineering-Mysteries-476-Thumbnail.jpg"
+  },
+  {
+    "number": 477,
+    "title": "How a Flexible Silicone Spatula Hides a Rigid Core",
+    "description": "How a Flexible Silicone Spatula Hides a Rigid Core — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 25846189,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-477-Captions.srt",
+        "role": "captions",
+        "size": 2787,
+        "sha256": "12d6a23d922dc8965c39561ab9118976a38433bead16dcf67429c3ea68ab6dfb",
+        "episode": 477,
+        "zip_path": "477/Engineering-Mysteries-477-Captions.srt",
+        "url": "media/477/Engineering-Mysteries-477-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-477-Credits.txt",
+        "role": "credits",
+        "size": 1599,
+        "sha256": "ea7a2b855745f8d64e1db1805b3b7c4df436c585178b8d2a2543ffc94fb86375",
+        "episode": 477,
+        "zip_path": "477/Engineering-Mysteries-477-Credits.txt",
+        "url": "media/477/Engineering-Mysteries-477-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-477-How-Silicone-Spatulas-Are-Molded.mp4",
+        "role": "video",
+        "size": 25302029,
+        "sha256": "5e3d998d1ec5919b17e236a09812e04f516a52d76d706e0f725deca0b829c04f",
+        "episode": 477,
+        "zip_path": "477/Engineering-Mysteries-477-How-Silicone-Spatulas-Are-Molded.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-477-How-Silicone-Spatulas-Are-Molded.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-477-Narration.txt",
+        "role": "narration",
+        "size": 1688,
+        "sha256": "56744cf757ca6f26f0f8b3e93caf3a0f6bd9e8d3c66b71ea7ba52cf715cf1cae",
+        "episode": 477,
+        "zip_path": "477/Engineering-Mysteries-477-Narration.txt",
+        "url": "media/477/Engineering-Mysteries-477-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-477-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 536726,
+        "sha256": "e59741334e36d2dbcbd4a4d32786201f5e31b1d9ac08c96cf9bd0b3039a4782b",
+        "episode": 477,
+        "zip_path": "477/Engineering-Mysteries-477-Thumbnail.jpg",
+        "url": "media/477/Engineering-Mysteries-477-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-477-YouTube.txt",
+        "role": "youtube",
+        "size": 1360,
+        "sha256": "782878f7de6a5cb8a6acda9d964284459baf5cfb2daa0412f4f995a7574a3fe4",
+        "episode": 477,
+        "zip_path": "477/Engineering-Mysteries-477-YouTube.txt",
+        "url": "media/477/Engineering-Mysteries-477-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-477-How-Silicone-Spatulas-Are-Molded.mp4",
+    "sha256": "5e3d998d1ec5919b17e236a09812e04f516a52d76d706e0f725deca0b829c04f",
+    "bytes": 25302029,
+    "thumbnail": "media/477/Engineering-Mysteries-477-Thumbnail.jpg"
+  },
+  {
+    "number": 478,
+    "title": "How Lentils Become Orange Red Split Lentils",
+    "description": "How Lentils Become Orange Red Split Lentils — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 22398036,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-478-Captions.srt",
+        "role": "captions",
+        "size": 2679,
+        "sha256": "f842ddaf876ec9aa33f2eefba09ad7dc6e4e60b02b31e0e6e83bb72be9fd487c",
+        "episode": 478,
+        "zip_path": "478/Engineering-Mysteries-478-Captions.srt",
+        "url": "media/478/Engineering-Mysteries-478-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-478-Credits.txt",
+        "role": "credits",
+        "size": 2767,
+        "sha256": "bfaa6feb9a093cc8e6052ca74d0efc0cd576da6728163bef4a2b8f99d68b4e14",
+        "episode": 478,
+        "zip_path": "478/Engineering-Mysteries-478-Credits.txt",
+        "url": "media/478/Engineering-Mysteries-478-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-478-How-Lentils-Become-Red-Split-Lentils.mp4",
+        "role": "video",
+        "size": 21756112,
+        "sha256": "987b65899c8c737c38c31455a78def37e5881a6d1761be5cb11bf0c5511a04e9",
+        "episode": 478,
+        "zip_path": "478/Engineering-Mysteries-478-How-Lentils-Become-Red-Split-Lentils.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-478-How-Lentils-Become-Red-Split-Lentils.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-478-Narration.txt",
+        "role": "narration",
+        "size": 1648,
+        "sha256": "6708e34eb26a7b6e2af496379ce15ce08eb365708a9da06840719521db3ab97e",
+        "episode": 478,
+        "zip_path": "478/Engineering-Mysteries-478-Narration.txt",
+        "url": "media/478/Engineering-Mysteries-478-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-478-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 632309,
+        "sha256": "392a966a4eafa78a0085b697d82cb69f59cc2918fdf79e0ee7248ff1576045a4",
+        "episode": 478,
+        "zip_path": "478/Engineering-Mysteries-478-Thumbnail.jpg",
+        "url": "media/478/Engineering-Mysteries-478-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-478-YouTube.txt",
+        "role": "youtube",
+        "size": 2521,
+        "sha256": "8c0046bb587000033305ddd938a19cd2cf08ff498820f16e278979999efe0671",
+        "episode": 478,
+        "zip_path": "478/Engineering-Mysteries-478-YouTube.txt",
+        "url": "media/478/Engineering-Mysteries-478-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-478-How-Lentils-Become-Red-Split-Lentils.mp4",
+    "sha256": "987b65899c8c737c38c31455a78def37e5881a6d1761be5cb11bf0c5511a04e9",
+    "bytes": 21756112,
+    "thumbnail": "media/478/Engineering-Mysteries-478-Thumbnail.jpg"
+  },
+  {
+    "number": 479,
+    "title": "Why Heavy Trucks Use Air and Spring Brakes",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "Transport",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 25908502,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-479-Captions.srt",
+        "role": "captions",
+        "size": 2891,
+        "sha256": "521ceaa1bc388d78475f88d21b0a9379fed57ef77ee28b7b5bcce4bc10dff7b1",
+        "episode": 479,
+        "zip_path": "479/Engineering-Mysteries-479-Captions.srt",
+        "url": "media/479/Engineering-Mysteries-479-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-479-Credits.txt",
+        "role": "credits",
+        "size": 2577,
+        "sha256": "7ee59382cbad939e09a5e84f5c05fa814993e03df1aae1cd9213f77cfc3e35e6",
+        "episode": 479,
+        "zip_path": "479/Engineering-Mysteries-479-Credits.txt",
+        "url": "media/479/Engineering-Mysteries-479-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-479-Heavy-Truck-Air-and-Spring-Brakes.mp4",
+        "role": "video",
+        "size": 25632536,
+        "sha256": "1b21a1e8c338f73105736577c4b27eae1d9c2fe9a8d7b178fb497f2aefd6ae40",
+        "episode": 479,
+        "zip_path": "479/Engineering-Mysteries-479-Heavy-Truck-Air-and-Spring-Brakes.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-479-Heavy-Truck-Air-and-Spring-Brakes.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-479-Narration.txt",
+        "role": "narration",
+        "size": 1724,
+        "sha256": "3f1fbf36d1cfe14f07e942a2de9a36b0c8ef897f9727a03137ab74b1de7c5e4c",
+        "episode": 479,
+        "zip_path": "479/Engineering-Mysteries-479-Narration.txt",
+        "url": "media/479/Engineering-Mysteries-479-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-479-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 266505,
+        "sha256": "6599e72c2ceab21f7cb82bccd68b6429fcdfd8188efdd021d858337fe250fe73",
+        "episode": 479,
+        "zip_path": "479/Engineering-Mysteries-479-Thumbnail.jpg",
+        "url": "media/479/Engineering-Mysteries-479-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-479-YouTube.txt",
+        "role": "youtube",
+        "size": 2269,
+        "sha256": "40340fea9d6c230474dbfa40e0d0d66d57f42b29562389f8aa19c1155b5c2ef1",
+        "episode": 479,
+        "zip_path": "479/Engineering-Mysteries-479-YouTube.txt",
+        "url": "media/479/Engineering-Mysteries-479-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-479-Heavy-Truck-Air-and-Spring-Brakes.mp4",
+    "sha256": "1b21a1e8c338f73105736577c4b27eae1d9c2fe9a8d7b178fb497f2aefd6ae40",
+    "bytes": 25632536,
+    "thumbnail": "media/479/Engineering-Mysteries-479-Thumbnail.jpg"
+  },
+  {
+    "number": 480,
+    "title": "The Earthquake That Changed Japan’s Akashi Kaikyo Bridge",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "Impossible Structures",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 25241007,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-480-Akashi-Kaikyo-Bridge-Earthquake.mp4",
+        "role": "video",
+        "size": 24695940,
+        "sha256": "74d2575393e2ebd36409157a7ce0080df782aa8882fd433b0939811fdef57594",
+        "episode": 480,
+        "zip_path": "480/Engineering-Mysteries-480-Akashi-Kaikyo-Bridge-Earthquake.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-480-Akashi-Kaikyo-Bridge-Earthquake.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-480-Captions.srt",
+        "role": "captions",
+        "size": 2900,
+        "sha256": "a6cb539c658343046793da859d8b1fe19d2f983dd4598eb44123171fd90f1e47",
+        "episode": 480,
+        "zip_path": "480/Engineering-Mysteries-480-Captions.srt",
+        "url": "media/480/Engineering-Mysteries-480-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-480-Credits.txt",
+        "role": "credits",
+        "size": 3631,
+        "sha256": "df8b2a737379e44a8a496c0ce90b7f289c39cba50cd7d4bb637036f12cd63535",
+        "episode": 480,
+        "zip_path": "480/Engineering-Mysteries-480-Credits.txt",
+        "url": "media/480/Engineering-Mysteries-480-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-480-Narration.txt",
+        "role": "narration",
+        "size": 1733,
+        "sha256": "3f5b8591c0874305133869904b9a2357ce7b8a0db4eb223cada0fe06131fc52b",
+        "episode": 480,
+        "zip_path": "480/Engineering-Mysteries-480-Narration.txt",
+        "url": "media/480/Engineering-Mysteries-480-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-480-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 533366,
+        "sha256": "6864329b197f444c02a59642726e46357f8a2b7731f4e057713af3f323cefd13",
+        "episode": 480,
+        "zip_path": "480/Engineering-Mysteries-480-Thumbnail.jpg",
+        "url": "media/480/Engineering-Mysteries-480-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-480-YouTube.txt",
+        "role": "youtube",
+        "size": 3437,
+        "sha256": "960e55cee8e10d4bfe863114c183d33aad4234016e9b34dac7349cde7694b828",
+        "episode": 480,
+        "zip_path": "480/Engineering-Mysteries-480-YouTube.txt",
+        "url": "media/480/Engineering-Mysteries-480-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-480-Akashi-Kaikyo-Bridge-Earthquake.mp4",
+    "sha256": "74d2575393e2ebd36409157a7ce0080df782aa8882fd433b0939811fdef57594",
+    "bytes": 24695940,
+    "thumbnail": "media/480/Engineering-Mysteries-480-Thumbnail.jpg"
+  },
+  {
+    "number": 481,
+    "title": "Why Bicycle Saddles Have Rails Beneath Them",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15136316,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-481-Captions.srt",
+        "role": "captions",
+        "size": 2851,
+        "sha256": "ecf11855458458cc57cdd961ffd5eded06b9861c4d876785c3d07c2b4d23e205",
+        "episode": 481,
+        "zip_path": "481/Engineering-Mysteries-481-Captions.srt",
+        "url": "media/481/Engineering-Mysteries-481-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-481-Credits.txt",
+        "role": "credits",
+        "size": 2718,
+        "sha256": "5994f60a0563ef3ae2b356e86bbcea835d5385e419316c17254e5d7ef0a19b19",
+        "episode": 481,
+        "zip_path": "481/Engineering-Mysteries-481-Credits.txt",
+        "url": "media/481/Engineering-Mysteries-481-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-481-Narration.txt",
+        "role": "narration",
+        "size": 1718,
+        "sha256": "245eec208665761d94f5a8e3ea8542bb2ebea6d43f92fd4ef9e76995c0cf160a",
+        "episode": 481,
+        "zip_path": "481/Engineering-Mysteries-481-Narration.txt",
+        "url": "media/481/Engineering-Mysteries-481-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-481-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 291585,
+        "sha256": "b676b2ccfcdc703f2e826416adb1484f9154339115da7d268b3b152dfcc3f94e",
+        "episode": 481,
+        "zip_path": "481/Engineering-Mysteries-481-Thumbnail.jpg",
+        "url": "media/481/Engineering-Mysteries-481-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-481-Why-Bicycle-Saddles-Have-Rails.mp4",
+        "role": "video",
+        "size": 14834920,
+        "sha256": "e74dc400f3c53c1322d7d7e4fe8770da654a5d7cb2e82503b0c0097ed99e0438",
+        "episode": 481,
+        "zip_path": "481/Engineering-Mysteries-481-Why-Bicycle-Saddles-Have-Rails.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-481-Why-Bicycle-Saddles-Have-Rails.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-481-YouTube.txt",
+        "role": "youtube",
+        "size": 2524,
+        "sha256": "16248292fa02c1ede9d69f236df370ca46e5add2bca1dddb3aecd127433cdea8",
+        "episode": 481,
+        "zip_path": "481/Engineering-Mysteries-481-YouTube.txt",
+        "url": "media/481/Engineering-Mysteries-481-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-481-Why-Bicycle-Saddles-Have-Rails.mp4",
+    "sha256": "e74dc400f3c53c1322d7d7e4fe8770da654a5d7cb2e82503b0c0097ed99e0438",
+    "bytes": 14834920,
+    "thumbnail": "media/481/Engineering-Mysteries-481-Thumbnail.jpg"
+  },
+  {
+    "number": 482,
+    "title": "How Stainless Steel Wire Becomes a Balloon Whisk",
+    "description": "Real credited imagery and clearly labelled conceptual illustrations explain the engineering behind this story.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 26456937,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-482-Captions.srt",
+        "role": "captions",
+        "size": 2774,
+        "sha256": "5ab41a2085bccd8573e3c7b0127c0fa9c4b021a6bd84e854fa49d3699df8060c",
+        "episode": 482,
+        "zip_path": "482/Engineering-Mysteries-482-Captions.srt",
+        "url": "media/482/Engineering-Mysteries-482-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-482-Credits.txt",
+        "role": "credits",
+        "size": 3222,
+        "sha256": "ba6f047a88137af7ffbb27c1d23609136a584a9d94a65e9b34dc8ed7c693910f",
+        "episode": 482,
+        "zip_path": "482/Engineering-Mysteries-482-Credits.txt",
+        "url": "media/482/Engineering-Mysteries-482-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-482-How-Balloon-Whisks-Are-Made.mp4",
+        "role": "video",
+        "size": 26048676,
+        "sha256": "ae4046b7c1675c9d6862c616a2336b62974a9e020d949ba92d2684008de36d06",
+        "episode": 482,
+        "zip_path": "482/Engineering-Mysteries-482-How-Balloon-Whisks-Are-Made.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-482-How-Balloon-Whisks-Are-Made.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-482-Narration.txt",
+        "role": "narration",
+        "size": 1641,
+        "sha256": "0d69f5a7761de6c8f5387618986069dbcf05f489abaeabef6aaef6848e4b6ad3",
+        "episode": 482,
+        "zip_path": "482/Engineering-Mysteries-482-Narration.txt",
+        "url": "media/482/Engineering-Mysteries-482-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-482-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 397711,
+        "sha256": "69c545fdee59385472089e2ac592d5a4196501aae82ba209f7a9d86bd8d1e295",
+        "episode": 482,
+        "zip_path": "482/Engineering-Mysteries-482-Thumbnail.jpg",
+        "url": "media/482/Engineering-Mysteries-482-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-482-YouTube.txt",
+        "role": "youtube",
+        "size": 2913,
+        "sha256": "48be7dfc36c494628067057f85d0a38d79d37693a0df3260ef2ae8c83dc2c119",
+        "episode": 482,
+        "zip_path": "482/Engineering-Mysteries-482-YouTube.txt",
+        "url": "media/482/Engineering-Mysteries-482-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-482-How-Balloon-Whisks-Are-Made.mp4",
+    "sha256": "ae4046b7c1675c9d6862c616a2336b62974a9e020d949ba92d2684008de36d06",
+    "bytes": 26048676,
+    "thumbnail": "media/482/Engineering-Mysteries-482-Thumbnail.jpg"
+  },
+  {
+    "number": 483,
+    "title": "How Bentonite Clay Becomes Clumping Cat Litter",
+    "description": "Actual bentonite ore, mine and clay litter examples, and original mining, drying, classification and swelling illustrations.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 50130927,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-483-Captions.srt",
+        "role": "captions",
+        "size": 2811,
+        "sha256": "527d39e5a1a52ebaddfc3d1b47ea5523055d3755ee22332c96773aca37206321",
+        "episode": 483,
+        "zip_path": "483/Engineering-Mysteries-483-Captions.srt",
+        "url": "media/483/Engineering-Mysteries-483-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-483-Credits.txt",
+        "role": "credits",
+        "size": 2248,
+        "sha256": "8a89f82a0e4939e9c22d5eb1a489f700041a1a47a45907933b77d71c9721fdcf",
+        "episode": 483,
+        "zip_path": "483/Engineering-Mysteries-483-Credits.txt",
+        "url": "media/483/Engineering-Mysteries-483-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-483-How-Bentonite-Clay-Becomes-Cat-Litter.mp4",
+        "role": "video",
+        "size": 49371327,
+        "sha256": "35337e45fca3017d76165cb8d64ba5d62f7efbe5f6197998f03529b443db7422",
+        "episode": 483,
+        "zip_path": "483/Engineering-Mysteries-483-How-Bentonite-Clay-Becomes-Cat-Litter.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-483-How-Bentonite-Clay-Becomes-Cat-Litter.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-483-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 752025,
+        "sha256": "ce1c9c1231b54bd64ac62215892e8815bbd439c792721d6386b57286c440af19",
+        "episode": 483,
+        "zip_path": "483/Engineering-Mysteries-483-Thumbnail.jpg",
+        "url": "media/483/Engineering-Mysteries-483-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-483-YouTube.txt",
+        "role": "youtube",
+        "size": 2516,
+        "sha256": "06a9269f4de023b12ef783cf3cb19288ac1e8c3e7dfde70c887cb23631d831ec",
+        "episode": 483,
+        "zip_path": "483/Engineering-Mysteries-483-YouTube.txt",
+        "url": "media/483/Engineering-Mysteries-483-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-483-How-Bentonite-Clay-Becomes-Cat-Litter.mp4",
+    "sha256": "35337e45fca3017d76165cb8d64ba5d62f7efbe5f6197998f03529b443db7422",
+    "bytes": 49371327,
+    "thumbnail": "media/483/Engineering-Mysteries-483-Thumbnail.jpg"
+  },
+  {
+    "number": 484,
+    "title": "Why Concrete Road Slabs Hide Dowel Bars",
+    "description": "Real USDOT concrete pavement construction examples and original high-level load transfer illustrations. Distinct from movement joints themselves.",
+    "category": "Transport",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 32536306,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-484-Captions.srt",
+        "role": "captions",
+        "size": 2836,
+        "sha256": "2421d4be96edd23ff8be005f9ebddc14cf354d1ede87c84bb85549a6ed412c80",
+        "episode": 484,
+        "zip_path": "484/Engineering-Mysteries-484-Captions.srt",
+        "url": "media/484/Engineering-Mysteries-484-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-484-Credits.txt",
+        "role": "credits",
+        "size": 1772,
+        "sha256": "f9421859040fd26ef73ddf8e75fd3b832749baff3e236ecef80ad96473629641",
+        "episode": 484,
+        "zip_path": "484/Engineering-Mysteries-484-Credits.txt",
+        "url": "media/484/Engineering-Mysteries-484-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-484-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 368096,
+        "sha256": "ab704b76d6f5fef155d373e6859c3633e09377adfff957b5e04adcd703dd5e5d",
+        "episode": 484,
+        "zip_path": "484/Engineering-Mysteries-484-Thumbnail.jpg",
+        "url": "media/484/Engineering-Mysteries-484-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-484-Why-Concrete-Roads-Hide-Dowel-Bars.mp4",
+        "role": "video",
+        "size": 32161548,
+        "sha256": "550ec725d971ff76bfc65d9f5b138af7c39886f6f69762fc02ae2184ffcc871d",
+        "episode": 484,
+        "zip_path": "484/Engineering-Mysteries-484-Why-Concrete-Roads-Hide-Dowel-Bars.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-484-Why-Concrete-Roads-Hide-Dowel-Bars.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-484-YouTube.txt",
+        "role": "youtube",
+        "size": 2054,
+        "sha256": "9bb5fb7ef295c4dafaad86194aebe1a48ae43cca27d4804013fb95521f24a0a2",
+        "episode": 484,
+        "zip_path": "484/Engineering-Mysteries-484-YouTube.txt",
+        "url": "media/484/Engineering-Mysteries-484-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-484-Why-Concrete-Roads-Hide-Dowel-Bars.mp4",
+    "sha256": "550ec725d971ff76bfc65d9f5b138af7c39886f6f69762fc02ae2184ffcc871d",
+    "bytes": 32161548,
+    "thumbnail": "media/484/Engineering-Mysteries-484-Thumbnail.jpg"
+  },
+  {
+    "number": 485,
+    "title": "Japan: Why Seikan Tunnel Had an Advance Pilot Tunnel",
+    "description": "Actual Seikan railway and historical underground station photographs, visitor construction tunnel context, original simplified civil geology diagrams; no sensitive operational details.",
+    "category": "Impossible Structures",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 36261496,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-485-Captions.srt",
+        "role": "captions",
+        "size": 2915,
+        "sha256": "e798cff1206651fd4372ed59a93fb7a6be7eb630dcca9bcd5193ce37aadc9b28",
+        "episode": 485,
+        "zip_path": "485/Engineering-Mysteries-485-Captions.srt",
+        "url": "media/485/Engineering-Mysteries-485-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-485-Credits.txt",
+        "role": "credits",
+        "size": 2204,
+        "sha256": "f1b4b76dbb00ab521e9115f8fd419047fab2f425dba9f016bdd865f2705238ce",
+        "episode": 485,
+        "zip_path": "485/Engineering-Mysteries-485-Credits.txt",
+        "url": "media/485/Engineering-Mysteries-485-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-485-Japan-Seikan-Tunnel-Pilot-Tunnel.mp4",
+        "role": "video",
+        "size": 35922369,
+        "sha256": "e8a8e88ffc7c45f170b45309f669e19ae9350a2216f8db76554d3f27c53953e8",
+        "episode": 485,
+        "zip_path": "485/Engineering-Mysteries-485-Japan-Seikan-Tunnel-Pilot-Tunnel.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-485-Japan-Seikan-Tunnel-Pilot-Tunnel.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-485-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 331470,
+        "sha256": "7ea9b56a6912b26447676818d0674ece2921c649a0ae85f3683b7be3e178738f",
+        "episode": 485,
+        "zip_path": "485/Engineering-Mysteries-485-Thumbnail.jpg",
+        "url": "media/485/Engineering-Mysteries-485-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-485-YouTube.txt",
+        "role": "youtube",
+        "size": 2538,
+        "sha256": "d4e6292f419136aea1ff1e546ad2f38f25ea8293c27894de80835c29b7268cce",
+        "episode": 485,
+        "zip_path": "485/Engineering-Mysteries-485-YouTube.txt",
+        "url": "media/485/Engineering-Mysteries-485-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-485-Japan-Seikan-Tunnel-Pilot-Tunnel.mp4",
+    "sha256": "e8a8e88ffc7c45f170b45309f669e19ae9350a2216f8db76554d3f27c53953e8",
+    "bytes": 35922369,
+    "thumbnail": "media/485/Engineering-Mysteries-485-Thumbnail.jpg"
+  },
+  {
+    "number": 486,
+    "title": "Why Rice Grains Expand When Cooked",
+    "description": "Actual raw rice, cooked rice, genuine cooking footage and rice starch microscopy; explains water penetration, starch gelatinisation and expansion, not cooker mechanics.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 26090768,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-486-Captions.srt",
+        "role": "captions",
+        "size": 2797,
+        "sha256": "9c0dd7022fbd4f0ee241c5d15691c9fa8fca7589791c17ee749bf0e19d97530c",
+        "episode": 486,
+        "zip_path": "486/Engineering-Mysteries-486-Captions.srt",
+        "url": "media/486/Engineering-Mysteries-486-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-486-Credits.txt",
+        "role": "credits",
+        "size": 1728,
+        "sha256": "2284dd2bf85bad0ffad0c327e4408ff33026605de3e5903794a820e114786287",
+        "episode": 486,
+        "zip_path": "486/Engineering-Mysteries-486-Credits.txt",
+        "url": "media/486/Engineering-Mysteries-486-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-486-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 543846,
+        "sha256": "f9e6f55fcf3737fc5ef072d038f43bf81399315f6bd230886668e20a9fe5ae9b",
+        "episode": 486,
+        "zip_path": "486/Engineering-Mysteries-486-Thumbnail.jpg",
+        "url": "media/486/Engineering-Mysteries-486-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-486-Why-Rice-Grains-Expand-When-Cooked.mp4",
+        "role": "video",
+        "size": 25540369,
+        "sha256": "4bab80404284d6827bd52d3c052f18f85eb7f9cd697f44310ab73e2d3c4cbafd",
+        "episode": 486,
+        "zip_path": "486/Engineering-Mysteries-486-Why-Rice-Grains-Expand-When-Cooked.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-486-Why-Rice-Grains-Expand-When-Cooked.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-486-YouTube.txt",
+        "role": "youtube",
+        "size": 2028,
+        "sha256": "20648b452753342ea1f7fa33cfa46c3bd01b48fe1ff6c26c4b36cb4930394293",
+        "episode": 486,
+        "zip_path": "486/Engineering-Mysteries-486-YouTube.txt",
+        "url": "media/486/Engineering-Mysteries-486-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-486-Why-Rice-Grains-Expand-When-Cooked.mp4",
+    "sha256": "4bab80404284d6827bd52d3c052f18f85eb7f9cd697f44310ab73e2d3c4cbafd",
+    "bytes": 25540369,
+    "thumbnail": "media/486/Engineering-Mysteries-486-Thumbnail.jpg"
+  },
+  {
+    "number": 487,
+    "title": "How Metal Tea Strainers Get Their Tiny Perforations",
+    "description": "A stainless steel tea strainer may be made from perforated metal sheet rather than mesh. Genuine utensil and historical museum photographs accompany original illustrations of alternative manufacturing routes; methods are not attributed to unidentified photographed objects.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9283328,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Captions.srt",
+        "role": "captions",
+        "size": 3166,
+        "sha256": "9e9b07787b39deafdbb60844ecdb7b7a4dd6a3016dc73addf56f13d816c41035",
+        "episode": 487,
+        "zip_path": "487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Captions.srt",
+        "url": "media/487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Credits.txt",
+        "role": "credits",
+        "size": 2010,
+        "sha256": "e9facd3c386d1f3bf338b76a7d6c7cf148c59036183c5d34918be0f5179b33e4",
+        "episode": 487,
+        "zip_path": "487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Credits.txt",
+        "url": "media/487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 183027,
+        "sha256": "a1c22af8d4c198d86d9d3581fc8e94ade973fdf2a35b68b037e555ef3db604f8",
+        "episode": 487,
+        "zip_path": "487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Thumbnail.jpg",
+        "url": "media/487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-YouTube.txt",
+        "role": "youtube",
+        "size": 2393,
+        "sha256": "ec4d728f834c84733dc10edd19627eb14545c0e8a3b6e225d317161a186a7712",
+        "episode": 487,
+        "zip_path": "487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-YouTube.txt",
+        "url": "media/487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations.mp4",
+        "role": "video",
+        "size": 9092732,
+        "sha256": "0f63892d0f00c8201697db29aef0ef1e46703f63a23cd79ac4e37c86d48c9177",
+        "episode": 487,
+        "zip_path": "487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations.mp4",
+    "sha256": "0f63892d0f00c8201697db29aef0ef1e46703f63a23cd79ac4e37c86d48c9177",
+    "bytes": 9092732,
+    "thumbnail": "media/487/Engineering-Mysteries-487-How-Metal-Tea-Strainers-Get-Their-Tiny-Perforations-Thumbnail.jpg"
+  },
+  {
+    "number": 488,
+    "title": "How Phosphate Rock Becomes Plant Nutrients",
+    "description": "The phosphate rock supply chain, from mined minerals to agricultural nutrient products. Real ore, mines, transport, fertiliser granules and agricultural application are accurately distinguished; no chemical production recipe.",
+    "category": "Where It Comes From",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12074200,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Captions.srt",
+        "role": "captions",
+        "size": 3498,
+        "sha256": "5c5edfbae93a9a01f7d58b831f4c5735010c2e4fbbdcd621e9c1a628cd8940fd",
+        "episode": 488,
+        "zip_path": "488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Captions.srt",
+        "url": "media/488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Credits.txt",
+        "role": "credits",
+        "size": 2244,
+        "sha256": "94e09ff5450ea17191c19bf5df866d817f7bf5779b5203f509cad14bcdd93bb9",
+        "episode": 488,
+        "zip_path": "488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Credits.txt",
+        "url": "media/488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 398469,
+        "sha256": "238dbee766581daac6adf3aad0ec60510b05ad25ecad7637a3c30d7508ef28a4",
+        "episode": 488,
+        "zip_path": "488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Thumbnail.jpg",
+        "url": "media/488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-YouTube.txt",
+        "role": "youtube",
+        "size": 2570,
+        "sha256": "02ae6868d2ecfdbfa1f46284109d51ece28aae7b59f89f0668898d49f9689f49",
+        "episode": 488,
+        "zip_path": "488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-YouTube.txt",
+        "url": "media/488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients.mp4",
+        "role": "video",
+        "size": 11667419,
+        "sha256": "7f927aac2b522d14e7c4d6a9f1c30f6840d898db4c4e5ba6606f63f66bf43a3a",
+        "episode": 488,
+        "zip_path": "488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients.mp4",
+    "sha256": "7f927aac2b522d14e7c4d6a9f1c30f6840d898db4c4e5ba6606f63f66bf43a3a",
+    "bytes": 11667419,
+    "thumbnail": "media/488/Engineering-Mysteries-488-How-Phosphate-Rock-Becomes-Plant-Nutrients-Thumbnail.jpg"
+  },
+  {
+    "number": 489,
+    "title": "Why Railway Bridges Often Use Steel Trusses",
+    "description": "An introduction to steel railway trusses and general axial forces, triangular geometry and load distribution. Real railway bridges and historical photography accompany conceptual illustrations, not engineering drawings of any actual bridge.",
+    "category": "Transport",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9763595,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Captions.srt",
+        "role": "captions",
+        "size": 3318,
+        "sha256": "333e9c19ce2c747133232007c5b52d29ee838a124039913d56dec2c2f280d12e",
+        "episode": 489,
+        "zip_path": "489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Captions.srt",
+        "url": "media/489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Credits.txt",
+        "role": "credits",
+        "size": 2409,
+        "sha256": "d5e8c687251992d3e28d1656de02cc5ca168c5bc806aeff6b2a657c47118a074",
+        "episode": 489,
+        "zip_path": "489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Credits.txt",
+        "url": "media/489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 310319,
+        "sha256": "ce4881a396aa24f08cfc326979017df54aa73f2d9c09055bb27b5223bac83133",
+        "episode": 489,
+        "zip_path": "489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Thumbnail.jpg",
+        "url": "media/489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-YouTube.txt",
+        "role": "youtube",
+        "size": 2751,
+        "sha256": "2242d0c37305c11d70b1da1e55d6eff8fe79236d7e477f5c376b4cb2bcbf0e35",
+        "episode": 489,
+        "zip_path": "489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-YouTube.txt",
+        "url": "media/489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses.mp4",
+        "role": "video",
+        "size": 9444798,
+        "sha256": "a206e332c855d50619ef3fa570a44c6a29e7da7f36836cd4465cdb576a48e789",
+        "episode": 489,
+        "zip_path": "489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses.mp4",
+    "sha256": "a206e332c855d50619ef3fa570a44c6a29e7da7f36836cd4465cdb576a48e789",
+    "bytes": 9444798,
+    "thumbnail": "media/489/Engineering-Mysteries-489-Why-Railway-Bridges-Often-Use-Steel-Trusses-Thumbnail.jpg"
+  },
+  {
+    "number": 490,
+    "title": "South Korea: How Incheon Bridge Reaches Bedrock Beneath the Sea",
+    "description": "The Incheon Bridge marine crossing and its deep foundation concept, with real publicly released construction and completed-bridge photographs. All underground scenes are general original diagrams, not construction footage or actual site drawings.",
+    "category": "Impossible Structures",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 8720643,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Captions.srt",
+        "role": "captions",
+        "size": 3365,
+        "sha256": "a01467698b7873cac97526bf2408d35fa02b93206ecf2a8a830e64353f4e0d8f",
+        "episode": 490,
+        "zip_path": "490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Captions.srt",
+        "url": "media/490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Credits.txt",
+        "role": "credits",
+        "size": 1844,
+        "sha256": "56064fae71907bf456cc1891482bb6359d23b67bac119f57190fcc522f9bdfd9",
+        "episode": 490,
+        "zip_path": "490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Credits.txt",
+        "url": "media/490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 338332,
+        "sha256": "1a53369f08b9763f48b18d8705810239c002533d432fc8db2a36d988c4f86e95",
+        "episode": 490,
+        "zip_path": "490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Thumbnail.jpg",
+        "url": "media/490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-YouTube.txt",
+        "role": "youtube",
+        "size": 2212,
+        "sha256": "231a955ebe27984509f371d59d1028c0fc775235ed3f6a0de22c5f437c028961",
+        "episode": 490,
+        "zip_path": "490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-YouTube.txt",
+        "url": "media/490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-YouTube.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea.mp4",
+        "role": "video",
+        "size": 8374890,
+        "sha256": "55dd42e471e5b9247276186e5134916e5848ed9d51a9a1ea6b67214e4de44e65",
+        "episode": 490,
+        "zip_path": "490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea.mp4"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea.mp4",
+    "sha256": "55dd42e471e5b9247276186e5134916e5848ed9d51a9a1ea6b67214e4de44e65",
+    "bytes": 8374890,
+    "thumbnail": "media/490/Engineering-Mysteries-490-South-Korea-How-Incheon-Bridge-Reaches-Bedrock-Beneath-the-Sea-Thumbnail.jpg"
+  },
+  {
+    "number": 491,
+    "title": "Why Some Glass Bottles Have an Inward-Curved Base",
+    "description": "Actual glass bottle bottom photographs, historical archaeological punt fragments and carbonation footage. General container-design concept and historical examples, no pressure ratings, experiments or claims that a deeper punt is automatically stronger.",
+    "category": "Why It's Designed That Way",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 33161090,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-491-Captions.srt",
+        "role": "captions",
+        "size": 2831,
+        "sha256": "2b4b0a833f693bbb783a7d058920e346db1845cce737285ae43593e64cab977c",
+        "episode": 491,
+        "zip_path": "491/Engineering-Mysteries-491-Captions.srt",
+        "url": "media/491/Engineering-Mysteries-491-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-491-Credits.txt",
+        "role": "credits",
+        "size": 2690,
+        "sha256": "115e59e8c11b71d4a31f94e4c22a7fd408a5efcddc023cc02469607d9593d7da",
+        "episode": 491,
+        "zip_path": "491/Engineering-Mysteries-491-Credits.txt",
+        "url": "media/491/Engineering-Mysteries-491-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-491-Narration.txt",
+        "role": "narration",
+        "size": 1664,
+        "sha256": "755b83a0fa0fe6a4f696093c0d6c4751c55713cb8f8495840018eabc12db908b",
+        "episode": 491,
+        "zip_path": "491/Engineering-Mysteries-491-Narration.txt",
+        "url": "media/491/Engineering-Mysteries-491-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-491-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 757450,
+        "sha256": "c9e44b8660f6ec445743b02487f61a9215eeb287d913d8861e8774db645380bd",
+        "episode": 491,
+        "zip_path": "491/Engineering-Mysteries-491-Thumbnail.jpg",
+        "url": "media/491/Engineering-Mysteries-491-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-491-Why-Glass-Bottles-Have-An-Inward-Curved-Base.mp4",
+        "role": "video",
+        "size": 32393746,
+        "sha256": "6d3252b0f5a03e0b894d982b5235d15848c779c49159ccb7f042fc5391cab8fa",
+        "episode": 491,
+        "zip_path": "491/Engineering-Mysteries-491-Why-Glass-Bottles-Have-An-Inward-Curved-Base.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-491-Why-Glass-Bottles-Have-An-Inward-Curved-Base.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-491-YouTube.txt",
+        "role": "youtube",
+        "size": 2709,
+        "sha256": "fac4736050fc301999cd5706c5f0e09d93020ebd0fcd740f0a0fc6519790fc0a",
+        "episode": 491,
+        "zip_path": "491/Engineering-Mysteries-491-YouTube.txt",
+        "url": "media/491/Engineering-Mysteries-491-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-491-Why-Glass-Bottles-Have-An-Inward-Curved-Base.mp4",
+    "sha256": "6d3252b0f5a03e0b894d982b5235d15848c779c49159ccb7f042fc5391cab8fa",
+    "bytes": 32393746,
+    "thumbnail": "media/491/Engineering-Mysteries-491-Thumbnail.jpg"
+  },
+  {
+    "number": 492,
+    "title": "How Aluminum Bicycle Crank Arms Are Forged and Finished",
+    "description": "Primary bicycle component manufacturer process descriptions and actual bicycle crankset photography; actual pedaling and CNC footage labeled general example, not exact product factory. No repair or fabrication parameters.",
+    "category": "How It's Made",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 34388705,
+    "archive": "engineering-mysteries-archive-44",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-492-Captions.srt",
+        "role": "captions",
+        "size": 2911,
+        "sha256": "9d43941e06e6bf264d72c52141c33b07b6e16ea754cc0c880ffdd1dea84c41d6",
+        "episode": 492,
+        "zip_path": "492/Engineering-Mysteries-492-Captions.srt",
+        "url": "media/492/Engineering-Mysteries-492-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-492-Credits.txt",
+        "role": "credits",
+        "size": 2091,
+        "sha256": "d8a79c28aa40a926888fe36c65e8373373f0772afc714065c0ca9c391a3614ad",
+        "episode": 492,
+        "zip_path": "492/Engineering-Mysteries-492-Credits.txt",
+        "url": "media/492/Engineering-Mysteries-492-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-492-How-Aluminum-Bicycle-Crank-Arms-Are-Forged-and-Finished.mp4",
+        "role": "video",
+        "size": 33518567,
+        "sha256": "edb304f2e55417098771901e6d85cdd61e6f4f51bdd027c6a18561f96ff990fd",
+        "episode": 492,
+        "zip_path": "492/Engineering-Mysteries-492-How-Aluminum-Bicycle-Crank-Arms-Are-Forged-and-Finished.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-492-How-Aluminum-Bicycle-Crank-Arms-Are-Forged-and-Finished.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-492-Narration.txt",
+        "role": "narration",
+        "size": 1642,
+        "sha256": "b23078c4ade85b848ace062c8cb3f9cc24d04da8ee51be3211b06c48089e8d14",
+        "episode": 492,
+        "zip_path": "492/Engineering-Mysteries-492-Narration.txt",
+        "url": "media/492/Engineering-Mysteries-492-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-492-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 861415,
+        "sha256": "25ca652dbe03c23bdbe3687d4cc518ca149302d4bc88916001c4cd1491f83c29",
+        "episode": 492,
+        "zip_path": "492/Engineering-Mysteries-492-Thumbnail.jpg",
+        "url": "media/492/Engineering-Mysteries-492-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-492-YouTube.txt",
+        "role": "youtube",
+        "size": 2079,
+        "sha256": "d8008eb9c67dda4481b9fc438b32f280a73ecec7337e3712a4dd9fa03111109b",
+        "episode": 492,
+        "zip_path": "492/Engineering-Mysteries-492-YouTube.txt",
+        "url": "media/492/Engineering-Mysteries-492-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-44/releases/download/archive-v1/Engineering-Mysteries-492-How-Aluminum-Bicycle-Crank-Arms-Are-Forged-and-Finished.mp4",
+    "sha256": "edb304f2e55417098771901e6d85cdd61e6f4f51bdd027c6a18561f96ff990fd",
+    "bytes": 33518567,
+    "thumbnail": "media/492/Engineering-Mysteries-492-Thumbnail.jpg"
   }
 ]

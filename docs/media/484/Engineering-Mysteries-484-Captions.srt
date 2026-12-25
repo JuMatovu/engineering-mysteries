@@ -1,0 +1,132 @@
+1
+00:00:00,120 --> 00:00:03,434
+Some concrete roads contain bars across the joints
+
+2
+00:00:03,434 --> 00:00:07,576
+between slabs. These hidden pieces do a surprisingly important job.
+
+3
+00:00:07,896 --> 00:00:11,150
+Concrete pavement may comprise separate slabs with joints
+
+4
+00:00:11,150 --> 00:00:13,590
+instead of a single continuous sheet.
+
+5
+00:00:13,911 --> 00:00:16,584
+A heavy wheel near a joint pushes on
+
+6
+00:00:16,584 --> 00:00:19,257
+the supporting slab, creating stress and vertical movement.
+
+7
+00:00:19,578 --> 00:00:21,047
+A dowel bridges the joint.
+
+8
+00:00:21,047 --> 00:00:22,516
+When one slab is loaded,
+
+9
+00:00:22,516 --> 00:00:25,748
+the dowel helps transmit part of that load to its neighbour.
+
+10
+00:00:26,068 --> 00:00:29,493
+These exposed steel bars were photographed on a
+
+11
+00:00:29,493 --> 00:00:33,346
+precast pavement panel during a Florida transportation research demonstration.
+
+12
+00:00:33,667 --> 00:00:36,863
+Smooth dowels can help transfer loads without preventing
+
+13
+00:00:36,863 --> 00:00:40,857
+the horizontal opening and closing of a correctly designed joint.
+
+14
+00:00:41,178 --> 00:00:44,419
+Dowels are not simply reinforcement spread across a slab.
+
+15
+00:00:44,419 --> 00:00:47,300
+Their specific purpose here is efficient transfer of
+
+16
+00:00:47,300 --> 00:00:48,741
+load across the joint.
+
+17
+00:00:49,061 --> 00:00:53,034
+Construction crews can position dowel assemblies before concrete placement,
+
+18
+00:00:53,034 --> 00:00:57,007
+or use specialised insertion equipment while placing the concrete.
+
+19
+00:00:57,327 --> 00:01:00,856
+This authentic US Federal Highway Administration illustration shows
+
+20
+00:01:00,856 --> 00:01:05,267
+the principle of adding dowels to an existing concrete pavement.
+
+21
+00:01:05,588 --> 00:01:08,528
+This archival photograph shows the surface following dowel
+
+22
+00:01:08,528 --> 00:01:11,469
+retrofit work and before the grout is ground
+
+23
+00:01:11,469 --> 00:01:12,939
+flush with the roadway.
+
+24
+00:01:13,260 --> 00:01:16,595
+Better load transfer can reduce differences in vertical
+
+25
+00:01:16,595 --> 00:01:19,930
+displacement between adjacent slabs and reduce the potential
+
+26
+00:01:19,930 --> 00:01:22,014
+for uneven steps at joints.
+
+27
+00:01:22,335 --> 00:01:25,671
+This real highway demonstration shows a prefabricated slab
+
+28
+00:01:25,671 --> 00:01:30,259
+with underside slots for the projecting bars of an adjacent panel.
+
+29
+00:01:30,580 --> 00:01:33,899
+Road engineers select suitable materials and geometry so
+
+30
+00:01:33,899 --> 00:01:38,047
+the joint and load transfer system can carry repeated traffic.
+
+31
+00:01:38,368 --> 00:01:40,462
+The road looks ordinary from above.
+
+32
+00:01:40,462 --> 00:01:43,254
+Hidden connections help separate slabs work together under
+
+33
+00:01:43,254 --> 00:01:44,650
+the weight of vehicles.
+

@@ -1,0 +1,180 @@
+1
+00:00:00,040 --> 00:00:03,122
+Many heavy trucks use
+compressed air for braking.
+
+2
+00:00:03,122 --> 00:00:06,523
+But some brakes also use a
+powerful mechanical spring.
+
+3
+00:00:06,665 --> 00:00:09,609
+A heavy moving truck
+carries substantial energy.
+
+4
+00:00:09,609 --> 00:00:12,173
+Its brakes convert that
+motion into heat.
+
+5
+00:00:12,306 --> 00:00:15,149
+This truck chassis contains
+an air reservoir.
+
+6
+00:00:15,149 --> 00:00:18,907
+A compressor supplies air,
+stored in reservoirs for
+braking.
+
+7
+00:00:19,054 --> 00:00:21,881
+Air pressure operates the
+normal service brakes,
+
+8
+00:00:21,881 --> 00:00:25,007
+transmitting force to brake
+mechanisms at the wheels.
+
+9
+00:00:25,150 --> 00:00:28,438
+This actual heavy vehicle
+disc brake shows the
+friction
+
+10
+00:00:28,438 --> 00:00:31,690
+surface and mechanism,
+which convert motion into
+heat.
+
+11
+00:00:31,831 --> 00:00:35,075
+The pads of a disc brake
+press against the rotating
+
+12
+00:00:35,075 --> 00:00:38,542
+disc. The interaction resists
+rotation, allowing braking
+
+13
+00:00:38,542 --> 00:00:40,157
+force to reach the road.
+
+14
+00:00:40,305 --> 00:00:43,193
+This actual truck brake
+assembly includes a spring
+
+15
+00:00:43,193 --> 00:00:45,945
+brake chamber. Spring
+equipped vehicles can use a
+
+16
+00:00:45,945 --> 00:00:47,923
+separate spring parking
+function.
+
+17
+00:00:48,058 --> 00:00:51,182
+Unlike the air operated
+service function, parking
+
+18
+00:00:51,182 --> 00:00:54,286
+uses stored mechanical
+energy in a powerful spring
+
+19
+00:00:54,286 --> 00:00:55,840
+to apply braking force.
+
+20
+00:00:55,989 --> 00:00:58,723
+In a typical spring brake
+assembly, air pressure
+
+21
+00:00:58,723 --> 00:01:01,756
+holds the spring released.
+This is a different function
+
+22
+00:01:01,756 --> 00:01:03,973
+from applying ordinary
+service brakes.
+
+23
+00:01:04,110 --> 00:01:07,342
+If supply pressure falls
+sufficiently, spring brakes
+
+24
+00:01:07,342 --> 00:01:10,374
+may apply on spring
+equipped axles. That
+behaviour
+
+25
+00:01:10,374 --> 00:01:12,857
+depends on the vehicle's
+actual design.
+
+26
+00:01:12,995 --> 00:01:16,502
+The spring brake is not a
+substitute for normal
+service
+
+27
+00:01:16,502 --> 00:01:18,766
+braking. A low air warning
+indicates
+
+28
+00:01:18,766 --> 00:01:21,873
+a serious condition
+requiring trained attention.
+
+29
+00:01:22,006 --> 00:01:25,501
+The powerful spring inside
+its chamber can be
+hazardous.
+
+30
+00:01:25,501 --> 00:01:30,040
+These components require
+qualified servicing, not
+improvised disassembly.
+
+31
+00:01:30,176 --> 00:01:33,015
+Compressed air operates
+the service brakes while
+
+32
+00:01:33,015 --> 00:01:35,998
+also holding certain spring
+parking brakes released.
+
+33
+00:01:35,998 --> 00:01:38,523
+The systems are designed
+to work together.
+
+34
+00:01:38,661 --> 00:01:42,198
+Air applies one braking
+function and releases
+another.
+
+35
+00:01:42,198 --> 00:01:44,940
+Two principles, one
+engineered system.

@@ -1,0 +1,195 @@
+1
+00:00:00,120 --> 00:00:03,046
+Why do many railway bridges use networks of
+
+2
+00:00:03,046 --> 00:00:05,606
+triangles rather than a solid metal beam?
+
+3
+00:00:05,928 --> 00:00:09,016
+An open steel truss can support a railway
+
+4
+00:00:09,016 --> 00:00:11,333
+deck using a framework of connected
+
+5
+00:00:11,333 --> 00:00:12,105
+structural members.
+
+6
+00:00:12,426 --> 00:00:15,026
+A simple beam resists the bending caused by
+
+7
+00:00:15,026 --> 00:00:17,300
+the loads that act along its length.
+
+8
+00:00:17,621 --> 00:00:20,251
+A truss distributes much of that structural
+
+9
+00:00:20,251 --> 00:00:22,882
+work among members that carry forces along
+
+10
+00:00:22,882 --> 00:00:24,009
+their own length.
+
+11
+00:00:24,330 --> 00:00:26,966
+The panels formed by these connected
+
+12
+00:00:26,966 --> 00:00:29,602
+members are often triangular, giving the
+
+13
+00:00:29,602 --> 00:00:30,920
+frame geometric stability.
+
+14
+00:00:31,242 --> 00:00:33,986
+The long upper and lower members are called
+
+15
+00:00:33,986 --> 00:00:36,044
+chords, while shorter members connect them
+
+16
+00:00:36,044 --> 00:00:36,387
+together.
+
+17
+00:00:36,709 --> 00:00:39,170
+Depending on the design and loading,
+
+18
+00:00:39,170 --> 00:00:41,632
+members may resist pulling forces called
+
+19
+00:00:41,632 --> 00:00:43,684
+tension or pushing forces called
+
+20
+00:00:43,684 --> 00:00:44,094
+compression.
+
+21
+00:00:44,416 --> 00:00:46,780
+The diagonals and vertical members help
+
+22
+00:00:46,780 --> 00:00:49,144
+transfer loads between the chords and
+
+23
+00:00:49,144 --> 00:00:50,720
+towards the bridge supports.
+
+24
+00:00:51,041 --> 00:00:53,691
+In a deck truss bridge, the railway deck
+
+25
+00:00:53,691 --> 00:00:55,679
+is supported above the visible truss
+
+26
+00:00:55,679 --> 00:00:56,010
+framework.
+
+27
+00:00:56,332 --> 00:00:58,693
+The train's weight travels from the track
+
+28
+00:00:58,693 --> 00:01:00,716
+and deck through the bridge's structural
+
+29
+00:01:00,716 --> 00:01:01,054
+system.
+
+30
+00:01:01,375 --> 00:01:04,142
+The loads ultimately reach supports such as
+
+31
+00:01:04,142 --> 00:01:06,514
+piers and abutments and their foundations
+
+32
+00:01:06,514 --> 00:01:06,909
+below.
+
+33
+00:01:07,231 --> 00:01:09,547
+A truss can distribute structural material
+
+34
+00:01:09,547 --> 00:01:12,249
+where it is useful without filling the
+
+35
+00:01:12,249 --> 00:01:14,179
+entire space between its chords.
+
+36
+00:01:14,500 --> 00:01:17,415
+Various railway truss forms suit different
+
+37
+00:01:17,415 --> 00:01:19,359
+spans and engineering requirements.
+
+38
+00:01:19,680 --> 00:01:21,834
+Some carry trains between the trusses,
+
+39
+00:01:21,834 --> 00:01:23,988
+while others have their trusses underneath
+
+40
+00:01:23,988 --> 00:01:24,706
+the deck.
+
+41
+00:01:25,028 --> 00:01:28,030
+The particular design depends on train
+
+42
+00:01:28,030 --> 00:01:30,532
+loads, span, materials, construction and
+
+43
+00:01:30,532 --> 00:01:32,033
+long-term inspection needs.
+
+44
+00:01:32,354 --> 00:01:34,222
+Historical railway photographs demonstrate
+
+45
+00:01:34,222 --> 00:01:37,959
+the long use of this structural idea across
+
+46
+00:01:37,959 --> 00:01:38,893
+different regions.
+
+47
+00:01:39,214 --> 00:01:41,932
+That apparent empty space is a framework
+
+48
+00:01:41,932 --> 00:01:44,261
+that transfers the forces of passing
+
+49
+00:01:44,261 --> 00:01:44,650
+trains.
