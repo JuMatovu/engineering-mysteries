@@ -1,0 +1,52 @@
+How Your Phone Vibrates Without Sound | Engineering Mysteries #305
+
+A phone can transfer controlled mechanical vibration through its housing. Genuine photos of older phone vibration motors and the iPhone 6S Taptic Engine accompany original conceptual diagrams of eccentric rotating mass motors and linear resonant actuators. Phone notification footage is illustrative, not a measured vibration test.
+
+#EngineeringMysteries #EngineeringDesign #Engineering #Shorts
+
+ENGINEERING MYSTERIES #305: How Your Phone Vibrates Without Sound
+
+Original narration, explanatory diagrams and edits, and adaptations of Wikimedia Commons assets, are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Separately sourced Pexels footage remains under its original Pexels License; it is not relicensed and not separately redistributed. Source clips were muted, cropped/trimmed/reframed, captioned and integrated with narration and diagrams. No original source audio or music. No endorsement implied.
+
+VISUAL MEDIA
+IPhone 3G teardown - vibrating alert motor-3892.jpg — Raimond Spekking — CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:IPhone_3G_teardown_-_vibrating_alert_motor-3892.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+IPhone 6s - Taptic Engine-92995.jpg — Raimond Spekking — CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:IPhone_6s_-_Taptic_Engine-92995.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+IPhone 6s - Taptic Engine-92994.jpg — Raimond Spekking — CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:IPhone_6s_-_Taptic_Engine-92994.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+IPhone 6s - Taptic Engine - opened-93373.jpg — Raimond Spekking — CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:IPhone_6s_-_Taptic_Engine_-_opened-93373.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Samsung SGH-X660 - vibrating alert motor-3473.jpg — Raimond Spekking — CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Samsung_SGH-X660_-_vibrating_alert_motor-3473.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Nokia X3-00 - vibrating alert motor-3275.jpg — Raimond Spekking — CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Nokia_X3-00_-_vibrating_alert_motor-3275.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Notification On a Phone — RDNE Stock project — Pexels License
+https://www.pexels.com/video/notification-on-a-phone-7821643/
+https://www.pexels.com/license/
+
+FACT SOURCES
+Precision Microdrives: Vibration Motors — ERMs and LRAs
+https://www.precisionmicrodrives.com/vibration-motors-erms-and-lras
+
+Precision Microdrives: Understanding How Vibrations Are Transferred
+https://www.precisionmicrodrives.com/understanding-how-vibrations-are-transferred
+
+Precision Microdrives: Adding and Improving Haptics
+https://www.precisionmicrodrives.com/adding-and-improving-haptics
+
+Precision Microdrives: Linear Resonant Actuators
+https://www.precisionmicrodrives.com/linear-resonant-actuators-lras
+

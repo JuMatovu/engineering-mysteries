@@ -1,0 +1,136 @@
+1
+00:00:00,120 --> 00:00:03,260
+This intricate structure inside a catalytic converter helps
+
+2
+00:00:03,260 --> 00:00:05,222
+clean gases leaving an engine.
+
+3
+00:00:05,543 --> 00:00:07,901
+A converter sits in the exhaust system.
+
+4
+00:00:07,901 --> 00:00:10,596
+Its steel casing protects the catalyst structure and
+
+5
+00:00:10,596 --> 00:00:11,944
+directs exhaust through it.
+
+6
+00:00:12,265 --> 00:00:15,358
+Often the internal support is a ceramic monolith
+
+7
+00:00:15,358 --> 00:00:19,612
+with many parallel channels. Exhaust can travel through these open passages.
+
+8
+00:00:19,932 --> 00:00:22,854
+One large opening would offer little surface contact.
+
+9
+00:00:22,854 --> 00:00:25,775
+Dividing the space into many channels creates far
+
+10
+00:00:25,775 --> 00:00:27,235
+more internal wall area.
+
+11
+00:00:27,556 --> 00:00:30,584
+Channels let exhaust pass close to catalyst-covered walls.
+
+12
+00:00:30,905 --> 00:00:34,602
+A porous layer called a washcoat covers the support.
+
+13
+00:00:34,602 --> 00:00:39,121
+Its large microscopic area helps disperse small quantities of catalytic materials.
+
+14
+00:00:39,442 --> 00:00:42,204
+Catalysts help chemical reactions occur more readily.
+
+15
+00:00:42,204 --> 00:00:45,361
+The converter is not intended to simply capture
+
+16
+00:00:45,361 --> 00:00:47,333
+all exhaust pollutants inside itself.
+
+17
+00:00:47,654 --> 00:00:51,521
+Oxidation catalysts help convert carbon monoxide into carbon
+
+18
+00:00:51,521 --> 00:00:56,837
+dioxide and convert many unburned hydrocarbons into carbon dioxide and water.
+
+19
+00:00:57,158 --> 00:00:59,405
+In a gasoline three-way catalyst,
+
+20
+00:00:59,405 --> 00:01:03,001
+another reaction helps convert nitrogen oxides into nitrogen
+
+21
+00:01:03,001 --> 00:01:04,799
+under suitable exhaust conditions.
+
+22
+00:01:05,120 --> 00:01:07,816
+Ceramic is not the only possible support:
+
+23
+00:01:07,816 --> 00:01:10,897
+this genuine photograph shows a metallic substrate used
+
+24
+00:01:10,897 --> 00:01:12,438
+in another catalyst design.
+
+25
+00:01:12,758 --> 00:01:16,212
+The catalyst operates effectively only under suitable conditions,
+
+26
+00:01:16,212 --> 00:01:20,960
+including sufficient temperature and an exhaust composition suited to its design.
+
+27
+00:01:21,281 --> 00:01:24,144
+Engine controls and oxygen sensors can help manage
+
+28
+00:01:24,144 --> 00:01:26,650
+the exhaust composition needed by the catalyst.
+
+29
+00:01:26,650 --> 00:01:28,798
+The honeycomb is only one part.
+
+30
+00:01:29,119 --> 00:01:32,701
+An undamaged working converter is important for emissions control.
+
+31
+00:01:32,701 --> 00:01:36,681
+Never remove or defeat its function to change vehicle performance.
+
+32
+00:01:37,002 --> 00:01:39,819
+Thousands of small passages create a compact,
+
+33
+00:01:39,819 --> 00:01:43,040
+useful reaction surface, allowing exhaust to pass through
+
+34
+00:01:43,040 --> 00:01:44,650
+while reducing harmful pollutants.
+

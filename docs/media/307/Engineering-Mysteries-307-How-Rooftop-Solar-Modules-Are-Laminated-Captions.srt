@@ -1,0 +1,195 @@
+1
+00:00:00,120 --> 00:00:02,750
+Rooftop solar panels look like rigid slabs.
+
+2
+00:00:02,750 --> 00:00:05,379
+But their hidden layers have to survive
+
+3
+00:00:05,379 --> 00:00:06,130
+years outdoors.
+
+4
+00:00:06,454 --> 00:00:08,830
+In a conventional crystalline silicon
+
+5
+00:00:08,830 --> 00:00:11,207
+photovoltaic module, fragile cells sit
+
+6
+00:00:11,207 --> 00:00:13,584
+inside a carefully bonded package.
+
+7
+00:00:13,907 --> 00:00:16,039
+First, cells are interconnected with
+
+8
+00:00:16,039 --> 00:00:18,171
+conductive ribbons, making strings that
+
+9
+00:00:18,171 --> 00:00:19,877
+become an electrical circuit.
+
+10
+00:00:20,201 --> 00:00:22,651
+The strings are arranged with precise
+
+11
+00:00:22,651 --> 00:00:25,101
+spacing to keep connections intact during
+
+12
+00:00:25,101 --> 00:00:25,509
+assembly.
+
+13
+00:00:25,833 --> 00:00:28,233
+A typical module has front glass,
+
+14
+00:00:28,233 --> 00:00:30,633
+encapsulant film, solar cells, another film
+
+15
+00:00:30,633 --> 00:00:32,233
+and a protective backsheet.
+
+16
+00:00:32,557 --> 00:00:35,079
+Glass lets light reach the cells while
+
+17
+00:00:35,079 --> 00:00:37,241
+shielding delicate layers beneath its hard
+
+18
+00:00:37,241 --> 00:00:37,601
+surface.
+
+19
+00:00:37,924 --> 00:00:40,695
+The encapsulant film, often ethylene vinyl
+
+20
+00:00:40,695 --> 00:00:43,465
+acetate, bonds the layers and protects
+
+21
+00:00:43,465 --> 00:00:44,388
+electrical components.
+
+22
+00:00:44,712 --> 00:00:47,525
+The stack goes into a laminator. Here is
+
+23
+00:00:47,525 --> 00:00:49,986
+a real module entering a lamination oven.
+
+24
+00:00:50,310 --> 00:00:52,833
+Production equipment uses vacuum to remove
+
+25
+00:00:52,833 --> 00:00:55,356
+trapped air, because bubbles can interrupt
+
+26
+00:00:55,356 --> 00:00:55,776
+bonding.
+
+27
+00:00:56,100 --> 00:00:58,551
+Controlled heat and pressure soften and
+
+28
+00:00:58,551 --> 00:01:01,002
+bond the encapsulating layers around cells
+
+29
+00:01:01,002 --> 00:01:01,819
+and ribbons.
+
+30
+00:01:02,142 --> 00:01:04,581
+The cycle must ensure durable bonding
+
+31
+00:01:04,581 --> 00:01:07,426
+without moving or damaging the fragile cell
+
+32
+00:01:07,426 --> 00:01:07,833
+strings.
+
+33
+00:01:08,156 --> 00:01:10,238
+After lamination, excess encapsulant and
+
+34
+00:01:10,238 --> 00:01:13,153
+backsheet material can be trimmed from the
+
+35
+00:01:13,153 --> 00:01:13,569
+edges.
+
+36
+00:01:13,893 --> 00:01:16,575
+An aluminium frame is commonly fitted,
+
+37
+00:01:16,575 --> 00:01:18,810
+adding mechanical support and mounting
+
+38
+00:01:18,810 --> 00:01:19,257
+edges.
+
+39
+00:01:19,580 --> 00:01:21,719
+The junction box and electrical connections
+
+40
+00:01:21,719 --> 00:01:24,214
+are fitted and sealed at the rear.
+
+41
+00:01:24,537 --> 00:01:26,424
+Factories test electrical output,
+
+42
+00:01:26,424 --> 00:01:29,253
+insulation and visual quality. Some methods
+
+43
+00:01:29,253 --> 00:01:31,139
+reveal cracks in cells.
+
+44
+00:01:31,462 --> 00:01:33,716
+Some modern modules replace the polymer
+
+45
+00:01:33,716 --> 00:01:35,969
+backsheet with a second glass sheet,
+
+46
+00:01:35,969 --> 00:01:37,095
+changing the construction.
+
+47
+00:01:37,419 --> 00:01:40,173
+That is how a stack of fragile electrical
+
+48
+00:01:40,173 --> 00:01:42,239
+parts becomes a weather resistant module
+
+49
+00:01:42,239 --> 00:01:44,650
+ready to capture sunlight on your roof.

@@ -1,0 +1,187 @@
+1
+00:00:00,120 --> 00:00:02,747
+Your phone can buzz without its speaker
+
+2
+00:00:02,747 --> 00:00:04,623
+playing an alert. Something surprisingly
+
+3
+00:00:04,623 --> 00:00:06,875
+small is moving inside the case.
+
+4
+00:00:07,197 --> 00:00:09,899
+Some phones use an eccentric rotating mass
+
+5
+00:00:09,899 --> 00:00:12,600
+motor, often shortened to E R M.
+
+6
+00:00:12,922 --> 00:00:15,499
+This real vibration motor from an older
+
+7
+00:00:15,499 --> 00:00:18,076
+smartphone has a tiny metal weight attached
+
+8
+00:00:18,076 --> 00:00:18,812
+off centre.
+
+9
+00:00:19,134 --> 00:00:21,720
+A balanced spinning disc has its mass
+
+10
+00:00:21,720 --> 00:00:23,936
+distributed around the centre, so rotation
+
+11
+00:00:23,936 --> 00:00:24,675
+is smooth.
+
+12
+00:00:24,997 --> 00:00:27,875
+Put extra weight on one side. The rotating
+
+13
+00:00:27,875 --> 00:00:30,393
+mass causes a changing force on the
+
+14
+00:00:30,393 --> 00:00:30,753
+housing.
+
+15
+00:00:31,074 --> 00:00:33,742
+That repeated force moves the housing,
+
+16
+00:00:33,742 --> 00:00:35,965
+transferring vibration into the phone's
+
+17
+00:00:35,965 --> 00:00:36,409
+structure.
+
+18
+00:00:36,731 --> 00:00:39,480
+A coin motor works similarly, with the
+
+19
+00:00:39,480 --> 00:00:41,836
+unbalanced spinning mass hidden inside its
+
+20
+00:00:41,836 --> 00:00:42,621
+round enclosure.
+
+21
+00:00:42,943 --> 00:00:45,519
+Changing the rotating motor's speed changes
+
+22
+00:00:45,519 --> 00:00:48,095
+the rate and strength of vibration.
+
+23
+00:00:48,417 --> 00:00:50,760
+But spinning hardware takes time to
+
+24
+00:00:50,760 --> 00:00:53,104
+accelerate and slow down, making rapid
+
+25
+00:00:53,104 --> 00:00:54,666
+precise taps more challenging.
+
+26
+00:00:54,988 --> 00:00:57,738
+Many newer devices use a linear resonant
+
+27
+00:00:57,738 --> 00:01:00,488
+actuator, where a mass moves along one
+
+28
+00:01:00,488 --> 00:01:00,881
+axis.
+
+29
+00:01:01,203 --> 00:01:04,054
+Here is an opened Taptic Engine from an
+
+30
+00:01:04,054 --> 00:01:06,906
+iPhone six S, an example of linear haptics.
+
+31
+00:01:07,228 --> 00:01:09,804
+An electromagnetic force moves a magnetic
+
+32
+00:01:09,804 --> 00:01:12,809
+mass against springs, instead of rotating a
+
+33
+00:01:12,809 --> 00:01:13,239
+weight.
+
+34
+00:01:13,561 --> 00:01:16,400
+The mass and springs have a natural
+
+35
+00:01:16,400 --> 00:01:18,427
+resonant frequency, where motion is
+
+36
+00:01:18,427 --> 00:01:19,238
+particularly efficient.
+
+37
+00:01:19,560 --> 00:01:21,792
+Electronics control the actuator to create
+
+38
+00:01:21,792 --> 00:01:24,396
+timed bursts of movement, which you feel
+
+39
+00:01:24,396 --> 00:01:25,511
+through the case.
+
+40
+00:01:25,833 --> 00:01:28,182
+That makes a keyboard tap feel like a
+
+41
+00:01:28,182 --> 00:01:30,236
+little click, even without a moving key.
+
+42
+00:01:30,558 --> 00:01:33,390
+Not all vibration mechanisms are the same.
+
+43
+00:01:33,390 --> 00:01:36,222
+The technology depends on the phone and
+
+44
+00:01:36,222 --> 00:01:37,031
+intended sensation.
+
+45
+00:01:37,353 --> 00:01:39,785
+Ultimately a silent alert is controlled
+
+46
+00:01:39,785 --> 00:01:41,812
+mechanical movement, turning an electrical
+
+47
+00:01:41,812 --> 00:01:44,650
+signal into something your body can feel.

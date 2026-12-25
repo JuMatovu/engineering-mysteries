@@ -1,0 +1,212 @@
+1
+00:00:00,120 --> 00:00:02,214
+Curved blades inside
+an electric fan
+
+2
+00:00:02,214 --> 00:00:05,038
+look simple, yet they are
+often moulded together.
+
+3
+00:00:05,360 --> 00:00:08,263
+Engineers design impellers
+for useful airflow,
+
+4
+00:00:08,263 --> 00:00:10,728
+balancing noise,
+weight and durability.
+
+5
+00:00:11,050 --> 00:00:13,044
+An axial fan moves air along
+
+6
+00:00:13,044 --> 00:00:15,493
+its rotating axis,
+which is familiar
+
+7
+00:00:15,493 --> 00:00:17,202
+from household desk fans.
+
+8
+00:00:17,524 --> 00:00:20,225
+Centrifugal blowers use
+a different arrangement
+
+9
+00:00:20,225 --> 00:00:22,026
+of blades to
+move air outward
+
+10
+00:00:22,026 --> 00:00:23,476
+from the rotating wheel.
+
+11
+00:00:23,798 --> 00:00:26,157
+Many small fan wheels
+are manufactured
+
+12
+00:00:26,157 --> 00:00:28,883
+using injection moulding,
+which can reproduce
+
+13
+00:00:28,883 --> 00:00:31,032
+complicated blade
+shapes repeatedly.
+
+14
+00:00:31,355 --> 00:00:34,404
+Manufacturers choose an
+engineering plastic suitable
+
+15
+00:00:34,404 --> 00:00:36,679
+for the operating
+environment and the
+
+16
+00:00:36,679 --> 00:00:39,004
+mechanical requirements
+of the product.
+
+17
+00:00:39,327 --> 00:00:41,477
+The mould contains
+the exact negative
+
+18
+00:00:41,477 --> 00:00:43,188
+shape of the hub and blades,
+
+19
+00:00:43,188 --> 00:00:45,534
+including their carefully
+curved surfaces.
+
+20
+00:00:45,856 --> 00:00:48,682
+In production, processed
+molten plastic fills
+
+21
+00:00:48,682 --> 00:00:51,181
+the enclosed mould
+inside a specialised
+
+22
+00:00:51,181 --> 00:00:52,866
+injection moulding machine.
+
+23
+00:00:53,188 --> 00:00:55,030
+The material
+cools into a solid
+
+24
+00:00:55,030 --> 00:00:56,726
+form, and the mould opens to
+
+25
+00:00:56,726 --> 00:00:58,519
+release the
+finished fan wheel.
+
+26
+00:00:58,842 --> 00:01:01,091
+Because multiple
+blades grow from the
+
+27
+00:01:01,091 --> 00:01:03,239
+same hub, consistent
+shape and mass
+
+28
+00:01:03,239 --> 00:01:05,539
+distribution are
+particularly important.
+
+29
+00:01:05,862 --> 00:01:08,447
+Manufacturers inspect
+the formed parts to
+
+30
+00:01:08,447 --> 00:01:11,571
+identify visible defects,
+distortion and variations
+
+31
+00:01:11,571 --> 00:01:13,456
+that could affect
+performance.
+
+32
+00:01:13,778 --> 00:01:16,043
+The rotating wheel
+can also undergo
+
+33
+00:01:16,043 --> 00:01:18,415
+factory balance
+checks to help reduce
+
+34
+00:01:18,415 --> 00:01:20,517
+vibration during
+normal operation.
+
+35
+00:01:20,840 --> 00:01:23,270
+The approved component
+is integrated with
+
+36
+00:01:23,270 --> 00:01:24,536
+its motor and guard,
+
+37
+00:01:24,536 --> 00:01:26,814
+as part of the
+complete fan assembly.
+
+38
+00:01:27,137 --> 00:01:28,949
+Housings differ
+by equipment,
+
+39
+00:01:28,949 --> 00:01:31,347
+from electronics
+cooling to room fans.
+
+40
+00:01:31,670 --> 00:01:34,285
+Factory testing verifies
+the finished fan's
+
+41
+00:01:34,285 --> 00:01:37,581
+operation, including its
+airflow and noise performance.
+
+42
+00:01:37,904 --> 00:01:39,703
+Next time a fan
+spins quietly
+
+43
+00:01:39,703 --> 00:01:42,051
+beside you, remember
+the precision mould
+
+44
+00:01:42,051 --> 00:01:44,650
+and balanced wheel
+hidden behind its grille.

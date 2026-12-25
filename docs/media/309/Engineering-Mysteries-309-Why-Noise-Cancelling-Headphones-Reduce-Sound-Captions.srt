@@ -1,0 +1,195 @@
+1
+00:00:00,120 --> 00:00:02,312
+These headphones can quiet a steady hum.
+
+2
+00:00:02,312 --> 00:00:04,817
+But they do not simply plug your ears.
+
+3
+00:00:05,137 --> 00:00:08,248
+Cushions and ear cups physically block some
+
+4
+00:00:08,248 --> 00:00:10,470
+sound. Passive isolation works without
+
+5
+00:00:10,470 --> 00:00:10,915
+electronics.
+
+6
+00:00:11,235 --> 00:00:13,810
+Active noise cancellation adds microphones,
+
+7
+00:00:13,810 --> 00:00:16,901
+electronic processing and sound produced by
+
+8
+00:00:16,901 --> 00:00:17,932
+the headphones.
+
+9
+00:00:18,252 --> 00:00:20,802
+Microphones sample noise outside the cup.
+
+10
+00:00:20,802 --> 00:00:23,352
+Some designs measure sound inside, near
+
+11
+00:00:23,352 --> 00:00:24,202
+your ear.
+
+12
+00:00:24,522 --> 00:00:27,220
+A microphone converts changing air pressure
+
+13
+00:00:27,220 --> 00:00:29,918
+into an electrical signal that electronics
+
+14
+00:00:29,918 --> 00:00:30,817
+can analyse.
+
+15
+00:00:31,137 --> 00:00:33,135
+The processor estimates which incoming
+
+16
+00:00:33,135 --> 00:00:35,931
+noise will actually reach your ear through
+
+17
+00:00:35,931 --> 00:00:36,730
+the headphones.
+
+18
+00:00:37,050 --> 00:00:39,400
+It calculates an opposing pressure pattern,
+
+19
+00:00:39,400 --> 00:00:41,750
+timed to reduce noise reaching the
+
+20
+00:00:41,750 --> 00:00:42,142
+listener.
+
+21
+00:00:42,462 --> 00:00:44,717
+A small loudspeaker driver creates that
+
+22
+00:00:44,717 --> 00:00:47,347
+pattern by moving air, just like an
+
+23
+00:00:47,347 --> 00:00:48,099
+ordinary speaker.
+
+24
+00:00:48,419 --> 00:00:50,771
+Where both pressure patterns meet, their
+
+25
+00:00:50,771 --> 00:00:53,122
+positive and negative changes can partially
+
+26
+00:00:53,122 --> 00:00:54,298
+cancel each other.
+
+27
+00:00:54,619 --> 00:00:57,431
+The resulting pressure change is smaller.
+
+28
+00:00:57,431 --> 00:00:59,775
+Real headphones never achieve perfect
+
+29
+00:00:59,775 --> 00:01:00,244
+cancellation.
+
+30
+00:01:00,564 --> 00:01:03,157
+An inner microphone can measure what
+
+31
+00:01:03,157 --> 00:01:05,750
+remains, allowing the system to adjust
+
+32
+00:01:05,750 --> 00:01:06,182
+repeatedly.
+
+33
+00:01:06,503 --> 00:01:08,497
+Slower, predictable engine and ventilation
+
+34
+00:01:08,497 --> 00:01:11,688
+noise is often easier to reduce than a
+
+35
+00:01:11,688 --> 00:01:12,485
+sudden voice.
+
+36
+00:01:12,806 --> 00:01:15,528
+Rapid changes and short wavelengths make
+
+37
+00:01:15,528 --> 00:01:18,251
+accurate timing and cancellation much more
+
+38
+00:01:18,251 --> 00:01:18,704
+difficult.
+
+39
+00:01:19,025 --> 00:01:21,872
+Fit matters too. A gap around the cushion
+
+40
+00:01:21,872 --> 00:01:24,007
+changes the path of external sound.
+
+41
+00:01:24,327 --> 00:01:27,270
+Different modes change how much surrounding
+
+42
+00:01:27,270 --> 00:01:30,214
+sound is reduced. Active cancellation needs
+
+43
+00:01:30,214 --> 00:01:31,195
+electrical power.
+
+44
+00:01:31,515 --> 00:01:34,279
+Do not assume noise cancelling headphones
+
+45
+00:01:34,279 --> 00:01:37,043
+remove every warning sound, or provide
+
+46
+00:01:37,043 --> 00:01:38,425
+certified hearing protection.
+
+47
+00:01:38,745 --> 00:01:41,107
+The remarkable part is constant adjustment:
+
+48
+00:01:41,107 --> 00:01:44,256
+the electronics work even when no music is
+
+49
+00:01:44,256 --> 00:01:44,649
+playing.

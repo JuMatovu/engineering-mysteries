@@ -755,5 +755,35 @@
       294,
       295
     ]
+  },
+  {
+    "number": 34,
+    "repo": "engineering-mysteries-archive-34",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-34.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-34/releases/download/archive-v1/Engineering-Mysteries-Archive-34.zip",
+    "zip_sha256": "89070eddaecd16462d77db82c42ab0c811a53d60d3973ce350870c7788c053f9",
+    "zip_bytes": 396294209,
+    "source_bytes": 396213350,
+    "release_bytes": 785131900,
+    "files": 83,
+    "episodes": [
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311
+    ]
   }
 ]
