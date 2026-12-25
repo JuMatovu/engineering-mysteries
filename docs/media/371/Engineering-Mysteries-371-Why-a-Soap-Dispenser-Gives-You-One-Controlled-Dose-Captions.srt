@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,192
+Why does pressing your soap pump release a small amount instead of draining the whole container?
+
+2
+00:00:06,522 --> 00:00:12,323
+The bottle stores liquid. A mechanical pump draws soap into a smaller working chamber.
+
+3
+00:00:12,653 --> 00:00:18,216
+Inside many push pumps, a sliding piston varies the volume of a cylinder.
+
+4
+00:00:18,545 --> 00:00:22,456
+Seals, valves, a spring and passages make up the pump.
+
+5
+00:00:22,786 --> 00:00:28,082
+Imagine a full chamber, with an inlet from the bottle and an outlet to the spout.
+
+6
+00:00:28,411 --> 00:00:35,305
+When you press, the piston moves through its stroke and reduces the available volume inside the chamber.
+
+7
+00:00:35,635 --> 00:00:41,470
+Rising pressure closes the inlet valve, preventing liquid from returning to the bottle.
+
+8
+00:00:41,799 --> 00:00:47,403
+The outlet opens, allowing displaced soap to travel through the dispensing passage.
+
+9
+00:00:47,733 --> 00:00:55,777
+The chamber geometry and the distance the piston travels set the approximate amount delivered by each complete stroke.
+
+10
+00:00:56,107 --> 00:01:01,994
+Once you lift your finger, the pump's spring moves the piston back toward its starting position.
+
+11
+00:01:02,324 --> 00:01:08,648
+The chamber becomes larger again, reducing pressure within it compared with the reservoir below.
+
+12
+00:01:08,977 --> 00:01:15,177
+The outlet closes and the inlet valve opens, drawing fresh soap through the pump's inlet path.
+
+13
+00:01:15,506 --> 00:01:21,401
+Pump designs vary, but many share this repeated displacement and refill principle.
+
+14
+00:01:21,731 --> 00:01:29,191
+A newly fitted pump may need several presses before the liquid reaches its chamber and dispensing passage.
+
+15
+00:01:29,520 --> 00:01:37,661
+Those small components organize the direction of flow while the moving piston controls the amount of liquid displaced.
+
+16
+00:01:37,990 --> 00:01:44,650
+Every press of the dispenser converts your finger's movement into a controlled delivery of liquid.

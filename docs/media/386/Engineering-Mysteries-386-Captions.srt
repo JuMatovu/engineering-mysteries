@@ -1,0 +1,124 @@
+1
+00:00:00,120 --> 00:00:03,431
+It looks like a simple air bubble in liquid,
+
+2
+00:00:03,431 --> 00:00:07,109
+but a spirit level hides a carefully chosen curved surface.
+
+3
+00:00:07,441 --> 00:00:10,484
+The tool places a small sealed vial within
+
+4
+00:00:10,484 --> 00:00:13,907
+a frame whose flat edge provides a reference surface.
+
+5
+00:00:14,239 --> 00:00:17,290
+Inside the vial, a little air is left
+
+6
+00:00:17,290 --> 00:00:20,341
+above the liquid. The air bubble moves toward
+
+7
+00:00:20,341 --> 00:00:21,867
+the highest available point.
+
+8
+00:00:22,198 --> 00:00:24,786
+Although some vials look straight from outside,
+
+9
+00:00:24,786 --> 00:00:28,483
+the inner surface may be shaped like a shallow barrel.
+
+10
+00:00:28,815 --> 00:00:31,043
+When the reference edge is horizontal,
+
+11
+00:00:31,043 --> 00:00:35,126
+the curved upper surface has its highest point in the middle.
+
+12
+00:00:35,458 --> 00:00:38,150
+The bubble rests near two reference marks.
+
+13
+00:00:38,150 --> 00:00:41,227
+When it is centered, the corresponding measuring edge
+
+14
+00:00:41,227 --> 00:00:43,150
+is intended to be level.
+
+15
+00:00:43,481 --> 00:00:46,454
+Raise one end of the tool and the
+
+16
+00:00:46,454 --> 00:00:50,171
+highest available point inside the vial shifts toward that end.
+
+17
+00:00:50,503 --> 00:00:53,996
+The little bubble now slides toward the new
+
+18
+00:00:53,996 --> 00:00:58,799
+highest point. That visible motion tells the user about the inclination.
+
+19
+00:00:59,130 --> 00:01:02,833
+A perfectly straight cylindrical tube would not give
+
+20
+00:01:02,833 --> 00:01:07,462
+the same well defined central resting position when held horizontal.
+
+21
+00:01:07,794 --> 00:01:10,656
+A shallower internal curve can make a small
+
+22
+00:01:10,656 --> 00:01:14,235
+change in angle produce a larger movement of the bubble.
+
+23
+00:01:14,566 --> 00:01:17,656
+Accurate readings also depend on the measuring edge,
+
+24
+00:01:17,656 --> 00:01:21,132
+the vial’s alignment and the quality of the marks.
+
+25
+00:01:21,463 --> 00:01:24,928
+Other versions include circular bubble levels for checking
+
+26
+00:01:24,928 --> 00:01:27,959
+a surface in more than one direction.
+
+27
+00:01:28,291 --> 00:01:31,869
+Bright liquid and clearly visible reference marks make
+
+28
+00:01:31,869 --> 00:01:34,553
+this modest instrument easier to read.
+
+29
+00:01:34,885 --> 00:01:38,605
+The ingenious feature is the deliberately shaped interior:
+
+30
+00:01:38,605 --> 00:01:42,325
+gravity moves the bubble, while geometry turns that
+
+31
+00:01:42,325 --> 00:01:44,650
+motion into a useful reading.
+

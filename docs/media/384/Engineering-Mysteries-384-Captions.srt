@@ -1,0 +1,120 @@
+1
+00:00:00,120 --> 00:00:03,096
+Have you noticed the separate wheeled frames underneath
+
+2
+00:00:03,096 --> 00:00:05,700
+a railway carriage? They are called bogies.
+
+3
+00:00:06,025 --> 00:00:09,320
+Many railway carriages use two bogies underneath a
+
+4
+00:00:09,320 --> 00:00:13,851
+long body. Each bogie supports and guides part of the carriage.
+
+5
+00:00:14,176 --> 00:00:16,852
+A train must be able to follow curves,
+
+6
+00:00:16,852 --> 00:00:19,528
+even though its carriage bodies are much longer
+
+7
+00:00:19,528 --> 00:00:20,865
+than a single wheelset.
+
+8
+00:00:21,191 --> 00:00:23,976
+When the railway curves, the carriage body spans
+
+9
+00:00:23,976 --> 00:00:27,458
+the curve while its shorter bogies turn relative to it.
+
+10
+00:00:27,783 --> 00:00:30,978
+A common bogie carries two wheelsets within a
+
+11
+00:00:30,978 --> 00:00:35,371
+strong frame. Other designs may use a different number of axles.
+
+12
+00:00:35,696 --> 00:00:37,583
+The wheelsets follow the rails,
+
+13
+00:00:37,583 --> 00:00:40,601
+causing the connected bogie to change its orientation
+
+14
+00:00:40,601 --> 00:00:42,865
+as it travels through a bend.
+
+15
+00:00:43,190 --> 00:00:46,879
+The connection between the bogie and vehicle body
+
+16
+00:00:46,879 --> 00:00:50,107
+allows relative movement while transmitting supporting forces.
+
+17
+00:00:50,432 --> 00:00:53,709
+Springs and other suspension components between the wheelsets
+
+18
+00:00:53,709 --> 00:00:56,985
+and frame help absorb shocks from the track.
+
+19
+00:00:57,310 --> 00:01:01,100
+Another suspension stage often separates the bogie frame
+
+20
+00:01:01,100 --> 00:01:05,838
+from the vehicle body, helping passengers experience a smoother ride.
+
+21
+00:01:06,163 --> 00:01:08,248
+Some bogies carry traction motors,
+
+22
+00:01:08,248 --> 00:01:12,417
+while others simply carry the carriage and its braking equipment.
+
+23
+00:01:12,742 --> 00:01:16,843
+Certain articulated trains share a bogie between adjacent
+
+24
+00:01:16,843 --> 00:01:21,968
+vehicles rather than providing two separate bogies beneath every body.
+
+25
+00:01:22,294 --> 00:01:25,237
+Look at this train rounding a railway curve.
+
+26
+00:01:25,237 --> 00:01:29,283
+The carriages follow a path their wheels must remain guided along.
+
+27
+00:01:29,609 --> 00:01:32,223
+These compact frames carry large loads,
+
+28
+00:01:32,223 --> 00:01:37,015
+follow the rails and allow controlled relative movements below the body.
+
+29
+00:01:37,341 --> 00:01:40,418
+The important trick is not making a whole
+
+30
+00:01:40,418 --> 00:01:44,650
+carriage bend. It is supporting that carriage on separate shorter frames.
+

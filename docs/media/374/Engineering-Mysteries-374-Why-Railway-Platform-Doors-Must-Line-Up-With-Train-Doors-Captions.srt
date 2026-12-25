@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,191
+Why do passengers at some stations pass through two sets of doors to board a train?
+
+2
+00:00:05,515 --> 00:00:11,339
+Platform screen doors create a physical barrier, restricting unintended access to the tracks.
+
+3
+00:00:11,663 --> 00:00:17,412
+Stations use full height partitions or shorter gates according to their design requirements.
+
+4
+00:00:17,736 --> 00:00:22,588
+These barriers have fixed openings that must align with train passenger doors.
+
+5
+00:00:22,912 --> 00:00:27,773
+The train stops in the correct position to align openings for passenger movement.
+
+6
+00:00:28,097 --> 00:00:35,229
+Automatic train operation assists precise positioning; manual operation also requires consistent stopping.
+
+7
+00:00:35,553 --> 00:00:42,016
+While the train approaches, barriers remain closed until the train has stopped, separating people from the tracks.
+
+8
+00:00:42,341 --> 00:00:52,013
+A control system coordinates train and platform doors so appropriate openings operate together, rather than independent openings along the platform.
+
+9
+00:00:52,338 --> 00:00:57,672
+With the train positioned and both doors open, passengers can cross into the carriage.
+
+10
+00:00:57,997 --> 00:01:02,997
+The barrier extends along the platform with openings suited to the railway vehicles.
+
+11
+00:01:03,321 --> 00:01:09,349
+The systems coordinate closing too, so the platform returns to its protected configuration.
+
+12
+00:01:09,673 --> 00:01:15,569
+Watch this real train leaving a Japanese station while the platform edge gates remain as a barrier.
+
+13
+00:01:15,893 --> 00:01:22,347
+Full height screen doors can also reduce the exchange of conditioned station air with the railway tunnel.
+
+14
+00:01:22,671 --> 00:01:31,543
+Different railways implement the principle with varied gate heights and positioning arrangements, adapted to their own stations and rolling stock.
+
+15
+00:01:31,867 --> 00:01:37,796
+The engineering challenge is making an independent station barrier and a moving train act together.
+
+16
+00:01:38,120 --> 00:01:44,649
+Those extra doors reveal how infrastructure, vehicle design and operational control work together.

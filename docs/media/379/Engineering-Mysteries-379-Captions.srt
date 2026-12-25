@@ -1,0 +1,175 @@
+1
+00:00:00,040 --> 00:00:02,707
+An electric train slows down
+at a station.
+
+2
+00:00:02,707 --> 00:00:05,757
+Part of its motion can
+become electricity again.
+
+3
+00:00:05,901 --> 00:00:08,612
+A moving metro train
+carries kinetic energy,
+
+4
+00:00:08,612 --> 00:00:12,623
+much of which would be
+wasted as heat with friction
+braking alone.
+
+5
+00:00:12,775 --> 00:00:16,162
+During acceleration,
+electricity powers the
+traction motors,
+
+6
+00:00:16,162 --> 00:00:19,457
+which turn the wheels and
+increase the speed of the
+train.
+
+7
+00:00:19,608 --> 00:00:23,001
+During regenerative
+braking, the motor acts as a
+
+8
+00:00:23,001 --> 00:00:27,023
+generator. This actual
+subway motor is from
+Kyoto, Japan.
+
+9
+00:00:27,168 --> 00:00:30,325
+As the train loses speed,
+some of its motion energy
+
+10
+00:00:30,325 --> 00:00:34,390
+is converted into electrical
+energy instead of becoming
+only heat.
+
+11
+00:00:34,534 --> 00:00:37,592
+If the electrical system can
+accept that energy,
+
+12
+00:00:37,592 --> 00:00:40,692
+regenerated electricity can
+return to the traction
+
+13
+00:00:40,692 --> 00:00:42,990
+supply rather than being
+discarded.
+
+14
+00:00:43,126 --> 00:00:46,547
+An accelerating train
+elsewhere on a compatible
+electrical
+
+15
+00:00:46,547 --> 00:00:49,990
+network may be able to use
+some of that electrical
+energy.
+
+16
+00:00:50,135 --> 00:00:53,475
+Some transit systems store
+regenerated energy near
+
+17
+00:00:53,475 --> 00:00:56,479
+the track. This is a flywheel
+storage diagram,
+
+18
+00:00:56,479 --> 00:00:58,757
+not the Los Angeles
+installation.
+
+19
+00:00:58,899 --> 00:01:02,312
+Los Angeles Metro tested a
+wayside flywheel storage
+
+20
+00:01:02,312 --> 00:01:05,581
+system designed to capture
+energy as trains slowed
+
+21
+00:01:05,581 --> 00:01:07,023
+down near a station.
+
+22
+00:01:07,173 --> 00:01:10,780
+This US Department of
+Energy photo shows a
+flywheel
+
+23
+00:01:10,780 --> 00:01:14,239
+generator rotor, not the Los
+Angeles installation.
+
+24
+00:01:14,239 --> 00:01:16,573
+Rotational motion stores
+energy.
+
+25
+00:01:16,723 --> 00:01:19,973
+Electrical losses and
+network acceptance mean
+that
+
+26
+00:01:19,973 --> 00:01:23,240
+regeneration cannot
+recover all the motion
+energy.
+
+27
+00:01:23,389 --> 00:01:27,037
+Railways still use other
+braking systems as
+necessary.
+
+28
+00:01:27,037 --> 00:01:30,507
+Regenerative braking is one
+part of a wider system.
+
+29
+00:01:30,656 --> 00:01:33,900
+Metro trains repeatedly
+stop and accelerate,
+creating
+
+30
+00:01:33,900 --> 00:01:36,771
+many opportunities to
+recover some of the energy
+
+31
+00:01:36,771 --> 00:01:37,990
+used to move them.
+
+32
+00:01:38,131 --> 00:01:40,954
+This clever system turns
+some of the motion that
+
+33
+00:01:40,954 --> 00:01:44,940
+was needed to accelerate
+the train into useful
+electricity again.

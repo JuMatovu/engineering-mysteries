@@ -1,0 +1,27 @@
+Notice the little box above some heavy doors. It lets the door close by itself without slamming.
+
+The arm links a moving door to the closer, transmitting motion into its housing.
+
+Opening the door stores energy in a spring inside a typical closer.
+
+The spring provides the force that swings the door back toward the frame.
+
+This commercial closer is photographed with its decorative cover removed, exposing the metal housing.
+
+In a hydraulic closer, motion also moves a piston through oil inside the housing, forcing fluid through restricted passages.
+
+Fluid cannot move freely through those passages, so its resistance slows the closing motion driven by the spring.
+
+The door can close without a powered motor because the spring provides the energy stored when somebody opened it.
+
+The main closing phase moves the door through most of its swing, at a controlled speed instead of a sudden slam.
+
+Many hydraulic closers have a separate final closing phase designed to bring the door fully shut and engage the latch.
+
+Automatic closers return doors to their closed position, important for functions including compartmentation by suitable fire doors.
+
+Closers come in different forms, but hydraulic versions control the door motion rather than simply forcing it closed.
+
+The spring supplies the closing force, while the controlled movement of oil limits how quickly that force can move the door.
+
+The next time a heavy door shuts smoothly behind you, a small mechanical and hydraulic system may be doing the work.

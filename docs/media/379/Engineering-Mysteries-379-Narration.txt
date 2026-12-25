@@ -1,0 +1,27 @@
+An electric train slows down at a station. Part of its motion can become electricity again.
+
+A moving metro train carries kinetic energy, much of which would be wasted as heat with friction braking alone.
+
+During acceleration, electricity powers the traction motors, which turn the wheels and increase the speed of the train.
+
+During regenerative braking, the motor acts as a generator. This actual subway motor is from Kyoto, Japan.
+
+As the train loses speed, some of its motion energy is converted into electrical energy instead of becoming only heat.
+
+If the electrical system can accept that energy, regenerated electricity can return to the traction supply rather than being discarded.
+
+An accelerating train elsewhere on a compatible electrical network may be able to use some of that electrical energy.
+
+Some transit systems store regenerated energy near the track. This is a flywheel storage diagram, not the Los Angeles installation.
+
+Los Angeles Metro tested a wayside flywheel storage system designed to capture energy as trains slowed down near a station.
+
+This US Department of Energy photo shows a flywheel generator rotor, not the Los Angeles installation. Rotational motion stores energy.
+
+Electrical losses and network acceptance mean that regeneration cannot recover all the motion energy.
+
+Railways still use other braking systems as necessary. Regenerative braking is one part of a wider system.
+
+Metro trains repeatedly stop and accelerate, creating many opportunities to recover some of the energy used to move them.
+
+This clever system turns some of the motion that was needed to accelerate the train into useful electricity again.
