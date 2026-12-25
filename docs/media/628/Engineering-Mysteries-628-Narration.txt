@@ -1,0 +1,27 @@
+This ordinary looking red tank has a surprising job. It gives water somewhere to expand as a heating system warms.
+
+In a heating system's usual temperature range, water expands when warmed. The volume of the same water increases.
+
+Heating equipment warms water repeatedly. As water heats and cools, its volume changes while circulating in a closed system.
+
+Liquid water is difficult to compress. A completely rigid water filled space cannot easily accommodate increased volume.
+
+Gas is much easier to compress than liquid water, providing an ingenious way to add flexibility.
+
+Expansion vessels accommodate changing water volume, using the difference between liquid and gas behavior.
+
+Many modern expansion vessels contain a flexible diaphragm or bladder separating water from a compressible gas cushion.
+
+This related pressure vessel illustrates a flexible membrane, which helps keep water and gas in separate spaces.
+
+As water volume increases, water can occupy more space inside the vessel, compressing the gas cushion.
+
+When water cools and takes up less space, the compressed gas can expand, allowing water to return.
+
+This can repeat as the system warms and cools, accommodating normal changes without requiring water to be discarded.
+
+Expansion vessels address normal changes in water volume. They do not replace other safety equipment in heating systems.
+
+A small amount of compressible gas can accommodate volume changes in a nearly incompressible liquid.
+
+Next time you see a heating expansion vessel, remember its unusual task: giving expanding water flexible space.

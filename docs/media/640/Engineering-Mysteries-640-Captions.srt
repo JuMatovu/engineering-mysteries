@@ -1,0 +1,188 @@
+1
+00:00:00,120 --> 00:00:04,029
+Imagine shopping
+without walking down
+every aisle. Automated
+
+2
+00:00:04,029 --> 00:00:07,449
+warehouses can bring
+products directly to
+workers.
+
+3
+00:00:07,771 --> 00:00:10,722
+In conventional picking,
+workers may travel
+through storage
+
+4
+00:00:10,722 --> 00:00:13,674
+areas to find goods for
+an order. When
+
+5
+00:00:13,674 --> 00:00:16,625
+products are spread out,
+that movement takes
+time.
+
+6
+00:00:16,948 --> 00:00:20,104
+Goods to person picking
+reverses that movement.
+Products
+
+7
+00:00:20,104 --> 00:00:23,260
+travel to a workstation
+rather than workers
+finding
+
+8
+00:00:23,260 --> 00:00:24,049
+each one.
+
+9
+00:00:24,372 --> 00:00:27,950
+This real system
+illustrates how boxes can
+be
+
+10
+00:00:27,950 --> 00:00:31,529
+stored until their
+products are needed.
+Storage locations
+
+11
+00:00:31,529 --> 00:00:34,661
+hold inventory rather
+than complete customer
+orders.
+
+12
+00:00:34,983 --> 00:00:39,175
+Some systems use
+shuttles to transport
+containers. Others
+
+13
+00:00:39,175 --> 00:00:41,795
+use different automated
+retrieval technologies.
+
+14
+00:00:42,117 --> 00:00:45,170
+Automated transport
+equipment brings the
+relevant goods to
+
+15
+00:00:45,170 --> 00:00:47,460
+a picking area for an
+order.
+
+16
+00:00:47,782 --> 00:00:50,839
+At a goods to operator
+station, the worker
+
+17
+00:00:50,839 --> 00:00:53,896
+selects items from
+delivered inventory. A
+station can
+
+18
+00:00:53,896 --> 00:00:56,952
+handle different
+products as they arrive
+in turn.
+
+19
+00:00:57,275 --> 00:01:00,331
+Products from different
+containers may be
+combined into
+
+20
+00:01:00,331 --> 00:01:02,624
+an order, ready for later
+fulfilment.
+
+21
+00:01:02,946 --> 00:01:06,388
+Unneeded products
+remain in inventory and
+may return
+
+22
+00:01:06,388 --> 00:01:07,249
+to storage.
+
+23
+00:01:07,571 --> 00:01:10,949
+Bringing products to
+workers can reduce
+repeated walking,
+
+24
+00:01:10,949 --> 00:01:13,905
+allowing a workstation to
+focus on picking.
+
+25
+00:01:14,227 --> 00:01:17,671
+Retrieval equipment
+connects storage and
+picking. Warehouse
+designs
+
+26
+00:01:17,671 --> 00:01:21,116
+differ, depending on the
+types of products, order
+
+27
+00:01:21,116 --> 00:01:23,268
+demand and the space
+available.
+
+28
+00:01:23,591 --> 00:01:27,613
+Goods to person picking
+illustrates automation
+alongside human
+
+29
+00:01:27,613 --> 00:01:30,629
+workers, rather than
+replacing every task.
+
+30
+00:01:30,951 --> 00:01:35,050
+Combined goods
+continue to later
+fulfilment stages,
+including
+
+31
+00:01:35,050 --> 00:01:36,587
+packing and dispatch.
+
+32
+00:01:36,909 --> 00:01:39,724
+So instead of sending
+every worker to the
+
+33
+00:01:39,724 --> 00:01:42,539
+products, engineering
+can send the products to
+the
+
+34
+00:01:42,539 --> 00:01:44,650
+workers, changing how
+orders are assembled.

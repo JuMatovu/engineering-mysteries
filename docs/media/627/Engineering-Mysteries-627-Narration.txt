@@ -1,0 +1,27 @@
+Imagine one room needs cooling while another needs heating. Some buildings can reuse the unwanted heat instead of discarding it.
+
+People, equipment and sunlight warm spaces differently. Separate rooms within a building may need opposite things.
+
+This related ground source heat pump uses electricity to move thermal energy between different places.
+
+Instead of directly generating all the heat, a heat pump transfers energy from one place to another.
+
+A water loop heat pump system uses water as a shared medium for exchanging heat between building zones.
+
+Water to air heat pumps can exchange energy between a water circuit and room air, as this related example illustrates.
+
+When a zone requires cooling, its heat pump can transfer heat from that space into the shared water circuit.
+
+Meanwhile another heat pump may draw energy from the water circuit and use it to warm a different space.
+
+When cooling and heating needs occur together, the shared circuit can enable some thermal energy to be reused.
+
+This actual heat exchanger belongs to a related water source system. Such equipment can connect separate thermal circuits.
+
+Heated and cooled spaces may have different energy demands. The shared loop can require additional heat management.
+
+A larger system can add heat when there is too little, or remove heat when there is excess.
+
+Heat pumps and water circulation still consume electricity. Performance depends on equipment and the demands of the building.
+
+The unusual idea is treating unwanted heat as a useful resource. One room's cooling can help warm another.

@@ -1,0 +1,27 @@
+Two boxes of produce may look identical, but their histories can differ. Why do warehouses need more than a product name?
+
+A product description identifies the type of food. It does not necessarily distinguish one group from another.
+
+Traceability lots identify food groups associated with a particular stage of production or handling. Each has its own identity in records.
+
+These are real food pallets in a distribution warehouse. Similar products may pass through a facility over time.
+
+A traceability lot code identifies a lot within the records of the organization assigning it. This example is fictional.
+
+These two fictional lots contain the same produce. Distinct identifiers help keep their histories separate.
+
+Traceability connects lot information to records from supply chain activities, including relevant packing, shipping and receiving events.
+
+A best before date, like this real package marking, has a different purpose. It is not necessarily a lot identifier.
+
+When food is transformed, relevant records may link the resulting lot with information about incoming foods.
+
+If an investigation concerns a particular lot, traceability can help investigators understand where the associated food was distributed.
+
+Records can also support tracing backwards, helping investigators understand the earlier history of food.
+
+The physical products may be similar. Traceability depends on the information linking those products to their histories.
+
+Accurate records help investigators identify potentially affected food more efficiently. The precise recall scope depends on the evidence.
+
+A batch identifier belongs to a larger information network. It gives the movement of food a traceable history.

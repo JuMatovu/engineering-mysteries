@@ -1,0 +1,26 @@
+ENGINEERING MYSTERIES EPISODE 628 — Why a Heating System Needs a Hidden Cushion of Air
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Expansion tank.jpg — Jahoe — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Expansion_tank.jpg
+Heating expansion vessel
+
+Central heating unit.jpg — Luca — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Central_heating_unit.jpg
+Related hot-water heating boiler
+
+Expansiontank.jpg — Sonett72 — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Expansiontank.jpg
+Expansion tank
+
+DepyMemb.jpg — Gemmaburt — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:DepyMemb.jpg
+Related type of diaphragm pressure vessel
+
+FACT SOURCES
+Caleffi: Basic hydronic circuit: https://www.caleffi.com/en-us/blog/4-basic-hydronic-circuit
+Caleffi: Basic concepts detailing: https://www.caleffi.com/en-us/blog/2-basic-concepts-detailing
+Watts: Hydronic expansion tanks: https://www.watts.com/products/plumbing-flow-control-solutions/hydronic-steam-heating/expansion-tanks/etx
+CIBSE Journal: Expansion vessel design concepts: https://www.cibsejournal.com/technical/beware-double-standards-pressurisation-design-and-expansion-vessel-sizing/

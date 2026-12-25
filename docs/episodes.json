@@ -43276,5 +43276,1929 @@
     "sha256": "72b45245beb5cd10bf952b2aae70cb96ab8fe7953d7c2ca7c39bec7fe520f602",
     "bytes": 19138558,
     "thumbnail": "media/624/Engineering-Mysteries-624-Thumbnail.jpg"
+  },
+  {
+    "number": 625,
+    "title": "Why Some Buildings Deliver Hot Water Almost Immediately",
+    "description": "Why Some Buildings Deliver Hot Water Almost Immediately — discover hidden building engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13802719,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-625-Captions.srt",
+        "role": "captions",
+        "size": 2523,
+        "sha256": "4f1ed2c83bbf6e0c503283b8ceebbe37231f0b1b647e745093891f82a454bd62",
+        "episode": 625,
+        "zip_path": "625/Engineering-Mysteries-625-Captions.srt",
+        "url": "media/625/Engineering-Mysteries-625-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-625-Credits.txt",
+        "role": "credits",
+        "size": 1871,
+        "sha256": "75b6fd481be64d8986d387d6d22c80920a9ba75dfce6cc78b0b0090dd8a0211f",
+        "episode": 625,
+        "zip_path": "625/Engineering-Mysteries-625-Credits.txt",
+        "url": "media/625/Engineering-Mysteries-625-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-625-Narration.txt",
+        "role": "narration",
+        "size": 1560,
+        "sha256": "37a99381900aae010f27f5806757128da6a7c0986928b886e85bc13ac85bf473",
+        "episode": 625,
+        "zip_path": "625/Engineering-Mysteries-625-Narration.txt",
+        "url": "media/625/Engineering-Mysteries-625-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-625-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 424262,
+        "sha256": "6139a12d9f45d5db9464c53fe70259d57a1fce4283592857bc59203e50313e8a",
+        "episode": 625,
+        "zip_path": "625/Engineering-Mysteries-625-Thumbnail.jpg",
+        "url": "media/625/Engineering-Mysteries-625-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-625-Why-Buildings-Recirculate-Hot-Water.mp4",
+        "role": "video",
+        "size": 13370776,
+        "sha256": "280bae5de977ba5752b08cf08975de22667023b4011dbca5287e5bae51c29fa8",
+        "episode": 625,
+        "zip_path": "625/Engineering-Mysteries-625-Why-Buildings-Recirculate-Hot-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-625-Why-Buildings-Recirculate-Hot-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-625-YouTube.txt",
+        "role": "youtube",
+        "size": 1727,
+        "sha256": "7993e5ca2618b067055c2497624ac24658f3a9c95db6ae901e0cf3aad70ba31e",
+        "episode": 625,
+        "zip_path": "625/Engineering-Mysteries-625-YouTube.txt",
+        "url": "media/625/Engineering-Mysteries-625-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-625-Why-Buildings-Recirculate-Hot-Water.mp4",
+    "sha256": "280bae5de977ba5752b08cf08975de22667023b4011dbca5287e5bae51c29fa8",
+    "bytes": 13370776,
+    "thumbnail": "media/625/Engineering-Mysteries-625-Thumbnail.jpg"
+  },
+  {
+    "number": 626,
+    "title": "How a Hidden Water Loop Can Turn an Entire Floor Into a Heater",
+    "description": "How a Hidden Water Loop Can Turn an Entire Floor Into a Heater — discover hidden building engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16480341,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-626-Captions.srt",
+        "role": "captions",
+        "size": 2604,
+        "sha256": "4c2f15ca3bff2af5d397d9fa25d88f1e9a120ba42f422d171d6d2796c7209e0e",
+        "episode": 626,
+        "zip_path": "626/Engineering-Mysteries-626-Captions.srt",
+        "url": "media/626/Engineering-Mysteries-626-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-626-Credits.txt",
+        "role": "credits",
+        "size": 1943,
+        "sha256": "79733e4f25e4ef0fc256ffa2c43a25451e7d8e705d766e8982371d105c5694d2",
+        "episode": 626,
+        "zip_path": "626/Engineering-Mysteries-626-Credits.txt",
+        "url": "media/626/Engineering-Mysteries-626-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-626-How-Water-Heats-an-Entire-Floor.mp4",
+        "role": "video",
+        "size": 16023167,
+        "sha256": "3c2a6e587a5036b941483c7224f065e0b0d527a4748939adfd374c819bc6b446",
+        "episode": 626,
+        "zip_path": "626/Engineering-Mysteries-626-How-Water-Heats-an-Entire-Floor.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-626-How-Water-Heats-an-Entire-Floor.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-626-Narration.txt",
+        "role": "narration",
+        "size": 1607,
+        "sha256": "f5e6008e7b7592803a2eb4a6ef7c2e7bac0d6f603e9e5aa3def8817c393b06ca",
+        "episode": 626,
+        "zip_path": "626/Engineering-Mysteries-626-Narration.txt",
+        "url": "media/626/Engineering-Mysteries-626-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-626-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 449214,
+        "sha256": "f3459fcf55e3055a9fdf3341ebe557470b4c1ba25cbb3b8bc6e394232c7651aa",
+        "episode": 626,
+        "zip_path": "626/Engineering-Mysteries-626-Thumbnail.jpg",
+        "url": "media/626/Engineering-Mysteries-626-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-626-YouTube.txt",
+        "role": "youtube",
+        "size": 1806,
+        "sha256": "9da3a78256a2b0fb2bb496dedd065f3e36e7f1a5f4b99010aad2dcf32bb729be",
+        "episode": 626,
+        "zip_path": "626/Engineering-Mysteries-626-YouTube.txt",
+        "url": "media/626/Engineering-Mysteries-626-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-626-How-Water-Heats-an-Entire-Floor.mp4",
+    "sha256": "3c2a6e587a5036b941483c7224f065e0b0d527a4748939adfd374c819bc6b446",
+    "bytes": 16023167,
+    "thumbnail": "media/626/Engineering-Mysteries-626-Thumbnail.jpg"
+  },
+  {
+    "number": 627,
+    "title": "How One Room Can Share Its Unwanted Heat With Another",
+    "description": "How One Room Can Share Its Unwanted Heat With Another — discover hidden building engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12569663,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-627-Captions.srt",
+        "role": "captions",
+        "size": 2536,
+        "sha256": "95b7c2e6535fc9c831d3977b433b5a630e68f97c6b84e4c7e462fb0cda72c507",
+        "episode": 627,
+        "zip_path": "627/Engineering-Mysteries-627-Captions.srt",
+        "url": "media/627/Engineering-Mysteries-627-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-627-Credits.txt",
+        "role": "credits",
+        "size": 1986,
+        "sha256": "5721de2b939af3355baa09bccb118983743e39debce19903cf421fc905c65c49",
+        "episode": 627,
+        "zip_path": "627/Engineering-Mysteries-627-Credits.txt",
+        "url": "media/627/Engineering-Mysteries-627-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-627-How-Rooms-Share-Unwanted-Heat.mp4",
+        "role": "video",
+        "size": 12190509,
+        "sha256": "7a845c039c15dc0e8df40649c8d359882d310bdf5cc8723c79b5be34eb9f0427",
+        "episode": 627,
+        "zip_path": "627/Engineering-Mysteries-627-How-Rooms-Share-Unwanted-Heat.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-627-How-Rooms-Share-Unwanted-Heat.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-627-Narration.txt",
+        "role": "narration",
+        "size": 1573,
+        "sha256": "7f42cbeebef69c2354e1b273173baf93f7d22699524db591dc1bad60764be208",
+        "episode": 627,
+        "zip_path": "627/Engineering-Mysteries-627-Narration.txt",
+        "url": "media/627/Engineering-Mysteries-627-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-627-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 371219,
+        "sha256": "36550d7219de0ba4ad7c4312fb3a087f1af97c1477eebd53e304106058c38eb5",
+        "episode": 627,
+        "zip_path": "627/Engineering-Mysteries-627-Thumbnail.jpg",
+        "url": "media/627/Engineering-Mysteries-627-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-627-YouTube.txt",
+        "role": "youtube",
+        "size": 1840,
+        "sha256": "f2ec6e25831669f664a0daee594f33348d6d6951d1d6d2a3b0f8f6a311fdb3c4",
+        "episode": 627,
+        "zip_path": "627/Engineering-Mysteries-627-YouTube.txt",
+        "url": "media/627/Engineering-Mysteries-627-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-627-How-Rooms-Share-Unwanted-Heat.mp4",
+    "sha256": "7a845c039c15dc0e8df40649c8d359882d310bdf5cc8723c79b5be34eb9f0427",
+    "bytes": 12190509,
+    "thumbnail": "media/627/Engineering-Mysteries-627-Thumbnail.jpg"
+  },
+  {
+    "number": 628,
+    "title": "Why a Heating System Needs a Hidden Cushion of Air",
+    "description": "Why a Heating System Needs a Hidden Cushion of Air — discover hidden building engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11314093,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-628-Captions.srt",
+        "role": "captions",
+        "size": 2541,
+        "sha256": "7c1b9855c578433a0ebb06215369273093538ccb1a21394b6f0d427e10ae577c",
+        "episode": 628,
+        "zip_path": "628/Engineering-Mysteries-628-Captions.srt",
+        "url": "media/628/Engineering-Mysteries-628-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-628-Credits.txt",
+        "role": "credits",
+        "size": 1764,
+        "sha256": "da90a6d1943e782cd0f749d09e8c8b524be1f226675997d3c04b4cc7ef1b900f",
+        "episode": 628,
+        "zip_path": "628/Engineering-Mysteries-628-Credits.txt",
+        "url": "media/628/Engineering-Mysteries-628-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-628-Narration.txt",
+        "role": "narration",
+        "size": 1578,
+        "sha256": "651a5ff3c276e2e301f6ec788170beb7e4fd10e992d633ef9715528d4224bf59",
+        "episode": 628,
+        "zip_path": "628/Engineering-Mysteries-628-Narration.txt",
+        "url": "media/628/Engineering-Mysteries-628-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-628-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 227263,
+        "sha256": "762ce1dc6bc016c02934bfe17f64d7e1fcf5e2a5debfc84ed5d17c72cb722892",
+        "episode": 628,
+        "zip_path": "628/Engineering-Mysteries-628-Thumbnail.jpg",
+        "url": "media/628/Engineering-Mysteries-628-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-628-Why-Heating-Systems-Need-Expansion-Vessels.mp4",
+        "role": "video",
+        "size": 11079332,
+        "sha256": "ebb469ea7919245bc02a831c8554d23a18e58f195808a03f9332ccb69531c5d5",
+        "episode": 628,
+        "zip_path": "628/Engineering-Mysteries-628-Why-Heating-Systems-Need-Expansion-Vessels.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-628-Why-Heating-Systems-Need-Expansion-Vessels.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-628-YouTube.txt",
+        "role": "youtube",
+        "size": 1615,
+        "sha256": "a9e8db894247faf8332bd4bd5b7031ffb45fd00fece49574dd2f6fee2a2fac57",
+        "episode": 628,
+        "zip_path": "628/Engineering-Mysteries-628-YouTube.txt",
+        "url": "media/628/Engineering-Mysteries-628-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-628-Why-Heating-Systems-Need-Expansion-Vessels.mp4",
+    "sha256": "ebb469ea7919245bc02a831c8554d23a18e58f195808a03f9332ccb69531c5d5",
+    "bytes": 11079332,
+    "thumbnail": "media/628/Engineering-Mysteries-628-Thumbnail.jpg"
+  },
+  {
+    "number": 629,
+    "title": "What a Thermostatic Radiator Valve Does",
+    "description": "This radiator knob can respond to room temperature without needing batteries. It is called a mechanical thermostatic radiator valve. A mechanical thermostatic radiator valve is a tiny example of automatic control, using ordinary thermal expansion to help maintain comfort.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11981497,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-629-Captions.srt",
+        "role": "captions",
+        "size": 2819,
+        "sha256": "3578b006b4455fb00590c662375a43bd5b109c40b0182e33f3479d9baaad5ca8",
+        "episode": 629,
+        "zip_path": "629/Engineering-Mysteries-629-Captions.srt",
+        "url": "media/629/Engineering-Mysteries-629-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-629-Credits.txt",
+        "role": "credits",
+        "size": 1551,
+        "sha256": "5826e2d835844160ac5c2da105aa9c0a18bc9b05af463c39c3b059d0cf9b1730",
+        "episode": 629,
+        "zip_path": "629/Engineering-Mysteries-629-Credits.txt",
+        "url": "media/629/Engineering-Mysteries-629-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-629-Narration.txt",
+        "role": "narration",
+        "size": 1617,
+        "sha256": "af7307925e9a318c446d2a8f7c2143313417459a084d274c446b6de756df2974",
+        "episode": 629,
+        "zip_path": "629/Engineering-Mysteries-629-Narration.txt",
+        "url": "media/629/Engineering-Mysteries-629-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-629-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 338926,
+        "sha256": "0dc884de85c9bfc9afa0b76024ad859312924ddcbb0df69911fe18818aa9edd4",
+        "episode": 629,
+        "zip_path": "629/Engineering-Mysteries-629-Thumbnail.jpg",
+        "url": "media/629/Engineering-Mysteries-629-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-629-What-a-Thermostatic-Radiator-Valve-Does.mp4",
+        "role": "video",
+        "size": 11634663,
+        "sha256": "1add21c5f80b426f0b84c228d3e5edae445d8b7e3d5eee9a7bc417b16459ecee",
+        "episode": 629,
+        "zip_path": "629/Engineering-Mysteries-629-What-a-Thermostatic-Radiator-Valve-Does.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-629-What-a-Thermostatic-Radiator-Valve-Does.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-629-YouTube.txt",
+        "role": "youtube",
+        "size": 1921,
+        "sha256": "e1314c073e29e06c23b47e9ee83db8605c69fa6a4a77193fee1960063b6543a4",
+        "episode": 629,
+        "zip_path": "629/Engineering-Mysteries-629-YouTube.txt",
+        "url": "media/629/Engineering-Mysteries-629-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-629-What-a-Thermostatic-Radiator-Valve-Does.mp4",
+    "sha256": "1add21c5f80b426f0b84c228d3e5edae445d8b7e3d5eee9a7bc417b16459ecee",
+    "bytes": 11634663,
+    "thumbnail": "media/629/Engineering-Mysteries-629-Thumbnail.jpg"
+  },
+  {
+    "number": 630,
+    "title": "Why Some Roofs Are White",
+    "description": "This white roof in Paris is more than decoration. Its bright surface can help the building stay cooler. So an unusually bright roof may be doing useful work through the simple physics of reflecting sunlight.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12826872,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-630-Captions.srt",
+        "role": "captions",
+        "size": 2748,
+        "sha256": "56cea55b6567e80da86e490a8fb1d85a569559fb6463634de8ed6dbbae49b3c4",
+        "episode": 630,
+        "zip_path": "630/Engineering-Mysteries-630-Captions.srt",
+        "url": "media/630/Engineering-Mysteries-630-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-630-Credits.txt",
+        "role": "credits",
+        "size": 1467,
+        "sha256": "34ed80efa4b3dbcdcfcaaa18ea18512de9806e98dc6d91aab5e4bf7eba3228fe",
+        "episode": 630,
+        "zip_path": "630/Engineering-Mysteries-630-Credits.txt",
+        "url": "media/630/Engineering-Mysteries-630-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-630-Narration.txt",
+        "role": "narration",
+        "size": 1614,
+        "sha256": "51797e47286c38bd5de6cb51bc508f8332c8e2a61dafa9f2900a3292fe08d651",
+        "episode": 630,
+        "zip_path": "630/Engineering-Mysteries-630-Narration.txt",
+        "url": "media/630/Engineering-Mysteries-630-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-630-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 421014,
+        "sha256": "997e5ccb2c0c55c6c04736372e0d8a0c8aba39f2ba690ba3a7513dd6f4fc8a7d",
+        "episode": 630,
+        "zip_path": "630/Engineering-Mysteries-630-Thumbnail.jpg",
+        "url": "media/630/Engineering-Mysteries-630-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-630-Why-Some-Roofs-Are-White.mp4",
+        "role": "video",
+        "size": 12398272,
+        "sha256": "86d78c401e044b0fd9f891b986e02ffc7fb15b0928900987f0f3b1e4fb425a18",
+        "episode": 630,
+        "zip_path": "630/Engineering-Mysteries-630-Why-Some-Roofs-Are-White.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-630-Why-Some-Roofs-Are-White.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-630-YouTube.txt",
+        "role": "youtube",
+        "size": 1757,
+        "sha256": "08a1c5d3bf76135f5e073842b8def1809e222d271f8ec88e3c347ace0ceafc06",
+        "episode": 630,
+        "zip_path": "630/Engineering-Mysteries-630-YouTube.txt",
+        "url": "media/630/Engineering-Mysteries-630-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-630-Why-Some-Roofs-Are-White.mp4",
+    "sha256": "86d78c401e044b0fd9f891b986e02ffc7fb15b0928900987f0f3b1e4fb425a18",
+    "bytes": 12398272,
+    "thumbnail": "media/630/Engineering-Mysteries-630-Thumbnail.jpg"
+  },
+  {
+    "number": 631,
+    "title": "How a Building’s Sprinkler Reacts to Heat",
+    "description": "This small ceiling device helps protect people and property. It responds automatically to heat. That small ceiling device combines heat sensing with an automatic fire protection response.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10243734,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-631-Captions.srt",
+        "role": "captions",
+        "size": 2821,
+        "sha256": "eeb0cc58babfe19990c6b60d46537838ca87f70acbe3f5336ca57e185676cd29",
+        "episode": 631,
+        "zip_path": "631/Engineering-Mysteries-631-Captions.srt",
+        "url": "media/631/Engineering-Mysteries-631-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-631-Credits.txt",
+        "role": "credits",
+        "size": 1420,
+        "sha256": "e647dd81de7df0dcd151682a11bd62dbd3af25ea50b95bcaf882b95e670af8d5",
+        "episode": 631,
+        "zip_path": "631/Engineering-Mysteries-631-Credits.txt",
+        "url": "media/631/Engineering-Mysteries-631-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-631-How-a-Building-Sprinkler-Reacts-to-Heat.mp4",
+        "role": "video",
+        "size": 9949949,
+        "sha256": "6f2144a6f8ef5c2cd1f2a2266d0dd02f11f59477ca5c245400c49a73309602b3",
+        "episode": 631,
+        "zip_path": "631/Engineering-Mysteries-631-How-a-Building-Sprinkler-Reacts-to-Heat.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-631-How-a-Building-Sprinkler-Reacts-to-Heat.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-631-Narration.txt",
+        "role": "narration",
+        "size": 1653,
+        "sha256": "30172414c34a03e5eba752cb4e2e9e4d3997c7053615052cab68ead927594b76",
+        "episode": 631,
+        "zip_path": "631/Engineering-Mysteries-631-Narration.txt",
+        "url": "media/631/Engineering-Mysteries-631-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-631-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 286182,
+        "sha256": "3339bfa28a411cfa95659f05d83f98ad4687471b14af4e77fed2c9fc33bf8deb",
+        "episode": 631,
+        "zip_path": "631/Engineering-Mysteries-631-Thumbnail.jpg",
+        "url": "media/631/Engineering-Mysteries-631-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-631-YouTube.txt",
+        "role": "youtube",
+        "size": 1709,
+        "sha256": "184835a80c37c404ae4f0c2c7f0c5522a369156c34df272aaceed3703152884b",
+        "episode": 631,
+        "zip_path": "631/Engineering-Mysteries-631-YouTube.txt",
+        "url": "media/631/Engineering-Mysteries-631-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-631-How-a-Building-Sprinkler-Reacts-to-Heat.mp4",
+    "sha256": "6f2144a6f8ef5c2cd1f2a2266d0dd02f11f59477ca5c245400c49a73309602b3",
+    "bytes": 9949949,
+    "thumbnail": "media/631/Engineering-Mysteries-631-Thumbnail.jpg"
+  },
+  {
+    "number": 632,
+    "title": "Why Doors in Big Buildings Sometimes Have a Smoke Seal",
+    "description": "A door can be more than a way into a room. It can help limit smoke spread. So a small seal can be part of an important system designed to help protect people.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 9057045,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-632-Captions.srt",
+        "role": "captions",
+        "size": 2685,
+        "sha256": "39f201d874d32cd25f1496a4c29b0f031cb50675ca5c494692a31f750afa6bfe",
+        "episode": 632,
+        "zip_path": "632/Engineering-Mysteries-632-Captions.srt",
+        "url": "media/632/Engineering-Mysteries-632-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-632-Credits.txt",
+        "role": "credits",
+        "size": 1584,
+        "sha256": "700e773452b387542a370cc7883b8f7bafacef5767130072f5e51330f8fc457e",
+        "episode": 632,
+        "zip_path": "632/Engineering-Mysteries-632-Credits.txt",
+        "url": "media/632/Engineering-Mysteries-632-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-632-Narration.txt",
+        "role": "narration",
+        "size": 1551,
+        "sha256": "5b9b214641640daeb44d4a6f59ade5a5fb157c9de4da7243e0a52ba82604bcf0",
+        "episode": 632,
+        "zip_path": "632/Engineering-Mysteries-632-Narration.txt",
+        "url": "media/632/Engineering-Mysteries-632-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-632-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 281083,
+        "sha256": "99b5cf792d2d406bdf0c280b9e96c4742ea79cbc6a3e68e8dd0d8ac76a7f7746",
+        "episode": 632,
+        "zip_path": "632/Engineering-Mysteries-632-Thumbnail.jpg",
+        "url": "media/632/Engineering-Mysteries-632-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-632-Why-Doors-in-Big-Buildings-Have-Smoke-Seals.mp4",
+        "role": "video",
+        "size": 8768287,
+        "sha256": "0726e6dbe2f8bbdf335dcba9dc47f9d51c501cb2d5adbdf232d113baa052338f",
+        "episode": 632,
+        "zip_path": "632/Engineering-Mysteries-632-Why-Doors-in-Big-Buildings-Have-Smoke-Seals.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-632-Why-Doors-in-Big-Buildings-Have-Smoke-Seals.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-632-YouTube.txt",
+        "role": "youtube",
+        "size": 1855,
+        "sha256": "be822be4d97f75c89b9f802c01ca2d5a4b91f15e2157eb6d169cfe7272fcaf4f",
+        "episode": 632,
+        "zip_path": "632/Engineering-Mysteries-632-YouTube.txt",
+        "url": "media/632/Engineering-Mysteries-632-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-632-Why-Doors-in-Big-Buildings-Have-Smoke-Seals.mp4",
+    "sha256": "0726e6dbe2f8bbdf335dcba9dc47f9d51c501cb2d5adbdf232d113baa052338f",
+    "bytes": 8768287,
+    "thumbnail": "media/632/Engineering-Mysteries-632-Thumbnail.jpg"
+  },
+  {
+    "number": 633,
+    "title": "How Lightning Protection Helps Protect Buildings",
+    "description": "How Lightning Protection Helps Protect Buildings — discover the hidden engineering of everyday infrastructure with credited real imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13721421,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-633-Captions.srt",
+        "role": "captions",
+        "size": 3088,
+        "sha256": "586dc2b0ba75436249507e0080f226a1bb28193c7f965680aa25ce3281d4f9df",
+        "episode": 633,
+        "zip_path": "633/Engineering-Mysteries-633-Captions.srt",
+        "url": "media/633/Engineering-Mysteries-633-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-633-Credits.txt",
+        "role": "credits",
+        "size": 1808,
+        "sha256": "b0a18742dc99fc670fac1a9a927527ec5c8d1328b3ee3255c67c62a2ce0e3f57",
+        "episode": 633,
+        "zip_path": "633/Engineering-Mysteries-633-Credits.txt",
+        "url": "media/633/Engineering-Mysteries-633-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-633-How-Lightning-Protection-Helps-Protect-Buildings.mp4",
+        "role": "video",
+        "size": 13171713,
+        "sha256": "47424097efef3f9524fedc3fd5e25991fd205b27a35b2d8aa1764a41c529d626",
+        "episode": 633,
+        "zip_path": "633/Engineering-Mysteries-633-How-Lightning-Protection-Helps-Protect-Buildings.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-633-How-Lightning-Protection-Helps-Protect-Buildings.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-633-Narration.txt",
+        "role": "narration",
+        "size": 1853,
+        "sha256": "88c9bde336f0c6a07c5485c457d1cd45dd25a9cdfe261b016905e9f563df536a",
+        "episode": 633,
+        "zip_path": "633/Engineering-Mysteries-633-Narration.txt",
+        "url": "media/633/Engineering-Mysteries-633-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-633-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 541281,
+        "sha256": "885fe6c2adb024b854f2e6d7e1999d9af014199d020cdfe7ebfefcb644985fc9",
+        "episode": 633,
+        "zip_path": "633/Engineering-Mysteries-633-Thumbnail.jpg",
+        "url": "media/633/Engineering-Mysteries-633-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-633-YouTube.txt",
+        "role": "youtube",
+        "size": 1678,
+        "sha256": "9131dd0a899201519afd22b4dd6a96b0945e141155c4c4b9d6c6b170437e657a",
+        "episode": 633,
+        "zip_path": "633/Engineering-Mysteries-633-YouTube.txt",
+        "url": "media/633/Engineering-Mysteries-633-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-633-How-Lightning-Protection-Helps-Protect-Buildings.mp4",
+    "sha256": "47424097efef3f9524fedc3fd5e25991fd205b27a35b2d8aa1764a41c529d626",
+    "bytes": 13171713,
+    "thumbnail": "media/633/Engineering-Mysteries-633-Thumbnail.jpg"
+  },
+  {
+    "number": 634,
+    "title": "Why Elevator Shafts Need Airflow",
+    "description": "Why Elevator Shafts Need Airflow — discover the hidden engineering of everyday infrastructure with credited real imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 23426083,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-634-Captions.srt",
+        "role": "captions",
+        "size": 2947,
+        "sha256": "df16ac6ebc07c498821f6bde1d1548332b8fc91da24a49617684a8c022f727d8",
+        "episode": 634,
+        "zip_path": "634/Engineering-Mysteries-634-Captions.srt",
+        "url": "media/634/Engineering-Mysteries-634-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-634-Credits.txt",
+        "role": "credits",
+        "size": 1634,
+        "sha256": "91500735871f93cef5a079170718fbd1989326cdce0eb6c06d19f1cb805b0687",
+        "episode": 634,
+        "zip_path": "634/Engineering-Mysteries-634-Credits.txt",
+        "url": "media/634/Engineering-Mysteries-634-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-634-Narration.txt",
+        "role": "narration",
+        "size": 1780,
+        "sha256": "fdd37a26c42d317cb8a0bfed3e5541c5f480b1764b1d3cb9156125d435571e2c",
+        "episode": 634,
+        "zip_path": "634/Engineering-Mysteries-634-Narration.txt",
+        "url": "media/634/Engineering-Mysteries-634-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-634-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 386897,
+        "sha256": "1768a49e38fedae3248486e2fe1992d0a051e7b7b2821301cd712b00bcd4a354",
+        "episode": 634,
+        "zip_path": "634/Engineering-Mysteries-634-Thumbnail.jpg",
+        "url": "media/634/Engineering-Mysteries-634-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-634-Why-Elevator-Shafts-Need-Airflow.mp4",
+        "role": "video",
+        "size": 23031337,
+        "sha256": "02d619e48aadc7fc0bdbeaef8b427e4908494615d9930cab4fccb37d01e3767f",
+        "episode": 634,
+        "zip_path": "634/Engineering-Mysteries-634-Why-Elevator-Shafts-Need-Airflow.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-634-Why-Elevator-Shafts-Need-Airflow.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-634-YouTube.txt",
+        "role": "youtube",
+        "size": 1488,
+        "sha256": "983f41e079cc6df4d35fbfa651120a74443c14df01dc09cc4a9a45829fc8203f",
+        "episode": 634,
+        "zip_path": "634/Engineering-Mysteries-634-YouTube.txt",
+        "url": "media/634/Engineering-Mysteries-634-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-634-Why-Elevator-Shafts-Need-Airflow.mp4",
+    "sha256": "02d619e48aadc7fc0bdbeaef8b427e4908494615d9930cab4fccb37d01e3767f",
+    "bytes": 23031337,
+    "thumbnail": "media/634/Engineering-Mysteries-634-Thumbnail.jpg"
+  },
+  {
+    "number": 635,
+    "title": "How Raised Floors Hide Office Services",
+    "description": "How Raised Floors Hide Office Services — discover the hidden engineering of everyday infrastructure with credited real imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12138350,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-635-Captions.srt",
+        "role": "captions",
+        "size": 2970,
+        "sha256": "d215a7f9f5b644a7a0bb4f94cd6a6171d7e62461904a663f7b757dca76c525d0",
+        "episode": 635,
+        "zip_path": "635/Engineering-Mysteries-635-Captions.srt",
+        "url": "media/635/Engineering-Mysteries-635-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-635-Credits.txt",
+        "role": "credits",
+        "size": 1850,
+        "sha256": "4d6acecda47dc1ae4dbfea32fda3a1cf07378ede03069d99e34e0d99b3447b57",
+        "episode": 635,
+        "zip_path": "635/Engineering-Mysteries-635-Credits.txt",
+        "url": "media/635/Engineering-Mysteries-635-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-635-How-Raised-Floors-Hide-Office-Services.mp4",
+        "role": "video",
+        "size": 11793457,
+        "sha256": "8bee3f9fc8f3f80285d507a5b146170d73c165c6a509967a147f8554ab9834c3",
+        "episode": 635,
+        "zip_path": "635/Engineering-Mysteries-635-How-Raised-Floors-Hide-Office-Services.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-635-How-Raised-Floors-Hide-Office-Services.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-635-Narration.txt",
+        "role": "narration",
+        "size": 1837,
+        "sha256": "645b5a2c2d7548888dcc43f35c394d5a0db2e41f0ed733f4f64f3eaf2ac8789f",
+        "episode": 635,
+        "zip_path": "635/Engineering-Mysteries-635-Narration.txt",
+        "url": "media/635/Engineering-Mysteries-635-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-635-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 336526,
+        "sha256": "e6bb6022f2a367b983c3b0220df70c3ec561feebf1af7475fb34f61091ecde55",
+        "episode": 635,
+        "zip_path": "635/Engineering-Mysteries-635-Thumbnail.jpg",
+        "url": "media/635/Engineering-Mysteries-635-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-635-YouTube.txt",
+        "role": "youtube",
+        "size": 1710,
+        "sha256": "4cffca8768de6eebbe5a48ae36ff3debcc3714b60b3c27e5d1b1eedbfe4c1cfe",
+        "episode": 635,
+        "zip_path": "635/Engineering-Mysteries-635-YouTube.txt",
+        "url": "media/635/Engineering-Mysteries-635-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-635-How-Raised-Floors-Hide-Office-Services.mp4",
+    "sha256": "8bee3f9fc8f3f80285d507a5b146170d73c165c6a509967a147f8554ab9834c3",
+    "bytes": 11793457,
+    "thumbnail": "media/635/Engineering-Mysteries-635-Thumbnail.jpg"
+  },
+  {
+    "number": 636,
+    "title": "How Groceries Stay Cold Between Farm and Shop",
+    "description": "How Groceries Stay Cold Between Farm and Shop — discover the hidden engineering of everyday infrastructure with credited real imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15948222,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-636-Captions.srt",
+        "role": "captions",
+        "size": 3024,
+        "sha256": "3dae5e875bb8ab98a43c62a9098a5bf0d8a46653b246244fc31973048913094e",
+        "episode": 636,
+        "zip_path": "636/Engineering-Mysteries-636-Captions.srt",
+        "url": "media/636/Engineering-Mysteries-636-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-636-Credits.txt",
+        "role": "credits",
+        "size": 2180,
+        "sha256": "cdf0467a4142b3688d6409d43e986dc2f1674949d6932cf51eb95a811c1d2958",
+        "episode": 636,
+        "zip_path": "636/Engineering-Mysteries-636-Credits.txt",
+        "url": "media/636/Engineering-Mysteries-636-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-636-How-Groceries-Stay-Cold-Between-Farm-and-Shop.mp4",
+        "role": "video",
+        "size": 15381070,
+        "sha256": "aa91dd087db06eb7fabc59b305e1990105bfe4dfabe301d0bdbd5af94c96d472",
+        "episode": 636,
+        "zip_path": "636/Engineering-Mysteries-636-How-Groceries-Stay-Cold-Between-Farm-and-Shop.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-636-How-Groceries-Stay-Cold-Between-Farm-and-Shop.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-636-Narration.txt",
+        "role": "narration",
+        "size": 1857,
+        "sha256": "3186a7e459da0ac2c9fb70320e7ffc617f700f2763aa68afe8a7bfbc55adb5aa",
+        "episode": 636,
+        "zip_path": "636/Engineering-Mysteries-636-Narration.txt",
+        "url": "media/636/Engineering-Mysteries-636-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-636-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 558044,
+        "sha256": "e031dfb9fe44ae2a5b4a8457796129102148a1e13ed939665dd69aa01cf08b46",
+        "episode": 636,
+        "zip_path": "636/Engineering-Mysteries-636-Thumbnail.jpg",
+        "url": "media/636/Engineering-Mysteries-636-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-636-YouTube.txt",
+        "role": "youtube",
+        "size": 2047,
+        "sha256": "a2b045b03b2c3fdccb63669f23d4937226787b73fc19cf640749b74f47972db5",
+        "episode": 636,
+        "zip_path": "636/Engineering-Mysteries-636-YouTube.txt",
+        "url": "media/636/Engineering-Mysteries-636-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-636-How-Groceries-Stay-Cold-Between-Farm-and-Shop.mp4",
+    "sha256": "aa91dd087db06eb7fabc59b305e1990105bfe4dfabe301d0bdbd5af94c96d472",
+    "bytes": 15381070,
+    "thumbnail": "media/636/Engineering-Mysteries-636-Thumbnail.jpg"
+  },
+  {
+    "number": 637,
+    "title": "How Rice and Grain Move Through Giant Storage Silos",
+    "description": "How Rice and Grain Move Through Giant Storage Silos | The hidden engineering of storage and supply chains, with authentic credited visual examples and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 26006416,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-637-Captions.srt",
+        "role": "captions",
+        "size": 2577,
+        "sha256": "fe9d014152c7a656f264a6f1cedcb4244d99ce6ceed7abfdfb7a5879bfbe027b",
+        "episode": 637,
+        "zip_path": "637/Engineering-Mysteries-637-Captions.srt",
+        "url": "media/637/Engineering-Mysteries-637-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-637-Credits.txt",
+        "role": "credits",
+        "size": 2883,
+        "sha256": "6dc7cd174d6e5e74652acd78baa538ea723f92f482540069e19fb36c8231961b",
+        "episode": 637,
+        "zip_path": "637/Engineering-Mysteries-637-Credits.txt",
+        "url": "media/637/Engineering-Mysteries-637-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-637-How-Grain-Moves-Through-Giant-Silos.mp4",
+        "role": "video",
+        "size": 25305733,
+        "sha256": "96b513ff80bae98196920ee716415ecbe031c770f65b6ad4f557aee2e5abb426",
+        "episode": 637,
+        "zip_path": "637/Engineering-Mysteries-637-How-Grain-Moves-Through-Giant-Silos.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-637-How-Grain-Moves-Through-Giant-Silos.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-637-Narration.txt",
+        "role": "narration",
+        "size": 1546,
+        "sha256": "884d2a4013ff1cf97070c9e92d3a49b6e1f8b3d782ef8fe36e06f7797420a2dd",
+        "episode": 637,
+        "zip_path": "637/Engineering-Mysteries-637-Narration.txt",
+        "url": "media/637/Engineering-Mysteries-637-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-637-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 690961,
+        "sha256": "17a408f08c105c72051716666e8d085329e04ae606c93a005fa9d8e2328ce58b",
+        "episode": 637,
+        "zip_path": "637/Engineering-Mysteries-637-Thumbnail.jpg",
+        "url": "media/637/Engineering-Mysteries-637-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-637-YouTube.txt",
+        "role": "youtube",
+        "size": 2716,
+        "sha256": "4562bb53d986ca24d29fec95dde9685603f84960ebd20a02b25874bf8a17a945",
+        "episode": 637,
+        "zip_path": "637/Engineering-Mysteries-637-YouTube.txt",
+        "url": "media/637/Engineering-Mysteries-637-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-637-How-Grain-Moves-Through-Giant-Silos.mp4",
+    "sha256": "96b513ff80bae98196920ee716415ecbe031c770f65b6ad4f557aee2e5abb426",
+    "bytes": 25305733,
+    "thumbnail": "media/637/Engineering-Mysteries-637-Thumbnail.jpg"
+  },
+  {
+    "number": 638,
+    "title": "Why Moving Shelves Save So Much Storage Space",
+    "description": "Why Moving Shelves Save So Much Storage Space | The hidden engineering of storage and supply chains, with authentic credited visual examples and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 19067921,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-638-Captions.srt",
+        "role": "captions",
+        "size": 2578,
+        "sha256": "58c206d056227148142654083b7508e99af72e93f2e4b065e73f1040d5ea9676",
+        "episode": 638,
+        "zip_path": "638/Engineering-Mysteries-638-Captions.srt",
+        "url": "media/638/Engineering-Mysteries-638-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-638-Credits.txt",
+        "role": "credits",
+        "size": 3054,
+        "sha256": "ff5cfb773b61fe4c05f7ddc6b1c2db04aa5602c91069bc583827138c6fa4fd71",
+        "episode": 638,
+        "zip_path": "638/Engineering-Mysteries-638-Credits.txt",
+        "url": "media/638/Engineering-Mysteries-638-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-638-Narration.txt",
+        "role": "narration",
+        "size": 1547,
+        "sha256": "696719b0394e9f78d0d82876b98364fe57b0385225b1183f71a39e94d152b791",
+        "episode": 638,
+        "zip_path": "638/Engineering-Mysteries-638-Narration.txt",
+        "url": "media/638/Engineering-Mysteries-638-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-638-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 486247,
+        "sha256": "1411ff3c75987e69d3fb71fbe07a127165f658582f045065acad55e73bc0c90b",
+        "episode": 638,
+        "zip_path": "638/Engineering-Mysteries-638-Thumbnail.jpg",
+        "url": "media/638/Engineering-Mysteries-638-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-638-Why-Moving-Shelves-Save-Storage-Space.mp4",
+        "role": "video",
+        "size": 18571614,
+        "sha256": "818a87018ccff4d911181aecdcf7520e950c52b9df8e5337122c607a44b9ac6c",
+        "episode": 638,
+        "zip_path": "638/Engineering-Mysteries-638-Why-Moving-Shelves-Save-Storage-Space.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-638-Why-Moving-Shelves-Save-Storage-Space.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-638-YouTube.txt",
+        "role": "youtube",
+        "size": 2881,
+        "sha256": "aad1cb71cfe98f313bdff7e738b99e97d62c425674ce0acb0206215332be2f46",
+        "episode": 638,
+        "zip_path": "638/Engineering-Mysteries-638-YouTube.txt",
+        "url": "media/638/Engineering-Mysteries-638-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-638-Why-Moving-Shelves-Save-Storage-Space.mp4",
+    "sha256": "818a87018ccff4d911181aecdcf7520e950c52b9df8e5337122c607a44b9ac6c",
+    "bytes": 18571614,
+    "thumbnail": "media/638/Engineering-Mysteries-638-Thumbnail.jpg"
+  },
+  {
+    "number": 639,
+    "title": "How a Parcel Travels From Collection to a Sorting Hub",
+    "description": "You hand over a parcel and it disappears from view. What happens before it reaches the next delivery truck? So behind a familiar parcel delivery is a network that combines transport and sorting, turning separate journeys into a coordinated service.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11533156,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-639-Captions.srt",
+        "role": "captions",
+        "size": 2835,
+        "sha256": "4f5bdda587f13fbaf31d85b5b2bf7c4c89512ef13abda3cad293cb647f705866",
+        "episode": 639,
+        "zip_path": "639/Engineering-Mysteries-639-Captions.srt",
+        "url": "media/639/Engineering-Mysteries-639-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-639-Credits.txt",
+        "role": "credits",
+        "size": 1726,
+        "sha256": "08fc865f537ca026cdeb60441892472abc2a498695b2359d4915094acf5c5192",
+        "episode": 639,
+        "zip_path": "639/Engineering-Mysteries-639-Credits.txt",
+        "url": "media/639/Engineering-Mysteries-639-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-639-How-a-Parcel-Travels-From-Collection-to-a-Sorting-Hub.mp4",
+        "role": "video",
+        "size": 11184901,
+        "sha256": "289dcb1269004989f8bfa9ca4928783fab1fe0a1829cba04d4e0759576d1da8f",
+        "episode": 639,
+        "zip_path": "639/Engineering-Mysteries-639-How-a-Parcel-Travels-From-Collection-to-a-Sorting-Hub.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-639-How-a-Parcel-Travels-From-Collection-to-a-Sorting-Hub.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-639-Narration.txt",
+        "role": "narration",
+        "size": 1701,
+        "sha256": "735e4face0044fe2fb699a6a2453bb5ecb04fc2926769277ace197843b1065ae",
+        "episode": 639,
+        "zip_path": "639/Engineering-Mysteries-639-Narration.txt",
+        "url": "media/639/Engineering-Mysteries-639-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-639-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 339907,
+        "sha256": "a2b28332fece3de6a7c4d796794a85578c9aca25c2d6c4f5d3534ee35d2d697c",
+        "episode": 639,
+        "zip_path": "639/Engineering-Mysteries-639-Thumbnail.jpg",
+        "url": "media/639/Engineering-Mysteries-639-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-639-YouTube.txt",
+        "role": "youtube",
+        "size": 2086,
+        "sha256": "a73260ded4135bae07c4db3ac593f24bd2ed076d8a242d6805363400712aad89",
+        "episode": 639,
+        "zip_path": "639/Engineering-Mysteries-639-YouTube.txt",
+        "url": "media/639/Engineering-Mysteries-639-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-639-How-a-Parcel-Travels-From-Collection-to-a-Sorting-Hub.mp4",
+    "sha256": "289dcb1269004989f8bfa9ca4928783fab1fe0a1829cba04d4e0759576d1da8f",
+    "bytes": 11184901,
+    "thumbnail": "media/639/Engineering-Mysteries-639-Thumbnail.jpg"
+  },
+  {
+    "number": 640,
+    "title": "How Automated Warehouses Bring Products to a Picker",
+    "description": "Imagine shopping without walking down every aisle. Automated warehouses can bring products directly to workers. So instead of sending every worker to the products, engineering can send the products to the workers, changing how orders are assembled.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13524129,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-640-Captions.srt",
+        "role": "captions",
+        "size": 2763,
+        "sha256": "15fdd3fd4e1769d3f1e85d348325b9373ce31a18c358c33303da26f05b3c1156",
+        "episode": 640,
+        "zip_path": "640/Engineering-Mysteries-640-Captions.srt",
+        "url": "media/640/Engineering-Mysteries-640-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-640-Credits.txt",
+        "role": "credits",
+        "size": 1650,
+        "sha256": "cb3ce3ffb1c817da5e6d6050863d237f97592ec2567a8d2f8179a6d51e0bf321",
+        "episode": 640,
+        "zip_path": "640/Engineering-Mysteries-640-Credits.txt",
+        "url": "media/640/Engineering-Mysteries-640-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-640-How-Automated-Warehouses-Bring-Products-to-a-Picker.mp4",
+        "role": "video",
+        "size": 13140680,
+        "sha256": "99dd0a50deb0880300117231a0dcde99168f2a93142a4cf4b0a0e323bb9c1ae2",
+        "episode": 640,
+        "zip_path": "640/Engineering-Mysteries-640-How-Automated-Warehouses-Bring-Products-to-a-Picker.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-640-How-Automated-Warehouses-Bring-Products-to-a-Picker.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-640-Narration.txt",
+        "role": "narration",
+        "size": 1629,
+        "sha256": "dd1af3493f9f64432b177777f699a7a85520cc0cea318483a7aa442d431c4814",
+        "episode": 640,
+        "zip_path": "640/Engineering-Mysteries-640-Narration.txt",
+        "url": "media/640/Engineering-Mysteries-640-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-640-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 375399,
+        "sha256": "2f636239f76c8159118ccb3389d69b4abaa4f1647e05927be9a0e8f1a617a4eb",
+        "episode": 640,
+        "zip_path": "640/Engineering-Mysteries-640-Thumbnail.jpg",
+        "url": "media/640/Engineering-Mysteries-640-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-640-YouTube.txt",
+        "role": "youtube",
+        "size": 2008,
+        "sha256": "84d91f1e4bea20ed6629eab06c02af247ce35e7150d11121188976d2f27922ab",
+        "episode": 640,
+        "zip_path": "640/Engineering-Mysteries-640-YouTube.txt",
+        "url": "media/640/Engineering-Mysteries-640-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-640-How-Automated-Warehouses-Bring-Products-to-a-Picker.mp4",
+    "sha256": "99dd0a50deb0880300117231a0dcde99168f2a93142a4cf4b0a0e323bb9c1ae2",
+    "bytes": 13140680,
+    "thumbnail": "media/640/Engineering-Mysteries-640-Thumbnail.jpg"
+  },
+  {
+    "number": 641,
+    "title": "Why Supermarkets Refill Shelves Before They Look Empty",
+    "description": "Why Supermarkets Refill Shelves Before They Look Empty — hidden public-service and supply-chain engineering explained with credited genuine photographs and original educational illustrations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16122101,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-641-Captions.srt",
+        "role": "captions",
+        "size": 2783,
+        "sha256": "5db26732a88c2b5508deb667cec7323bdfdda42dd4dded8c3b7010190528c43a",
+        "episode": 641,
+        "zip_path": "641/Engineering-Mysteries-641-Captions.srt",
+        "url": "media/641/Engineering-Mysteries-641-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-641-Credits.txt",
+        "role": "credits",
+        "size": 2076,
+        "sha256": "c1efd762bd877719af58d72738a90363e4aab2025474f59aa6a276956615b952",
+        "episode": 641,
+        "zip_path": "641/Engineering-Mysteries-641-Credits.txt",
+        "url": "media/641/Engineering-Mysteries-641-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-641-Narration.txt",
+        "role": "narration",
+        "size": 1684,
+        "sha256": "5a22c6d10c57e216b493a29ac734464f8653a969f56f7df1671296c12442b0cf",
+        "episode": 641,
+        "zip_path": "641/Engineering-Mysteries-641-Narration.txt",
+        "url": "media/641/Engineering-Mysteries-641-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-641-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 569411,
+        "sha256": "fc2112d5ce3adb902f704a0ad6d325f41bc0cd6b2ffc74ee8e4292ef48a1b517",
+        "episode": 641,
+        "zip_path": "641/Engineering-Mysteries-641-Thumbnail.jpg",
+        "url": "media/641/Engineering-Mysteries-641-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-641-Why-Supermarkets-Refill-Shelves-Before-They-Look-Empty.mp4",
+        "role": "video",
+        "size": 15544179,
+        "sha256": "d3be4aafef89ada1522b912cebc25fde33bfc3ca5f76dbcefadc8c944a963bde",
+        "episode": 641,
+        "zip_path": "641/Engineering-Mysteries-641-Why-Supermarkets-Refill-Shelves-Before-They-Look-Empty.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-641-Why-Supermarkets-Refill-Shelves-Before-They-Look-Empty.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-641-YouTube.txt",
+        "role": "youtube",
+        "size": 1968,
+        "sha256": "0a037c284875cb3bae71090800c4181a52eb882219f0dc97a78880ea8ad29936",
+        "episode": 641,
+        "zip_path": "641/Engineering-Mysteries-641-YouTube.txt",
+        "url": "media/641/Engineering-Mysteries-641-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-641-Why-Supermarkets-Refill-Shelves-Before-They-Look-Empty.mp4",
+    "sha256": "d3be4aafef89ada1522b912cebc25fde33bfc3ca5f76dbcefadc8c944a963bde",
+    "bytes": 15544179,
+    "thumbnail": "media/641/Engineering-Mysteries-641-Thumbnail.jpg"
+  },
+  {
+    "number": 642,
+    "title": "Why Blood Banks Supply Different Blood Components",
+    "description": "Why Blood Banks Supply Different Blood Components — hidden public-service and supply-chain engineering explained with credited genuine photographs and original educational illustrations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15655389,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-642-Captions.srt",
+        "role": "captions",
+        "size": 3003,
+        "sha256": "f4a94ed9e80ce94500c670c096d90e1a65928b4f72d629c6cab0ecd83e84f369",
+        "episode": 642,
+        "zip_path": "642/Engineering-Mysteries-642-Captions.srt",
+        "url": "media/642/Engineering-Mysteries-642-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-642-Credits.txt",
+        "role": "credits",
+        "size": 2926,
+        "sha256": "0857f83432e34e0217eaba8bb80f589e79b2c151eac6fff54038e723fbf8924d",
+        "episode": 642,
+        "zip_path": "642/Engineering-Mysteries-642-Credits.txt",
+        "url": "media/642/Engineering-Mysteries-642-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-642-Narration.txt",
+        "role": "narration",
+        "size": 1802,
+        "sha256": "fcc5d90ac85db925f4b5652d2759b3e4e2febc940bd14f78a539644735622afe",
+        "episode": 642,
+        "zip_path": "642/Engineering-Mysteries-642-Narration.txt",
+        "url": "media/642/Engineering-Mysteries-642-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-642-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 329750,
+        "sha256": "3688831376d35b282cfa35ce332e381d5dc8edf3c418823d4e7b6c1110639f1f",
+        "episode": 642,
+        "zip_path": "642/Engineering-Mysteries-642-Thumbnail.jpg",
+        "url": "media/642/Engineering-Mysteries-642-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-642-Why-Blood-Banks-Supply-Different-Blood-Components.mp4",
+        "role": "video",
+        "size": 15315095,
+        "sha256": "2508595ac0b0f4ab833944f54ecc43b7303d4ea38d0841c61429e00c3c33fa90",
+        "episode": 642,
+        "zip_path": "642/Engineering-Mysteries-642-Why-Blood-Banks-Supply-Different-Blood-Components.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-642-Why-Blood-Banks-Supply-Different-Blood-Components.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-642-YouTube.txt",
+        "role": "youtube",
+        "size": 2813,
+        "sha256": "e4e054314570a091985b1fbd9a05c175a4956f9a20918186e7c3b0fbae6f453a",
+        "episode": 642,
+        "zip_path": "642/Engineering-Mysteries-642-YouTube.txt",
+        "url": "media/642/Engineering-Mysteries-642-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-642-Why-Blood-Banks-Supply-Different-Blood-Components.mp4",
+    "sha256": "2508595ac0b0f4ab833944f54ecc43b7303d4ea38d0841c61429e00c3c33fa90",
+    "bytes": 15315095,
+    "thumbnail": "media/642/Engineering-Mysteries-642-Thumbnail.jpg"
+  },
+  {
+    "number": 643,
+    "title": "How Hospitals Receive Oxygen From Central Supplies",
+    "description": "How Hospitals Receive Oxygen From Central Supplies — hidden public-service and supply-chain engineering explained with credited genuine photographs and original educational illustrations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14069082,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-643-Captions.srt",
+        "role": "captions",
+        "size": 3055,
+        "sha256": "e700aeea843cb1d298053bd7c5667265d65c48db000ea5531ad59cbec23cd509",
+        "episode": 643,
+        "zip_path": "643/Engineering-Mysteries-643-Captions.srt",
+        "url": "media/643/Engineering-Mysteries-643-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-643-Credits.txt",
+        "role": "credits",
+        "size": 2203,
+        "sha256": "6397f0b258fad5bca26d19eba15fe9a8aa1ae233e4b0c396a0ff49f64e84300a",
+        "episode": 643,
+        "zip_path": "643/Engineering-Mysteries-643-Credits.txt",
+        "url": "media/643/Engineering-Mysteries-643-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-643-How-Hospitals-Receive-Oxygen-From-Central-Supplies.mp4",
+        "role": "video",
+        "size": 13644633,
+        "sha256": "62dff889d253ab3944c5fab56c23dcf826ce697bc83dded75f7b8d1f23f54cdb",
+        "episode": 643,
+        "zip_path": "643/Engineering-Mysteries-643-How-Hospitals-Receive-Oxygen-From-Central-Supplies.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-643-How-Hospitals-Receive-Oxygen-From-Central-Supplies.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-643-Narration.txt",
+        "role": "narration",
+        "size": 1820,
+        "sha256": "a14493376ed2683cae74fc44b34592593439b977e46db413b25551fb73135bea",
+        "episode": 643,
+        "zip_path": "643/Engineering-Mysteries-643-Narration.txt",
+        "url": "media/643/Engineering-Mysteries-643-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-643-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 415280,
+        "sha256": "915ba08ea5e4436ec1c33818a91591496f596986bab592d9bb81afc8efa7011b",
+        "episode": 643,
+        "zip_path": "643/Engineering-Mysteries-643-Thumbnail.jpg",
+        "url": "media/643/Engineering-Mysteries-643-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-643-YouTube.txt",
+        "role": "youtube",
+        "size": 2091,
+        "sha256": "e78bf9cad4a663595b8bf9d1803681cbcf1a41694f3a1fcc65edd9ca0f240931",
+        "episode": 643,
+        "zip_path": "643/Engineering-Mysteries-643-YouTube.txt",
+        "url": "media/643/Engineering-Mysteries-643-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-643-How-Hospitals-Receive-Oxygen-From-Central-Supplies.mp4",
+    "sha256": "62dff889d253ab3944c5fab56c23dcf826ce697bc83dded75f7b8d1f23f54cdb",
+    "bytes": 13644633,
+    "thumbnail": "media/643/Engineering-Mysteries-643-Thumbnail.jpg"
+  },
+  {
+    "number": 644,
+    "title": "How Hospitals Sterilize Reusable Instruments",
+    "description": "How Hospitals Sterilize Reusable Instruments — hidden public-service and supply-chain engineering explained with credited genuine photographs and original educational illustrations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14081880,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-644-Captions.srt",
+        "role": "captions",
+        "size": 3184,
+        "sha256": "f6af0ab4e24a131dfebac236bc1a944f9574ce5e67afe084bcc070e745416800",
+        "episode": 644,
+        "zip_path": "644/Engineering-Mysteries-644-Captions.srt",
+        "url": "media/644/Engineering-Mysteries-644-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-644-Credits.txt",
+        "role": "credits",
+        "size": 3665,
+        "sha256": "98c0b6e7d0501d80c4ff10dfa219a22799933db44be49e479ba4c2a2b8c9fd79",
+        "episode": 644,
+        "zip_path": "644/Engineering-Mysteries-644-Credits.txt",
+        "url": "media/644/Engineering-Mysteries-644-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-644-How-Hospitals-Sterilize-Reusable-Instruments.mp4",
+        "role": "video",
+        "size": 13742833,
+        "sha256": "3739c3a4d9d805dfdf60354188a84f6ddee9a29197fb24ec3a56dbe053302947",
+        "episode": 644,
+        "zip_path": "644/Engineering-Mysteries-644-How-Hospitals-Sterilize-Reusable-Instruments.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-644-How-Hospitals-Sterilize-Reusable-Instruments.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-644-Narration.txt",
+        "role": "narration",
+        "size": 1915,
+        "sha256": "74a138040dcc5bf684edd2d10da9718a22c0d96224d584bdcd3773e0b88e2985",
+        "episode": 644,
+        "zip_path": "644/Engineering-Mysteries-644-Narration.txt",
+        "url": "media/644/Engineering-Mysteries-644-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-644-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 326736,
+        "sha256": "860df80a0420499748df31211a0514a3c31392a08d2c27b6ba03ae296e36cf24",
+        "episode": 644,
+        "zip_path": "644/Engineering-Mysteries-644-Thumbnail.jpg",
+        "url": "media/644/Engineering-Mysteries-644-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-644-YouTube.txt",
+        "role": "youtube",
+        "size": 3547,
+        "sha256": "d0f81798d72dcd15b867f72e3af555946111c7ee364d72d13fb4daebf445eb8a",
+        "episode": 644,
+        "zip_path": "644/Engineering-Mysteries-644-YouTube.txt",
+        "url": "media/644/Engineering-Mysteries-644-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-644-How-Hospitals-Sterilize-Reusable-Instruments.mp4",
+    "sha256": "3739c3a4d9d805dfdf60354188a84f6ddee9a29197fb24ec3a56dbe053302947",
+    "bytes": 13742833,
+    "thumbnail": "media/644/Engineering-Mysteries-644-Thumbnail.jpg"
+  },
+  {
+    "number": 645,
+    "title": "Why Ambulances Use Special Stretcher Mounts",
+    "description": "The general role of patient transport cot fasteners in keeping compatible equipment secure, without operating, mounting or release instructions. Real ambulance and empty stretcher photographs.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14336698,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-645-Captions.srt",
+        "role": "captions",
+        "size": 2698,
+        "sha256": "62b14c00fd31432bde1f5baf0736065da6f9935c3fa6a751fa73bde0010e312e",
+        "episode": 645,
+        "zip_path": "645/Engineering-Mysteries-645-Captions.srt",
+        "url": "media/645/Engineering-Mysteries-645-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-645-Credits.txt",
+        "role": "credits",
+        "size": 1870,
+        "sha256": "953da5bb528b0293280e1a106001acbe6d9ac02d30ff26b12446766a85245945",
+        "episode": 645,
+        "zip_path": "645/Engineering-Mysteries-645-Credits.txt",
+        "url": "media/645/Engineering-Mysteries-645-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-645-Narration.txt",
+        "role": "narration",
+        "size": 1633,
+        "sha256": "2a53c8914bc9eba81d13856db2b47fd4e558c382a7bb0236a74418ec3b4d9e11",
+        "episode": 645,
+        "zip_path": "645/Engineering-Mysteries-645-Narration.txt",
+        "url": "media/645/Engineering-Mysteries-645-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-645-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 392599,
+        "sha256": "d5e4028201545fb575c05bb7554a9702c2857d3ececfe9c2e2f07875be46617d",
+        "episode": 645,
+        "zip_path": "645/Engineering-Mysteries-645-Thumbnail.jpg",
+        "url": "media/645/Engineering-Mysteries-645-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-645-Why-Ambulances-Use-Special-Stretcher-Mounts.mp4",
+        "role": "video",
+        "size": 13936138,
+        "sha256": "38e90eb4ef08de5933c6493b4fdc89647ebafbb4c92876963bdc15b36da7997f",
+        "episode": 645,
+        "zip_path": "645/Engineering-Mysteries-645-Why-Ambulances-Use-Special-Stretcher-Mounts.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-645-Why-Ambulances-Use-Special-Stretcher-Mounts.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-645-YouTube.txt",
+        "role": "youtube",
+        "size": 1760,
+        "sha256": "ea24befe410616757a258d31a35a81df7498a1470588a61f711689c95172c316",
+        "episode": 645,
+        "zip_path": "645/Engineering-Mysteries-645-YouTube.txt",
+        "url": "media/645/Engineering-Mysteries-645-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-645-Why-Ambulances-Use-Special-Stretcher-Mounts.mp4",
+    "sha256": "38e90eb4ef08de5933c6493b4fdc89647ebafbb4c92876963bdc15b36da7997f",
+    "bytes": 13936138,
+    "thumbnail": "media/645/Engineering-Mysteries-645-Thumbnail.jpg"
+  },
+  {
+    "number": 646,
+    "title": "How Emergency Radios Help Responders Communicate",
+    "description": "Public educational overview of voice communication and coordination among trained emergency professionals; no frequencies, protocols, access methods, dispatch procedures, locations or network configuration.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13148268,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-646-Captions.srt",
+        "role": "captions",
+        "size": 2974,
+        "sha256": "1983af9628f5b55d37012588b86e2f5136f79d2eeadfac84a3769d5f30510c71",
+        "episode": 646,
+        "zip_path": "646/Engineering-Mysteries-646-Captions.srt",
+        "url": "media/646/Engineering-Mysteries-646-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-646-Credits.txt",
+        "role": "credits",
+        "size": 1274,
+        "sha256": "6084f74c098c3184e2a37d00187a28726178a42817305d1c97d5769f62b1eefd",
+        "episode": 646,
+        "zip_path": "646/Engineering-Mysteries-646-Credits.txt",
+        "url": "media/646/Engineering-Mysteries-646-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-646-How-Emergency-Radios-Help-Responders-Communicate.mp4",
+        "role": "video",
+        "size": 12852064,
+        "sha256": "cad05d4f9d231c0c22606c587518d89c4efd505f410c252f560f903e7651ab17",
+        "episode": 646,
+        "zip_path": "646/Engineering-Mysteries-646-How-Emergency-Radios-Help-Responders-Communicate.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-646-How-Emergency-Radios-Help-Responders-Communicate.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-646-Narration.txt",
+        "role": "narration",
+        "size": 1807,
+        "sha256": "bc99aa4f7f2f1460f98473ee0f0a2dc482961d9133228abcb33e12bdded6ffcb",
+        "episode": 646,
+        "zip_path": "646/Engineering-Mysteries-646-Narration.txt",
+        "url": "media/646/Engineering-Mysteries-646-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-646-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 288971,
+        "sha256": "45749f4de6cb79079d1eff687bc0064984acad12ce5d7267356575629bfa77fa",
+        "episode": 646,
+        "zip_path": "646/Engineering-Mysteries-646-Thumbnail.jpg",
+        "url": "media/646/Engineering-Mysteries-646-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-646-YouTube.txt",
+        "role": "youtube",
+        "size": 1178,
+        "sha256": "190f625913e61436bb94c2aad0e5dd9d2f7c4f13cc25add1c6d85f507cf45478",
+        "episode": 646,
+        "zip_path": "646/Engineering-Mysteries-646-YouTube.txt",
+        "url": "media/646/Engineering-Mysteries-646-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-646-How-Emergency-Radios-Help-Responders-Communicate.mp4",
+    "sha256": "cad05d4f9d231c0c22606c587518d89c4efd505f410c252f560f903e7651ab17",
+    "bytes": 12852064,
+    "thumbnail": "media/646/Engineering-Mysteries-646-Thumbnail.jpg"
+  },
+  {
+    "number": 647,
+    "title": "How Weather Radar Detects Rain Before It Reaches You",
+    "description": "General weather observation: radio wave scattering from precipitation, reflectivity, motion information, and observations over time. Actual NOAA archival radar and separate rain imagery, no radar installation details.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 39960519,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-647-Captions.srt",
+        "role": "captions",
+        "size": 2956,
+        "sha256": "605cc00eb0a05f7d43ae0e9766606ef346fdd983731ef35151a5ffc7f55821c1",
+        "episode": 647,
+        "zip_path": "647/Engineering-Mysteries-647-Captions.srt",
+        "url": "media/647/Engineering-Mysteries-647-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-647-Credits.txt",
+        "role": "credits",
+        "size": 2083,
+        "sha256": "ab9e7097ec64bd0de8e73f99d40f10e31a6702ed3d29041f49f8a720ca094bc1",
+        "episode": 647,
+        "zip_path": "647/Engineering-Mysteries-647-Credits.txt",
+        "url": "media/647/Engineering-Mysteries-647-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-647-How-Weather-Radar-Detects-Rain.mp4",
+        "role": "video",
+        "size": 39438561,
+        "sha256": "26f671e830e45a31b403f2c21c2e9ac698442cebc31e62bc7b83fe60891e4e2e",
+        "episode": 647,
+        "zip_path": "647/Engineering-Mysteries-647-How-Weather-Radar-Detects-Rain.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-647-How-Weather-Radar-Detects-Rain.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-647-Narration.txt",
+        "role": "narration",
+        "size": 1755,
+        "sha256": "15ab5be5062c41a28e00abb457f4429749c3d1440ece1061d50954eb155257af",
+        "episode": 647,
+        "zip_path": "647/Engineering-Mysteries-647-Narration.txt",
+        "url": "media/647/Engineering-Mysteries-647-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-647-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 513166,
+        "sha256": "97c65ae67b7086a7b17fcde4c5c25ef101bdadefd4ac3d5e73bbdd88683b500c",
+        "episode": 647,
+        "zip_path": "647/Engineering-Mysteries-647-Thumbnail.jpg",
+        "url": "media/647/Engineering-Mysteries-647-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-647-YouTube.txt",
+        "role": "youtube",
+        "size": 1998,
+        "sha256": "b656571e6b8f0ae50d8dec163ef0a24f723fbeddb48812178593d5590e967d4f",
+        "episode": 647,
+        "zip_path": "647/Engineering-Mysteries-647-YouTube.txt",
+        "url": "media/647/Engineering-Mysteries-647-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-647-How-Weather-Radar-Detects-Rain.mp4",
+    "sha256": "26f671e830e45a31b403f2c21c2e9ac698442cebc31e62bc7b83fe60891e4e2e",
+    "bytes": 39438561,
+    "thumbnail": "media/647/Engineering-Mysteries-647-Thumbnail.jpg"
+  },
+  {
+    "number": 648,
+    "title": "Why Cities Cannot Clear Every Snow-Covered Road at Once",
+    "description": "The public logistics of winter road clearance, traffic needs, changing weather and available equipment. No actual service routes, timing or operational thresholds.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 35162134,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-648-Captions.srt",
+        "role": "captions",
+        "size": 2779,
+        "sha256": "0923931de41f9e05864f15610b935f1d1fcb505925ccce95f9c936743418ae9b",
+        "episode": 648,
+        "zip_path": "648/Engineering-Mysteries-648-Captions.srt",
+        "url": "media/648/Engineering-Mysteries-648-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-648-Credits.txt",
+        "role": "credits",
+        "size": 1926,
+        "sha256": "2d5b29228742a0093df9adb3dd58816e027e217ff361050c11a7a5ef36dec514",
+        "episode": 648,
+        "zip_path": "648/Engineering-Mysteries-648-Credits.txt",
+        "url": "media/648/Engineering-Mysteries-648-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-648-Narration.txt",
+        "role": "narration",
+        "size": 1680,
+        "sha256": "79bd85d828eefebf36e151ca2e4ca704190c1310ad04fb75eb41e6cacb7c4aa8",
+        "episode": 648,
+        "zip_path": "648/Engineering-Mysteries-648-Narration.txt",
+        "url": "media/648/Engineering-Mysteries-648-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-648-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 578989,
+        "sha256": "e24b06b0b3cce9683d40cf5c2358e078c19f12fa6da76f25a7839a80f930e1c1",
+        "episode": 648,
+        "zip_path": "648/Engineering-Mysteries-648-Thumbnail.jpg",
+        "url": "media/648/Engineering-Mysteries-648-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-648-Why-City-Snow-Removal-Needs-Priorities.mp4",
+        "role": "video",
+        "size": 34574973,
+        "sha256": "9e2aed3b05138f1238080b7831216b2895b4c64467a251b02500bcf4f17eb7ac",
+        "episode": 648,
+        "zip_path": "648/Engineering-Mysteries-648-Why-City-Snow-Removal-Needs-Priorities.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-648-Why-City-Snow-Removal-Needs-Priorities.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-648-YouTube.txt",
+        "role": "youtube",
+        "size": 1787,
+        "sha256": "c49a992f8b72a3262cad56409e9d76594503e52bad9f52ac7eca19c35eb18256",
+        "episode": 648,
+        "zip_path": "648/Engineering-Mysteries-648-YouTube.txt",
+        "url": "media/648/Engineering-Mysteries-648-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-648-Why-City-Snow-Removal-Needs-Priorities.mp4",
+    "sha256": "9e2aed3b05138f1238080b7831216b2895b4c64467a251b02500bcf4f17eb7ac",
+    "bytes": 34574973,
+    "thumbnail": "media/648/Engineering-Mysteries-648-Thumbnail.jpg"
+  },
+  {
+    "number": 649,
+    "title": "Why Food Warehouses Track Batches, Not Just Individual Items",
+    "description": "Why Food Warehouses Track Batches, Not Just Individual Items — discover the hidden engineering of everyday infrastructure with credited real imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14427845,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-649-Captions.srt",
+        "role": "captions",
+        "size": 2770,
+        "sha256": "d904bcd83bdbd898894d912b1e1f37a64ce69424d85f487809f7882cf7a97a7e",
+        "episode": 649,
+        "zip_path": "649/Engineering-Mysteries-649-Captions.srt",
+        "url": "media/649/Engineering-Mysteries-649-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-649-Credits.txt",
+        "role": "credits",
+        "size": 1673,
+        "sha256": "306c68821195ff290d100ed41e1da200e076389d3cb4292a6a72729206ddbab0",
+        "episode": 649,
+        "zip_path": "649/Engineering-Mysteries-649-Credits.txt",
+        "url": "media/649/Engineering-Mysteries-649-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-649-Narration.txt",
+        "role": "narration",
+        "size": 1705,
+        "sha256": "efa5e73735948c03e583a5749c2c69ae56d0c7665588df29ebed087d7e998387",
+        "episode": 649,
+        "zip_path": "649/Engineering-Mysteries-649-Narration.txt",
+        "url": "media/649/Engineering-Mysteries-649-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-649-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 562032,
+        "sha256": "76c40b551e58a07f293d7550696c7beb9db307d02e9d366c90cd5e4f58bc91ca",
+        "episode": 649,
+        "zip_path": "649/Engineering-Mysteries-649-Thumbnail.jpg",
+        "url": "media/649/Engineering-Mysteries-649-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-649-Why-Food-Warehouses-Track-Batches.mp4",
+        "role": "video",
+        "size": 13858110,
+        "sha256": "83347d27f492720a0939bf60d2c62606bc520e2daa150d756eaf898a8021f270",
+        "episode": 649,
+        "zip_path": "649/Engineering-Mysteries-649-Why-Food-Warehouses-Track-Batches.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-649-Why-Food-Warehouses-Track-Batches.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-649-YouTube.txt",
+        "role": "youtube",
+        "size": 1555,
+        "sha256": "b924939b65636c2f92f963a8de202782a3eeb36aa2508f9b24a4adf5e301dd1f",
+        "episode": 649,
+        "zip_path": "649/Engineering-Mysteries-649-YouTube.txt",
+        "url": "media/649/Engineering-Mysteries-649-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-649-Why-Food-Warehouses-Track-Batches.mp4",
+    "sha256": "83347d27f492720a0939bf60d2c62606bc520e2daa150d756eaf898a8021f270",
+    "bytes": 13858110,
+    "thumbnail": "media/649/Engineering-Mysteries-649-Thumbnail.jpg"
+  },
+  {
+    "number": 650,
+    "title": "How Food Banks Turn Surplus Food Into Meals",
+    "description": "How Food Banks Turn Surplus Food Into Meals — discover the hidden engineering of everyday infrastructure with credited real imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18790898,
+    "archive": "engineering-mysteries-archive-51",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-650-Captions.srt",
+        "role": "captions",
+        "size": 2935,
+        "sha256": "0c86c85496293eaaec0e66bd9894ad6d693ee4d12f41dc8f9dcde2f0d17ded30",
+        "episode": 650,
+        "zip_path": "650/Engineering-Mysteries-650-Captions.srt",
+        "url": "media/650/Engineering-Mysteries-650-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-650-Credits.txt",
+        "role": "credits",
+        "size": 2513,
+        "sha256": "5fb1dc4011216e669a49f3f3b88119e1041b9ee39cf904d8a6135651a1e1c9e9",
+        "episode": 650,
+        "zip_path": "650/Engineering-Mysteries-650-Credits.txt",
+        "url": "media/650/Engineering-Mysteries-650-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-650-How-Food-Banks-Turn-Surplus-Food-Into-Meals.mp4",
+        "role": "video",
+        "size": 18310804,
+        "sha256": "3fde1d83f5fb039bc9e006edc5ab5c013ee8b3dc36a8a9c21f9a3c57a473f8e6",
+        "episode": 650,
+        "zip_path": "650/Engineering-Mysteries-650-How-Food-Banks-Turn-Surplus-Food-Into-Meals.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-650-How-Food-Banks-Turn-Surplus-Food-Into-Meals.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-650-Narration.txt",
+        "role": "narration",
+        "size": 1768,
+        "sha256": "001fc21bd47ab4b8584d2321c87649220f5c11c9fbc778159e775531c142891d",
+        "episode": 650,
+        "zip_path": "650/Engineering-Mysteries-650-Narration.txt",
+        "url": "media/650/Engineering-Mysteries-650-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-650-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 470500,
+        "sha256": "96f00fc2531f4919753873873b747670b5eebbf13f5f3550a429da4a5703ea96",
+        "episode": 650,
+        "zip_path": "650/Engineering-Mysteries-650-Thumbnail.jpg",
+        "url": "media/650/Engineering-Mysteries-650-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-650-YouTube.txt",
+        "role": "youtube",
+        "size": 2378,
+        "sha256": "a3bfab69edf014bbf6be9a178647f5ef8bcb4178dc56066c6ee6b218b5c90ca3",
+        "episode": 650,
+        "zip_path": "650/Engineering-Mysteries-650-YouTube.txt",
+        "url": "media/650/Engineering-Mysteries-650-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-650-How-Food-Banks-Turn-Surplus-Food-Into-Meals.mp4",
+    "sha256": "3fde1d83f5fb039bc9e006edc5ab5c013ee8b3dc36a8a9c21f9a3c57a473f8e6",
+    "bytes": 18310804,
+    "thumbnail": "media/650/Engineering-Mysteries-650-Thumbnail.jpg"
   }
 ]

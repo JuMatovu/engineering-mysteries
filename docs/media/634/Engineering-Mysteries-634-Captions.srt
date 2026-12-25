@@ -1,0 +1,186 @@
+1
+00:00:00,040 --> 00:00:03,288
+A lift moves people between
+floors, but it also changes
+
+2
+00:00:03,288 --> 00:00:05,495
+how the air in its
+surroundings moves.
+
+3
+00:00:05,495 --> 00:00:06,840
+Why does this matter?
+
+4
+00:00:06,983 --> 00:00:10,112
+Air fills the spaces inside
+buildings, including
+
+5
+00:00:10,112 --> 00:00:14,623
+the spaces around elevator
+cars. Moving a car can
+displace nearby air.
+
+6
+00:00:14,773 --> 00:00:18,039
+This documentary footage
+shows a passenger elevator
+
+7
+00:00:18,039 --> 00:00:22,490
+in motion, illustrating how a
+moving object displaces
+surrounding air.
+
+8
+00:00:22,632 --> 00:00:25,527
+As an elevator moves,
+pressure and airflow can
+change
+
+9
+00:00:25,527 --> 00:00:28,973
+in the surrounding space.
+The response depends on
+the building.
+
+10
+00:00:29,106 --> 00:00:32,310
+Airflow in a tall building
+also depends on
+temperature.
+
+11
+00:00:32,310 --> 00:00:34,765
+Warm and cool air have
+different densities,
+
+12
+00:00:34,765 --> 00:00:37,257
+which can create buoyancy
+driven movement.
+
+13
+00:00:37,406 --> 00:00:40,425
+Temperature differences
+can contribute to air
+movement
+
+14
+00:00:40,425 --> 00:00:43,149
+through tall spaces, a
+building physics
+phenomenon
+
+15
+00:00:43,149 --> 00:00:44,590
+called the stack effect.
+
+16
+00:00:44,728 --> 00:00:47,877
+This passenger elevator is
+preserved as a historic
+
+17
+00:00:47,877 --> 00:00:51,368
+example. Modern elevators
+and their surrounding
+buildings
+
+18
+00:00:51,368 --> 00:00:52,907
+vary greatly in design.
+
+19
+00:00:53,056 --> 00:00:56,586
+Elevator movement and
+temperature differences
+both contribute
+
+20
+00:00:56,586 --> 00:01:00,307
+to air movement. Other
+building conditions
+influence the result.
+
+21
+00:01:00,446 --> 00:01:03,624
+Air movement and pressure
+differences affect conditions
+
+22
+00:01:03,624 --> 00:01:06,057
+for passengers in and
+around an elevator.
+
+23
+00:01:06,191 --> 00:01:09,319
+Vertical transportation is
+not isolated from indoor
+
+24
+00:01:09,319 --> 00:01:12,835
+conditions. Engineers
+consider the relationship
+between the
+
+25
+00:01:12,835 --> 00:01:15,223
+elevator environment and
+the building.
+
+26
+00:01:15,364 --> 00:01:18,130
+This glass passenger
+elevator makes the
+movement
+
+27
+00:01:18,130 --> 00:01:21,035
+of its car visible, although
+the airflow surrounding
+
+28
+00:01:21,035 --> 00:01:22,623
+it usually cannot be seen.
+
+29
+00:01:22,758 --> 00:01:26,922
+Ventilation requires
+professional engineering
+evaluation according to
+
+30
+00:01:26,922 --> 00:01:30,640
+applicable requirements.
+Conditions differ between
+buildings.
+
+31
+00:01:30,781 --> 00:01:33,654
+The air movement changes
+with building design and
+
+32
+00:01:33,654 --> 00:01:37,273
+surroundings. It is part of
+the broader engineering
+challenge.
+
+33
+00:01:37,416 --> 00:01:39,447
+The next time you ride an
+elevator,
+
+34
+00:01:39,447 --> 00:01:42,211
+remember that vertical
+movement interacts with
+the
+
+35
+00:01:42,211 --> 00:01:44,940
+invisible air occupying the
+building itself.

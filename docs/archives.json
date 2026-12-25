@@ -1322,5 +1322,45 @@
       623,
       624
     ]
+  },
+  {
+    "number": 51,
+    "repo": "engineering-mysteries-archive-51",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-51.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-51/releases/download/archive-v1/Engineering-Mysteries-Archive-51.zip",
+    "zip_sha256": "41a174fcf51bd81a269d4898cc426d26f8b42980da648be642a7d224ee3ed370",
+    "zip_bytes": 429530905,
+    "source_bytes": 429396476,
+    "release_bytes": 847743755,
+    "files": 156,
+    "episodes": [
+      625,
+      626,
+      627,
+      628,
+      629,
+      630,
+      631,
+      632,
+      633,
+      634,
+      635,
+      636,
+      637,
+      638,
+      639,
+      640,
+      641,
+      642,
+      643,
+      644,
+      645,
+      646,
+      647,
+      648,
+      649,
+      650
+    ]
   }
 ]

@@ -1,0 +1,156 @@
+1
+00:00:00,040 --> 00:00:03,394
+Imagine one room needs
+cooling while another needs
+
+2
+00:00:03,394 --> 00:00:06,733
+heating. Some buildings can
+reuse the unwanted heat
+
+3
+00:00:06,733 --> 00:00:08,507
+instead of discarding it.
+
+4
+00:00:08,646 --> 00:00:12,285
+People, equipment and
+sunlight warm spaces
+differently.
+
+5
+00:00:12,285 --> 00:00:16,140
+Separate rooms within a
+building may need opposite
+things.
+
+6
+00:00:16,278 --> 00:00:19,908
+This related ground source
+heat pump uses electricity
+
+7
+00:00:19,908 --> 00:00:23,223
+to move thermal energy
+between different places.
+
+8
+00:00:23,373 --> 00:00:26,363
+Instead of directly
+generating all the heat,
+
+9
+00:00:26,363 --> 00:00:30,090
+a heat pump transfers
+energy from one place to
+another.
+
+10
+00:00:30,228 --> 00:00:33,522
+A water loop heat pump
+system uses water as a
+
+11
+00:00:33,522 --> 00:00:37,673
+shared medium for
+exchanging heat between
+building zones.
+
+12
+00:00:37,817 --> 00:00:41,476
+Water to air heat pumps can
+exchange energy between
+
+13
+00:00:41,476 --> 00:00:46,190
+a water circuit and room air,
+as this related example
+illustrates.
+
+14
+00:00:46,331 --> 00:00:49,868
+When a zone requires
+cooling, its heat pump can
+transfer
+
+15
+00:00:49,868 --> 00:00:53,123
+heat from that space into
+the shared water circuit.
+
+16
+00:00:53,266 --> 00:00:56,301
+Meanwhile another heat
+pump may draw energy
+from
+
+17
+00:00:56,301 --> 00:00:59,773
+the water circuit and use it
+to warm a different space.
+
+18
+00:00:59,921 --> 00:01:02,921
+When cooling and heating
+needs occur together,
+
+19
+00:01:02,921 --> 00:01:07,007
+the shared circuit can
+enable some thermal
+energy to be reused.
+
+20
+00:01:07,140 --> 00:01:10,697
+This actual heat exchanger
+belongs to a related water
+
+21
+00:01:10,697 --> 00:01:15,240
+source system. Such
+equipment can connect
+separate thermal circuits.
+
+22
+00:01:15,384 --> 00:01:18,651
+Heated and cooled spaces
+may have different energy
+
+23
+00:01:18,651 --> 00:01:22,807
+demands. The shared loop
+can require additional heat
+management.
+
+24
+00:01:22,956 --> 00:01:25,902
+A larger system can add
+heat when there is too
+
+25
+00:01:25,902 --> 00:01:28,757
+little, or remove heat when
+there is excess.
+
+26
+00:01:28,890 --> 00:01:32,716
+Heat pumps and water
+circulation still consume
+electricity.
+
+27
+00:01:32,716 --> 00:01:36,940
+Performance depends on
+equipment and the
+demands of the building.
+
+28
+00:01:37,079 --> 00:01:41,009
+The unusual idea is treating
+unwanted heat as a useful
+
+29
+00:01:41,009 --> 00:01:44,940
+resource. One room's
+cooling can help warm
+another.

@@ -1,0 +1,157 @@
+1
+00:00:00,040 --> 00:00:03,217
+Why does hot water
+sometimes arrive quickly at
+a
+
+2
+00:00:03,217 --> 00:00:06,990
+distant tap? One answer is a
+pump hiding in the building.
+
+3
+00:00:07,126 --> 00:00:10,380
+Water sitting inside a hot
+water supply pipe can
+
+4
+00:00:10,380 --> 00:00:13,207
+gradually cool when it has
+not been used.
+
+5
+00:00:13,344 --> 00:00:16,393
+A water heater provides hot
+water, but that water
+
+6
+00:00:16,393 --> 00:00:19,523
+must travel through pipes
+before reaching the tap.
+
+7
+00:00:19,664 --> 00:00:22,888
+In a long supply line, cooler
+water may run out
+
+8
+00:00:22,888 --> 00:00:26,657
+before fresh hot water
+arrives, wasting water and
+time.
+
+9
+00:00:26,800 --> 00:00:30,061
+A recirculation system
+provides a way for water to
+
+10
+00:00:30,061 --> 00:00:33,723
+travel back toward the
+heater rather than sitting
+still.
+
+11
+00:00:33,860 --> 00:00:37,225
+A circulation pump moves
+hot water through a loop,
+
+12
+00:00:37,225 --> 00:00:41,773
+refreshing it periodically or
+continuously, depending on
+the design.
+
+13
+00:00:41,912 --> 00:00:45,983
+This conceptual illustration
+shows water circulating
+between
+
+14
+00:00:45,983 --> 00:00:49,357
+the heater and supply
+system without an open
+tap.
+
+15
+00:00:49,498 --> 00:00:53,596
+Engineers have also
+developed demand
+operated recirculation
+
+16
+00:00:53,596 --> 00:00:57,882
+equipment. This historical
+prototype demonstrates
+one approach,
+
+17
+00:00:57,882 --> 00:00:59,923
+not a universal
+arrangement.
+
+18
+00:01:00,068 --> 00:01:03,707
+Some designs circulate
+water when needed,
+limiting
+
+19
+00:01:03,707 --> 00:01:07,440
+circulation when nobody is
+likely to use hot water.
+
+20
+00:01:07,580 --> 00:01:10,842
+Different kinds of water
+heaters supply domestic
+
+21
+00:01:10,842 --> 00:01:15,357
+hot water. The circulation
+concept concerns how that
+water travels.
+
+22
+00:01:15,501 --> 00:01:18,333
+Circulating warm water has
+an energy cost.
+
+23
+00:01:18,333 --> 00:01:22,857
+Heat can escape through
+surrounding pipes even
+when taps are closed.
+
+24
+00:01:22,991 --> 00:01:26,498
+Engineers balance quicker
+delivery and less wasted
+
+25
+00:01:26,498 --> 00:01:31,173
+water against the energy
+required to circulate and
+maintain warmth.
+
+26
+00:01:31,310 --> 00:01:34,547
+Domestic hot water is used
+at taps and showers,
+
+27
+00:01:34,547 --> 00:01:38,407
+unlike water in a separate
+closed space heating
+circuit.
+
+28
+00:01:38,540 --> 00:01:41,823
+The remarkable part is that
+warm water can already
+
+29
+00:01:41,823 --> 00:01:44,940
+be near the tap before you
+decide to use it.

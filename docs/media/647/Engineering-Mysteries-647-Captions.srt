@@ -1,0 +1,191 @@
+1
+00:00:00,040 --> 00:00:03,930
+Meteorologists can observe
+precipitation before rain
+reaches
+
+2
+00:00:03,930 --> 00:00:06,157
+you. One important tool is
+radar.
+
+3
+00:00:06,296 --> 00:00:09,508
+This archive photograph
+shows an early weather
+research
+
+4
+00:00:09,508 --> 00:00:11,522
+radar. It helped develop
+technology
+
+5
+00:00:11,522 --> 00:00:14,307
+later used in operational
+weather observations.
+
+6
+00:00:14,450 --> 00:00:17,263
+Weather radar uses radio
+waves that can interact
+
+7
+00:00:17,263 --> 00:00:19,047
+with objects in the
+atmosphere,
+
+8
+00:00:19,047 --> 00:00:21,490
+including raindrops,
+snowflakes and hail.
+
+9
+00:00:21,632 --> 00:00:24,957
+When waves encounter
+precipitation, some energy
+scatters.
+
+10
+00:00:24,957 --> 00:00:28,857
+A tiny amount of that
+scattered energy can return
+toward the radar.
+
+11
+00:00:29,005 --> 00:00:32,090
+Scientists can interpret
+returned energy to gain
+
+12
+00:00:32,090 --> 00:00:35,217
+information about
+precipitation. This is the
+basis
+
+13
+00:00:35,217 --> 00:00:37,273
+of a weather radar
+observation.
+
+14
+00:00:37,422 --> 00:00:40,931
+This archival weather radar
+image shows a real
+observation,
+
+15
+00:00:40,931 --> 00:00:45,090
+rather than a current
+forecast. Colours represent
+weather information.
+
+16
+00:00:45,230 --> 00:00:47,911
+Reflectivity describes
+returned signals from
+
+17
+00:00:47,911 --> 00:00:50,323
+scattering particles in the
+atmosphere.
+
+18
+00:00:50,466 --> 00:00:53,727
+Doppler weather radar also
+provides information about
+
+19
+00:00:53,727 --> 00:00:57,027
+the movement of
+precipitation relative to the
+observing
+
+20
+00:00:57,027 --> 00:00:59,723
+radar, using changes in the
+return signals.
+
+21
+00:00:59,861 --> 00:01:02,686
+This separate rainy scene
+illustrates the weather
+
+22
+00:01:02,686 --> 00:01:05,760
+that people experience at
+ground level. It is unrelated
+
+23
+00:01:05,760 --> 00:01:07,790
+to the archived radar
+observation.
+
+24
+00:01:07,923 --> 00:01:10,800
+Sequences of observations
+help meteorologists
+
+25
+00:01:10,800 --> 00:01:13,823
+understand developing and
+moving precipitation.
+
+26
+00:01:13,960 --> 00:01:17,552
+Radar pictures make
+invisible radio observations
+easier
+
+27
+00:01:17,552 --> 00:01:21,251
+to interpret. Meteorologists
+combine this information
+with
+
+28
+00:01:21,251 --> 00:01:23,490
+other observations and
+forecasts.
+
+29
+00:01:23,625 --> 00:01:27,371
+Weather prediction requires
+scientific judgment and
+information
+
+30
+00:01:27,371 --> 00:01:30,578
+from multiple sources. A
+radar image is an
+observation,
+
+31
+00:01:30,578 --> 00:01:32,107
+not a complete forecast.
+
+32
+00:01:32,251 --> 00:01:34,846
+When you check weather
+information, radar can help
+
+33
+00:01:34,846 --> 00:01:37,459
+you understand where
+precipitation has been
+observed
+
+34
+00:01:37,459 --> 00:01:38,740
+and how it is changing.
+
+35
+00:01:38,884 --> 00:01:42,697
+Interpreting energy
+scattered by precipitation
+helps forecasters
+
+36
+00:01:42,697 --> 00:01:44,940
+observe weather across
+distances.

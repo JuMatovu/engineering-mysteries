@@ -1,0 +1,197 @@
+1
+00:00:00,120 --> 00:00:03,623
+This radiator knob can
+respond to room
+temperature
+
+2
+00:00:03,623 --> 00:00:07,127
+without needing
+batteries. It is called a
+mechanical
+
+3
+00:00:07,127 --> 00:00:08,441
+thermostatic radiator
+valve.
+
+4
+00:00:08,761 --> 00:00:11,857
+Hot water moves
+through radiators. Heat
+passes into
+
+5
+00:00:11,857 --> 00:00:13,792
+the room from their
+surfaces.
+
+6
+00:00:14,112 --> 00:00:17,749
+The mechanical
+thermostat senses the
+air temperature near
+
+7
+00:00:17,749 --> 00:00:21,386
+the radiator. It responds
+without electronics,
+which makes
+
+8
+00:00:21,386 --> 00:00:25,024
+this a useful example of
+mechanical temperature
+control.
+
+9
+00:00:25,343 --> 00:00:29,267
+A typical mechanical
+thermostat uses material
+that expands
+
+10
+00:00:29,267 --> 00:00:31,228
+or contracts with
+temperature.
+
+11
+00:00:31,548 --> 00:00:34,673
+This older radiator valve
+shows the thermostat
+and
+
+12
+00:00:34,673 --> 00:00:37,797
+valve together. They
+regulate the delivery of
+heat.
+
+13
+00:00:38,117 --> 00:00:40,932
+As the temperature
+rises, the thermostat can
+affect
+
+14
+00:00:40,932 --> 00:00:43,747
+the valve to reduce the
+hot water flowing
+
+15
+00:00:43,747 --> 00:00:44,802
+through the radiator.
+
+16
+00:00:45,122 --> 00:00:47,770
+Reduced hot water flow
+can reduce the heat
+
+17
+00:00:47,770 --> 00:00:49,095
+delivered to the room.
+
+18
+00:00:49,414 --> 00:00:52,637
+As air cools, the
+thermostat responds in
+the
+
+19
+00:00:52,637 --> 00:00:55,054
+opposite direction,
+allowing more heat
+delivery.
+
+20
+00:00:55,374 --> 00:00:58,333
+This is negative
+feedback: the device
+responds to
+
+21
+00:00:58,333 --> 00:01:01,291
+temperature changes in
+a way that tends to
+
+22
+00:01:01,291 --> 00:01:02,771
+reduce the original
+change.
+
+23
+00:01:03,091 --> 00:01:06,430
+A radiator valve
+regulates local heat
+delivery. It
+
+24
+00:01:06,430 --> 00:01:09,770
+does not generate heat
+or independently
+determine how
+
+25
+00:01:09,770 --> 00:01:11,857
+the entire building is
+heated.
+
+26
+00:01:12,177 --> 00:01:15,968
+Electronic radiator
+thermostats also exist.
+They use different
+
+27
+00:01:15,968 --> 00:01:19,759
+sensing and control
+technology to achieve a
+related
+
+28
+00:01:19,759 --> 00:01:20,233
+purpose.
+
+29
+00:01:20,553 --> 00:01:24,049
+Performance depends on
+the room, heating
+system and
+
+30
+00:01:24,049 --> 00:01:27,545
+thermostat design. Other
+sources of warmth also
+influence
+
+31
+00:01:27,545 --> 00:01:28,419
+room temperature.
+
+32
+00:01:28,739 --> 00:01:32,630
+Many buildings use
+several radiators. Local
+controls can
+
+33
+00:01:32,630 --> 00:01:35,062
+help heat different
+rooms appropriately.
+
+34
+00:01:35,382 --> 00:01:39,089
+A mechanical
+thermostatic radiator
+valve is a tiny
+
+35
+00:01:39,089 --> 00:01:42,796
+example of automatic
+control, using ordinary
+thermal expansion
+
+36
+00:01:42,796 --> 00:01:44,650
+to help maintain
+comfort.

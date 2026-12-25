@@ -1,0 +1,27 @@
+Imagine shopping without walking down every aisle. Automated warehouses can bring products directly to workers.
+
+In conventional picking, workers may travel through storage areas to find goods for an order. When products are spread out, that movement takes time.
+
+Goods to person picking reverses that movement. Products travel to a workstation rather than workers finding each one.
+
+This real system illustrates how boxes can be stored until their products are needed. Storage locations hold inventory rather than complete customer orders.
+
+Some systems use shuttles to transport containers. Others use different automated retrieval technologies.
+
+Automated transport equipment brings the relevant goods to a picking area for an order.
+
+At a goods to operator station, the worker selects items from delivered inventory. A station can handle different products as they arrive in turn.
+
+Products from different containers may be combined into an order, ready for later fulfilment.
+
+Unneeded products remain in inventory and may return to storage.
+
+Bringing products to workers can reduce repeated walking, allowing a workstation to focus on picking.
+
+Retrieval equipment connects storage and picking. Warehouse designs differ, depending on the types of products, order demand and the space available.
+
+Goods to person picking illustrates automation alongside human workers, rather than replacing every task.
+
+Combined goods continue to later fulfilment stages, including packing and dispatch.
+
+So instead of sending every worker to the products, engineering can send the products to the workers, changing how orders are assembled.

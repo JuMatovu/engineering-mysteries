@@ -1,0 +1,155 @@
+1
+00:00:00,040 --> 00:00:03,539
+This ordinary looking red
+tank has a surprising job.
+
+2
+00:00:03,539 --> 00:00:07,640
+It gives water somewhere to
+expand as a heating system
+warms.
+
+3
+00:00:07,777 --> 00:00:10,860
+In a heating system's usual
+temperature range,
+
+4
+00:00:10,860 --> 00:00:15,240
+water expands when
+warmed. The volume of the
+same water increases.
+
+5
+00:00:15,380 --> 00:00:18,801
+Heating equipment warms
+water repeatedly. As water
+
+6
+00:00:18,801 --> 00:00:22,337
+heats and cools, its volume
+changes while circulating
+
+7
+00:00:22,337 --> 00:00:23,740
+in a closed system.
+
+8
+00:00:23,886 --> 00:00:27,255
+Liquid water is difficult to
+compress. A completely
+
+9
+00:00:27,255 --> 00:00:31,723
+rigid water filled space
+cannot easily accommodate
+increased volume.
+
+10
+00:00:31,857 --> 00:00:35,270
+Gas is much easier to
+compress than liquid water,
+
+11
+00:00:35,270 --> 00:00:38,507
+providing an ingenious way
+to add flexibility.
+
+12
+00:00:38,642 --> 00:00:42,448
+Expansion vessels
+accommodate changing
+water volume, using
+
+13
+00:00:42,448 --> 00:00:45,573
+the difference between
+liquid and gas behavior.
+
+14
+00:00:45,719 --> 00:00:48,938
+Many modern expansion
+vessels contain a flexible
+
+15
+00:00:48,938 --> 00:00:53,590
+diaphragm or bladder
+separating water from a
+compressible gas cushion.
+
+16
+00:00:53,724 --> 00:00:57,114
+This related pressure vessel
+illustrates a flexible
+
+17
+00:00:57,114 --> 00:01:01,090
+membrane, which helps
+keep water and gas in
+separate spaces.
+
+18
+00:01:01,235 --> 00:01:04,445
+As water volume increases,
+water can occupy more
+
+19
+00:01:04,445 --> 00:01:07,990
+space inside the vessel,
+compressing the gas
+cushion.
+
+20
+00:01:08,132 --> 00:01:10,830
+When water cools and takes
+up less space,
+
+21
+00:01:10,830 --> 00:01:14,473
+the compressed gas can
+expand, allowing water to
+return.
+
+22
+00:01:14,621 --> 00:01:17,858
+This can repeat as the
+system warms and cools,
+
+23
+00:01:17,858 --> 00:01:22,657
+accommodating normal
+changes without requiring
+water to be discarded.
+
+24
+00:01:22,798 --> 00:01:26,075
+Expansion vessels address
+normal changes in water
+
+25
+00:01:26,075 --> 00:01:30,707
+volume. They do not replace
+other safety equipment in
+heating systems.
+
+26
+00:01:30,853 --> 00:01:34,171
+A small amount of
+compressible gas can
+accommodate
+
+27
+00:01:34,171 --> 00:01:37,440
+volume changes in a nearly
+incompressible liquid.
+
+28
+00:01:37,585 --> 00:01:40,534
+Next time you see a heating
+expansion vessel,
+
+29
+00:01:40,534 --> 00:01:44,940
+remember its unusual task:
+giving expanding water
+flexible space.

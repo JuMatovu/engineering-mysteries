@@ -1,0 +1,188 @@
+1
+00:00:00,120 --> 00:00:02,673
+You hand over a parcel
+and it disappears
+
+2
+00:00:02,673 --> 00:00:05,226
+from view. What happens
+before it reaches the
+
+3
+00:00:05,226 --> 00:00:06,184
+next delivery truck?
+
+4
+00:00:06,509 --> 00:00:09,647
+A parcel network accepts
+items through collection
+vehicles
+
+5
+00:00:09,647 --> 00:00:12,785
+or service points,
+connecting them to the
+wider
+
+6
+00:00:12,785 --> 00:00:13,177
+network.
+
+7
+00:00:13,502 --> 00:00:17,111
+Rather than transporting
+every parcel individually
+across the
+
+8
+00:00:17,111 --> 00:00:20,721
+country, networks can
+combine parcels into
+shared transport.
+
+9
+00:00:21,046 --> 00:00:24,444
+A label associates a
+parcel with delivery
+information,
+
+10
+00:00:24,444 --> 00:00:27,843
+helping the network
+determine its
+destination. The physical
+
+11
+00:00:27,843 --> 00:00:30,817
+package and its recorded
+information are linked.
+
+12
+00:00:31,141 --> 00:00:34,534
+Local collection depots
+may bring parcels
+together before
+
+13
+00:00:34,534 --> 00:00:37,927
+they continue through
+the network. That allows
+many
+
+14
+00:00:37,927 --> 00:00:40,896
+individual collections to
+become a combined
+movement.
+
+15
+00:00:41,220 --> 00:00:44,975
+This archive photo shows
+automated parcel sorting
+equipment.
+
+16
+00:00:44,975 --> 00:00:48,260
+It helps separate
+packages according to
+destination.
+
+17
+00:00:48,584 --> 00:00:51,913
+Conveyors can move
+parcels through sorting
+facilities. Machines
+
+18
+00:00:51,913 --> 00:00:54,825
+and people work
+together to manage
+freight.
+
+19
+00:00:55,149 --> 00:00:58,426
+A hub can group parcels
+for shared onward
+
+20
+00:00:58,426 --> 00:01:01,702
+journeys. Arrangements
+vary by carrier,
+destination and service.
+
+21
+00:01:02,027 --> 00:01:05,220
+Grouping shipments
+makes better use of
+transport capacity
+
+22
+00:01:05,220 --> 00:01:08,015
+instead of separate
+vehicles for each parcel.
+
+23
+00:01:08,339 --> 00:01:11,976
+The parcel moves
+physically, while
+associated information
+helps
+
+24
+00:01:11,976 --> 00:01:15,158
+the carrier coordinate
+delivery and track
+progress.
+
+25
+00:01:15,482 --> 00:01:19,215
+After onward transport,
+parcels reach delivery
+depots. Local
+
+26
+00:01:19,215 --> 00:01:21,548
+journeys bring them
+toward recipients.
+
+27
+00:01:21,873 --> 00:01:25,072
+Services have different
+numbers of stages.
+Arrangements depend
+
+28
+00:01:25,072 --> 00:01:28,272
+on distance and service,
+and not every package
+
+29
+00:01:28,272 --> 00:01:30,671
+travels through a large
+national hub.
+
+30
+00:01:30,996 --> 00:01:34,038
+A sorting hub helps
+coordinate many
+different parcels
+
+31
+00:01:34,038 --> 00:01:35,559
+and journeys at once.
+
+32
+00:01:35,883 --> 00:01:39,223
+So behind a familiar
+parcel delivery is a
+
+33
+00:01:39,223 --> 00:01:42,563
+network that combines
+transport and sorting,
+turning separate
+
+34
+00:01:42,563 --> 00:01:44,650
+journeys into a
+coordinated service.

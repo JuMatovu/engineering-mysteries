@@ -1,0 +1,27 @@
+Meteorologists can observe precipitation before rain reaches you. One important tool is radar.
+
+This archive photograph shows an early weather research radar. It helped develop technology later used in operational weather observations.
+
+Weather radar uses radio waves that can interact with objects in the atmosphere, including raindrops, snowflakes and hail.
+
+When waves encounter precipitation, some energy scatters. A tiny amount of that scattered energy can return toward the radar.
+
+Scientists can interpret returned energy to gain information about precipitation. This is the basis of a weather radar observation.
+
+This archival weather radar image shows a real observation, rather than a current forecast. Colours represent weather information.
+
+Reflectivity describes returned signals from scattering particles in the atmosphere.
+
+Doppler weather radar also provides information about the movement of precipitation relative to the observing radar, using changes in the return signals.
+
+This separate rainy scene illustrates the weather that people experience at ground level. It is unrelated to the archived radar observation.
+
+Sequences of observations help meteorologists understand developing and moving precipitation.
+
+Radar pictures make invisible radio observations easier to interpret. Meteorologists combine this information with other observations and forecasts.
+
+Weather prediction requires scientific judgment and information from multiple sources. A radar image is an observation, not a complete forecast.
+
+When you check weather information, radar can help you understand where precipitation has been observed and how it is changing.
+
+Interpreting energy scattered by precipitation helps forecasters observe weather across distances.

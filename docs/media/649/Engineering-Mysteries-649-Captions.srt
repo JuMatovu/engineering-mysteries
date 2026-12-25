@@ -1,0 +1,169 @@
+1
+00:00:00,040 --> 00:00:02,386
+Two boxes of produce may
+look identical,
+
+2
+00:00:02,386 --> 00:00:05,149
+but their histories can
+differ. Why do warehouses
+
+3
+00:00:05,149 --> 00:00:06,957
+need more than a product
+name?
+
+4
+00:00:07,104 --> 00:00:10,064
+A product description
+identifies the type of food.
+
+5
+00:00:10,064 --> 00:00:13,557
+It does not necessarily
+distinguish one group from
+another.
+
+6
+00:00:13,694 --> 00:00:17,276
+Traceability lots identify
+food groups associated with
+
+7
+00:00:17,276 --> 00:00:20,205
+a particular stage of
+production or handling.
+
+8
+00:00:20,205 --> 00:00:22,723
+Each has its own identity in
+records.
+
+9
+00:00:22,867 --> 00:00:26,235
+These are real food pallets
+in a distribution warehouse.
+
+10
+00:00:26,235 --> 00:00:29,573
+Similar products may pass
+through a facility over time.
+
+11
+00:00:29,708 --> 00:00:33,031
+A traceability lot code
+identifies a lot within the
+
+12
+00:00:33,031 --> 00:00:37,440
+records of the organization
+assigning it. This example is
+fictional.
+
+13
+00:00:37,578 --> 00:00:40,541
+These two fictional lots
+contain the same produce.
+
+14
+00:00:40,541 --> 00:00:43,857
+Distinct identifiers help
+keep their histories
+separate.
+
+15
+00:00:44,006 --> 00:00:47,184
+Traceability connects lot
+information to records from
+
+16
+00:00:47,184 --> 00:00:49,709
+supply chain activities,
+including relevant
+
+17
+00:00:49,709 --> 00:00:52,107
+packing, shipping and
+receiving events.
+
+18
+00:00:52,247 --> 00:00:55,460
+A best before date, like this
+real package marking,
+
+19
+00:00:55,460 --> 00:00:59,473
+has a different purpose. It is
+not necessarily a lot
+identifier.
+
+20
+00:00:59,619 --> 00:01:02,804
+When food is transformed,
+relevant records may link
+
+21
+00:01:02,804 --> 00:01:06,307
+the resulting lot with
+information about incoming
+foods.
+
+22
+00:01:06,449 --> 00:01:09,479
+If an investigation concerns
+a particular lot,
+
+23
+00:01:09,479 --> 00:01:13,056
+traceability can help
+investigators understand
+where the
+
+24
+00:01:13,056 --> 00:01:15,223
+associated food was
+distributed.
+
+25
+00:01:15,370 --> 00:01:18,490
+Records can also support
+tracing backwards, helping
+
+26
+00:01:18,490 --> 00:01:21,740
+investigators understand
+the earlier history of food.
+
+27
+00:01:21,889 --> 00:01:24,790
+The physical products may
+be similar. Traceability
+
+28
+00:01:24,790 --> 00:01:28,757
+depends on the information
+linking those products to
+their histories.
+
+29
+00:01:28,903 --> 00:01:33,109
+Accurate records help
+investigators identify
+potentially affected
+
+30
+00:01:33,109 --> 00:01:37,773
+food more efficiently. The
+precise recall scope
+depends on the evidence.
+
+31
+00:01:37,914 --> 00:01:41,052
+A batch identifier belongs to
+a larger information
+
+32
+00:01:41,052 --> 00:01:44,940
+network. It gives the
+movement of food a
+traceable history.

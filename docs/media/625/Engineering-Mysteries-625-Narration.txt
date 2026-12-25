@@ -1,0 +1,27 @@
+Why does hot water sometimes arrive quickly at a distant tap? One answer is a pump hiding in the building.
+
+Water sitting inside a hot water supply pipe can gradually cool when it has not been used.
+
+A water heater provides hot water, but that water must travel through pipes before reaching the tap.
+
+In a long supply line, cooler water may run out before fresh hot water arrives, wasting water and time.
+
+A recirculation system provides a way for water to travel back toward the heater rather than sitting still.
+
+A circulation pump moves hot water through a loop, refreshing it periodically or continuously, depending on the design.
+
+This conceptual illustration shows water circulating between the heater and supply system without an open tap.
+
+Engineers have also developed demand operated recirculation equipment. This historical prototype demonstrates one approach, not a universal arrangement.
+
+Some designs circulate water when needed, limiting circulation when nobody is likely to use hot water.
+
+Different kinds of water heaters supply domestic hot water. The circulation concept concerns how that water travels.
+
+Circulating warm water has an energy cost. Heat can escape through surrounding pipes even when taps are closed.
+
+Engineers balance quicker delivery and less wasted water against the energy required to circulate and maintain warmth.
+
+Domestic hot water is used at taps and showers, unlike water in a separate closed space heating circuit.
+
+The remarkable part is that warm water can already be near the tap before you decide to use it.

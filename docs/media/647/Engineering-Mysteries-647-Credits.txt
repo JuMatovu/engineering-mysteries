@@ -1,0 +1,28 @@
+ENGINEERING MYSTERIES EPISODE 647 — How Weather Radar Detects Rain Before It Reaches You
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Altocumulus14 - NOAA.jpg — NOAA / Historic NWS Collection — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Altocumulus14_-_NOAA.jpg
+Archive photograph of altocumulus rain shower
+
+Doppler Weather Radar - NOAA.jpg — NOAA / NSSL Collection — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Doppler_Weather_Radar_-_NOAA.jpg
+Historic research radar from the 1970s, not a current installation
+
+NWS radar animation of Hurricane Katrina, August 29, 2005 (one frame) — NOAA / National Weather Service — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://www.weather.gov/about/radar
+Historical weather radar image from NOAA’s educational page; not current weather, source animation frame.
+
+Rainfall with clouds.jpg — Atyang344 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Rainfall_with_clouds.jpg
+Illustrative precipitation in Kampala, separate from radar images
+
+Historical NWS radar loop, 2005 — NOAA / National Weather Service — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://www.weather.gov/about/radar
+Excerpt of archived radar display from NOAA education page. Cropped away station identifier and legend, not current weather. No source audio.
+
+FACT SOURCES
+NOAA National Weather Service, Radar — https://www.weather.gov/about/radar
+NOAA NWS, Using and Understanding Doppler Radar — https://www.weather.gov/mkx/using-radar

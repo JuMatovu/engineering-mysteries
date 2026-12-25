@@ -1,0 +1,187 @@
+1
+00:00:00,120 --> 00:00:02,944
+This white roof in Paris is
+more than
+
+2
+00:00:02,944 --> 00:00:05,768
+decoration. Its bright
+surface can help the
+building
+
+3
+00:00:05,768 --> 00:00:06,474
+stay cooler.
+
+4
+00:00:06,799 --> 00:00:10,067
+Dark roofing can absorb
+much of the incoming
+
+5
+00:00:10,067 --> 00:00:12,926
+sunlight. That energy
+raises the surface
+temperature.
+
+6
+00:00:13,251 --> 00:00:16,395
+A reflective roof sends
+more sunlight back
+toward
+
+7
+00:00:16,395 --> 00:00:19,147
+its surroundings rather
+than absorbing the
+energy.
+
+8
+00:00:19,472 --> 00:00:23,475
+Solar reflectance
+describes the fraction of
+sunlight reflected.
+
+9
+00:00:23,475 --> 00:00:27,479
+More reflectance
+generally means less
+solar heat absorption.
+
+10
+00:00:27,804 --> 00:00:31,655
+NASA's archival aerial
+and thermal views show
+the
+
+11
+00:00:31,655 --> 00:00:35,507
+reflective roof appearing
+cooler than nearby
+surfaces. Image
+
+12
+00:00:35,507 --> 00:00:38,876
+colours represent
+surface temperatures,
+not indoor
+measurements.
+
+13
+00:00:39,201 --> 00:00:42,858
+Thermal emittance also
+matters. It describes
+how readily
+
+14
+00:00:42,858 --> 00:00:46,057
+a warm surface releases
+heat as radiation.
+
+15
+00:00:46,382 --> 00:00:50,127
+Reflective coatings,
+membranes and other
+materials can form
+
+16
+00:00:50,127 --> 00:00:53,873
+roof surfaces. This white
+metal roof illustrates one
+
+17
+00:00:53,873 --> 00:00:54,341
+type.
+
+18
+00:00:54,666 --> 00:00:57,549
+A cooler roof can reduce
+heat entering a
+
+19
+00:00:57,549 --> 00:01:00,431
+building, especially when
+sunlight is strong and
+cooling
+
+20
+00:01:00,431 --> 00:01:01,152
+is needed.
+
+21
+00:01:01,477 --> 00:01:05,687
+Some darker roof colours
+reflect invisible near
+infrared
+
+22
+00:01:05,687 --> 00:01:08,845
+sunlight. Appearance
+alone doesn't determine
+performance.
+
+23
+00:01:09,170 --> 00:01:12,358
+This skyline shows a
+large white roof,
+although
+
+24
+00:01:12,358 --> 00:01:15,545
+the photograph does not
+establish its actual
+performance.
+
+25
+00:01:15,870 --> 00:01:19,330
+Reflective roofs can
+reduce cooling needs,
+but may
+
+26
+00:01:19,330 --> 00:01:22,789
+reduce beneficial solar
+heating in cold climates
+during
+
+27
+00:01:22,789 --> 00:01:23,222
+winter.
+
+28
+00:01:23,547 --> 00:01:27,507
+Weathering and surface
+condition influence
+reflectance. Long term
+
+29
+00:01:27,507 --> 00:01:30,973
+performance varies with
+the material and
+conditions.
+
+30
+00:01:31,298 --> 00:01:34,813
+Reflectance and
+insulation are different
+approaches. They can
+
+31
+00:01:34,813 --> 00:01:37,889
+work together to manage
+building heat transfer.
+
+32
+00:01:38,213 --> 00:01:41,242
+So an unusually bright
+roof may be doing
+
+33
+00:01:41,242 --> 00:01:44,271
+useful work through the
+simple physics of
+reflecting
+
+34
+00:01:44,271 --> 00:01:44,650
+sunlight.

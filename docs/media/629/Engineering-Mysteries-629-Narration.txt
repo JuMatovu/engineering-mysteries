@@ -1,0 +1,27 @@
+This radiator knob can respond to room temperature without needing batteries. It is called a mechanical thermostatic radiator valve.
+
+Hot water moves through radiators. Heat passes into the room from their surfaces.
+
+The mechanical thermostat senses the air temperature near the radiator. It responds without electronics, which makes this a useful example of mechanical temperature control.
+
+A typical mechanical thermostat uses material that expands or contracts with temperature.
+
+This older radiator valve shows the thermostat and valve together. They regulate the delivery of heat.
+
+As the temperature rises, the thermostat can affect the valve to reduce the hot water flowing through the radiator.
+
+Reduced hot water flow can reduce the heat delivered to the room.
+
+As air cools, the thermostat responds in the opposite direction, allowing more heat delivery.
+
+This is negative feedback: the device responds to temperature changes in a way that tends to reduce the original change.
+
+A radiator valve regulates local heat delivery. It does not generate heat or independently determine how the entire building is heated.
+
+Electronic radiator thermostats also exist. They use different sensing and control technology to achieve a related purpose.
+
+Performance depends on the room, heating system and thermostat design. Other sources of warmth also influence room temperature.
+
+Many buildings use several radiators. Local controls can help heat different rooms appropriately.
+
+A mechanical thermostatic radiator valve is a tiny example of automatic control, using ordinary thermal expansion to help maintain comfort.
