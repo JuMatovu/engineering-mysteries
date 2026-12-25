@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,649
+This giant silver bowl in China is a telescope, but its surface is not a fixed mirror.
+
+2
+00:00:05,970 --> 00:00:12,492
+FAST occupies a natural depression in Guizhou, allowing its enormous reflector to fit into the landscape.
+
+3
+00:00:12,814 --> 00:00:18,226
+The opening is five hundred metres across, but not all of it is used for each observation.
+
+4
+00:00:18,548 --> 00:00:25,448
+Workers installed four thousand four hundred and fifty reflecting panels. Construction finished in twenty sixteen.
+
+5
+00:00:25,770 --> 00:00:31,959
+Instead of swivelling the entire structure, engineers reshape a region about three hundred metres across.
+
+6
+00:00:32,280 --> 00:00:39,297
+A spherical surface cannot focus accurately by itself. The active region changes into an approximate parabola.
+
+7
+00:00:39,618 --> 00:00:44,887
+Below the panels is a cable network, rather than a rigid bowl moving as one piece.
+
+8
+00:00:45,209 --> 00:00:51,635
+Two thousand two hundred and twenty five actuators adjust that cable network as the target changes.
+
+9
+00:00:51,956 --> 00:00:57,956
+Radio waves reflect from the reshaped surface, converging towards a receiver above the reflector.
+
+10
+00:00:58,278 --> 00:01:03,813
+A lightweight suspended feed cabin carries the receiver, which must follow the changing focus.
+
+11
+00:01:04,135 --> 00:01:10,524
+Cables move the cabin, with additional controls refining its position so the signal reaches the instruments.
+
+12
+00:01:10,846 --> 00:01:16,618
+This arrangement delivers a huge collecting area without the problem of turning the complete dish.
+
+13
+00:01:16,940 --> 00:01:23,686
+Small position errors matter, so measurements and control systems continually coordinate the two moving elements.
+
+14
+00:01:24,008 --> 00:01:31,790
+A large effective collecting area helps astronomers detect extremely faint radio signals arriving from distant space.
+
+15
+00:01:32,112 --> 00:01:38,857
+FAST combines civil construction, precision mechanics, electronics and astronomy in an unusual observatory.
+
+16
+00:01:39,179 --> 00:01:44,650
+Its secret is division of labour: shape the reflector, then move the feed to collect the signal.

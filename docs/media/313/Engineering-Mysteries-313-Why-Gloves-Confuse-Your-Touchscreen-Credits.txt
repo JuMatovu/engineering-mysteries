@@ -1,0 +1,26 @@
+Media sources and licences:
+Capacitive touchscreen.jpg — Medvedev; CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Capacitive_touchscreen.jpg
+https://creativecommons.org/licenses/by/3.0
+Edited for vertical framing, captions and contextual labels.
+Isotoner touch gloves BB E86 jeh.jpg — Jim.henderson; CC0
+https://commons.wikimedia.org/wiki/File:Isotoner_touch_gloves_BB_E86_jeh.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Edited for vertical framing, captions and contextual labels.
+Capacitive Stylus.jpg — NormMonkey; CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Capacitive_Stylus.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Edited for vertical framing, captions and contextual labels.
+Nokia x6 touchscreen.jpg — Medvedev; CC BY 3.0
+https://commons.wikimedia.org/wiki/File:Nokia_x6_touchscreen.jpg
+https://creativecommons.org/licenses/by/3.0
+Edited for vertical framing, captions and contextual labels.
+Hand Scrolling Cellphone Screen — Towfiqu barbhuiya; Pexels License
+https://www.pexels.com/video/hand-scrolling-cellphone-screen-14513394/
+https://www.pexels.com/license/
+Edited for vertical framing, captions and contextual labels.
+
+Facts:
+Microchip: projected capacitive touch sensing: https://ww1.microchip.com/downloads/en/DeviceDoc/93064A.pdf
+Microchip: capacitive touch sensor design guide: https://ww1.microchip.com/downloads/en/AppNotes/Capacitive-Touch-Sensor-Design-Guide-DS00002934-B.pdf
+Original explanatory illustrations; no source audio or music.

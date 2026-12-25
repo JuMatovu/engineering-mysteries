@@ -1,0 +1,27 @@
+Look closely at some traffic lights and you can see dozens of tiny sources of light rather than one traditional bulb.
+
+This photograph shows actual components from a damaged LED signal. The light sources and associated electronics form the optical module.
+
+A light emitting diode produces light when supplied with electrical energy. Different semiconductor designs can produce different visible colors.
+
+A module may combine multiple LEDs on a circuit board, distributing light across the visible signal face.
+
+Electronic manufacturing produces a populated board with components selected for the optical product.
+
+Electronic circuitry supplies the light sources with suitable electrical power and is tested as part of the module.
+
+A carefully engineered optical cover and LED arrangement determine how light is distributed toward the intended viewing directions.
+
+This real green signal shows the result. Designs may have a solid-looking face or visible points of light.
+
+Outdoor signal modules must account for environmental conditions, including moisture, dust, temperature changes and wind-induced vibration.
+
+LEDs can enable compact signal designs, as this installation in Japan illustrates.
+
+Manufacturers verify the module against requirements for intensity, color and light distribution, with environmental and electrical performance checks.
+
+The modules sit inside the signal housing. The completed assembly displays the indications commanded by a separate traffic control system.
+
+A clear and consistent signal face is vital for road users, whether it is daylight or darkness.
+
+A seemingly simple colored light is actually an optical and electronic assembly made for demanding conditions.

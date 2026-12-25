@@ -1,0 +1,188 @@
+1
+00:00:00,040 --> 00:00:03,191
+Macau's Morpheus hotel
+rises approximately one
+hundred
+
+2
+00:00:03,191 --> 00:00:06,319
+sixty metres, with huge
+curved openings passing
+through
+
+3
+00:00:06,319 --> 00:00:07,990
+the middle of the building.
+
+4
+00:00:08,125 --> 00:00:10,984
+Instead of hiding all the
+structure behind a smooth
+
+5
+00:00:10,984 --> 00:00:14,873
+facade, this building puts a
+spectacular steel network
+on the outside.
+
+6
+00:00:15,021 --> 00:00:18,274
+The steel exoskeleton works
+with two internal concrete
+
+7
+00:00:18,274 --> 00:00:22,757
+cores, together carrying the
+main vertical and horizontal
+structural loads.
+
+8
+00:00:22,901 --> 00:00:26,935
+This genuine 2017
+construction photograph
+shows the
+
+9
+00:00:26,935 --> 00:00:31,523
+building while it was taking
+shape, before its 2018
+debut.
+
+10
+00:00:31,663 --> 00:00:34,873
+The openings interrupt the
+conventional rectangular
+volume.
+
+11
+00:00:34,873 --> 00:00:37,532
+The surrounding frame
+must still provide paths for
+
+12
+00:00:37,532 --> 00:00:38,990
+loads around those voids.
+
+13
+00:00:39,131 --> 00:00:41,960
+This unusual exterior is not
+merely decoration.
+
+14
+00:00:41,960 --> 00:00:45,281
+Its structural members help
+support floors and
+contribute
+
+15
+00:00:45,281 --> 00:00:47,507
+to the building's lateral
+stability.
+
+16
+00:00:47,643 --> 00:00:50,866
+In simplified terms, forces
+flow through interconnected
+
+17
+00:00:50,866 --> 00:00:53,896
+steel members around the
+large openings, then
+through
+
+18
+00:00:53,896 --> 00:00:56,357
+the structural system
+toward foundations.
+
+19
+00:00:56,496 --> 00:00:59,987
+The sweeping pattern
+requires bespoke steel
+connections.
+
+20
+00:00:59,987 --> 00:01:04,040
+Engineers used
+computational methods to
+analyse these geometries.
+
+21
+00:01:04,180 --> 00:01:06,814
+Each joint connects
+members meeting at
+different
+
+22
+00:01:06,814 --> 00:01:09,733
+angles. Digital modelling
+helped coordinate those
+parts
+
+23
+00:01:09,733 --> 00:01:11,757
+before fabrication and
+installation.
+
+24
+00:01:11,904 --> 00:01:14,618
+The contractor says
+thousands of tonnes of
+steel
+
+25
+00:01:14,618 --> 00:01:17,521
+were used for temporary
+works to support
+construction
+
+26
+00:01:17,521 --> 00:01:19,507
+of the complicated
+permanent form.
+
+27
+00:01:19,645 --> 00:01:22,938
+Temporary supports help
+the partially assembled
+exoskeleton
+
+28
+00:01:22,938 --> 00:01:24,707
+during its sequenced
+erection.
+
+29
+00:01:24,841 --> 00:01:27,732
+The visible network grows
+less dense toward the
+summit,
+
+30
+00:01:27,732 --> 00:01:31,540
+where the structural
+loading and architectural
+arrangement are different.
+
+31
+00:01:31,690 --> 00:01:34,640
+These completed views
+show how the carved
+openings
+
+32
+00:01:34,640 --> 00:01:38,790
+shape the hotel's distinctive
+appearance and spaces
+between its towers.
+
+33
+00:01:38,936 --> 00:01:42,227
+Computational engineering,
+steel and concrete cores
+make
+
+34
+00:01:42,227 --> 00:01:44,940
+this seemingly impossible
+silhouette real.

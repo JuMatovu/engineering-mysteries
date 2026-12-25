@@ -1,0 +1,22 @@
+Engineering Mysteries 312 — How LED Traffic Signal Modules Are Built
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+The original editorial adaptation follows CC BY-SA 4.0; independently sourced Pexels materials remain governed by their separate license. No standalone Pexels source clips are supplied.
+
+VISUAL SOURCES
+LED traffic light on red.jpg — Kevin Payravi. CC BY-SA 4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:LED_traffic_light_on_red.jpg
+LED traffic light.jpg — Bidgee. CC BY 3.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:LED_traffic_light.jpg
+LED traffic signal parts.jpg — Sarang. Public domain; cropped/resized.
+https://commons.wikimedia.org/wiki/File:LED_traffic_signal_parts.jpg
+Thin LED Traffic signal in Japan 2011.jpg — Noriko YAMAMOTO. CC BY 2.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Thin_LED_Traffic_signal_in_Japan_2011.jpg
+Traffic signal — Shahbaz Ali. Pexels license https://www.pexels.com/license/; excerpt muted and cropped.
+https://www.pexels.com/video/9069570/
+Traffic signal at night — Davlat Tursunov. Pexels license https://www.pexels.com/license/; excerpt muted and cropped.
+https://www.pexels.com/video/6415343/
+
+FACT SOURCES
+ITE LED traffic signal performance specifications https://www.ite.org/technical-resources/standards/led-traffic-signals/
+Traffic Technique optical module example https://www.traffictech.gr/en/portfolio-item/trafled/

@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,618
+This railway across the Tibetan Plateau faces a strange problem. Some ground beneath it must stay frozen.
+
+2
+00:00:06,937 --> 00:00:13,718
+Permafrost remains at or below freezing for at least two consecutive years, sometimes containing ground ice.
+
+3
+00:00:14,037 --> 00:00:20,116
+When ice rich ground warms and thaws, its volume and strength change. Uneven settlement distorts tracks.
+
+4
+00:00:20,435 --> 00:00:27,435
+An ordinary raised embankment can disturb natural ground temperatures, absorbing sunlight or preventing heat loss.
+
+5
+00:00:27,755 --> 00:00:34,273
+One response uses large crushed rocks with open spaces between them, rather than compacted fine soil.
+
+6
+00:00:34,592 --> 00:00:39,893
+During winter, air circulation through the rock gaps helps remove stored heat from the embankment.
+
+7
+00:00:40,212 --> 00:00:45,490
+In summer circulation behaves differently, and the layer can reduce heat entering the ground.
+
+8
+00:00:45,809 --> 00:00:52,154
+Conditions vary along the railway. Different sections require different combinations of protective measures.
+
+9
+00:00:52,474 --> 00:00:58,278
+A thermosyphon transfers heat from the ground to colder outside air using a sealed working fluid.
+
+10
+00:00:58,597 --> 00:01:04,680
+Fluid evaporates below, rises, condenses in the cooler upper section and flows back without a pump.
+
+11
+00:01:05,000 --> 00:01:11,466
+Other approaches include ventilated ducts, shading and bridges that limit disturbance to underlying ground.
+
+12
+00:01:11,786 --> 00:01:19,100
+Researchers monitor temperatures and deformation because the long term stability of frozen ground cannot be assumed.
+
+13
+00:01:19,419 --> 00:01:26,100
+Climate warming increases the challenge, particularly wherever the permafrost already lies near its melting point.
+
+14
+00:01:26,419 --> 00:01:32,612
+Construction involves more than rails and sleepers. It includes managing the heat flow beneath the railway.
+
+15
+00:01:32,931 --> 00:01:39,734
+Monitoring helps engineers assess where cooling measures work and where additional reinforcement may become necessary.
+
+16
+00:01:40,054 --> 00:01:44,650
+A railway can depend as much on the temperature of its foundation as on steel.

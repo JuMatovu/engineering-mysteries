@@ -1,0 +1,192 @@
+1
+00:00:00,120 --> 00:00:02,369
+Look closely at some traffic
+lights and
+
+2
+00:00:02,369 --> 00:00:04,330
+you can see dozens of tiny
+sources
+
+3
+00:00:04,330 --> 00:00:06,753
+of light rather than one
+traditional bulb.
+
+4
+00:00:07,073 --> 00:00:10,038
+This photograph shows
+actual components from a
+
+5
+00:00:10,038 --> 00:00:12,681
+damaged LED signal. The
+light sources and
+
+6
+00:00:12,681 --> 00:00:15,711
+associated electronics form
+the optical module.
+
+7
+00:00:16,031 --> 00:00:18,419
+A light emitting diode
+produces light when
+
+8
+00:00:18,419 --> 00:00:22,058
+supplied with electrical
+energy. Different
+semiconductor designs
+
+9
+00:00:22,058 --> 00:00:24,161
+can produce different visible
+colors.
+
+10
+00:00:24,481 --> 00:00:26,817
+A module may combine
+multiple LEDs on
+
+11
+00:00:26,817 --> 00:00:29,468
+a circuit board, distributing
+light across
+
+12
+00:00:29,468 --> 00:00:30,983
+the visible signal face.
+
+13
+00:00:31,303 --> 00:00:34,679
+Electronic manufacturing
+produces a populated board
+with
+
+14
+00:00:34,679 --> 00:00:37,332
+components selected for the
+optical product.
+
+15
+00:00:37,652 --> 00:00:40,696
+Electronic circuitry supplies
+the light sources with
+
+16
+00:00:40,696 --> 00:00:42,979
+suitable electrical power and
+is tested
+
+17
+00:00:42,979 --> 00:00:44,267
+as part of the module.
+
+18
+00:00:44,587 --> 00:00:47,387
+A carefully engineered
+optical cover and LED
+
+19
+00:00:47,387 --> 00:00:50,314
+arrangement determine how
+light is distributed
+
+20
+00:00:50,314 --> 00:00:52,795
+toward the intended viewing
+directions.
+
+21
+00:00:53,115 --> 00:00:55,538
+This real green signal shows
+the result.
+
+22
+00:00:55,538 --> 00:00:57,779
+Designs may have a
+solid-looking face
+
+23
+00:00:57,779 --> 00:00:59,414
+or visible points of light.
+
+24
+00:00:59,734 --> 00:01:02,998
+Outdoor signal modules must
+account for environmental
+
+25
+00:01:02,998 --> 00:01:08,233
+conditions, including
+moisture, dust, temperature
+changes and wind-induced
+vibration.
+
+26
+00:01:08,554 --> 00:01:11,504
+LEDs can enable compact
+signal designs, as
+
+27
+00:01:11,504 --> 00:01:14,244
+this installation in Japan
+illustrates.
+
+28
+00:01:14,564 --> 00:01:17,884
+Manufacturers verify the
+module against requirements
+for
+
+29
+00:01:17,884 --> 00:01:20,552
+intensity, color and light
+distribution, with
+
+30
+00:01:20,552 --> 00:01:23,398
+environmental and electrical
+performance checks.
+
+31
+00:01:23,718 --> 00:01:26,236
+The modules sit inside the
+signal housing.
+
+32
+00:01:26,236 --> 00:01:29,653
+The completed assembly
+displays the indications
+commanded
+
+33
+00:01:29,653 --> 00:01:31,872
+by a separate traffic control
+system.
+
+34
+00:01:32,192 --> 00:01:34,494
+A clear and consistent signal
+face is
+
+35
+00:01:34,494 --> 00:01:36,484
+vital for road users, whether
+it
+
+36
+00:01:36,484 --> 00:01:37,978
+is daylight or darkness.
+
+37
+00:01:38,298 --> 00:01:40,862
+A seemingly simple colored
+light is actually
+
+38
+00:01:40,862 --> 00:01:44,650
+an optical and electronic
+assembly made for
+demanding conditions.

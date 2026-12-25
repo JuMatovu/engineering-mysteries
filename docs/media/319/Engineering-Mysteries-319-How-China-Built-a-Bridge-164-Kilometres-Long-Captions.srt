@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:05,805
+What if one bridge stretched farther than many journeys between cities? This Chinese railway viaduct does.
+
+2
+00:00:06,125 --> 00:00:13,362
+The Danyang Kunshan Grand Bridge extends roughly one hundred and sixty four kilometres along the Beijing Shanghai railway.
+
+3
+00:00:13,682 --> 00:00:19,009
+Rather than crossing one valley, it carries trains above roads, water and fields along its route.
+
+4
+00:00:19,329 --> 00:00:25,337
+The secret is repetition: many shorter supported spans rather than a single impossibly long beam.
+
+5
+00:00:25,657 --> 00:00:30,524
+Each span transfers the weight of the bridge and trains through piers into the foundations.
+
+6
+00:00:30,845 --> 00:00:36,607
+Across the wider Beijing Shanghai railway, thirty two metre prestressed concrete box girders are common.
+
+7
+00:00:36,928 --> 00:00:42,432
+Their hollow shape saves material, while prestressing helps the concrete resist bending under traffic.
+
+8
+00:00:42,752 --> 00:00:50,308
+Chinese railway projects developed methods to manufacture, transport and position these heavy standardised sections repeatedly.
+
+9
+00:00:50,629 --> 00:00:55,882
+A launching gantry can move forward, lower a precast girder onto supports, then advance again.
+
+10
+00:00:56,202 --> 00:01:03,286
+This photograph shows a comparable construction machine at another Chinese project, not verified Danyang Kunshan footage.
+
+11
+00:01:03,607 --> 00:01:11,161
+Repetition simplifies manufacturing, scheduling materials and maintaining quality over a remarkably long construction programme.
+
+12
+00:01:11,481 --> 00:01:18,244
+High speed rail requires consistent alignment, because sudden changes in stiffness and level affect moving trains.
+
+13
+00:01:18,565 --> 00:01:25,066
+Engineers manage loads, foundations, temperature movement and relationships between track and supporting structures.
+
+14
+00:01:25,386 --> 00:01:31,576
+The bridge entered service with the Beijing Shanghai route in twenty eleven, forming an important transport link.
+
+15
+00:01:31,897 --> 00:01:37,830
+Its record length comes from countless connected elements rather than one spectacular unsupported span.
+
+16
+00:01:38,150 --> 00:01:44,650
+Sometimes the biggest engineering achievement is thousands of smaller components working together across a landscape.
