@@ -1,0 +1,21 @@
+ENGINEERING MYSTERIES EPISODE 526 — Why Electricity Travels at Different Voltages
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Transmission lines and rolling hills - panoramio.jpg — DB Thats-Me — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Transmission_lines_and_rolling_hills_-_panoramio.jpg
+Transmission lines landscape
+
+Power Transformer.jpg — DMGualtieri — CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Power_Transformer.jpg
+Typical distribution transformer viewed from outside
+
+Coil In Core.jpg — Craxd1 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Coil_In_Core.jpg
+Transformer core and winding
+
+FACT SOURCES
+US EIA, Delivery to Consumers — https://www.eia.gov/energyexplained/electricity/delivery-to-consumers.php
+US EIA, Batteries, Circuits and Transformers — https://www.eia.gov/energyexplained/electricity/batteries-circuits-and-transformers.php
+US DOE, Critical Materials Report 2023, transformer overview — https://www.energy.gov/sites/default/files/2023-07/doe-critical-material-assessment_07312023.pdf

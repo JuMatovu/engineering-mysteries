@@ -1,0 +1,27 @@
+Light can carry internet information through glass. But how does a signal remain detectable after travelling a great distance?
+
+Even transparent fibres gradually reduce the optical power of a travelling signal, because some light is absorbed or scattered.
+
+When signals travel farther, their strength can fall. A receiver needs enough usable information to interpret what was transmitted.
+
+This laboratory fibre amplifier illustrates equipment that increases the strength of light signals.
+
+An optical amplifier can increase the power of an optical signal directly, without needing first to translate each bit into electronics.
+
+One pioneering approach uses a glass fibre containing atoms of a rare earth element called erbium. This shows erbium doped fibre.
+
+The atoms can absorb energy supplied by another source of light, changing their energy state. This makes optical amplification possible.
+
+Through stimulated emission, energy can be transferred into the signal, producing more light of the appropriate characteristics.
+
+The goal is to strengthen the existing signal while preserving the information represented within it, instead of inventing new information.
+
+The visible glow in this photograph is a laboratory demonstration. Communications signals themselves are not always visible to our eyes.
+
+Optical amplification helped make long distance links more practical, by supporting transmission of large amounts of information without frequent electronic conversion.
+
+Amplifiers can also introduce noise. Communication engineering must account for signal quality, not only the amount of optical power.
+
+Erbium doped fibre amplifiers transformed telecommunications through pioneering research during the nineteen eighties.
+
+When you watch a video, remember that the light carrying information can be strengthened along its journey through engineering.

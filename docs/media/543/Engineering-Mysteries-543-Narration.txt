@@ -1,0 +1,27 @@
+Overhead electricity wires form gently drooping curves. This shape appears throughout mathematics and engineering.
+
+A flexible rope hanging between supports makes a similar shape because of its own weight.
+
+Every part of a hanging cable has weight. Gravity pulls downwards, while its supports prevent it falling.
+
+A flexible cable carries pulling forces along its length. Its overall shape reflects the balance between weight and tension.
+
+An ideal flexible cable hanging under its own uniformly distributed weight forms a mathematical curve called a catenary.
+
+Ordinary ropes form the same kind of hanging curve. The underlying idea is not electrical at all.
+
+A catenary can look like a parabola, especially when the curve is shallow, but the two mathematical shapes are different.
+
+Actual wires are not mathematically ideal. Their shape also depends on materials, temperature and mechanical conditions.
+
+Metal changes length as its temperature changes. Warmer material generally expands, and cooler material contracts. That is thermal expansion.
+
+A hanging object can change shape as its length changes. That is why its curve is not necessarily identical every day.
+
+Even in silhouette, the shape reveals the interplay of gravity and flexible materials.
+
+A hanging curve is a natural result of a flexible object with weight. Engineers use mathematics to understand this behaviour.
+
+No one should ever approach electrical cables. You can appreciate the geometry from ordinary public places without going near the equipment.
+
+An ordinary hanging rope demonstrates the same mathematics that helps explain those enormous curves in the sky.

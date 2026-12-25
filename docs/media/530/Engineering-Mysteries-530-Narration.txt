@@ -1,0 +1,27 @@
+At some solar farms, rows of panels slowly move during the day. They are not moving by accident.
+
+Sunlight arriving at an angle spreads across a larger area. Orientation affects captured energy.
+
+Many solar panels have fixed mounts, producing electricity without changing their angle.
+
+A single-axis tracking system lets photovoltaic modules rotate around one axis instead of keeping them facing the same direction.
+
+In the morning, the sun appears in the east, and tracking panels may orient towards it.
+
+As the sun climbs across the sky, the tracking assembly gradually changes position to improve the amount of captured sunlight.
+
+Later, towards the west, the panels adopt another angle, responding to the sun's changing position.
+
+This example shows real solar panels mounted on tracking structures. The support and movement system is separate from the photovoltaic modules.
+
+Compared with a fixed arrangement, tracking can increase total energy captured during the day. The benefit depends on local conditions.
+
+Rows must work together. Engineers consider shading, particularly at certain times, because shadows can reduce the electricity a panel produces.
+
+Moving arrays need additional equipment, structure and maintenance. Fixed panels may be simpler where those extra features are not worthwhile.
+
+Some tracking designs rotate in two directions, allowing more adjustment. Large ground-mounted solar farms often use single-axis systems.
+
+The tracking structure itself is not the electricity generator. It changes the orientation of the modules that capture solar energy.
+
+The solar farm follows the sunlight to improve the energy it captures. A simple physical idea spans an entire field.

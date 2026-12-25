@@ -1,0 +1,27 @@
+Imagine generating three alternating electrical waves that reach their peaks at different times.
+
+Alternating electricity changes direction periodically. A smooth repeating wave on a graph represents that changing voltage.
+
+A three phase system has three alternating voltages with the same frequency, offset evenly from one another in time.
+
+Notice the curves peak at different moments. They repeat the same pattern with different timing.
+
+This nineteenth century engraving depicts a real three phase dynamo, an early example of industrial electrical technology.
+
+Power from one sinusoidal electrical supply to a simple resistive load varies during each cycle, even when the load remains unchanged.
+
+With three evenly spaced phases and a balanced load, the combined instantaneous power of the ideal system can remain steady.
+
+A single three phase generator can produce these alternating waves together, using electromagnetic induction and its designed arrangement of windings.
+
+Three phase currents can produce a rotating magnetic field. That is a useful feature when powering industrial motors.
+
+This historical three phase motor illustrates a technology with a lasting legacy. Many industrial machines use modern versions of the principle.
+
+Balanced three phase supplies can deliver energy more evenly than single phase supplies serving equivalent simple loads.
+
+Some customers receive single phase power, while larger equipment can use three phase supplies. Electrical services vary by region and application.
+
+Three phase generation became important for power distribution and industrial equipment, but not every alternating supply uses three phases.
+
+These waves do not peak together. Their different timing helps make combined power more uniform.

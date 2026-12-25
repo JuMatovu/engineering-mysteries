@@ -1,0 +1,186 @@
+1
+00:00:00,040 --> 00:00:03,120
+Electricity bill units
+represent energy used over
+
+2
+00:00:03,120 --> 00:00:06,157
+time, not the power of the
+appliances connected.
+
+3
+00:00:06,300 --> 00:00:09,321
+Power describes the rate at
+which energy is being
+
+4
+00:00:09,321 --> 00:00:13,423
+transferred or used. Electric
+power is commonly
+expressed in watts.
+
+5
+00:00:13,561 --> 00:00:16,709
+Energy use describes how
+much energy is transferred
+
+6
+00:00:16,709 --> 00:00:20,407
+over a period. The time an
+appliance runs affects the
+total.
+
+7
+00:00:20,547 --> 00:00:23,578
+One kilowatt hour is the
+energy transferred by a
+
+8
+00:00:23,578 --> 00:00:27,407
+device using one kilowatt of
+power continuously for one
+hour.
+
+9
+00:00:27,552 --> 00:00:30,531
+A low power device
+operating for a long time
+can
+
+10
+00:00:30,531 --> 00:00:35,240
+consume the same amount
+of energy as a higher power
+device operating briefly.
+
+11
+00:00:35,386 --> 00:00:38,888
+This older
+electromechanical meter
+shows the traditional
+
+12
+00:00:38,888 --> 00:00:41,829
+style of display. Such
+meters depend on
+movement
+
+13
+00:00:41,829 --> 00:00:43,973
+related to electrical energy
+use.
+
+14
+00:00:44,109 --> 00:00:47,503
+Induction meters use
+electromagnetic effects to
+produce
+
+15
+00:00:47,503 --> 00:00:50,699
+a rotating movement
+representing consumption,
+which a
+
+16
+00:00:50,699 --> 00:00:52,990
+register accumulates into a
+reading.
+
+17
+00:00:53,128 --> 00:00:56,306
+The reading represents
+accumulated energy, rather
+than
+
+18
+00:00:56,306 --> 00:01:00,123
+the amount of electricity
+present in the wires at any
+one moment.
+
+19
+00:01:00,263 --> 00:01:03,346
+Electronic meters can make
+electrical measurements
+and
+
+20
+00:01:03,346 --> 00:01:06,022
+process them digitally,
+rather than relying on a
+
+21
+00:01:06,022 --> 00:01:08,040
+traditional visible rotating
+disc.
+
+22
+00:01:08,172 --> 00:01:11,110
+Both traditional and
+electronic meters can
+record
+
+23
+00:01:11,110 --> 00:01:14,024
+cumulative kilowatt hours.
+The unit is independent
+
+24
+00:01:14,024 --> 00:01:16,290
+of the technology used to
+measure it.
+
+25
+00:01:16,436 --> 00:01:19,413
+Energy consumed between
+two points in time can be
+
+26
+00:01:19,413 --> 00:01:23,390
+determined from the
+change in accumulated
+energy over that period.
+
+27
+00:01:23,536 --> 00:01:26,733
+Standards and calibration
+services support reliable
+energy
+
+28
+00:01:26,733 --> 00:01:28,529
+measurements, so the
+readings are
+
+29
+00:01:28,529 --> 00:01:30,907
+meaningful for accounting
+and comparisons.
+
+30
+00:01:31,041 --> 00:01:34,231
+Meters turn electrical
+activity in homes into
+quantity
+
+31
+00:01:34,231 --> 00:01:37,040
+information that supports
+billing and planning.
+
+32
+00:01:37,186 --> 00:01:39,375
+The next time you see
+kilowatt hours,
+
+33
+00:01:39,375 --> 00:01:42,484
+remember that the meter is
+recording energy
+accumulated
+
+34
+00:01:42,484 --> 00:01:44,940
+through time, not
+instantaneous power.

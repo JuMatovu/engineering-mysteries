@@ -1,0 +1,27 @@
+Electricity crossing the country can have a very different voltage from electricity supplied to your home. Why change it?
+
+Electrical power depends on voltage and current. For a given amount of transmitted power, higher voltage can mean lower current.
+
+When current flows through a conductor, some electrical energy becomes heat because the conductor has resistance. That means losses.
+
+Higher voltage for long-distance transmission can reduce required current, making transmission more efficient.
+
+A transformer changes alternating voltage. Different types are used at different stages between electricity generation and the end user.
+
+A conventional transformer includes windings coupled by a magnetic field. The field allows energy to transfer between them.
+
+A magnetic field from one winding induces voltage in another. The design determines the relationship between voltages.
+
+A transformer does not create energy. It changes how voltage and current are related, while some energy is lost as heat.
+
+High-voltage lines can carry electricity over long distances, moving power from generators towards the regions where people use it.
+
+As electricity moves closer to consumers, the voltage can be reduced to levels appropriate for distribution and eventual use.
+
+Transformers on utility poles are one familiar example. Different designs suit different applications.
+
+Large industrial equipment and ordinary household appliances have different electrical requirements. The delivery system must accommodate different uses.
+
+Whether large or small, transformers use electromagnetic principles. Their job is voltage conversion, not independent electricity generation.
+
+The reason electricity travels at different voltages is efficiency and suitability. One level of voltage would not suit every stage.

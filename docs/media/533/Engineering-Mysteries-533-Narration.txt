@@ -1,0 +1,27 @@
+Some power plants generate electricity twice from the same fuel input. The second cycle uses heat remaining after the first.
+
+A combustion turbine converts fuel energy into rotation. A generator converts that motion into electricity.
+
+The hot gases leaving a combustion turbine still contain energy. In a simple cycle, much of this heat is not recovered.
+
+This construction photograph shows a steam generator building at a combined cycle power plant, illustrating the separate equipment involved.
+
+A combined cycle uses heat from the first turbine’s exhaust to produce steam in a separate heat recovery system.
+
+This real plant photograph shows equipment for recovering energy from hot exhaust.
+
+The combustion gases and the water used for steam are distinct working fluids. Heat moves between them through heat exchange.
+
+Steam produced through recovery can drive a steam turbine. A generator converts its mechanical energy into additional electrical energy.
+
+This authentic image illustrates the scale of turbine machinery used in a combined cycle installation. Both cycles extract useful energy.
+
+After passing through the steam turbine, steam can be condensed into water for reuse in the steam cycle.
+
+Recovering heat that would otherwise be lost can improve the amount of electricity generated from a given quantity of fuel.
+
+Combined cycles still release waste heat and use fuel. They do not recover all the energy or eliminate combustion emissions.
+
+A simplified energy diagram illustrates the combustion turbine and the additional electricity generated using recovered heat.
+
+The innovation is extracting more useful work from heat already present rather than wasting it.

@@ -1,0 +1,22 @@
+Why Smart Electricity Meters Record Use Over Time
+
+Why Smart Electricity Meters Record Use Over Time — the engineering behind everyday electricity, with credited real imagery and original schematic explanations.
+
+#EngineeringMysteries #InvisibleInfrastructure #Electricity #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Aclara I-210+ single phase smart electricity meter.jpg — 277volts — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Aclara_I-210%2B_single_phase_smart_electricity_meter.jpg
+Aclara I-210+ single phase smart electricity meter.jpg; readings and identifying markings obscured for privacy.
+
+20250210 Electronic electricity meter.jpg — Rakoon — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:20250210_Electronic_electricity_meter.jpg
+20250210 Electronic electricity meter.jpg; readings and identifying markings obscured for privacy.
+
+FACT SOURCES
+US Energy Information Administration smart meter definition: https://www.eia.gov/consumption/residential/terminology.php
+US Energy Information Administration AMI FAQ: https://www.eia.gov/tools/faqs/faq.php?id=108
+US Energy Information Administration measuring electricity: https://www.eia.gov/energyexplained/electricity/measuring-electricity.php

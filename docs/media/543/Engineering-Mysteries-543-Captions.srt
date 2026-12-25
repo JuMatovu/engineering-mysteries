@@ -1,0 +1,175 @@
+1
+00:00:00,040 --> 00:00:03,561
+Overhead electricity wires
+form gently drooping
+curves.
+
+2
+00:00:03,561 --> 00:00:07,290
+This shape appears
+throughout mathematics
+and engineering.
+
+3
+00:00:07,429 --> 00:00:10,419
+A flexible rope hanging
+between supports makes a
+
+4
+00:00:10,419 --> 00:00:12,957
+similar shape because of its
+own weight.
+
+5
+00:00:13,097 --> 00:00:15,510
+Every part of a hanging
+cable has weight.
+
+6
+00:00:15,510 --> 00:00:19,173
+Gravity pulls downwards,
+while its supports prevent it
+falling.
+
+7
+00:00:19,308 --> 00:00:22,476
+A flexible cable carries
+pulling forces along its
+
+8
+00:00:22,476 --> 00:00:24,638
+length. Its overall shape
+reflects
+
+9
+00:00:24,638 --> 00:00:27,207
+the balance between weight
+and tension.
+
+10
+00:00:27,352 --> 00:00:31,145
+An ideal flexible cable
+hanging under its own
+uniformly
+
+11
+00:00:31,145 --> 00:00:35,557
+distributed weight forms a
+mathematical curve called a
+catenary.
+
+12
+00:00:35,698 --> 00:00:38,975
+Ordinary ropes form the
+same kind of hanging curve.
+
+13
+00:00:38,975 --> 00:00:41,907
+The underlying idea is not
+electrical at all.
+
+14
+00:00:42,046 --> 00:00:44,179
+A catenary can look like a
+parabola,
+
+15
+00:00:44,179 --> 00:00:46,953
+especially when the curve is
+shallow, but the two
+
+16
+00:00:46,953 --> 00:00:48,990
+mathematical shapes are
+different.
+
+17
+00:00:49,138 --> 00:00:52,429
+Actual wires are not
+mathematically ideal. Their
+
+18
+00:00:52,429 --> 00:00:57,240
+shape also depends on
+materials, temperature and
+mechanical conditions.
+
+19
+00:00:57,390 --> 00:01:00,571
+Metal changes length as its
+temperature changes.
+
+20
+00:01:00,571 --> 00:01:04,052
+Warmer material generally
+expands, and cooler
+material
+
+21
+00:01:04,052 --> 00:01:06,557
+contracts. That is thermal
+expansion.
+
+22
+00:01:06,701 --> 00:01:10,438
+A hanging object can
+change shape as its length
+changes.
+
+23
+00:01:10,438 --> 00:01:14,523
+That is why its curve is not
+necessarily identical every
+day.
+
+24
+00:01:14,660 --> 00:01:17,927
+Even in silhouette, the
+shape reveals the interplay
+
+25
+00:01:17,927 --> 00:01:20,173
+of gravity and flexible
+materials.
+
+26
+00:01:20,316 --> 00:01:23,756
+A hanging curve is a natural
+result of a flexible
+
+27
+00:01:23,756 --> 00:01:26,041
+object with weight.
+Engineers use
+
+28
+00:01:26,041 --> 00:01:28,957
+mathematics to understand
+this behaviour.
+
+29
+00:01:29,106 --> 00:01:31,896
+No one should ever
+approach electrical cables.
+
+30
+00:01:31,896 --> 00:01:34,953
+You can appreciate the
+geometry from ordinary
+public
+
+31
+00:01:34,953 --> 00:01:37,423
+places without going near
+the equipment.
+
+32
+00:01:37,560 --> 00:01:41,333
+An ordinary hanging rope
+demonstrates the same
+mathematics
+
+33
+00:01:41,333 --> 00:01:44,940
+that helps explain those
+enormous curves in the sky.

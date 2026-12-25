@@ -1,0 +1,181 @@
+1
+00:00:00,040 --> 00:00:02,696
+A streetlight is more than a
+bright lamp on a
+
+2
+00:00:02,696 --> 00:00:06,107
+pole. Its optics determine
+where the generated light
+goes.
+
+3
+00:00:06,241 --> 00:00:09,314
+Traditional bulb shaped
+light sources can send light
+
+4
+00:00:09,314 --> 00:00:13,373
+in many directions,
+including areas that are not
+the intended target.
+
+5
+00:00:13,509 --> 00:00:16,645
+This real lens is specifically
+designed for an LED
+
+6
+00:00:16,645 --> 00:00:20,181
+streetlight application. The
+shaped optical surface
+alters
+
+7
+00:00:20,181 --> 00:00:22,073
+the directions of light rays.
+
+8
+00:00:22,221 --> 00:00:25,784
+Light can be redirected
+using shaped lenses or
+reflectors,
+
+9
+00:00:25,784 --> 00:00:29,540
+helping match its
+distribution to the area to
+be illuminated.
+
+10
+00:00:29,686 --> 00:00:32,999
+This actual Swedish
+streetlight uses prismatic
+lenses,
+
+11
+00:00:32,999 --> 00:00:36,623
+another optical approach to
+directing light from a
+fixture.
+
+12
+00:00:36,767 --> 00:00:39,497
+The useful target may be a
+long strip of road
+
+13
+00:00:39,497 --> 00:00:43,523
+or pavement, rather than a
+round area directly
+underneath the pole.
+
+14
+00:00:43,657 --> 00:00:46,668
+Engineers design the
+distribution of light so that
+
+15
+00:00:46,668 --> 00:00:49,887
+it reaches an intended area
+with appropriate visibility
+
+16
+00:00:49,887 --> 00:00:51,940
+and without excessive
+unevenness.
+
+17
+00:00:52,083 --> 00:00:55,180
+LED sources can emit light
+directionally, offering
+
+18
+00:00:55,180 --> 00:00:58,196
+opportunities for controlled
+optical distributions
+
+19
+00:00:58,196 --> 00:01:00,307
+compared with some older
+sources.
+
+20
+00:01:00,449 --> 00:01:03,320
+Even illumination matters. A
+bright patch followed
+
+21
+00:01:03,320 --> 00:01:06,757
+by a dark patch can make
+the visual environment less
+useful.
+
+22
+00:01:06,901 --> 00:01:10,355
+Light that spills beyond the
+intended area can
+contribute
+
+23
+00:01:10,355 --> 00:01:13,671
+to glare or unwanted
+illumination of adjacent
+properties
+
+24
+00:01:13,671 --> 00:01:14,873
+and the night sky.
+
+25
+00:01:15,018 --> 00:01:18,023
+Modern optical designs can
+reduce light directed
+
+26
+00:01:18,023 --> 00:01:21,305
+above the intended area,
+helping to reduce
+unnecessary
+
+27
+00:01:21,305 --> 00:01:23,607
+illumination reaching the
+night sky.
+
+28
+00:01:23,755 --> 00:01:26,350
+The final appearance
+depends on many factors,
+
+29
+00:01:26,350 --> 00:01:27,881
+including the light source,
+
+30
+00:01:27,881 --> 00:01:30,657
+mounting, optical
+distribution and
+surroundings.
+
+31
+00:01:30,802 --> 00:01:34,447
+Successful roadway lighting
+combines suitable visual
+conditions
+
+32
+00:01:34,447 --> 00:01:38,507
+with efficient electricity use,
+rather than making the
+scene brighter.
+
+33
+00:01:38,644 --> 00:01:41,602
+A shaped lens can make
+generated light more useful
+
+34
+00:01:41,602 --> 00:01:44,940
+by directing it toward the
+places where it is needed.

@@ -1,0 +1,27 @@
+This display machine converts mechanical motion into electrical energy, without creating energy from nothing.
+
+Many generators receive mechanical energy from turbines or engines. The source may be moving water, wind or steam.
+
+A changing magnetic field can induce an electrical voltage in a conductor. This phenomenon is known as electromagnetic induction.
+
+Generators use that principle on a large scale. Their design brings magnetic fields and electrical conductors together.
+
+In many alternators, a rotating magnetic part called the rotor moves inside a stationary part of the machine.
+
+The stationary stator often contains windings. This historic photograph shows work on a large generator stator.
+
+As the rotor turns, its magnetic field changes relative to the stationary windings. The changing field induces voltage in the conductors.
+
+The induced voltage can change direction repeatedly as the magnetic field moves past the windings. This produces alternating current in a load.
+
+When an appropriate electrical load is connected, energy can be transferred from the turning machine to the electrical system.
+
+The generator converts energy supplied from somewhere else. It does not produce energy independently of its mechanical input.
+
+Like other real machines, generators are not perfectly efficient. Some incoming energy becomes heat instead of useful electrical output.
+
+Materials, insulation and mechanical design matter because large rotating electrical machines must operate reliably over long service lives.
+
+The same underlying principle appears in many types of generator, from relatively small machines to equipment serving electrical power systems.
+
+When a turbine turns, the alternator uses a changing magnetic field to convert motion into electricity.

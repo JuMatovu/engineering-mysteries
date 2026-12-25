@@ -1,0 +1,27 @@
+Wind turbine blades spin, but their big housing can also change direction.
+
+The housing behind the rotor is the nacelle. It contains equipment that converts wind energy into electricity.
+
+Wind changes direction. The rotor may need to reorient as air approaches from different angles.
+
+Many large turbines are upwind designs: the rotor sits ahead of the tower relative to approaching wind.
+
+Turning the nacelle around the top of the tower is called yaw. This is different from the spinning of the rotor.
+
+Here is a nacelle photographed before installation. Much of the turning mechanism is ordinarily hidden high above the ground.
+
+Yaw allows the whole nacelle and rotor assembly to change its orientation, while the supporting tower remains standing in place.
+
+Wind direction can be measured by sensors on the turbine. A control system uses information about wind conditions to guide movement.
+
+The blades spin around the rotor's main axis, while yaw is the rotation around the tower's approximately vertical axis.
+
+Pitch changes the orientation of individual blades around their own axes. Yaw changes the direction the rotor as a whole faces.
+
+The nacelle contains major turbine systems. Its orientation affects how the rotor meets incoming air.
+
+Some designs position the rotor downwind of the tower. Their arrangement differs from the commonly seen upwind horizontal-axis design.
+
+This real footage shows rotor rotation. The slower yaw motion is explained by our diagrams, not necessarily visible in this recording.
+
+Remember, the blades spin, but the entire rotor housing can also turn.

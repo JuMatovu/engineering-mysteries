@@ -1,0 +1,28 @@
+ENGINEERING MYSTERIES EPISODE 537 — How Big Batteries Help Smooth Renewable Power
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Solar landfill with Tesla Megapacks with solar canopies 5.webp — Wikideas1 — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Solar_landfill_with_Tesla_Megapacks_with_solar_canopies_5.webp
+Solar landfill with Tesla Megapacks with solar canopies. 1.5 Mw solar farm on used landfill. 240 Kw solar canopies over the Tesla Megapacks. 128 Mw/h Tesla Megapack battery storage. The solar panels could fully charge the Megapack site in about 15 days from 0%.
+
+BESS Rens.jpg — Nicolasrodel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:BESS_Rens.jpg
+RENS battery energy storage system
+
+Air-cooled industrial and commercial battery energy storage system.jpg — Yan lance — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Air-cooled_industrial_and_commercial_battery_energy_storage_system.jpg
+This is an HT air-cooled 253kWh lithium battery energy storage system integrated cabinet.
+
+Commercial-main-battery-Polaron-Solar.jpg — Ellen Whisk — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Commercial-main-battery-Polaron-Solar.jpg
+Commercial battery energy storage system (BESS) supporting reliable power management
+
+Bennett 000174 172471 517734 4578 (35949062924).jpg — U.S. Department of Energy from United States — Public domain 
+https://commons.wikimedia.org/wiki/File:Bennett_000174_172471_517734_4578_(35949062924).jpg
+This is a pre-built, transportable solar + storage system inside shipping containers that was installed by Pure Power Solutions with SimpliPhi Power energy storage. Photo by Christine Bennett.
+
+FACT SOURCES
+US Department of Energy — Energy Storage Basics: https://www.energy.gov/cmei/systems/energy-storage-basics
+US Department of Energy — storage cost and performance characterization: https://www.energy.gov/sites/prod/files/2019/07/f65/Storage%20Cost%20and%20Performance%20Characterization%20Report_Final.pdf

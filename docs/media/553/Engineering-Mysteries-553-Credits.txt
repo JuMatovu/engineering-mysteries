@@ -1,0 +1,22 @@
+ENGINEERING MYSTERIES EPISODE 553 — Why Long Internet Cables Need Optical Amplifiers
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Fiber Optical Cable.jpg — Bquast — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Fiber_Optical_Cable.jpg
+Fiber Optical Cable.jpg
+
+AmplifierIsolator.JPG — Eric Magnan — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:AmplifierIsolator.JPG
+AmplifierIsolator.JPG
+
+Erbium-doped fiber with green light.jpg — Ximeg — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Erbium-doped_fiber_with_green_light.jpg
+Erbium-doped fiber with green light.jpg
+
+FACT SOURCES
+University of Southampton: https://www.southampton.ac.uk/news/2008/04/millennium-technology-prize.page
+University of Southampton: https://www.ecs.soton.ac.uk/news/2056
+Optica research, Laming: https://opg.optica.org/abstract.cfm?uri=OFC-1992-WF1
+The Franklin Institute: https://fi.edu/en/awards/laureates/david-n-payne

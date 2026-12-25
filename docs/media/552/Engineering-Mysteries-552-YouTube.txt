@@ -1,0 +1,29 @@
+How Internet Devices Turn Data Into Light
+
+How Internet Devices Turn Data Into Light — discover the hidden systems behind everyday life, with authentic credited visuals and original concept diagrams.
+
+#EngineeringMysteries #InvisibleInfrastructure #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Disassembled QSFP transciever.jpg — Dragon Sully — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Disassembled_QSFP_transciever.jpg
+Disassembled optical transceiver
+
+Ousent Optical Transceiver BIDI SFP 01.jpg — OUSENT — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Ousent_Optical_Transceiver_BIDI_SFP_01.jpg
+Optical transceiver module
+
+QLogic FC transceiver 1.jpg — Antonio Kless — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:QLogic_FC_transceiver_1.jpg
+Studio photograph of an optical transceiver module
+
+Modules SFP.jpg — Aurélien Rinaldi — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:Modules_SFP.jpg
+Collection of SFP modules
+
+FACT SOURCES
+IBM, Planning for Fiber Optic Links: https://www.ibm.com/docs/en/module_1687361734185/pdf/GA23-1408-02.pdf
+The Fiber Optic Association, Transmitters and Receivers: https://www.thefoa.org/tech/ref/appln/transceiver.html

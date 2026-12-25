@@ -1,0 +1,192 @@
+1
+00:00:00,040 --> 00:00:02,586
+Electricity crossing the
+country can have a very
+
+2
+00:00:02,586 --> 00:00:05,203
+different voltage from
+electricity supplied to your
+
+3
+00:00:05,203 --> 00:00:06,357
+home. Why change it?
+
+4
+00:00:06,502 --> 00:00:09,278
+Electrical power depends on
+voltage and current.
+
+5
+00:00:09,278 --> 00:00:11,535
+For a given amount of
+transmitted power,
+
+6
+00:00:11,535 --> 00:00:13,790
+higher voltage can mean
+lower current.
+
+7
+00:00:13,923 --> 00:00:16,955
+When current flows through
+a conductor, some electrical
+
+8
+00:00:16,955 --> 00:00:18,641
+energy becomes heat
+because the
+
+9
+00:00:18,641 --> 00:00:21,107
+conductor has resistance.
+That means losses.
+
+10
+00:00:21,255 --> 00:00:24,370
+Higher voltage for
+long-distance transmission
+can reduce
+
+11
+00:00:24,370 --> 00:00:27,340
+required current, making
+transmission more efficient.
+
+12
+00:00:27,487 --> 00:00:30,977
+A transformer changes
+alternating voltage.
+Different types
+
+13
+00:00:30,977 --> 00:00:33,809
+are used at different stages
+between electricity
+
+14
+00:00:33,809 --> 00:00:35,590
+generation and the end
+user.
+
+15
+00:00:35,727 --> 00:00:39,107
+A conventional transformer
+includes windings coupled
+by
+
+16
+00:00:39,107 --> 00:00:43,207
+a magnetic field. The field
+allows energy to transfer
+between them.
+
+17
+00:00:43,355 --> 00:00:46,383
+A magnetic field from one
+winding induces voltage
+
+18
+00:00:46,383 --> 00:00:50,557
+in another. The design
+determines the relationship
+between voltages.
+
+19
+00:00:50,693 --> 00:00:53,561
+A transformer does not
+create energy. It changes
+
+20
+00:00:53,561 --> 00:00:56,690
+how voltage and current are
+related, while some energy
+
+21
+00:00:56,690 --> 00:00:57,757
+is lost as heat.
+
+22
+00:00:57,898 --> 00:01:00,954
+High-voltage lines can carry
+electricity over long
+
+23
+00:01:00,954 --> 00:01:03,987
+distances, moving power
+from generators towards
+the
+
+24
+00:01:03,987 --> 00:01:05,773
+regions where people use it.
+
+25
+00:01:05,920 --> 00:01:08,956
+As electricity moves closer
+to consumers, the voltage
+
+26
+00:01:08,956 --> 00:01:12,990
+can be reduced to levels
+appropriate for distribution
+and eventual use.
+
+27
+00:01:13,139 --> 00:01:16,485
+Transformers on utility
+poles are one familiar
+example.
+
+28
+00:01:16,485 --> 00:01:19,323
+Different designs suit
+different applications.
+
+29
+00:01:19,468 --> 00:01:22,912
+Large industrial equipment
+and ordinary household
+appliances
+
+30
+00:01:22,912 --> 00:01:26,221
+have different electrical
+requirements. The delivery
+system
+
+31
+00:01:26,221 --> 00:01:28,140
+must accommodate
+different uses.
+
+32
+00:01:28,283 --> 00:01:31,735
+Whether large or small,
+transformers use
+electromagnetic
+
+33
+00:01:31,735 --> 00:01:33,688
+principles. Their job is
+voltage
+
+34
+00:01:33,688 --> 00:01:36,857
+conversion, not
+independent electricity
+generation.
+
+35
+00:01:37,005 --> 00:01:40,100
+The reason electricity
+travels at different voltages
+
+36
+00:01:40,100 --> 00:01:43,057
+is efficiency and suitability.
+One level of voltage
+
+37
+00:01:43,057 --> 00:01:44,940
+would not suit every stage.

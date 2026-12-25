@@ -1,0 +1,189 @@
+1
+00:00:00,040 --> 00:00:03,263
+Those curious glass or
+ceramic discs hanging on
+power
+
+2
+00:00:03,263 --> 00:00:06,207
+lines are not decoration.
+They perform two jobs.
+
+3
+00:00:06,355 --> 00:00:09,281
+Metals can carry electric
+current readily, whereas
+
+4
+00:00:09,281 --> 00:00:12,294
+materials such as glass and
+porcelain strongly resist
+
+5
+00:00:12,294 --> 00:00:14,240
+current under normal
+conditions.
+
+6
+00:00:14,375 --> 00:00:17,326
+These glass suspension
+insulators were removed
+from
+
+7
+00:00:17,326 --> 00:00:21,240
+service. Notice the repeated
+shapes and contrasting
+metal and glass.
+
+8
+00:00:21,376 --> 00:00:24,573
+The insulating components
+help support suspended
+conductors
+
+9
+00:00:24,573 --> 00:00:27,586
+mechanically, while helping
+keep the energized
+conductors
+
+10
+00:00:27,586 --> 00:00:30,290
+electrically separate from
+supporting structures.
+
+11
+00:00:30,424 --> 00:00:33,408
+Porcelain is a hard fired
+ceramic, long used for
+
+12
+00:00:33,408 --> 00:00:36,940
+electrical insulation
+because of its material
+properties.
+
+13
+00:00:37,086 --> 00:00:39,844
+The broad sheds change
+surface geometry, providing
+
+14
+00:00:39,844 --> 00:00:42,307
+a longer surface path than a
+straight shape.
+
+15
+00:00:42,447 --> 00:00:45,841
+Engineers consider
+moisture and surface
+conditions when
+
+16
+00:00:45,841 --> 00:00:49,570
+selecting insulation
+systems. Insulators must
+perform outdoors
+
+17
+00:00:49,570 --> 00:00:51,857
+rather than in a perfect
+laboratory.
+
+18
+00:00:52,000 --> 00:00:54,919
+Glass used for suspension
+insulation is specially
+
+19
+00:00:54,919 --> 00:00:58,269
+engineered for both
+electrical and mechanical
+performance.
+
+20
+00:00:58,269 --> 00:01:00,240
+It is not ordinary window
+glass.
+
+21
+00:01:00,383 --> 00:01:03,245
+Not every insulator looks
+like a hanging chain.
+
+22
+00:01:03,245 --> 00:01:06,434
+Some are ceramic
+components with multiple
+sheds formed
+
+23
+00:01:06,434 --> 00:01:07,757
+into a single shape.
+
+24
+00:01:07,891 --> 00:01:11,145
+Composite insulation
+systems can use a fibre
+reinforced
+
+25
+00:01:11,145 --> 00:01:12,562
+core and a polymer outer
+
+26
+00:01:12,562 --> 00:01:16,057
+surface. Different
+applications favour different
+materials.
+
+27
+00:01:16,202 --> 00:01:17,998
+These repeating discs are
+one of
+
+28
+00:01:17,998 --> 00:01:20,540
+many different support and
+insulation designs.
+
+29
+00:01:20,682 --> 00:01:23,587
+Metal and insulating
+material do different jobs.
+
+30
+00:01:23,587 --> 00:01:26,067
+Choosing materials for
+distinct properties
+
+31
+00:01:26,067 --> 00:01:28,473
+is essential to electrical
+engineering.
+
+32
+00:01:28,614 --> 00:01:31,930
+Electricity infrastructure is
+dangerous to approach. The
+
+33
+00:01:31,930 --> 00:01:34,827
+materials do not make it
+safe for someone to touch
+
+34
+00:01:34,827 --> 00:01:36,290
+or inspect a live line.
+
+35
+00:01:36,430 --> 00:01:39,754
+Those unusual glass shapes
+help handle physical forces
+
+36
+00:01:39,754 --> 00:01:44,940
+while maintaining electrical
+separation. Two important
+functions in one component.

@@ -1,0 +1,27 @@
+This small device converts information into light signals, then incoming light back into electrical information. It is an optical transceiver.
+
+A computer represents information electronically. To transmit through optical fibre, another form of signal is required.
+
+These compact optical transceivers are used in communications equipment. Each combines transmitting and receiving functions within one device.
+
+The transmitter uses a light source and electronics to create an optical signal that represents information.
+
+A simplified digital signal may use different light levels to represent symbols. Real systems can use more complex encoding.
+
+Transceiver modules come in different physical forms, with connections designed to match different classes of communications equipment.
+
+Optical fibre guides light from the transmitter toward a receiver, carrying encoded signals instead of electrical current.
+
+At the receiving end, a light sensitive component converts incoming optical energy into an electrical signal.
+
+Receiver electronics recover the information represented by the signal, making data available to the communications device again.
+
+Modules serve different communication applications. Their dimensions and capabilities vary, but the basic conversion principle remains recognizable.
+
+Putting both functions in one package makes a transceiver, an interface between electronics and the optical network.
+
+Optical communications often use wavelengths human eyes cannot see. A working connection does not require visible light.
+
+This disassembled device reveals how compact the technology is. Electronics and optical components cooperate to exchange information.
+
+The remarkable idea is not merely sending light through glass, but transforming information into light and recovering it again.

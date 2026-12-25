@@ -1,0 +1,27 @@
+This real facility stores energy in flywheels. Instead of relying on chemical storage, flywheels store energy as rotational motion.
+
+A spinning object has kinetic energy. Its rotational energy depends on mass distribution and how fast it rotates.
+
+An electric motor accelerates the flywheel, converting electrical energy into motion in the spinning rotor.
+
+This published model illustrates how rotating machinery works with electrical equipment to exchange energy within a flywheel system.
+
+As the rotor gains speed, it gains kinetic energy. The stored energy is mechanical, rather than chemical.
+
+Real systems lose energy through friction, air resistance and electrical losses. Engineering helps limit these losses.
+
+This published exploded model shows a flywheel concept for solar storage. Actual designs differ by application and manufacturer.
+
+When electricity is needed, the motor generator can act as a generator, drawing energy from motion and supplying electricity.
+
+As energy is extracted, the flywheel slows down. Recovering electricity reduces its rotation, just as charging had increased it.
+
+This authentic flywheel storage plant illustrates that rotating energy storage is not limited to laboratories or small devices.
+
+Flywheels can be useful for short duration applications, where rapid power changes help balance electrical supply and demand.
+
+This actual flywheel comes from a vehicle energy recovery system. Storing energy in rotation is used in other technologies.
+
+Electrical energy increases rotation, rotational energy is held, and a generator converts some back into electricity.
+
+A flywheel shows that energy storage does not always need chemistry. Sometimes it is simply stored motion.

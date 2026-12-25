@@ -1,0 +1,184 @@
+1
+00:00:00,040 --> 00:00:02,915
+This small device converts
+information into light
+
+2
+00:00:02,915 --> 00:00:05,710
+signals, then incoming light
+back into electrical
+
+3
+00:00:05,710 --> 00:00:08,207
+information. It is an optical
+transceiver.
+
+4
+00:00:08,355 --> 00:00:11,972
+A computer represents
+information electronically.
+To transmit
+
+5
+00:00:11,972 --> 00:00:15,440
+through optical fibre,
+another form of signal is
+required.
+
+6
+00:00:15,578 --> 00:00:19,266
+These compact optical
+transceivers are used in
+communications
+
+7
+00:00:19,266 --> 00:00:24,073
+equipment. Each combines
+transmitting and receiving
+functions within one device.
+
+8
+00:00:24,221 --> 00:00:27,194
+The transmitter uses a light
+source and electronics
+
+9
+00:00:27,194 --> 00:00:30,473
+to create an optical signal
+that represents
+information.
+
+10
+00:00:30,607 --> 00:00:33,694
+A simplified digital signal
+may use different light
+
+11
+00:00:33,694 --> 00:00:38,023
+levels to represent symbols.
+Real systems can use more
+complex encoding.
+
+12
+00:00:38,157 --> 00:00:41,049
+Transceiver modules come
+in different physical forms,
+
+13
+00:00:41,049 --> 00:00:42,872
+with connections designed
+to match
+
+14
+00:00:42,872 --> 00:00:45,423
+different classes of
+communications equipment.
+
+15
+00:00:45,561 --> 00:00:48,615
+Optical fibre guides light
+from the transmitter toward
+
+16
+00:00:48,615 --> 00:00:52,390
+a receiver, carrying encoded
+signals instead of electrical
+current.
+
+17
+00:00:52,533 --> 00:00:55,486
+At the receiving end, a light
+sensitive component
+
+18
+00:00:55,486 --> 00:00:59,040
+converts incoming optical
+energy into an electrical
+signal.
+
+19
+00:00:59,175 --> 00:01:02,691
+Receiver electronics recover
+the information represented
+by
+
+20
+00:01:02,691 --> 00:01:04,638
+the signal, making data
+available
+
+21
+00:01:04,638 --> 00:01:06,807
+to the communications
+device again.
+
+22
+00:01:06,941 --> 00:01:08,358
+Modules serve different
+
+23
+00:01:08,358 --> 00:01:10,865
+communication
+applications. Their
+dimensions
+
+24
+00:01:10,865 --> 00:01:12,593
+and capabilities vary, but
+the
+
+25
+00:01:12,593 --> 00:01:15,423
+basic conversion principle
+remains recognizable.
+
+26
+00:01:15,564 --> 00:01:18,819
+Putting both functions in
+one package makes a
+transceiver,
+
+27
+00:01:18,819 --> 00:01:22,040
+an interface between
+electronics and the optical
+network.
+
+28
+00:01:22,181 --> 00:01:25,470
+Optical communications
+often use wavelengths
+human eyes
+
+29
+00:01:25,470 --> 00:01:29,290
+cannot see. A working
+connection does not require
+visible light.
+
+30
+00:01:29,435 --> 00:01:32,510
+This disassembled device
+reveals how compact the
+
+31
+00:01:32,510 --> 00:01:34,894
+technology is. Electronics
+and optical
+
+32
+00:01:34,894 --> 00:01:37,807
+components cooperate to
+exchange information.
+
+33
+00:01:37,946 --> 00:01:40,924
+The remarkable idea is not
+merely sending light
+through
+
+34
+00:01:40,924 --> 00:01:44,940
+glass, but transforming
+information into light and
+recovering it again.

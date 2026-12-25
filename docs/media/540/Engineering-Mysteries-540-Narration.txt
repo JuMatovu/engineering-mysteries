@@ -1,0 +1,27 @@
+This is an actual high voltage direct current converter station, part of a different way to move electricity long distances.
+
+Alternating current, known as AC, changes direction periodically. It became standard on many networks because voltage could be transformed efficiently.
+
+Direct current, called DC, has one direction of electrical flow. Its use extends far beyond ordinary batteries.
+
+Improvements in power electronics made it practical to convert large amounts of AC power into DC and back again.
+
+This archived photograph shows a converter valve. Such equipment helps transform between alternating and direct current in transmission networks.
+
+In a typical HVDC link, one end converts electricity from an AC network into DC for transmission.
+
+The high voltage DC link transfers energy across a distance, using overhead lines or cables depending on the project.
+
+This genuine converter hall illustrates the specialized facilities required at the connecting ends of an HVDC link.
+
+At the receiving end, another converter changes direct current back into alternating current for an AC network.
+
+For certain long distance links, HVDC can reduce losses. But converter equipment is expensive, so alternatives require comparison.
+
+This construction photograph shows equipment for an HVDC station. Converter systems are an important part of these engineering projects.
+
+Some HVDC links can exchange power between AC systems operating independently, without requiring identical frequency controls.
+
+This authentic converter station under construction illustrates how the technology is used across regions for different transmission needs.
+
+The secret is not replacing every line. It is using high voltage DC where its advantages suit the transmission problem.

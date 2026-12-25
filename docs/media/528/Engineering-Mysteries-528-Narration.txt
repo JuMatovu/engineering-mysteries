@@ -1,0 +1,27 @@
+Batteries typically supply direct current. Most electricity travelling through conventional power networks is alternating current. What is different?
+
+Direct current flows consistently in one direction. Its strength can vary, but its direction does not repeatedly reverse.
+
+Alternating current repeatedly changes direction. A simple drawing of a wave shows how it varies over time.
+
+A complete repeated pattern is called a cycle. The number of cycles per second is the frequency, measured in hertz.
+
+Many conventional rotating generators produce alternating voltage naturally, because the magnetic field changes relative to the electrical windings.
+
+Alternating current let early engineers change voltage readily using transformers, helping make long-distance electricity delivery more practical.
+
+As networks grew, alternating current became established. This historic museum generator shows how long the principle has been used.
+
+Direct current remains extremely important. Batteries supply it, and many electronic devices use direct-current electrical systems inside.
+
+Photovoltaic solar panels also produce direct current. That is why new sources of power often need equipment to convert between forms.
+
+An inverter can turn direct-current electricity into alternating-current electricity for suitable applications, including connection of solar systems to the grid.
+
+Other electrical equipment converts alternating current into direct current. Both forms are useful, depending on the device and its requirements.
+
+Modern engineering can also use high voltage direct current for some transmission projects. Alternating current is not the only possible solution.
+
+The important idea is that electricity travels in different forms, while converters connect sources and equipment that use those forms.
+
+The grid’s widespread use of alternating current reflects its history and advantages. Direct current complements it across many technologies.

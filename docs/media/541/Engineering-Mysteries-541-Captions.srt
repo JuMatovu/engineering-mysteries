@@ -1,0 +1,178 @@
+1
+00:00:00,040 --> 00:00:03,516
+Imagine generating three
+alternating electrical waves
+that
+
+2
+00:00:03,516 --> 00:00:05,807
+reach their peaks at
+different times.
+
+3
+00:00:05,944 --> 00:00:09,964
+Alternating electricity
+changes direction
+periodically. A smooth
+
+4
+00:00:09,964 --> 00:00:13,707
+repeating wave on a graph
+represents that changing
+voltage.
+
+5
+00:00:13,843 --> 00:00:17,067
+A three phase system has
+three alternating voltages
+
+6
+00:00:17,067 --> 00:00:21,090
+with the same frequency,
+offset evenly from one
+another in time.
+
+7
+00:00:21,238 --> 00:00:23,560
+Notice the curves peak at
+different moments.
+
+8
+00:00:23,560 --> 00:00:26,257
+They repeat the same
+pattern with different
+timing.
+
+9
+00:00:26,392 --> 00:00:29,347
+This nineteenth century
+engraving depicts a real
+
+10
+00:00:29,347 --> 00:00:33,790
+three phase dynamo, an
+early example of industrial
+electrical technology.
+
+11
+00:00:33,930 --> 00:00:36,982
+Power from one sinusoidal
+electrical supply to a
+
+12
+00:00:36,982 --> 00:00:39,894
+simple resistive load varies
+during each cycle,
+
+13
+00:00:39,894 --> 00:00:42,307
+even when the load remains
+unchanged.
+
+14
+00:00:42,441 --> 00:00:45,688
+With three evenly spaced
+phases and a balanced load,
+
+15
+00:00:45,688 --> 00:00:50,090
+the combined instantaneous
+power of the ideal system
+can remain steady.
+
+16
+00:00:50,232 --> 00:00:53,075
+A single three phase
+generator can produce
+these
+
+17
+00:00:53,075 --> 00:00:56,684
+alternating waves together,
+using electromagnetic
+induction and
+
+18
+00:00:56,684 --> 00:00:58,923
+its designed arrangement of
+windings.
+
+19
+00:00:59,069 --> 00:01:02,235
+Three phase currents can
+produce a rotating magnetic
+
+20
+00:01:02,235 --> 00:01:06,123
+field. That is a useful
+feature when powering
+industrial motors.
+
+21
+00:01:06,263 --> 00:01:09,718
+This historical three phase
+motor illustrates a
+technology
+
+22
+00:01:09,718 --> 00:01:12,693
+with a lasting legacy. Many
+industrial machines use
+
+23
+00:01:12,693 --> 00:01:14,740
+modern versions of the
+principle.
+
+24
+00:01:14,879 --> 00:01:17,781
+Balanced three phase
+supplies can deliver energy
+
+25
+00:01:17,781 --> 00:01:22,023
+more evenly than single
+phase supplies serving
+equivalent simple loads.
+
+26
+00:01:22,168 --> 00:01:25,107
+Some customers receive
+single phase power, while
+
+27
+00:01:25,107 --> 00:01:27,850
+larger equipment can use
+three phase supplies.
+
+28
+00:01:27,850 --> 00:01:30,990
+Electrical services vary by
+region and application.
+
+29
+00:01:31,126 --> 00:01:34,137
+Three phase generation
+became important for
+power
+
+30
+00:01:34,137 --> 00:01:37,245
+distribution and industrial
+equipment, but not every
+
+31
+00:01:37,245 --> 00:01:39,573
+alternating supply uses
+three phases.
+
+32
+00:01:39,714 --> 00:01:42,297
+These waves do not peak
+together. Their different
+
+33
+00:01:42,297 --> 00:01:44,940
+timing helps make
+combined power more
+uniform.

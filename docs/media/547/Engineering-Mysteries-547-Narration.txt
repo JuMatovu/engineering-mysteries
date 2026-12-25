@@ -1,0 +1,27 @@
+Electricity bill units represent energy used over time, not the power of the appliances connected.
+
+Power describes the rate at which energy is being transferred or used. Electric power is commonly expressed in watts.
+
+Energy use describes how much energy is transferred over a period. The time an appliance runs affects the total.
+
+One kilowatt hour is the energy transferred by a device using one kilowatt of power continuously for one hour.
+
+A low power device operating for a long time can consume the same amount of energy as a higher power device operating briefly.
+
+This older electromechanical meter shows the traditional style of display. Such meters depend on movement related to electrical energy use.
+
+Induction meters use electromagnetic effects to produce a rotating movement representing consumption, which a register accumulates into a reading.
+
+The reading represents accumulated energy, rather than the amount of electricity present in the wires at any one moment.
+
+Electronic meters can make electrical measurements and process them digitally, rather than relying on a traditional visible rotating disc.
+
+Both traditional and electronic meters can record cumulative kilowatt hours. The unit is independent of the technology used to measure it.
+
+Energy consumed between two points in time can be determined from the change in accumulated energy over that period.
+
+Standards and calibration services support reliable energy measurements, so the readings are meaningful for accounting and comparisons.
+
+Meters turn electrical activity in homes into quantity information that supports billing and planning.
+
+The next time you see kilowatt hours, remember that the meter is recording energy accumulated through time, not instantaneous power.

@@ -1,0 +1,169 @@
+1
+00:00:00,040 --> 00:00:03,243
+Some power plants
+generate electricity twice
+from
+
+2
+00:00:03,243 --> 00:00:08,023
+the same fuel input. The
+second cycle uses heat
+remaining after the first.
+
+3
+00:00:08,169 --> 00:00:12,084
+A combustion turbine
+converts fuel energy into
+rotation.
+
+4
+00:00:12,084 --> 00:00:15,623
+A generator converts that
+motion into electricity.
+
+5
+00:00:15,757 --> 00:00:18,770
+The hot gases leaving a
+combustion turbine still
+
+6
+00:00:18,770 --> 00:00:23,123
+contain energy. In a simple
+cycle, much of this heat is
+not recovered.
+
+7
+00:00:23,262 --> 00:00:26,388
+This construction
+photograph shows a steam
+generator
+
+8
+00:00:26,388 --> 00:00:28,802
+building at a combined
+cycle power plant,
+
+9
+00:00:28,802 --> 00:00:31,540
+illustrating the separate
+equipment involved.
+
+10
+00:00:31,688 --> 00:00:34,880
+A combined cycle uses heat
+from the first turbine’s
+
+11
+00:00:34,880 --> 00:00:38,623
+exhaust to produce steam
+in a separate heat recovery
+system.
+
+12
+00:00:38,772 --> 00:00:42,272
+This real plant photograph
+shows equipment for
+recovering
+
+13
+00:00:42,272 --> 00:00:43,840
+energy from hot exhaust.
+
+14
+00:00:43,988 --> 00:00:46,826
+The combustion gases and
+the water used for steam
+
+15
+00:00:46,826 --> 00:00:51,123
+are distinct working fluids.
+Heat moves between them
+through heat exchange.
+
+16
+00:00:51,260 --> 00:00:54,443
+Steam produced through
+recovery can drive a steam
+
+17
+00:00:54,443 --> 00:00:57,670
+turbine. A generator
+converts its mechanical
+energy
+
+18
+00:00:57,670 --> 00:00:59,940
+into additional electrical
+energy.
+
+19
+00:01:00,084 --> 00:01:03,673
+This authentic image
+illustrates the scale of
+turbine
+
+20
+00:01:03,673 --> 00:01:06,856
+machinery used in a
+combined cycle installation.
+
+21
+00:01:06,856 --> 00:01:09,223
+Both cycles extract useful
+energy.
+
+22
+00:01:09,372 --> 00:01:12,408
+After passing through the
+steam turbine, steam can
+
+23
+00:01:12,408 --> 00:01:15,640
+be condensed into water for
+reuse in the steam cycle.
+
+24
+00:01:15,780 --> 00:01:18,650
+Recovering heat that would
+otherwise be lost can
+
+25
+00:01:18,650 --> 00:01:21,440
+improve the amount of
+electricity generated from
+
+26
+00:01:21,440 --> 00:01:23,023
+a given quantity of fuel.
+
+27
+00:01:23,162 --> 00:01:26,161
+Combined cycles still
+release waste heat and use
+
+28
+00:01:26,161 --> 00:01:30,790
+fuel. They do not recover all
+the energy or eliminate
+combustion emissions.
+
+29
+00:01:30,929 --> 00:01:34,443
+A simplified energy diagram
+illustrates the combustion
+
+30
+00:01:34,443 --> 00:01:38,973
+turbine and the additional
+electricity generated using
+recovered heat.
+
+31
+00:01:39,117 --> 00:01:42,094
+The innovation is extracting
+more useful work from
+
+32
+00:01:42,094 --> 00:01:44,940
+heat already present rather
+than wasting it.

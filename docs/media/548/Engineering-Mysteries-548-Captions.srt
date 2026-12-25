@@ -1,0 +1,196 @@
+1
+00:00:00,040 --> 00:00:02,884
+An energy total tells you
+how much electricity was
+
+2
+00:00:02,884 --> 00:00:06,773
+used, but not necessarily
+when. Smart meters can
+provide more detail.
+
+3
+00:00:06,920 --> 00:00:09,663
+A conventional meter can
+provide a cumulative
+reading
+
+4
+00:00:09,663 --> 00:00:13,557
+of energy use, which can be
+compared between dates to
+calculate consumption.
+
+5
+00:00:13,701 --> 00:00:16,549
+Electronic measurement
+makes it possible to
+represent
+
+6
+00:00:16,549 --> 00:00:19,471
+energy use digitally.
+Communications and stored
+interval
+
+7
+00:00:19,471 --> 00:00:22,190
+readings are additional
+features of smart systems.
+
+8
+00:00:22,328 --> 00:00:25,620
+Smart metering systems
+can record energy use at
+regular
+
+9
+00:00:25,620 --> 00:00:28,889
+intervals, giving more
+information about how
+electricity
+
+10
+00:00:28,889 --> 00:00:30,473
+demand changes over time.
+
+11
+00:00:30,623 --> 00:00:33,453
+A sequence of interval
+readings can form a profile,
+
+12
+00:00:33,453 --> 00:00:36,097
+illustrating times of higher
+or lower consumption
+
+13
+00:00:36,097 --> 00:00:38,940
+without inspecting
+individual household
+appliances.
+
+14
+00:00:39,089 --> 00:00:42,285
+Communications allow
+usage information to reach
+suppliers
+
+15
+00:00:42,285 --> 00:00:45,723
+and customers, depending
+on system capabilities and
+policies.
+
+16
+00:00:45,857 --> 00:00:48,807
+This actual smart meter is
+one example of the digital
+
+17
+00:00:48,807 --> 00:00:50,721
+equipment used to record
+electrical
+
+18
+00:00:50,721 --> 00:00:53,423
+energy and support detailed
+consumption records.
+
+19
+00:00:53,567 --> 00:00:56,554
+When provided to
+customers, consumption
+information can
+
+20
+00:00:56,554 --> 00:01:00,440
+help them understand how
+their electricity use changes
+through routines.
+
+21
+00:01:00,586 --> 00:01:03,252
+Suppliers can use
+aggregated demand
+information to
+
+22
+00:01:03,252 --> 00:01:05,330
+understand changing
+consumption, helping
+
+23
+00:01:05,330 --> 00:01:07,407
+with planning and resource
+management.
+
+24
+00:01:07,549 --> 00:01:10,665
+A total describes energy
+use, while interval
+information
+
+25
+00:01:10,665 --> 00:01:13,373
+can show how consumption
+varies across a period.
+
+26
+00:01:13,517 --> 00:01:16,640
+Consumption information
+can be sensitive, so
+responsible
+
+27
+00:01:16,640 --> 00:01:19,468
+systems need appropriate
+privacy and data protection
+
+28
+00:01:19,468 --> 00:01:22,023
+practices when handling
+customer information.
+
+29
+00:01:22,166 --> 00:01:24,694
+Not all smart meters offer
+the same features,
+
+30
+00:01:24,694 --> 00:01:28,573
+reading intervals or
+customer displays. Services
+depend on the system.
+
+31
+00:01:28,716 --> 00:01:31,442
+The essential idea is
+combining energy
+measurement
+
+32
+00:01:31,442 --> 00:01:34,452
+with stored information and
+communications, not
+producing
+
+33
+00:01:34,452 --> 00:01:37,457
+more electricity or reducing
+consumption automatically.
+
+34
+00:01:37,600 --> 00:01:40,391
+Smart metering helps turn
+electricity use into a
+
+35
+00:01:40,391 --> 00:01:43,212
+time based record that
+customers and suppliers
+can
+
+36
+00:01:43,212 --> 00:01:44,940
+use to understand demand.

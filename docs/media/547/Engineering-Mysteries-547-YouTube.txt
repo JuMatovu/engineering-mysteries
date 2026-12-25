@@ -1,0 +1,21 @@
+How an Electricity Meter Counts Kilowatt Hours
+
+How an Electricity Meter Counts Kilowatt Hours — the engineering behind everyday electricity, with credited real imagery and original schematic explanations.
+
+#EngineeringMysteries #InvisibleInfrastructure #Electricity #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Siemens household electricity meter electromechanical induction type.jpg — RobbieIanMorrison — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:Siemens_household_electricity_meter_electromechanical_induction_type.jpg
+Siemens household electricity meter electromechanical induction type.jpg; readings and identifying markings obscured for privacy.
+
+20250210 Electronic electricity meter.jpg — Rakoon — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:20250210_Electronic_electricity_meter.jpg
+20250210 Electronic electricity meter.jpg; readings and identifying markings obscured for privacy.
+
+FACT SOURCES
+US Energy Information Administration measuring electricity: https://www.eia.gov/energyexplained/electricity/measuring-electricity.php
+NIST power and energy measurement: https://www.nist.gov/calibrations/power-and-energy-measurements-low-frequency-calibrations

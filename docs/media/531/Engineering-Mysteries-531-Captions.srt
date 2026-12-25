@@ -1,0 +1,207 @@
+1
+00:00:00,120 --> 00:00:03,353
+Wind farm turbines are
+separated by lots of
+
+2
+00:00:03,353 --> 00:00:05,778
+space. There's an
+important aerodynamic
+reason.
+
+3
+00:00:06,100 --> 00:00:08,972
+A turbine converts some
+of the wind's energy
+
+4
+00:00:08,972 --> 00:00:11,844
+into mechanical rotation
+as air passes through its
+
+5
+00:00:11,844 --> 00:00:12,203
+rotor.
+
+6
+00:00:12,525 --> 00:00:15,306
+Air passing through a
+turbine slows and can
+
+7
+00:00:15,306 --> 00:00:18,087
+become turbulent. This
+disturbed region is called
+a
+
+8
+00:00:18,087 --> 00:00:18,435
+wake.
+
+9
+00:00:18,757 --> 00:00:22,276
+Under unusual
+atmospheric conditions,
+condensation can reveal
+this
+
+10
+00:00:22,276 --> 00:00:25,794
+disturbance. Here, the
+contrast of an actual
+turbine
+
+11
+00:00:25,794 --> 00:00:27,553
+wake has been
+enhanced.
+
+12
+00:00:27,875 --> 00:00:30,347
+If another turbine stands
+in a region of
+
+13
+00:00:30,347 --> 00:00:32,819
+slowed air, it may receive
+less wind energy
+
+14
+00:00:32,819 --> 00:00:34,054
+than the first turbine.
+
+15
+00:00:34,376 --> 00:00:38,128
+Wake turbulence affects
+the constantly changing
+flow around
+
+16
+00:00:38,128 --> 00:00:41,879
+the next rotor. Engineers
+consider these changing
+aerodynamic
+
+17
+00:00:41,879 --> 00:00:43,754
+forces in wind farms.
+
+18
+00:00:44,076 --> 00:00:46,754
+Turbines in groups are
+carefully laid out, rather
+
+19
+00:00:46,754 --> 00:00:48,093
+than packed tightly
+together.
+
+20
+00:00:48,415 --> 00:00:51,522
+An arrangement that
+encounters wake
+interactions under one
+
+21
+00:00:51,522 --> 00:00:54,628
+wind direction can
+behave differently when
+the wind
+
+22
+00:00:54,628 --> 00:00:56,181
+blows from another
+direction.
+
+23
+00:00:56,504 --> 00:00:59,788
+Actual wind farms vary
+with the land or
+
+24
+00:00:59,788 --> 00:01:03,072
+sea, weather patterns,
+turbine characteristics
+and practical
+constraints.
+
+25
+00:01:03,394 --> 00:01:06,608
+The whole farm matters,
+not just a single
+
+26
+00:01:06,608 --> 00:01:09,822
+turbine. Wind conditions
+across different rotors
+influence the
+
+27
+00:01:09,822 --> 00:01:11,028
+total energy produced.
+
+28
+00:01:11,350 --> 00:01:14,821
+Researchers investigate
+airflow and turbine
+wakes using
+measurements
+
+29
+00:01:14,821 --> 00:01:18,293
+and computer models,
+because the wind itself is
+
+30
+00:01:18,293 --> 00:01:19,161
+usually invisible.
+
+31
+00:01:19,483 --> 00:01:23,140
+Wind farm design
+balances multiple
+considerations including
+energy
+
+32
+00:01:23,140 --> 00:01:26,797
+capture, equipment
+needs and available
+space rather than
+
+33
+00:01:26,797 --> 00:01:29,083
+relying on a universal
+rule.
+
+34
+00:01:29,405 --> 00:01:32,230
+So turbines in the same
+farm are linked
+
+35
+00:01:32,230 --> 00:01:35,055
+by the air moving
+between them. Even
+their
+
+36
+00:01:35,055 --> 00:01:36,821
+empty surroundings
+have engineering value.
+
+37
+00:01:37,143 --> 00:01:40,003
+Those spaces between
+towers reveal something
+we normally
+
+38
+00:01:40,003 --> 00:01:42,862
+cannot see. The flow of
+wind affects the
+
+39
+00:01:42,862 --> 00:01:44,650
+performance of the
+entire farm.

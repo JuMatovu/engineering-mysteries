@@ -1,0 +1,27 @@
+An energy total tells you how much electricity was used, but not necessarily when. Smart meters can provide more detail.
+
+A conventional meter can provide a cumulative reading of energy use, which can be compared between dates to calculate consumption.
+
+Electronic measurement makes it possible to represent energy use digitally. Communications and stored interval readings are additional features of smart systems.
+
+Smart metering systems can record energy use at regular intervals, giving more information about how electricity demand changes over time.
+
+A sequence of interval readings can form a profile, illustrating times of higher or lower consumption without inspecting individual household appliances.
+
+Communications allow usage information to reach suppliers and customers, depending on system capabilities and policies.
+
+This actual smart meter is one example of the digital equipment used to record electrical energy and support detailed consumption records.
+
+When provided to customers, consumption information can help them understand how their electricity use changes through routines.
+
+Suppliers can use aggregated demand information to understand changing consumption, helping with planning and resource management.
+
+A total describes energy use, while interval information can show how consumption varies across a period.
+
+Consumption information can be sensitive, so responsible systems need appropriate privacy and data protection practices when handling customer information.
+
+Not all smart meters offer the same features, reading intervals or customer displays. Services depend on the system.
+
+The essential idea is combining energy measurement with stored information and communications, not producing more electricity or reducing consumption automatically.
+
+Smart metering helps turn electricity use into a time based record that customers and suppliers can use to understand demand.

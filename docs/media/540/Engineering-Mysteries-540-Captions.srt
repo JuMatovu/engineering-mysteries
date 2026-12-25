@@ -1,0 +1,178 @@
+1
+00:00:00,040 --> 00:00:03,196
+This is an actual high
+voltage direct current
+converter
+
+2
+00:00:03,196 --> 00:00:07,090
+station, part of a different
+way to move electricity long
+distances.
+
+3
+00:00:07,227 --> 00:00:10,242
+Alternating current, known
+as AC, changes direction
+
+4
+00:00:10,242 --> 00:00:13,064
+periodically. It became
+standard on many networks
+
+5
+00:00:13,064 --> 00:00:15,990
+because voltage could be
+transformed efficiently.
+
+6
+00:00:16,127 --> 00:00:19,854
+Direct current, called DC,
+has one direction of
+electrical
+
+7
+00:00:19,854 --> 00:00:23,223
+flow. Its use extends far
+beyond ordinary batteries.
+
+8
+00:00:23,371 --> 00:00:26,412
+Improvements in power
+electronics made it practical
+
+9
+00:00:26,412 --> 00:00:29,990
+to convert large amounts of
+AC power into DC and back
+again.
+
+10
+00:00:30,125 --> 00:00:32,863
+This archived photograph
+shows a converter valve.
+
+11
+00:00:32,863 --> 00:00:35,787
+Such equipment helps
+transform between
+alternating and
+
+12
+00:00:35,787 --> 00:00:38,073
+direct current in
+transmission networks.
+
+13
+00:00:38,208 --> 00:00:41,834
+In a typical HVDC link, one
+end converts electricity
+
+14
+00:00:41,834 --> 00:00:44,940
+from an AC network into DC
+for transmission.
+
+15
+00:00:45,085 --> 00:00:47,964
+The high voltage DC link
+transfers energy across
+
+16
+00:00:47,964 --> 00:00:52,007
+a distance, using overhead
+lines or cables depending
+on the project.
+
+17
+00:00:52,146 --> 00:00:55,545
+This genuine converter hall
+illustrates the specialized
+
+18
+00:00:55,545 --> 00:00:59,207
+facilities required at the
+connecting ends of an HVDC
+link.
+
+19
+00:00:59,343 --> 00:01:02,395
+At the receiving end,
+another converter changes
+direct
+
+20
+00:01:02,395 --> 00:01:05,573
+current back into
+alternating current for an
+AC network.
+
+21
+00:01:05,715 --> 00:01:08,671
+For certain long distance
+links, HVDC can reduce
+
+22
+00:01:08,671 --> 00:01:10,726
+losses. But converter
+equipment is
+
+23
+00:01:10,726 --> 00:01:13,590
+expensive, so alternatives
+require comparison.
+
+24
+00:01:13,725 --> 00:01:16,721
+This construction
+photograph shows
+equipment for an
+
+25
+00:01:16,721 --> 00:01:19,469
+HVDC station. Converter
+systems are an important
+
+26
+00:01:19,469 --> 00:01:21,590
+part of these engineering
+projects.
+
+27
+00:01:21,729 --> 00:01:25,355
+Some HVDC links can
+exchange power between
+AC systems
+
+28
+00:01:25,355 --> 00:01:30,257
+operating independently,
+without requiring identical
+frequency controls.
+
+29
+00:01:30,390 --> 00:01:33,785
+This authentic converter
+station under construction
+illustrates
+
+30
+00:01:33,785 --> 00:01:37,823
+how the technology is used
+across regions for different
+transmission needs.
+
+31
+00:01:37,962 --> 00:01:40,244
+The secret is not replacing
+every line.
+
+32
+00:01:40,244 --> 00:01:42,943
+It is using high voltage DC
+where its advantages
+
+33
+00:01:42,943 --> 00:01:44,940
+suit the transmission
+problem.

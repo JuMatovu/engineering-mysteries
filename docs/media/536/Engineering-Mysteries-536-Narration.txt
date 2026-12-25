@@ -1,0 +1,27 @@
+Satellite observations show lights across populated areas. Their networks must continually balance energy.
+
+Homes, businesses and public services use electricity. Their overall demand changes with activity.
+
+This illustration shows demand rising and falling. Actual patterns differ with weather, place and activity.
+
+Power generation turns sources of energy into electricity. The amount needed in a connected system depends on its changing total consumption.
+
+Transmission and distribution equipment connects generation sources to users, sometimes far from the source.
+
+The interconnected system needs electricity supply and demand to stay closely matched. This balance is essential to reliable power delivery.
+
+Many large grids deliver alternating current, which repeatedly changes direction. The rate of these cycles is known as its frequency.
+
+The frequency of an alternating current network reflects its shared electrical behaviour. Reliable delivery requires keeping that behaviour within appropriate bounds.
+
+Different systems can combine energy from many sources. Each source contributes to the overall electricity supply in a functioning network.
+
+Energy storage allows some electricity generated at one time to be available later, adding flexibility to the wider system.
+
+Electricity demand changes with patterns of human activity. A city’s needs at night may differ from those during working hours.
+
+Supply, demand and energy moving between connected systems all matter. Reliable operation depends on the network as a whole.
+
+Electricity becomes available for everyday activities, with complicated coordination largely invisible to users.
+
+Using electricity connects us to a wider system whose supply and demand must balance.

@@ -1,0 +1,200 @@
+1
+00:00:00,040 --> 00:00:02,801
+Light can carry internet
+information through glass.
+
+2
+00:00:02,801 --> 00:00:06,773
+But how does a signal
+remain detectable after
+travelling a great distance?
+
+3
+00:00:06,910 --> 00:00:09,947
+Even transparent fibres
+gradually reduce the optical
+
+4
+00:00:09,947 --> 00:00:12,681
+power of a travelling signal,
+because some light
+
+5
+00:00:12,681 --> 00:00:14,240
+is absorbed or scattered.
+
+6
+00:00:14,374 --> 00:00:17,235
+When signals travel farther,
+their strength can fall.
+
+7
+00:00:17,235 --> 00:00:18,832
+A receiver needs enough
+usable
+
+8
+00:00:18,832 --> 00:00:21,357
+information to interpret
+what was transmitted.
+
+9
+00:00:21,495 --> 00:00:24,838
+This laboratory fibre
+amplifier illustrates
+equipment that
+
+10
+00:00:24,838 --> 00:00:27,207
+increases the strength of
+light signals.
+
+11
+00:00:27,347 --> 00:00:30,236
+An optical amplifier can
+increase the power of an
+
+12
+00:00:30,236 --> 00:00:33,044
+optical signal directly,
+without needing first to
+
+13
+00:00:33,044 --> 00:00:35,223
+translate each bit into
+electronics.
+
+14
+00:00:35,365 --> 00:00:38,696
+One pioneering approach
+uses a glass fibre
+containing
+
+15
+00:00:38,696 --> 00:00:41,405
+atoms of a rare earth
+element called erbium.
+
+16
+00:00:41,405 --> 00:00:43,373
+This shows erbium doped
+fibre.
+
+17
+00:00:43,513 --> 00:00:46,593
+The atoms can absorb
+energy supplied by another
+source
+
+18
+00:00:46,593 --> 00:00:48,338
+of light, changing their
+energy
+
+19
+00:00:48,338 --> 00:00:51,173
+state. This makes optical
+amplification possible.
+
+20
+00:00:51,308 --> 00:00:54,209
+Through stimulated
+emission, energy can be
+transferred
+
+21
+00:00:54,209 --> 00:00:58,107
+into the signal, producing
+more light of the
+appropriate characteristics.
+
+22
+00:00:58,246 --> 00:01:01,018
+The goal is to strengthen
+the existing signal while
+
+23
+00:01:01,018 --> 00:01:04,021
+preserving the information
+represented within it,
+instead
+
+24
+00:01:04,021 --> 00:01:05,673
+of inventing new
+information.
+
+25
+00:01:05,816 --> 00:01:08,806
+The visible glow in this
+photograph is a laboratory
+
+26
+00:01:08,806 --> 00:01:12,388
+demonstration.
+Communications signals
+themselves are not always
+
+27
+00:01:12,388 --> 00:01:13,657
+visible to our eyes.
+
+28
+00:01:13,805 --> 00:01:16,878
+Optical amplification helped
+make long distance links
+
+29
+00:01:16,878 --> 00:01:19,761
+more practical, by
+supporting transmission of
+large
+
+30
+00:01:19,761 --> 00:01:23,357
+amounts of information
+without frequent electronic
+conversion.
+
+31
+00:01:23,495 --> 00:01:27,291
+Amplifiers can also
+introduce noise.
+Communication engineering
+
+32
+00:01:27,291 --> 00:01:31,573
+must account for signal
+quality, not only the amount
+of optical power.
+
+33
+00:01:31,721 --> 00:01:32,852
+Erbium doped fibre
+
+34
+00:01:32,852 --> 00:01:35,619
+amplifiers transformed
+telecommunications
+through
+
+35
+00:01:35,619 --> 00:01:38,490
+pioneering research during
+the nineteen eighties.
+
+36
+00:01:38,628 --> 00:01:41,354
+When you watch a video,
+remember that the light
+carrying
+
+37
+00:01:41,354 --> 00:01:42,839
+information can be
+strengthened
+
+38
+00:01:42,839 --> 00:01:44,940
+along its journey through
+engineering.

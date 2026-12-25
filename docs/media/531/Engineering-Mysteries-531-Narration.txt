@@ -1,0 +1,27 @@
+Wind farm turbines are separated by lots of space. There's an important aerodynamic reason.
+
+A turbine converts some of the wind's energy into mechanical rotation as air passes through its rotor.
+
+Air passing through a turbine slows and can become turbulent. This disturbed region is called a wake.
+
+Under unusual atmospheric conditions, condensation can reveal this disturbance. Here, the contrast of an actual turbine wake has been enhanced.
+
+If another turbine stands in a region of slowed air, it may receive less wind energy than the first turbine.
+
+Wake turbulence affects the constantly changing flow around the next rotor. Engineers consider these changing aerodynamic forces in wind farms.
+
+Turbines in groups are carefully laid out, rather than packed tightly together.
+
+An arrangement that encounters wake interactions under one wind direction can behave differently when the wind blows from another direction.
+
+Actual wind farms vary with the land or sea, weather patterns, turbine characteristics and practical constraints.
+
+The whole farm matters, not just a single turbine. Wind conditions across different rotors influence the total energy produced.
+
+Researchers investigate airflow and turbine wakes using measurements and computer models, because the wind itself is usually invisible.
+
+Wind farm design balances multiple considerations including energy capture, equipment needs and available space rather than relying on a universal rule.
+
+So turbines in the same farm are linked by the air moving between them. Even their empty surroundings have engineering value.
+
+Those spaces between towers reveal something we normally cannot see. The flow of wind affects the performance of the entire farm.

@@ -1,0 +1,34 @@
+Why Some Electricity Lines Use Direct Current
+
+Why Some Electricity Lines Use Direct Current — educational grid engineering with credited genuine imagery and original conceptual explanations.
+
+#EngineeringMysteries #InvisibleInfrastructure #EnergyEngineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Sylmar Converter Station.jpg — Z22 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Sylmar_Converter_Station.jpg
+Sylmar Converter Station (Sylmar East) with 3,100 MW converters to convert high-voltage direct current (the left most tower) to 60 Hz and 230 kV alternating current synchronized with the Los Angeles power grid (towers on the right).
+
+Manitoba Hydro-BipoleII Valve.jpg — Wtshymanski at English Wikipedia — Public domain 
+https://commons.wikimedia.org/wiki/File:Manitoba_Hydro-BipoleII_Valve.jpg
+A 2000A 250 kV high voltage direct current (HVDC) thyristor valve at Manitoba Hydro's Henday converter station. Photo taken April 2001. Valve rating 2000 A, 250 kV dc.
+
+Pole 2 Haywards Valve Hall building general view.jpg — Marshelec — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Pole_2_Haywards_Valve_Hall_building_general_view.jpg
+General view of the Haywards HVDC Pole 2 converter valve hall building, near Wellington, New Zealand
+
+Apollo converter station under construction 03.jpg — Herbert Hönigsperger — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Apollo_converter_station_under_construction_03.jpg
+Converter valve transportation during construction of the Apollo HVDC power station. Photo from late 1973, scanned in January 2020.
+
+20161001 Woodbine Converter Station - Nova Scotia Power 1.jpg — Ken Heaton — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:20161001_Woodbine_Converter_Station_-_Nova_Scotia_Power_1.jpg
+Woodbine Converter Station, Woodbine, NS, as it appeared while under construction in October 2016.  The Maritime Link is a new 500 megawatt (MW) (+/- 200 kilovolt) HVdc (high-voltage direct current) line, as well as a 230 kV HVac (high-voltage alternating current) transmission line and associated in
+
+FACT SOURCES
+US DOE — Connecting the Country with HVDC: https://www.energy.gov/oe/articles/connecting-country-hvdc
+US DOE — Applications of HVDC Technologies: https://www.energy.gov/documents/applications-hvdc-technologies-summary-finalpdf
+US DOE — Electricity 101: https://www.energy.gov/oe/electricity-101

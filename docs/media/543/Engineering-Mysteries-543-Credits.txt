@@ -1,0 +1,21 @@
+ENGINEERING MYSTERIES EPISODE 543 — Why Hanging Power Lines Form Long Curves
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Energía solar (6165511744).jpg — Andrés Nieto Porras — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Energ%C3%ADa_solar_%286165511744%29.jpg
+Distant silhouetted electricity lines
+
+Catenary ropes.jpg — Vernanimalcula — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Catenary_ropes.jpg
+Non-electrical ropes hanging in catenary curves
+
+Electricity pylons at sunset in Quebec City.jpg — Wilfredo Rodríguez (Wilfredor) — CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Electricity_pylons_at_sunset_in_Quebec_City.jpg
+Distant electricity lines visible against a snowy landscape
+
+FACT SOURCES
+University of Virginia, Introductory Statics: Catenary and Arch — https://galileoandeinstein.phys.virginia.edu/7010/15_7010_01_Intro_Statics_Catenary_Arch.pdf
+University of Michigan, Catenary Arches (educational lecture) — https://structures1.tcaup.umich.edu/lectures/2022/Lec8/314F22_8_CatenaryArches.pdf
+Iowa State University, transmission line loading principles — https://www.engineering.iastate.edu/~JDM/wind/TransmissionLineLoadingDesignCriteriaAndHTS.pdf

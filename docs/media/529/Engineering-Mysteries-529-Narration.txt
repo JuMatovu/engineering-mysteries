@@ -1,0 +1,27 @@
+Solar panels sit silently on roofs, but their output cannot directly become ordinary household alternating current.
+
+Solar cells convert light energy into electrical energy, producing direct current, or D C.
+
+In direct current, electric charge flows in one direction through an external circuit. Solar modules generate this type of electrical output.
+
+Most household appliances use alternating current. The current changes direction repeatedly, unlike the direct current produced by photovoltaic panels.
+
+This is a solar inverter. It performs a crucial power conversion near a solar installation.
+
+Electronic switching and other circuitry inside an inverter convert the incoming direct current into a controlled alternating electrical output.
+
+Grid-connected inverters produce electricity compatible with the grid's alternating current. They must meet electrical requirements for safe connection.
+
+Some installations use one inverter for several panels. Other designs use smaller microinverters associated with individual panels.
+
+Power electronics engineers work on the conversion process because the equipment turns renewable electrical generation into a useful compatible supply.
+
+Sunlight varies through the day and with cloud cover, naturally changing how much power a solar installation produces.
+
+In a grid-connected home, solar electricity may supply local demand. Surplus electricity may also go into the grid, subject to arrangements.
+
+Some systems combine panels with batteries, but not every solar installation stores electricity. Storage requires additional appropriate equipment.
+
+The solar modules on rooftops are visible. The conversion equipment connecting their power to an electrical network is less obvious.
+
+So photovoltaic cells supply direct current, and the inverter helps convert it into usable alternating current. Both parts matter.

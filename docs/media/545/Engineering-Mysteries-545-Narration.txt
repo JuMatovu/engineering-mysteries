@@ -1,0 +1,27 @@
+Have you ever wondered how streetlights know when daylight is disappearing, without someone going along every road to switch them on?
+
+The amount of natural light changes through the day, with sunrise and sunset varying by season and location.
+
+This is an actual light sensitive component. It illustrates the principle of sensing changes in surrounding light.
+
+A light sensor responds to illumination and converts the change into an electrical signal which can inform a lighting control.
+
+A lighting control can respond automatically to changes in illumination, rather than needing someone to operate it manually.
+
+Different streetlights use different light sources and control technologies. These modern fixtures can provide light for streets and footpaths.
+
+As surrounding daylight fades, a daylight responsive system can provide artificial lighting to serve nighttime visibility.
+
+When daylight returns, the process can respond in the opposite direction, reducing unnecessary artificial illumination during daylight hours.
+
+The timing of darkness is not identical every day. Responding to available natural light can account for those changes.
+
+Other lighting systems may use time schedules rather than light measurements, or combine these different information sources.
+
+Modern lighting controls can also vary illumination when appropriate, balancing energy consumption with the intended lighting needs.
+
+When streetlights operate together they create useful visibility across public spaces, although the specific equipment varies from place to place.
+
+Automatic daylight responsive lighting helps avoid consuming electricity for artificial light when natural light is already adequate.
+
+A simple measurement of light helps an ordinary piece of infrastructure respond automatically to the changing world around it.

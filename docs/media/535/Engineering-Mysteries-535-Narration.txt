@@ -1,0 +1,27 @@
+This air cooled condenser transfers heat without evaporating large quantities of cooling water.
+
+After steam drives a turbine, the remaining steam needs cooling and condensation.
+
+Evaporative cooling uses water’s phase change to reject heat. As water evaporates, the cooling system consumes part of its water supply.
+
+Air cooled condensers take a different approach. Heat flows from the steam side into surrounding air through heat exchange surfaces.
+
+This enormous raised air cooled condenser is an alternative to an evaporative cooling tower.
+
+Many air cooled heat exchangers use extended metal surfaces. Greater surface area helps thermal energy transfer into the moving air.
+
+Fans in many systems move outdoor air across the heat exchange surfaces, carrying released thermal energy into the surrounding atmosphere.
+
+As the steam loses heat, it changes from vapour to liquid. The recovered water can circulate again within the power cycle.
+
+This geothermal plant photograph shows air cooling equipment for a binary power cycle. The cooling principle is also used in other thermal systems.
+
+This historical research photograph shows a prototype air cooled condenser under test. Dry cooling is not simply a recent idea.
+
+Cooling performance depends on outdoor conditions. Hot air can reduce the effectiveness of heat rejection and influence generation efficiency.
+
+Air cooled equipment occupies space and requires investment. Water conservation is one design objective.
+
+Both methods release unwanted heat. Dry cooling can reduce cooling water consumption but has different costs and performance tradeoffs.
+
+The principle is transferring waste heat into air rather than relying on water evaporation.

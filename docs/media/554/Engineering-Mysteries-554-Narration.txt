@@ -1,0 +1,27 @@
+When you send a message to someone using a different internet provider, your data may pass between independent networks.
+
+No single internet company operates the entire internet. Different networks need ways to exchange traffic to reach people and services elsewhere.
+
+An internet exchange point is a place where participants can exchange traffic with each other. Think of a shared crossroads.
+
+This is ordinary networking equipment, not a specific exchange facility. Switches are one kind of device that forwards data.
+
+The exchange provides a shared interconnection environment in which multiple participants can exchange traffic according to their arrangements.
+
+For participants, exchanging suitable traffic directly can reduce the need to carry that traffic through additional intermediary networks.
+
+Data still travels through physical infrastructure, including electrical or optical connections. The exchange is about how independent networks interconnect.
+
+A more direct path can sometimes reduce the travel time for data, improving the responsiveness of online services.
+
+Keeping appropriate data exchanges local can also reduce reliance on distant connections, potentially making connectivity less expensive.
+
+Exchange points are part of a larger internet ecosystem. Networks also maintain other connections according to their needs.
+
+While equipment moves the information, the usefulness of exchanges also depends on cooperation between participants.
+
+An exchange gives independent operators a common opportunity to interconnect while allowing each to continue serving its own users.
+
+For people browsing, messaging or streaming, well designed interconnection can contribute to a faster and more affordable internet experience.
+
+The amazing part is that thousands of separately operated networks can cooperate to create an internet that feels connected.

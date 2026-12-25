@@ -1,0 +1,191 @@
+1
+00:00:00,040 --> 00:00:02,998
+This air cooled condenser
+transfers heat without
+
+2
+00:00:02,998 --> 00:00:05,857
+evaporating large
+quantities of cooling water.
+
+3
+00:00:06,003 --> 00:00:08,979
+After steam drives a
+turbine, the remaining
+steam
+
+4
+00:00:08,979 --> 00:00:10,940
+needs cooling and
+condensation.
+
+5
+00:00:11,077 --> 00:00:14,155
+Evaporative cooling uses
+water’s phase change to
+
+6
+00:00:14,155 --> 00:00:17,397
+reject heat. As water
+evaporates, the cooling
+system
+
+7
+00:00:17,397 --> 00:00:19,640
+consumes part of its water
+supply.
+
+8
+00:00:19,783 --> 00:00:22,582
+Air cooled condensers take
+a different approach.
+
+9
+00:00:22,582 --> 00:00:25,468
+Heat flows from the steam
+side into surrounding air
+
+10
+00:00:25,468 --> 00:00:27,340
+through heat exchange
+surfaces.
+
+11
+00:00:27,489 --> 00:00:31,083
+This enormous raised air
+cooled condenser is an
+alternative
+
+12
+00:00:31,083 --> 00:00:33,123
+to an evaporative cooling
+tower.
+
+13
+00:00:33,260 --> 00:00:36,485
+Many air cooled heat
+exchangers use extended
+metal
+
+14
+00:00:36,485 --> 00:00:39,690
+surfaces. Greater surface
+area helps thermal energy
+
+15
+00:00:39,690 --> 00:00:41,640
+transfer into the moving air.
+
+16
+00:00:41,785 --> 00:00:44,738
+Fans in many systems move
+outdoor air across the
+
+17
+00:00:44,738 --> 00:00:48,081
+heat exchange surfaces,
+carrying released thermal
+energy
+
+18
+00:00:48,081 --> 00:00:50,123
+into the surrounding
+atmosphere.
+
+19
+00:00:50,261 --> 00:00:53,298
+As the steam loses heat, it
+changes from vapour to
+
+20
+00:00:53,298 --> 00:00:57,573
+liquid. The recovered water
+can circulate again within
+the power cycle.
+
+21
+00:00:57,717 --> 00:01:00,829
+This geothermal plant
+photograph shows air
+cooling
+
+22
+00:01:00,829 --> 00:01:04,276
+equipment for a binary
+power cycle. The cooling
+principle
+
+23
+00:01:04,276 --> 00:01:06,690
+is also used in other
+thermal systems.
+
+24
+00:01:06,839 --> 00:01:10,296
+This historical research
+photograph shows a
+prototype
+
+25
+00:01:10,296 --> 00:01:13,549
+air cooled condenser under
+test. Dry cooling is not
+
+26
+00:01:13,549 --> 00:01:15,023
+simply a recent idea.
+
+27
+00:01:15,169 --> 00:01:18,528
+Cooling performance
+depends on outdoor
+conditions. Hot
+
+28
+00:01:18,528 --> 00:01:21,568
+air can reduce the
+effectiveness of heat
+rejection
+
+29
+00:01:21,568 --> 00:01:23,873
+and influence generation
+efficiency.
+
+30
+00:01:24,018 --> 00:01:27,268
+Air cooled equipment
+occupies space and requires
+
+31
+00:01:27,268 --> 00:01:30,990
+investment. Water
+conservation is one design
+objective.
+
+32
+00:01:31,136 --> 00:01:34,124
+Both methods release
+unwanted heat. Dry cooling
+can
+
+33
+00:01:34,124 --> 00:01:36,977
+reduce cooling water
+consumption but has
+different
+
+34
+00:01:36,977 --> 00:01:38,923
+costs and performance
+tradeoffs.
+
+35
+00:01:39,068 --> 00:01:42,138
+The principle is transferring
+waste heat into air
+
+36
+00:01:42,138 --> 00:01:44,940
+rather than relying on water
+evaporation.

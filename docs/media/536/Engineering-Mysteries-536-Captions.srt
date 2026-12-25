@@ -1,0 +1,189 @@
+1
+00:00:00,040 --> 00:00:03,562
+Satellite observations show
+lights across populated
+areas.
+
+2
+00:00:03,562 --> 00:00:06,457
+Their networks must
+continually balance energy.
+
+3
+00:00:06,605 --> 00:00:10,002
+Homes, businesses and
+public services use
+electricity.
+
+4
+00:00:10,002 --> 00:00:12,757
+Their overall demand
+changes with activity.
+
+5
+00:00:12,897 --> 00:00:15,840
+This illustration shows
+demand rising and falling.
+
+6
+00:00:15,840 --> 00:00:19,140
+Actual patterns differ with
+weather, place and activity.
+
+7
+00:00:19,282 --> 00:00:22,789
+Power generation turns
+sources of energy into
+electricity.
+
+8
+00:00:22,789 --> 00:00:25,752
+The amount needed in a
+connected system depends
+on
+
+9
+00:00:25,752 --> 00:00:27,707
+its changing total
+consumption.
+
+10
+00:00:27,853 --> 00:00:29,585
+Transmission and
+distribution
+
+11
+00:00:29,585 --> 00:00:31,678
+equipment connects
+generation sources
+
+12
+00:00:31,678 --> 00:00:34,040
+to users, sometimes far
+from the source.
+
+13
+00:00:34,179 --> 00:00:37,487
+The interconnected system
+needs electricity supply and
+
+14
+00:00:37,487 --> 00:00:40,891
+demand to stay closely
+matched. This balance is
+essential
+
+15
+00:00:40,891 --> 00:00:42,640
+to reliable power delivery.
+
+16
+00:00:42,777 --> 00:00:45,902
+Many large grids deliver
+alternating current, which
+
+17
+00:00:45,902 --> 00:00:49,123
+repeatedly changes
+direction. The rate of these
+cycles
+
+18
+00:00:49,123 --> 00:00:50,807
+is known as its frequency.
+
+19
+00:00:50,946 --> 00:00:54,167
+The frequency of an
+alternating current network
+reflects
+
+20
+00:00:54,167 --> 00:00:57,474
+its shared electrical
+behaviour. Reliable delivery
+requires
+
+21
+00:00:57,474 --> 00:01:00,323
+keeping that behaviour
+within appropriate bounds.
+
+22
+00:01:00,471 --> 00:01:03,671
+Different systems can
+combine energy from many
+sources.
+
+23
+00:01:03,671 --> 00:01:06,512
+Each source contributes to
+the overall electricity
+
+24
+00:01:06,512 --> 00:01:08,457
+supply in a functioning
+network.
+
+25
+00:01:08,592 --> 00:01:11,856
+Energy storage allows some
+electricity generated at
+
+26
+00:01:11,856 --> 00:01:14,979
+one time to be available
+later, adding flexibility
+
+27
+00:01:14,979 --> 00:01:16,373
+to the wider system.
+
+28
+00:01:16,507 --> 00:01:19,474
+Electricity demand changes
+with patterns of human
+
+29
+00:01:19,474 --> 00:01:22,361
+activity. A city’s needs at
+night may differ from
+
+30
+00:01:22,361 --> 00:01:24,073
+those during working hours.
+
+31
+00:01:24,219 --> 00:01:27,455
+Supply, demand and energy
+moving between connected
+
+32
+00:01:27,455 --> 00:01:30,550
+systems all matter. Reliable
+operation depends on
+
+33
+00:01:30,550 --> 00:01:32,140
+the network as a whole.
+
+34
+00:01:32,277 --> 00:01:36,052
+Electricity becomes
+available for everyday
+activities, with
+
+35
+00:01:36,052 --> 00:01:39,423
+complicated coordination
+largely invisible to users.
+
+36
+00:01:39,558 --> 00:01:42,785
+Using electricity connects
+us to a wider system whose
+
+37
+00:01:42,785 --> 00:01:44,940
+supply and demand must
+balance.

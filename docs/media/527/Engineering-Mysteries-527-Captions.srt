@@ -1,0 +1,186 @@
+1
+00:00:00,040 --> 00:00:03,007
+This display machine
+converts mechanical motion
+into
+
+2
+00:00:03,007 --> 00:00:06,207
+electrical energy, without
+creating energy from
+nothing.
+
+3
+00:00:06,350 --> 00:00:09,770
+Many generators receive
+mechanical energy from
+turbines
+
+4
+00:00:09,770 --> 00:00:13,390
+or engines. The source may
+be moving water, wind or
+steam.
+
+5
+00:00:13,528 --> 00:00:16,631
+A changing magnetic field
+can induce an electrical
+
+6
+00:00:16,631 --> 00:00:21,407
+voltage in a conductor. This
+phenomenon is known as
+electromagnetic induction.
+
+7
+00:00:21,552 --> 00:00:24,232
+Generators use that
+principle on a large scale.
+
+8
+00:00:24,232 --> 00:00:25,802
+Their design brings
+magnetic
+
+9
+00:00:25,802 --> 00:00:28,223
+fields and electrical
+conductors together.
+
+10
+00:00:28,369 --> 00:00:31,531
+In many alternators, a
+rotating magnetic part
+called
+
+11
+00:00:31,531 --> 00:00:34,940
+the rotor moves inside a
+stationary part of the
+machine.
+
+12
+00:00:35,084 --> 00:00:38,238
+The stationary stator often
+contains windings. This
+
+13
+00:00:38,238 --> 00:00:41,890
+historic photograph shows
+work on a large generator
+stator.
+
+14
+00:00:42,024 --> 00:00:45,415
+As the rotor turns, its
+magnetic field changes
+relative
+
+15
+00:00:45,415 --> 00:00:48,668
+to the stationary windings.
+The changing field induces
+
+16
+00:00:48,668 --> 00:00:50,357
+voltage in the conductors.
+
+17
+00:00:50,503 --> 00:00:53,586
+The induced voltage can
+change direction repeatedly
+
+18
+00:00:53,586 --> 00:00:56,300
+as the magnetic field moves
+past the windings.
+
+19
+00:00:56,300 --> 00:00:58,990
+This produces alternating
+current in a load.
+
+20
+00:00:59,137 --> 00:01:01,643
+When an appropriate
+electrical load is connected,
+
+21
+00:01:01,643 --> 00:01:04,118
+energy can be transferred
+from the turning machine
+
+22
+00:01:04,118 --> 00:01:05,473
+to the electrical system.
+
+23
+00:01:05,618 --> 00:01:08,722
+The generator converts
+energy supplied from
+somewhere
+
+24
+00:01:08,722 --> 00:01:12,857
+else. It does not produce
+energy independently of its
+mechanical input.
+
+25
+00:01:12,993 --> 00:01:16,219
+Like other real machines,
+generators are not perfectly
+
+26
+00:01:16,219 --> 00:01:19,251
+efficient. Some incoming
+energy becomes heat
+instead
+
+27
+00:01:19,251 --> 00:01:21,007
+of useful electrical output.
+
+28
+00:01:21,149 --> 00:01:24,800
+Materials, insulation and
+mechanical design matter
+because
+
+29
+00:01:24,800 --> 00:01:28,250
+large rotating electrical
+machines must operate
+reliably
+
+30
+00:01:28,250 --> 00:01:29,857
+over long service lives.
+
+31
+00:01:30,001 --> 00:01:33,031
+The same underlying
+principle appears in many
+types
+
+32
+00:01:33,031 --> 00:01:36,322
+of generator, from relatively
+small machines to
+equipment
+
+33
+00:01:36,322 --> 00:01:38,357
+serving electrical power
+systems.
+
+34
+00:01:38,489 --> 00:01:41,668
+When a turbine turns, the
+alternator uses a changing
+
+35
+00:01:41,668 --> 00:01:44,940
+magnetic field to convert
+motion into electricity.

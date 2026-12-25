@@ -1,0 +1,161 @@
+1
+00:00:00,040 --> 00:00:03,687
+This actual laboratory
+storage tank uses a
+surprisingly
+
+2
+00:00:03,687 --> 00:00:07,673
+simple idea: cooling a
+building later by making ice
+earlier.
+
+3
+00:00:07,816 --> 00:00:10,912
+When ordinary ice melts, it
+absorbs energy from its
+
+4
+00:00:10,912 --> 00:00:14,907
+surroundings. That process
+is useful for more than
+cooling drinks.
+
+5
+00:00:15,041 --> 00:00:18,272
+Cooling demand changes
+with weather and
+occupancy.
+
+6
+00:00:18,272 --> 00:00:22,757
+It can coincide with other
+large electricity loads
+during hot periods.
+
+7
+00:00:22,903 --> 00:00:26,585
+Thermal storage can shift
+demand by making ice
+earlier,
+
+8
+00:00:26,585 --> 00:00:30,607
+during times when
+electricity is less expensive
+or abundant.
+
+9
+00:00:30,751 --> 00:00:33,777
+These actual district cooling
+chillers illustrate the
+
+10
+00:00:33,777 --> 00:00:37,423
+type of equipment that
+makes cooling possible in
+many buildings.
+
+11
+00:00:37,566 --> 00:00:40,623
+Making ice requires
+removing heat from water.
+
+12
+00:00:40,623 --> 00:00:45,123
+Freezing changes liquid to
+solid, creating stored
+cooling capacity.
+
+13
+00:00:45,265 --> 00:00:48,433
+This National Institute of
+Standards and Technology
+
+14
+00:00:48,433 --> 00:00:52,757
+research tank demonstrates
+how cooling can be stored
+for another time.
+
+15
+00:00:52,893 --> 00:00:55,946
+Insulated thermal storage
+helps preserve the ice.
+
+16
+00:00:55,946 --> 00:00:59,790
+The system can use stored
+cooling when a building
+requires it.
+
+17
+00:00:59,936 --> 00:01:02,762
+Later, heat from the cooling
+system melts ice.
+
+18
+00:01:02,762 --> 00:01:06,423
+Stored cooling capacity
+helps remove heat from the
+building.
+
+19
+00:01:06,569 --> 00:01:10,066
+This ice absorbing heat is
+ordinary ice on a stone.
+
+20
+00:01:10,066 --> 00:01:13,590
+The same phase change is
+useful in thermal storage.
+
+21
+00:01:13,726 --> 00:01:17,101
+This published equipment
+illustration shows an ice
+
+22
+00:01:17,101 --> 00:01:20,589
+storage air conditioning
+concept. Actual systems
+vary
+
+23
+00:01:20,589 --> 00:01:22,040
+in design and scale.
+
+24
+00:01:22,189 --> 00:01:24,757
+The benefit is timing, not
+free energy.
+
+25
+00:01:24,757 --> 00:01:27,494
+Making and using ice still
+requires energy,
+
+26
+00:01:27,494 --> 00:01:29,457
+with losses during the cycle.
+
+27
+00:01:29,603 --> 00:01:33,050
+This actual chiller plant
+exterior shows how cooling
+
+28
+00:01:33,050 --> 00:01:37,273
+equipment can be largely
+invisible, inside a dedicated
+facility.
+
+29
+00:01:37,422 --> 00:01:41,076
+The hidden idea is storing
+cooling instead of electricity
+
+30
+00:01:41,076 --> 00:01:44,940
+itself. Ice made earlier can
+cool a building hours later.

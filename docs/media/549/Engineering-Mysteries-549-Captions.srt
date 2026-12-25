@@ -1,0 +1,171 @@
+1
+00:00:00,040 --> 00:00:03,146
+Imagine a community
+making its own electricity.
+
+2
+00:00:03,146 --> 00:00:06,551
+This installation combines
+small wind turbines, solar
+
+3
+00:00:06,551 --> 00:00:08,357
+panels and energy storage.
+
+4
+00:00:08,492 --> 00:00:11,892
+A conventional power
+network carries electricity
+across
+
+5
+00:00:11,892 --> 00:00:15,607
+a wide area, serving homes,
+businesses and other
+facilities.
+
+6
+00:00:15,748 --> 00:00:19,336
+A microgrid is a coordinated
+local electricity network,
+
+7
+00:00:19,336 --> 00:00:23,007
+combining energy sources
+with the facilities they
+serve.
+
+8
+00:00:23,145 --> 00:00:26,303
+This photograph shows a
+solar mini grid serving a
+
+9
+00:00:26,303 --> 00:00:29,790
+rural community far from
+centralized power
+generation.
+
+10
+00:00:29,926 --> 00:00:33,149
+Solar panels may produce
+electricity during daylight,
+
+11
+00:00:33,149 --> 00:00:36,340
+meeting some of the needs
+of nearby homes and shops.
+
+12
+00:00:36,471 --> 00:00:39,516
+A microgrid can share
+energy sources, rather than
+
+13
+00:00:39,516 --> 00:00:43,707
+requiring each building to
+have its own complete
+electricity system.
+
+14
+00:00:43,846 --> 00:00:47,344
+Batteries may store
+electrical energy generated
+earlier,
+
+15
+00:00:47,344 --> 00:00:50,740
+making it available later
+when local generation falls.
+
+16
+00:00:50,881 --> 00:00:53,843
+Sunshine varies during the
+day, while buildings use
+
+17
+00:00:53,843 --> 00:00:56,946
+different amounts of
+electricity. Local production
+does
+
+18
+00:00:56,946 --> 00:00:58,423
+not always match demand.
+
+19
+00:00:58,570 --> 00:01:02,012
+Some systems combine
+renewable generation,
+storage and
+
+20
+00:01:02,012 --> 00:01:06,823
+other electricity sources,
+depending on local needs
+and available resources.
+
+21
+00:01:06,958 --> 00:01:10,542
+Microgrids can serve
+communities, campuses or
+industrial
+
+22
+00:01:10,542 --> 00:01:13,432
+facilities. They feature
+coordinated resources
+
+23
+00:01:13,432 --> 00:01:15,873
+within a smaller electricity
+network.
+
+24
+00:01:16,007 --> 00:01:19,586
+Some microgrids exchange
+energy with the wider
+electricity
+
+25
+00:01:19,586 --> 00:01:23,190
+network. Others are
+designed for communities
+away from it.
+
+26
+00:01:23,325 --> 00:01:26,551
+A local network still
+requires equipment,
+maintenance
+
+27
+00:01:26,551 --> 00:01:30,607
+and adequate energy
+resources. It does not
+provide unlimited power.
+
+28
+00:01:30,752 --> 00:01:33,102
+This broad idea can serve
+many settings,
+
+29
+00:01:33,102 --> 00:01:36,190
+from a remote village to a
+cluster of city buildings.
+
+30
+00:01:36,330 --> 00:01:39,977
+A microgrid brings
+generation closer to where
+electricity
+
+31
+00:01:39,977 --> 00:01:42,989
+is needed, creating a
+smaller system for sharing
+
+32
+00:01:42,989 --> 00:01:44,940
+and managing local energy.

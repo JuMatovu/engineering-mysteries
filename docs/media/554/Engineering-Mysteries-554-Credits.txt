@@ -1,0 +1,21 @@
+ENGINEERING MYSTERIES EPISODE 554 — How Internet Hubs Exchange Data Between Networks
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Typing on a laptop (Unsplash).jpg — Simon Hattinga Verschure — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_%28Unsplash%29.jpg
+Typing on a laptop (Unsplash).jpg
+
+EthernetSwitch.jpg — Raysonho @ Open Grid Scheduler / Grid Engine — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg
+EthernetSwitch.jpg
+
+EthernetCableGreen.jpg — Raysonho @ Open Grid Scheduler / Grid Engine — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:EthernetCableGreen.jpg
+EthernetCableGreen.jpg
+
+FACT SOURCES
+Internet Society: https://www.internetsociety.org/issues/ixps/
+Internet Society: https://www.internetsociety.org/our-work/connectivity/peering/
+ICANN glossary of internet terms: https://www.icann.org/en/icann-acronyms-and-terms?nav-letter=i&page=3

@@ -1,0 +1,27 @@
+This power station was designed to make electricity and useful heat. Rather than losing warmth, engineers put it to work.
+
+Buildings often need both electricity and heat. Conventionally these are supplied separately, consuming energy in two different places.
+
+Many thermal electricity generators produce substantial heat during energy conversion. Much of it may otherwise be lost.
+
+Combined heat and power, also called cogeneration, captures useful heat while generating electricity from the same energy source.
+
+This engine is part of a combined heat and power installation using biogas. Engines are one technology used.
+
+One output supplies electricity. A second provides thermal energy, such as heated water or steam, for suitable uses.
+
+Larger combined heat and power plants can contribute to district energy systems, serving needs beyond one building.
+
+District heating distributes heat to connected buildings, rather than requiring each building to generate its own heat independently.
+
+This equipment illustrates heat transfer to another water circuit. The useful result is heat for a connected building.
+
+Factories can require heat for processing materials. Cogeneration can supply electricity alongside those industrial process needs.
+
+When recovered heat is actually used, combined production can require less fuel than generating electricity and heat separately.
+
+Benefits depend on how much heat users need, when they need it, and the characteristics of the equipment.
+
+Cogeneration can use different engines, turbines and fuels. Environmental performance and appropriate applications vary between installations.
+
+The clever principle is making two useful products from a single energy source, reducing the heat otherwise wasted.

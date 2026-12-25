@@ -35950,5 +35950,2151 @@
     "sha256": "7af63b084b3b8ab2fdd0a3e2ae99fe725f7a12c03b7fdae0a4b32b1d9ea4d9e1",
     "bytes": 14179401,
     "thumbnail": "media/525/Engineering-Mysteries-525-Thumbnail.jpg"
+  },
+  {
+    "number": 526,
+    "title": "Why Electricity Travels at Different Voltages",
+    "description": "The public engineering concept of voltage conversion and why power can travel efficiently over long distances.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17768406,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-526-Captions.srt",
+        "role": "captions",
+        "size": 3034,
+        "sha256": "e26a8ff5791bd4c53173222c3b59adc7d913bedb072ae8352bfb8613bb186342",
+        "episode": 526,
+        "zip_path": "526/Engineering-Mysteries-526-Captions.srt",
+        "url": "media/526/Engineering-Mysteries-526-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-526-Credits.txt",
+        "role": "credits",
+        "size": 1581,
+        "sha256": "ae120025cc1d253dafced52e6e32a59f2de172fa3ed36c9475f17c832d270755",
+        "episode": 526,
+        "zip_path": "526/Engineering-Mysteries-526-Credits.txt",
+        "url": "media/526/Engineering-Mysteries-526-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-526-Narration.txt",
+        "role": "narration",
+        "size": 1799,
+        "sha256": "6a02e792ac6348fb39089916c32aa67b2a6e759b2c03b3856ef6a9ac009cbd45",
+        "episode": 526,
+        "zip_path": "526/Engineering-Mysteries-526-Narration.txt",
+        "url": "media/526/Engineering-Mysteries-526-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-526-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 480289,
+        "sha256": "8df18ce61040660070801f4db5ec7300a907e0a919cbffe461c78779ef2afb07",
+        "episode": 526,
+        "zip_path": "526/Engineering-Mysteries-526-Thumbnail.jpg",
+        "url": "media/526/Engineering-Mysteries-526-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-526-Why-Electricity-Changes-Voltage.mp4",
+        "role": "video",
+        "size": 17280314,
+        "sha256": "8982b30a9a7cced8e6104330c9662b63ec6dc33ad5ddd7c8423754354e7bcdff",
+        "episode": 526,
+        "zip_path": "526/Engineering-Mysteries-526-Why-Electricity-Changes-Voltage.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-526-Why-Electricity-Changes-Voltage.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-526-YouTube.txt",
+        "role": "youtube",
+        "size": 1389,
+        "sha256": "c2f4c7204c223cdfce2f3de001c9f3b472f715f4573c02ff4fb7cb73fef82aa0",
+        "episode": 526,
+        "zip_path": "526/Engineering-Mysteries-526-YouTube.txt",
+        "url": "media/526/Engineering-Mysteries-526-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-526-Why-Electricity-Changes-Voltage.mp4",
+    "sha256": "8982b30a9a7cced8e6104330c9662b63ec6dc33ad5ddd7c8423754354e7bcdff",
+    "bytes": 17280314,
+    "thumbnail": "media/526/Engineering-Mysteries-526-Thumbnail.jpg"
+  },
+  {
+    "number": 527,
+    "title": "How a Huge Alternator Produces Electricity",
+    "description": "How moving magnetic fields convert mechanical energy into electricity, with historic and educational generator examples.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18318971,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-527-Captions.srt",
+        "role": "captions",
+        "size": 2938,
+        "sha256": "39dbdd1334a9c2ae7247c82cd75001a42482ce161d8696fd99d6eda0c26cb0a5",
+        "episode": 527,
+        "zip_path": "527/Engineering-Mysteries-527-Captions.srt",
+        "url": "media/527/Engineering-Mysteries-527-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-527-Credits.txt",
+        "role": "credits",
+        "size": 1588,
+        "sha256": "70683d5b58a273ca2396047090d006f45a2fbf3a1a4d082a94caf35194bee8ce",
+        "episode": 527,
+        "zip_path": "527/Engineering-Mysteries-527-Credits.txt",
+        "url": "media/527/Engineering-Mysteries-527-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-527-How-Huge-Alternators-Produce-Electricity.mp4",
+        "role": "video",
+        "size": 17899725,
+        "sha256": "d89371b4d1908da565c822eeedbcdcc111047100c32f64433c83a937f7fd524e",
+        "episode": 527,
+        "zip_path": "527/Engineering-Mysteries-527-How-Huge-Alternators-Produce-Electricity.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-527-How-Huge-Alternators-Produce-Electricity.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-527-Narration.txt",
+        "role": "narration",
+        "size": 1771,
+        "sha256": "458aa4c9d8a4234c50ff692b2348093e49e3cd7747773cb2fc954c2c227cbd16",
+        "episode": 527,
+        "zip_path": "527/Engineering-Mysteries-527-Narration.txt",
+        "url": "media/527/Engineering-Mysteries-527-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-527-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 411543,
+        "sha256": "4d7e03aa84ffe627f06c9dbdbabdb1141c9abb7dcb2d0f3261912c19c6392be4",
+        "episode": 527,
+        "zip_path": "527/Engineering-Mysteries-527-Thumbnail.jpg",
+        "url": "media/527/Engineering-Mysteries-527-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-527-YouTube.txt",
+        "role": "youtube",
+        "size": 1406,
+        "sha256": "ad844ade2dcedce3176d1d55617ae31ab47e725327a0bd5cb13d5ca1c4b9bdeb",
+        "episode": 527,
+        "zip_path": "527/Engineering-Mysteries-527-YouTube.txt",
+        "url": "media/527/Engineering-Mysteries-527-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-527-How-Huge-Alternators-Produce-Electricity.mp4",
+    "sha256": "d89371b4d1908da565c822eeedbcdcc111047100c32f64433c83a937f7fd524e",
+    "bytes": 17899725,
+    "thumbnail": "media/527/Engineering-Mysteries-527-Thumbnail.jpg"
+  },
+  {
+    "number": 528,
+    "title": "Why the Grid Uses Alternating Current",
+    "description": "AC versus DC as complementary forms of electricity: waveforms, history, and conversion for modern uses.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16486658,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-528-Captions.srt",
+        "role": "captions",
+        "size": 3251,
+        "sha256": "c31c115f7581e3e64d30632fcc132be2f2bfb5767b512b7d20f51af3169e9fc9",
+        "episode": 528,
+        "zip_path": "528/Engineering-Mysteries-528-Captions.srt",
+        "url": "media/528/Engineering-Mysteries-528-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-528-Credits.txt",
+        "role": "credits",
+        "size": 1470,
+        "sha256": "14ca75c8f0b33f5d017f81b7cc4476bf6950436dc79c18c76bfb3c7313757dc8",
+        "episode": 528,
+        "zip_path": "528/Engineering-Mysteries-528-Credits.txt",
+        "url": "media/528/Engineering-Mysteries-528-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-528-Narration.txt",
+        "role": "narration",
+        "size": 1948,
+        "sha256": "4ae569c7db90b1697d710cc3422c5480e6febdb4b1c7e15c6775bb7eb7d813a2",
+        "episode": 528,
+        "zip_path": "528/Engineering-Mysteries-528-Narration.txt",
+        "url": "media/528/Engineering-Mysteries-528-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-528-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 475101,
+        "sha256": "7d35e134b9076c2604ff474773648173be91e2597b912d01c84286de62a2c2f7",
+        "episode": 528,
+        "zip_path": "528/Engineering-Mysteries-528-Thumbnail.jpg",
+        "url": "media/528/Engineering-Mysteries-528-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-528-Why-The-Grid-Uses-Alternating-Current.mp4",
+        "role": "video",
+        "size": 16003617,
+        "sha256": "3225b3c6740ee197ebfccf4e5f574c43cd725ef765c13671467be68a755a8b58",
+        "episode": 528,
+        "zip_path": "528/Engineering-Mysteries-528-Why-The-Grid-Uses-Alternating-Current.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-528-Why-The-Grid-Uses-Alternating-Current.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-528-YouTube.txt",
+        "role": "youtube",
+        "size": 1271,
+        "sha256": "08b0069b82e4c8dbd1aff633723cabc0e58366eb07e392acc25303bcf2c0de11",
+        "episode": 528,
+        "zip_path": "528/Engineering-Mysteries-528-YouTube.txt",
+        "url": "media/528/Engineering-Mysteries-528-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-528-Why-The-Grid-Uses-Alternating-Current.mp4",
+    "sha256": "3225b3c6740ee197ebfccf4e5f574c43cd725ef765c13671467be68a755a8b58",
+    "bytes": 16003617,
+    "thumbnail": "media/528/Engineering-Mysteries-528-Thumbnail.jpg"
+  },
+  {
+    "number": 529,
+    "title": "How Solar Panels Send Electricity Into the Grid",
+    "description": "Solar panels sit silently on roofs, but their output cannot directly become ordinary household alternating current. So photovoltaic cells supply direct current, and the inverter helps convert it into usable alternating current. Both parts matter.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12118024,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-529-Captions.srt",
+        "role": "captions",
+        "size": 3163,
+        "sha256": "b36deca8e106b5da75f4fb908c13cc024954a279017ff5ec864164d105a883e0",
+        "episode": 529,
+        "zip_path": "529/Engineering-Mysteries-529-Captions.srt",
+        "url": "media/529/Engineering-Mysteries-529-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-529-Credits.txt",
+        "role": "credits",
+        "size": 1437,
+        "sha256": "fa29930d213499ceccfdfa3eb363aa1a5b8ee46af2dcecb185493feb3ccc0c33",
+        "episode": 529,
+        "zip_path": "529/Engineering-Mysteries-529-Credits.txt",
+        "url": "media/529/Engineering-Mysteries-529-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-529-How-Solar-Panels-Send-Electricity-Into-the-Grid.mp4",
+        "role": "video",
+        "size": 11633325,
+        "sha256": "aa77ed9a3e85a5b2ffa949ab4beddaa824fd17c313df8646303d2adf014af613",
+        "episode": 529,
+        "zip_path": "529/Engineering-Mysteries-529-How-Solar-Panels-Send-Electricity-Into-the-Grid.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-529-How-Solar-Panels-Send-Electricity-Into-the-Grid.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-529-Narration.txt",
+        "role": "narration",
+        "size": 1859,
+        "sha256": "a0220d40c85f9f9a1523cb36a407de769de2412feef480e60c45881fb3eb1403",
+        "episode": 529,
+        "zip_path": "529/Engineering-Mysteries-529-Narration.txt",
+        "url": "media/529/Engineering-Mysteries-529-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-529-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 476451,
+        "sha256": "f9a2efd091b414130a4ab41db05fd4d50b4bde95ba69985dd2b0adbb0e866d15",
+        "episode": 529,
+        "zip_path": "529/Engineering-Mysteries-529-Thumbnail.jpg",
+        "url": "media/529/Engineering-Mysteries-529-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-529-YouTube.txt",
+        "role": "youtube",
+        "size": 1789,
+        "sha256": "b6b332e5124499f276279b1c7b926c5e57be0c81da5cc08687a35d4c86d29c57",
+        "episode": 529,
+        "zip_path": "529/Engineering-Mysteries-529-YouTube.txt",
+        "url": "media/529/Engineering-Mysteries-529-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-529-How-Solar-Panels-Send-Electricity-Into-the-Grid.mp4",
+    "sha256": "aa77ed9a3e85a5b2ffa949ab4beddaa824fd17c313df8646303d2adf014af613",
+    "bytes": 11633325,
+    "thumbnail": "media/529/Engineering-Mysteries-529-Thumbnail.jpg"
+  },
+  {
+    "number": 530,
+    "title": "Why Solar Farms Use Moving Rows of Panels",
+    "description": "At some solar farms, rows of panels slowly move during the day. They are not moving by accident. The solar farm follows the sunlight to improve the energy it captures. A simple physical idea spans an entire field.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12173351,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-530-Captions.srt",
+        "role": "captions",
+        "size": 2966,
+        "sha256": "6d3b4448cd8639e796d6a960fe5f168208233fce087ec6ed0335db28d1ad25df",
+        "episode": 530,
+        "zip_path": "530/Engineering-Mysteries-530-Captions.srt",
+        "url": "media/530/Engineering-Mysteries-530-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-530-Credits.txt",
+        "role": "credits",
+        "size": 1187,
+        "sha256": "8334e4b07fa3e9fc23b1300afae7d96bec4c01af4562850b05ad03ed9364af69",
+        "episode": 530,
+        "zip_path": "530/Engineering-Mysteries-530-Credits.txt",
+        "url": "media/530/Engineering-Mysteries-530-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-530-Narration.txt",
+        "role": "narration",
+        "size": 1696,
+        "sha256": "7b583070a6be86b4e1307cb0b0fde2c3164309351656d3bbd59c925652c8e2bf",
+        "episode": 530,
+        "zip_path": "530/Engineering-Mysteries-530-Narration.txt",
+        "url": "media/530/Engineering-Mysteries-530-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-530-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 437890,
+        "sha256": "5a964edb31e3d3e4cd074b5b026e862fb250f71ee80e4d62ca5d86b3c222c8d1",
+        "episode": 530,
+        "zip_path": "530/Engineering-Mysteries-530-Thumbnail.jpg",
+        "url": "media/530/Engineering-Mysteries-530-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-530-Why-Solar-Farms-Use-Moving-Panels.mp4",
+        "role": "video",
+        "size": 11728112,
+        "sha256": "ed79f52b822bd3b99e9efd3b975a7a1f09d9cca4cf845266b3f60ef8b84c788c",
+        "episode": 530,
+        "zip_path": "530/Engineering-Mysteries-530-Why-Solar-Farms-Use-Moving-Panels.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-530-Why-Solar-Farms-Use-Moving-Panels.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-530-YouTube.txt",
+        "role": "youtube",
+        "size": 1500,
+        "sha256": "356413cd70f02f2c9c56b48d6f255d7ecd7bfc7af3321159b1f35e8b1517ae40",
+        "episode": 530,
+        "zip_path": "530/Engineering-Mysteries-530-YouTube.txt",
+        "url": "media/530/Engineering-Mysteries-530-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-530-Why-Solar-Farms-Use-Moving-Panels.mp4",
+    "sha256": "ed79f52b822bd3b99e9efd3b975a7a1f09d9cca4cf845266b3f60ef8b84c788c",
+    "bytes": 11728112,
+    "thumbnail": "media/530/Engineering-Mysteries-530-Thumbnail.jpg"
+  },
+  {
+    "number": 531,
+    "title": "Why Wind Farms Leave Gaps Between Turbines",
+    "description": "Wind farm turbines are separated by lots of space. There's an important aerodynamic reason. Those spaces between towers reveal something we normally cannot see. The flow of wind affects the performance of the entire farm.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14775091,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-531-Captions.srt",
+        "role": "captions",
+        "size": 3018,
+        "sha256": "760671b5277c8e4460400e480b5574dcf8538fd8605c6890da1f52c1a2d013b4",
+        "episode": 531,
+        "zip_path": "531/Engineering-Mysteries-531-Captions.srt",
+        "url": "media/531/Engineering-Mysteries-531-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-531-Credits.txt",
+        "role": "credits",
+        "size": 1206,
+        "sha256": "3bf58fee55b5c1a4e07a94b38fd04052915e6139ff27a97ef58d8583ee270c22",
+        "episode": 531,
+        "zip_path": "531/Engineering-Mysteries-531-Credits.txt",
+        "url": "media/531/Engineering-Mysteries-531-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-531-Narration.txt",
+        "role": "narration",
+        "size": 1714,
+        "sha256": "513df24fcfe286de3961b39f013fef73934a4629078df638fe618665e7ac7846",
+        "episode": 531,
+        "zip_path": "531/Engineering-Mysteries-531-Narration.txt",
+        "url": "media/531/Engineering-Mysteries-531-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-531-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 342598,
+        "sha256": "cb352bed9bc0a544e98463943b7893518c9dfa2436fb57084d49603c79294bca",
+        "episode": 531,
+        "zip_path": "531/Engineering-Mysteries-531-Thumbnail.jpg",
+        "url": "media/531/Engineering-Mysteries-531-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-531-Why-Wind-Farms-Leave-Gaps-Between-Turbines.mp4",
+        "role": "video",
+        "size": 14425027,
+        "sha256": "e289de4a33cbcab9529dfe0f0570a6c22275eb5c44500b3fd8bb1a29b31c87f1",
+        "episode": 531,
+        "zip_path": "531/Engineering-Mysteries-531-Why-Wind-Farms-Leave-Gaps-Between-Turbines.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-531-Why-Wind-Farms-Leave-Gaps-Between-Turbines.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-531-YouTube.txt",
+        "role": "youtube",
+        "size": 1528,
+        "sha256": "4c70e9f0b15036c704f780669996f73b3ff4c5602f165d6f46ec82a0d101011f",
+        "episode": 531,
+        "zip_path": "531/Engineering-Mysteries-531-YouTube.txt",
+        "url": "media/531/Engineering-Mysteries-531-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-531-Why-Wind-Farms-Leave-Gaps-Between-Turbines.mp4",
+    "sha256": "e289de4a33cbcab9529dfe0f0570a6c22275eb5c44500b3fd8bb1a29b31c87f1",
+    "bytes": 14425027,
+    "thumbnail": "media/531/Engineering-Mysteries-531-Thumbnail.jpg"
+  },
+  {
+    "number": 532,
+    "title": "How Wind Turbine Nacelles Turn to Face the Wind",
+    "description": "Wind turbine blades spin, but their big housing can also change direction. Remember, the blades spin, but the entire rotor housing can also turn.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10167884,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-532-Captions.srt",
+        "role": "captions",
+        "size": 2860,
+        "sha256": "68a976f5c87042b1d3b008a8f53407263a8b3203dd76d58fa25c1843f6cc9c9e",
+        "episode": 532,
+        "zip_path": "532/Engineering-Mysteries-532-Captions.srt",
+        "url": "media/532/Engineering-Mysteries-532-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-532-Credits.txt",
+        "role": "credits",
+        "size": 1348,
+        "sha256": "df7c4c8090d8096963e1ddd83cc5088b7ccdb08d3302b34a6b02215111593cc2",
+        "episode": 532,
+        "zip_path": "532/Engineering-Mysteries-532-Credits.txt",
+        "url": "media/532/Engineering-Mysteries-532-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-532-How-Wind-Turbine-Nacelles-Turn.mp4",
+        "role": "video",
+        "size": 9985365,
+        "sha256": "fe29f276caf2d7801f28106d41257aa12cfef14b458118b7d9f69af2de8972f0",
+        "episode": 532,
+        "zip_path": "532/Engineering-Mysteries-532-How-Wind-Turbine-Nacelles-Turn.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-532-How-Wind-Turbine-Nacelles-Turn.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-532-Narration.txt",
+        "role": "narration",
+        "size": 1590,
+        "sha256": "6067142fd0a4bcf46d961fe01e218a4b36d91b6c324583412ad393d64bcd9344",
+        "episode": 532,
+        "zip_path": "532/Engineering-Mysteries-532-Narration.txt",
+        "url": "media/532/Engineering-Mysteries-532-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-532-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 175122,
+        "sha256": "ee99870b0bda9ab808c9b16549b64e9719b13cf841531650369883f60e26b122",
+        "episode": 532,
+        "zip_path": "532/Engineering-Mysteries-532-Thumbnail.jpg",
+        "url": "media/532/Engineering-Mysteries-532-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-532-YouTube.txt",
+        "role": "youtube",
+        "size": 1599,
+        "sha256": "632061d0776feacd0a673fcf95cf4d04631c4f563f334e18d511739d68ec00a0",
+        "episode": 532,
+        "zip_path": "532/Engineering-Mysteries-532-YouTube.txt",
+        "url": "media/532/Engineering-Mysteries-532-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-532-How-Wind-Turbine-Nacelles-Turn.mp4",
+    "sha256": "fe29f276caf2d7801f28106d41257aa12cfef14b458118b7d9f69af2de8972f0",
+    "bytes": 9985365,
+    "thumbnail": "media/532/Engineering-Mysteries-532-Thumbnail.jpg"
+  },
+  {
+    "number": 533,
+    "title": "How Waste Heat Makes Electricity Again",
+    "description": "How Waste Heat Makes Electricity Again | Electricity engineering, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16031140,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-533-Captions.srt",
+        "role": "captions",
+        "size": 2747,
+        "sha256": "82ae8b7fa22d449e2435bd0ff1c03ec5f0d73b84324c5e04f6235ddfc8aed8a9",
+        "episode": 533,
+        "zip_path": "533/Engineering-Mysteries-533-Captions.srt",
+        "url": "media/533/Engineering-Mysteries-533-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-533-Credits.txt",
+        "role": "credits",
+        "size": 2031,
+        "sha256": "7235ef7dc5df7ff115c011e743ba44065f164aa9334fe3fc3efe58ed4210d8d0",
+        "episode": 533,
+        "zip_path": "533/Engineering-Mysteries-533-Credits.txt",
+        "url": "media/533/Engineering-Mysteries-533-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-533-How-Waste-Heat-Makes-Electricity-Again.mp4",
+        "role": "video",
+        "size": 15477489,
+        "sha256": "a598a104f3640e1b4e4f01fe7827fe4206f0cd7c66a270c570bcabedaf55172d",
+        "episode": 533,
+        "zip_path": "533/Engineering-Mysteries-533-How-Waste-Heat-Makes-Electricity-Again.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-533-How-Waste-Heat-Makes-Electricity-Again.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-533-Narration.txt",
+        "role": "narration",
+        "size": 1682,
+        "sha256": "e43b5b9e07d704e1d2eb2768462748df8b63bb136f2a13334d9a3e3524897e9d",
+        "episode": 533,
+        "zip_path": "533/Engineering-Mysteries-533-Narration.txt",
+        "url": "media/533/Engineering-Mysteries-533-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-533-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 545375,
+        "sha256": "c852535544988a656e87ec74490acea5cf57fd8d8554517fdf16283d8c81bf06",
+        "episode": 533,
+        "zip_path": "533/Engineering-Mysteries-533-Thumbnail.jpg",
+        "url": "media/533/Engineering-Mysteries-533-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-533-YouTube.txt",
+        "role": "youtube",
+        "size": 1816,
+        "sha256": "1674c53971bbc1c166a2f1d3c2cd6033f70a3a065ca3d5e989e1af11ef5cfa9e",
+        "episode": 533,
+        "zip_path": "533/Engineering-Mysteries-533-YouTube.txt",
+        "url": "media/533/Engineering-Mysteries-533-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-533-How-Waste-Heat-Makes-Electricity-Again.mp4",
+    "sha256": "a598a104f3640e1b4e4f01fe7827fe4206f0cd7c66a270c570bcabedaf55172d",
+    "bytes": 15477489,
+    "thumbnail": "media/533/Engineering-Mysteries-533-Thumbnail.jpg"
+  },
+  {
+    "number": 534,
+    "title": "Why Some Power Plants Have Huge Cooling Towers",
+    "description": "Why Some Power Plants Have Huge Cooling Towers | Electricity engineering, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14267550,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-534-Captions.srt",
+        "role": "captions",
+        "size": 2660,
+        "sha256": "362f1f13224e29b170cf10a85f32924e2960c0a3c256be07c58366573efd367b",
+        "episode": 534,
+        "zip_path": "534/Engineering-Mysteries-534-Captions.srt",
+        "url": "media/534/Engineering-Mysteries-534-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-534-Credits.txt",
+        "role": "credits",
+        "size": 2461,
+        "sha256": "4d5eb14f6649932dd98fca6c4d54becced556e2babf0a3dc9ef2128e13575e6a",
+        "episode": 534,
+        "zip_path": "534/Engineering-Mysteries-534-Credits.txt",
+        "url": "media/534/Engineering-Mysteries-534-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-534-Narration.txt",
+        "role": "narration",
+        "size": 1595,
+        "sha256": "3dafc2d5ca2aeb75b4c59f3f6197c1538204671e45fd39c21ba1b298c443c77d",
+        "episode": 534,
+        "zip_path": "534/Engineering-Mysteries-534-Narration.txt",
+        "url": "media/534/Engineering-Mysteries-534-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-534-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 289615,
+        "sha256": "a4dbfa2893af128828dd5608bed6442f9f2785ce2c442d1de02309f17f412675",
+        "episode": 534,
+        "zip_path": "534/Engineering-Mysteries-534-Thumbnail.jpg",
+        "url": "media/534/Engineering-Mysteries-534-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-534-Why-Power-Plants-Have-Huge-Cooling-Towers.mp4",
+        "role": "video",
+        "size": 13968965,
+        "sha256": "cc045e4fc2b133ab552016616b3a28149c2794d4d0a2addb3320514f22787a44",
+        "episode": 534,
+        "zip_path": "534/Engineering-Mysteries-534-Why-Power-Plants-Have-Huge-Cooling-Towers.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-534-Why-Power-Plants-Have-Huge-Cooling-Towers.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-534-YouTube.txt",
+        "role": "youtube",
+        "size": 2254,
+        "sha256": "94b087ef99685a44aa4568ea9dcfc6531b7de8ff272241396201d3265c26c261",
+        "episode": 534,
+        "zip_path": "534/Engineering-Mysteries-534-YouTube.txt",
+        "url": "media/534/Engineering-Mysteries-534-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-534-Why-Power-Plants-Have-Huge-Cooling-Towers.mp4",
+    "sha256": "cc045e4fc2b133ab552016616b3a28149c2794d4d0a2addb3320514f22787a44",
+    "bytes": 13968965,
+    "thumbnail": "media/534/Engineering-Mysteries-534-Thumbnail.jpg"
+  },
+  {
+    "number": 535,
+    "title": "How Dry Cooling Saves Water at a Power Plant",
+    "description": "How Dry Cooling Saves Water at a Power Plant | Electricity engineering, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17255629,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-535-Captions.srt",
+        "role": "captions",
+        "size": 2904,
+        "sha256": "5730dcb15aad00154a99855c408237ce01632eb34261641d11895b2b7022854f",
+        "episode": 535,
+        "zip_path": "535/Engineering-Mysteries-535-Captions.srt",
+        "url": "media/535/Engineering-Mysteries-535-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-535-Credits.txt",
+        "role": "credits",
+        "size": 2566,
+        "sha256": "6af836529ed99502a99f43cb2f8adeea92c72ee44641a87e0c9ca72781940468",
+        "episode": 535,
+        "zip_path": "535/Engineering-Mysteries-535-Credits.txt",
+        "url": "media/535/Engineering-Mysteries-535-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-535-How-Dry-Cooling-Saves-Water-at-Power-Plants.mp4",
+        "role": "video",
+        "size": 16584272,
+        "sha256": "ee949bf900b2b7085fd744608eb0a53c45b2f0e85ad60d0f025cea89716c96e0",
+        "episode": 535,
+        "zip_path": "535/Engineering-Mysteries-535-How-Dry-Cooling-Saves-Water-at-Power-Plants.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-535-How-Dry-Cooling-Saves-Water-at-Power-Plants.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-535-Narration.txt",
+        "role": "narration",
+        "size": 1703,
+        "sha256": "66016fd8a9254fe36069a4dd47d3129c727d43d75842c962eb5dad731f91f0c6",
+        "episode": 535,
+        "zip_path": "535/Engineering-Mysteries-535-Narration.txt",
+        "url": "media/535/Engineering-Mysteries-535-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-535-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 661827,
+        "sha256": "cf29f41a1c989333a9a24f4186a4b5c94a6f54f500ef86fe7411a17f446808cb",
+        "episode": 535,
+        "zip_path": "535/Engineering-Mysteries-535-Thumbnail.jpg",
+        "url": "media/535/Engineering-Mysteries-535-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-535-YouTube.txt",
+        "role": "youtube",
+        "size": 2357,
+        "sha256": "014a53d7b1c9bf755a8fd05e9c63d50a6f35b50d7af72175b9b47adef68a4fae",
+        "episode": 535,
+        "zip_path": "535/Engineering-Mysteries-535-YouTube.txt",
+        "url": "media/535/Engineering-Mysteries-535-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-535-How-Dry-Cooling-Saves-Water-at-Power-Plants.mp4",
+    "sha256": "ee949bf900b2b7085fd744608eb0a53c45b2f0e85ad60d0f025cea89716c96e0",
+    "bytes": 16584272,
+    "thumbnail": "media/535/Engineering-Mysteries-535-Thumbnail.jpg"
+  },
+  {
+    "number": 536,
+    "title": "Why Electricity Networks Must Balance Supply and Demand",
+    "description": "Why Electricity Networks Must Balance Supply and Demand | Electricity engineering, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14801094,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-536-Captions.srt",
+        "role": "captions",
+        "size": 2973,
+        "sha256": "3baf0fc0b1e1f4f351f2b5347a233e0b0c0882f3926f569d2a2c3480323acfe8",
+        "episode": 536,
+        "zip_path": "536/Engineering-Mysteries-536-Captions.srt",
+        "url": "media/536/Engineering-Mysteries-536-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-536-Credits.txt",
+        "role": "credits",
+        "size": 2453,
+        "sha256": "90632cf0b2b4a99f37737eb1bf77e32d020887447157f177b603cd592a66b15f",
+        "episode": 536,
+        "zip_path": "536/Engineering-Mysteries-536-Credits.txt",
+        "url": "media/536/Engineering-Mysteries-536-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-536-Narration.txt",
+        "role": "narration",
+        "size": 1738,
+        "sha256": "42c79be3281ce4bcdb7ece41ccdfdb5cb840c2683027289081df194ac4623a0c",
+        "episode": 536,
+        "zip_path": "536/Engineering-Mysteries-536-Narration.txt",
+        "url": "media/536/Engineering-Mysteries-536-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-536-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 422155,
+        "sha256": "f91668fef5f0578cd7a8d51e2ce1b22e95b8883a47d41f9bbeb18593c33cef17",
+        "episode": 536,
+        "zip_path": "536/Engineering-Mysteries-536-Thumbnail.jpg",
+        "url": "media/536/Engineering-Mysteries-536-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-536-Why-Electricity-Networks-Balance-Supply-and-Demand.mp4",
+        "role": "video",
+        "size": 14369520,
+        "sha256": "d29fec63e7d3e190a0854f0c959a11e18b57036813ecb67e42c489d25b928d4b",
+        "episode": 536,
+        "zip_path": "536/Engineering-Mysteries-536-Why-Electricity-Networks-Balance-Supply-and-Demand.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-536-Why-Electricity-Networks-Balance-Supply-and-Demand.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-536-YouTube.txt",
+        "role": "youtube",
+        "size": 2255,
+        "sha256": "2ea6dab9a6a38d935d1451267250e4e8ee46cc2b58c32ce34d19f157d7dc1617",
+        "episode": 536,
+        "zip_path": "536/Engineering-Mysteries-536-YouTube.txt",
+        "url": "media/536/Engineering-Mysteries-536-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-536-Why-Electricity-Networks-Balance-Supply-and-Demand.mp4",
+    "sha256": "d29fec63e7d3e190a0854f0c959a11e18b57036813ecb67e42c489d25b928d4b",
+    "bytes": 14369520,
+    "thumbnail": "media/536/Engineering-Mysteries-536-Thumbnail.jpg"
+  },
+  {
+    "number": 537,
+    "title": "How Big Batteries Help Smooth Renewable Power",
+    "description": "How Big Batteries Help Smooth Renewable Power — educational grid engineering with credited genuine imagery and original conceptual explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13951802,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-537-Captions.srt",
+        "role": "captions",
+        "size": 2945,
+        "sha256": "64dbf2517ea5cae06facb1af6d15f7a0c1f2151963b5bb3705b09be80ac73144",
+        "episode": 537,
+        "zip_path": "537/Engineering-Mysteries-537-Captions.srt",
+        "url": "media/537/Engineering-Mysteries-537-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-537-Credits.txt",
+        "role": "credits",
+        "size": 2574,
+        "sha256": "f0f5414e99b17d524479076a5a69d3cfca5a1474f06756cc06a5e19e0fc0b463",
+        "episode": 537,
+        "zip_path": "537/Engineering-Mysteries-537-Credits.txt",
+        "url": "media/537/Engineering-Mysteries-537-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-537-How-Grid-Batteries-Smooth-Renewable-Power.mp4",
+        "role": "video",
+        "size": 13368029,
+        "sha256": "67578f88aed8fb5acd47ce690d64e658dd41095e4d03618ac407218ea164ee00",
+        "episode": 537,
+        "zip_path": "537/Engineering-Mysteries-537-How-Grid-Batteries-Smooth-Renewable-Power.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-537-How-Grid-Batteries-Smooth-Renewable-Power.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-537-Narration.txt",
+        "role": "narration",
+        "size": 1778,
+        "sha256": "c8ab3f461c21d33b292e94640ca3b6fbb1e83df8cb53cbfedf10c8c31e9f0678",
+        "episode": 537,
+        "zip_path": "537/Engineering-Mysteries-537-Narration.txt",
+        "url": "media/537/Engineering-Mysteries-537-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-537-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 574052,
+        "sha256": "e0f81bd205868f02a2134fc77729f47b1c982f471d944a6081ea8096250883d4",
+        "episode": 537,
+        "zip_path": "537/Engineering-Mysteries-537-Thumbnail.jpg",
+        "url": "media/537/Engineering-Mysteries-537-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-537-YouTube.txt",
+        "role": "youtube",
+        "size": 2424,
+        "sha256": "74b47b6ca358729821650087fdf3ba7e2931995e1399e2b8a2ca7392ba27c725",
+        "episode": 537,
+        "zip_path": "537/Engineering-Mysteries-537-YouTube.txt",
+        "url": "media/537/Engineering-Mysteries-537-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-537-How-Grid-Batteries-Smooth-Renewable-Power.mp4",
+    "sha256": "67578f88aed8fb5acd47ce690d64e658dd41095e4d03618ac407218ea164ee00",
+    "bytes": 13368029,
+    "thumbnail": "media/537/Engineering-Mysteries-537-Thumbnail.jpg"
+  },
+  {
+    "number": 538,
+    "title": "How Flywheels Store Energy by Spinning",
+    "description": "How Flywheels Store Energy by Spinning — educational grid engineering with credited genuine imagery and original conceptual explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13585410,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-538-Captions.srt",
+        "role": "captions",
+        "size": 2743,
+        "sha256": "ab1490cf235b23a748ae175fad5ce71f83de9d1523fb8c4080b4c99129edca72",
+        "episode": 538,
+        "zip_path": "538/Engineering-Mysteries-538-Captions.srt",
+        "url": "media/538/Engineering-Mysteries-538-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-538-Credits.txt",
+        "role": "credits",
+        "size": 2588,
+        "sha256": "0cd4311f94cd51c64323b3c2e798deccf07aa271b87d03db62df0385a726596a",
+        "episode": 538,
+        "zip_path": "538/Engineering-Mysteries-538-Credits.txt",
+        "url": "media/538/Engineering-Mysteries-538-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-538-How-Flywheels-Store-Energy-by-Spinning.mp4",
+        "role": "video",
+        "size": 13053195,
+        "sha256": "d435600e297e2175078fdbb7857a6b7a6ae5faa3327a7ba2401fe2f7de95b3cb",
+        "episode": 538,
+        "zip_path": "538/Engineering-Mysteries-538-How-Flywheels-Store-Energy-by-Spinning.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-538-How-Flywheels-Store-Energy-by-Spinning.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-538-Narration.txt",
+        "role": "narration",
+        "size": 1712,
+        "sha256": "c6042a16c029a9bce0b59657db1bb34cfb381f58601bdc1e8822a6240ad07e9f",
+        "episode": 538,
+        "zip_path": "538/Engineering-Mysteries-538-Narration.txt",
+        "url": "media/538/Engineering-Mysteries-538-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-538-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 522741,
+        "sha256": "e5b6e881a7286ed141fb07ebebf7b865d91f9630417e55fd06a722cb1234a301",
+        "episode": 538,
+        "zip_path": "538/Engineering-Mysteries-538-Thumbnail.jpg",
+        "url": "media/538/Engineering-Mysteries-538-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-538-YouTube.txt",
+        "role": "youtube",
+        "size": 2431,
+        "sha256": "ba1453f5a4d237d4f26790ab24930752ca6a3c3f00c7f5bc4601b46da70c20cc",
+        "episode": 538,
+        "zip_path": "538/Engineering-Mysteries-538-YouTube.txt",
+        "url": "media/538/Engineering-Mysteries-538-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-538-How-Flywheels-Store-Energy-by-Spinning.mp4",
+    "sha256": "d435600e297e2175078fdbb7857a6b7a6ae5faa3327a7ba2401fe2f7de95b3cb",
+    "bytes": 13053195,
+    "thumbnail": "media/538/Engineering-Mysteries-538-Thumbnail.jpg"
+  },
+  {
+    "number": 539,
+    "title": "Why Buildings Store Cooling as Ice",
+    "description": "Why Buildings Store Cooling as Ice — educational grid engineering with credited genuine imagery and original conceptual explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17415826,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-539-Captions.srt",
+        "role": "captions",
+        "size": 2640,
+        "sha256": "0a3be5d6e2dbee6e84376e3a77a5269d09c6c8cfd61e87ce570f3e0b7f760d95",
+        "episode": 539,
+        "zip_path": "539/Engineering-Mysteries-539-Captions.srt",
+        "url": "media/539/Engineering-Mysteries-539-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-539-Credits.txt",
+        "role": "credits",
+        "size": 2411,
+        "sha256": "56fed0422edf161530a97839a0fe96124e2c08a338fafdb096051f4822919768",
+        "episode": 539,
+        "zip_path": "539/Engineering-Mysteries-539-Credits.txt",
+        "url": "media/539/Engineering-Mysteries-539-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-539-Narration.txt",
+        "role": "narration",
+        "size": 1643,
+        "sha256": "19785f74a3d2f427e043fefc28ff3e7924adf405d3a18f8d604bfa81f0ced874",
+        "episode": 539,
+        "zip_path": "539/Engineering-Mysteries-539-Narration.txt",
+        "url": "media/539/Engineering-Mysteries-539-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-539-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 572985,
+        "sha256": "fe3d6a3b745dce2a6be5000d73941774bdaf6bbf1c3c622dd9bab3028bd8db21",
+        "episode": 539,
+        "zip_path": "539/Engineering-Mysteries-539-Thumbnail.jpg",
+        "url": "media/539/Engineering-Mysteries-539-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-539-Why-Buildings-Store-Cooling-as-Ice.mp4",
+        "role": "video",
+        "size": 16833897,
+        "sha256": "9403492fc6bd14c47655fa2d2093518ccf37589285482ee0057fb14b94b7ed68",
+        "episode": 539,
+        "zip_path": "539/Engineering-Mysteries-539-Why-Buildings-Store-Cooling-as-Ice.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-539-Why-Buildings-Store-Cooling-as-Ice.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-539-YouTube.txt",
+        "role": "youtube",
+        "size": 2250,
+        "sha256": "0ac413e72a3ec759053db52ea23a11af25787959261f4e691c33b9ecf0cd6dd2",
+        "episode": 539,
+        "zip_path": "539/Engineering-Mysteries-539-YouTube.txt",
+        "url": "media/539/Engineering-Mysteries-539-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-539-Why-Buildings-Store-Cooling-as-Ice.mp4",
+    "sha256": "9403492fc6bd14c47655fa2d2093518ccf37589285482ee0057fb14b94b7ed68",
+    "bytes": 16833897,
+    "thumbnail": "media/539/Engineering-Mysteries-539-Thumbnail.jpg"
+  },
+  {
+    "number": 540,
+    "title": "Why Some Electricity Lines Use Direct Current",
+    "description": "Why Some Electricity Lines Use Direct Current — educational grid engineering with credited genuine imagery and original conceptual explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14755964,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-540-Captions.srt",
+        "role": "captions",
+        "size": 2859,
+        "sha256": "e94e7cce4d4ef3c59278df5577abe9242c50bd42c7c1f6d4c4d5b15123a4bab2",
+        "episode": 540,
+        "zip_path": "540/Engineering-Mysteries-540-Captions.srt",
+        "url": "media/540/Engineering-Mysteries-540-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-540-Credits.txt",
+        "role": "credits",
+        "size": 2798,
+        "sha256": "f041b43b723ee18ca75340849a0d7809cc608bef161e57211dcedf3a0117f948",
+        "episode": 540,
+        "zip_path": "540/Engineering-Mysteries-540-Credits.txt",
+        "url": "media/540/Engineering-Mysteries-540-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-540-Narration.txt",
+        "role": "narration",
+        "size": 1760,
+        "sha256": "feb5488fa0b78b781bdb6bf8784c93ac786e5a4b42314284e871b485d381fab9",
+        "episode": 540,
+        "zip_path": "540/Engineering-Mysteries-540-Narration.txt",
+        "url": "media/540/Engineering-Mysteries-540-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-540-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 484434,
+        "sha256": "a7ff60e21df06b25dd6fdfc6df84cfb71f401e96b49eb0ed699d1701afb2d2ce",
+        "episode": 540,
+        "zip_path": "540/Engineering-Mysteries-540-Thumbnail.jpg",
+        "url": "media/540/Engineering-Mysteries-540-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-540-Why-Some-Power-Lines-Use-Direct-Current.mp4",
+        "role": "video",
+        "size": 14261465,
+        "sha256": "8d388b63c4d725ba6a4d6764da3df05c33251691ed2ac7245abafda64b38b2cd",
+        "episode": 540,
+        "zip_path": "540/Engineering-Mysteries-540-Why-Some-Power-Lines-Use-Direct-Current.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-540-Why-Some-Power-Lines-Use-Direct-Current.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-540-YouTube.txt",
+        "role": "youtube",
+        "size": 2648,
+        "sha256": "cc2d785895452ef9ca5c83479c724f0db50248f049a4702f4ff25c63650f3dcb",
+        "episode": 540,
+        "zip_path": "540/Engineering-Mysteries-540-YouTube.txt",
+        "url": "media/540/Engineering-Mysteries-540-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-540-Why-Some-Power-Lines-Use-Direct-Current.mp4",
+    "sha256": "8d388b63c4d725ba6a4d6764da3df05c33251691ed2ac7245abafda64b38b2cd",
+    "bytes": 14261465,
+    "thumbnail": "media/540/Engineering-Mysteries-540-Thumbnail.jpg"
+  },
+  {
+    "number": 541,
+    "title": "Why Electricity Is Often Generated in Three Phases",
+    "description": "Three equally offset alternating waves and the reason balanced three-phase systems can deliver steady combined power.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18410468,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-541-Captions.srt",
+        "role": "captions",
+        "size": 2852,
+        "sha256": "eead0d35678b549dd132b3145d93ff84ec405ccad7c89d91a828c005e112be6d",
+        "episode": 541,
+        "zip_path": "541/Engineering-Mysteries-541-Captions.srt",
+        "url": "media/541/Engineering-Mysteries-541-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-541-Credits.txt",
+        "role": "credits",
+        "size": 1749,
+        "sha256": "87fc0eb8a6c44ccbbb2ad3df2348ee5a1d2d147bbb6e96eec94d28198d28da6a",
+        "episode": 541,
+        "zip_path": "541/Engineering-Mysteries-541-Credits.txt",
+        "url": "media/541/Engineering-Mysteries-541-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-541-Narration.txt",
+        "role": "narration",
+        "size": 1753,
+        "sha256": "285ed66a3119e79609802fbd5acb60f5fe4be08df4f5feda5b7db5122063f8b4",
+        "episode": 541,
+        "zip_path": "541/Engineering-Mysteries-541-Narration.txt",
+        "url": "media/541/Engineering-Mysteries-541-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-541-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 553960,
+        "sha256": "2ff20e262e5691bdea18a72231bad7796172c27685fba4c9754db2485251488d",
+        "episode": 541,
+        "zip_path": "541/Engineering-Mysteries-541-Thumbnail.jpg",
+        "url": "media/541/Engineering-Mysteries-541-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-541-Why-Electricity-Uses-Three-Phases.mp4",
+        "role": "video",
+        "size": 17848590,
+        "sha256": "7caa5aacdfdb18e2cf337f0fc32d8b9ef86735321a9f9c8bcb732d7354bf20ca",
+        "episode": 541,
+        "zip_path": "541/Engineering-Mysteries-541-Why-Electricity-Uses-Three-Phases.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-541-Why-Electricity-Uses-Three-Phases.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-541-YouTube.txt",
+        "role": "youtube",
+        "size": 1564,
+        "sha256": "717bc8b4034f0bc701dd5cac7dbf7bd225e51a022d70f521a0807e1bbdfabed4",
+        "episode": 541,
+        "zip_path": "541/Engineering-Mysteries-541-YouTube.txt",
+        "url": "media/541/Engineering-Mysteries-541-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-541-Why-Electricity-Uses-Three-Phases.mp4",
+    "sha256": "7caa5aacdfdb18e2cf337f0fc32d8b9ef86735321a9f9c8bcb732d7354bf20ca",
+    "bytes": 17848590,
+    "thumbnail": "media/541/Engineering-Mysteries-541-Thumbnail.jpg"
+  },
+  {
+    "number": 542,
+    "title": "Why Power Lines Have Strings of Insulators",
+    "description": "The materials science of glass and porcelain insulator strings and how electrical insulation and support work together.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18278452,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-542-Captions.srt",
+        "role": "captions",
+        "size": 2992,
+        "sha256": "56163d7c5e346a8af9ae3594ccaf69e8482ba939fd92d31213d79d4af2b97310",
+        "episode": 542,
+        "zip_path": "542/Engineering-Mysteries-542-Captions.srt",
+        "url": "media/542/Engineering-Mysteries-542-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-542-Credits.txt",
+        "role": "credits",
+        "size": 1651,
+        "sha256": "10ba38fb1d1a3f6a1eb32be01791a4c112b788400454fee066095dbb5130bec9",
+        "episode": 542,
+        "zip_path": "542/Engineering-Mysteries-542-Credits.txt",
+        "url": "media/542/Engineering-Mysteries-542-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-542-Narration.txt",
+        "role": "narration",
+        "size": 1791,
+        "sha256": "4a6267ed3447124d3bdc4c3efd111c816ac8e019c05418e19838618973ed4e94",
+        "episode": 542,
+        "zip_path": "542/Engineering-Mysteries-542-Narration.txt",
+        "url": "media/542/Engineering-Mysteries-542-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-542-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 631584,
+        "sha256": "d4956e9ab6df317c88bf9d343e7db453fb4a58f549e51f7957c716fb5aba951a",
+        "episode": 542,
+        "zip_path": "542/Engineering-Mysteries-542-Thumbnail.jpg",
+        "url": "media/542/Engineering-Mysteries-542-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-542-Why-Power-Lines-Have-Insulator-Strings.mp4",
+        "role": "video",
+        "size": 17638966,
+        "sha256": "2064f5cc49f1cb252a872880fe6af5cecf31a49c53bf0d945a9d4e035637785f",
+        "episode": 542,
+        "zip_path": "542/Engineering-Mysteries-542-Why-Power-Lines-Have-Insulator-Strings.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-542-Why-Power-Lines-Have-Insulator-Strings.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-542-YouTube.txt",
+        "role": "youtube",
+        "size": 1468,
+        "sha256": "7792aa27821019804e2e994fb2536b6525b8c458fd1ea04bb8cc4985944dea43",
+        "episode": 542,
+        "zip_path": "542/Engineering-Mysteries-542-YouTube.txt",
+        "url": "media/542/Engineering-Mysteries-542-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-542-Why-Power-Lines-Have-Insulator-Strings.mp4",
+    "sha256": "2064f5cc49f1cb252a872880fe6af5cecf31a49c53bf0d945a9d4e035637785f",
+    "bytes": 17638966,
+    "thumbnail": "media/542/Engineering-Mysteries-542-Thumbnail.jpg"
+  },
+  {
+    "number": 543,
+    "title": "Why Hanging Power Lines Form Long Curves",
+    "description": "The mathematics of the catenary, a hanging chain, and why temperature changes flexible cables. No infrastructure dimensions or design instructions.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12132906,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-543-Captions.srt",
+        "role": "captions",
+        "size": 2737,
+        "sha256": "5847cf8df106f3f858fa79fb7086da449f2f973453dc2edd3da6e68cb9a8eed7",
+        "episode": 543,
+        "zip_path": "543/Engineering-Mysteries-543-Captions.srt",
+        "url": "media/543/Engineering-Mysteries-543-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-543-Credits.txt",
+        "role": "credits",
+        "size": 1735,
+        "sha256": "f59661c1df3be6c93d42658e7b9d985a5ecdebafe259eaf3837199b8f86b7394",
+        "episode": 543,
+        "zip_path": "543/Engineering-Mysteries-543-Credits.txt",
+        "url": "media/543/Engineering-Mysteries-543-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-543-Narration.txt",
+        "role": "narration",
+        "size": 1638,
+        "sha256": "76948a4ca0ef97d0e3205c781ce185930602ab760194a3f32d47a4f6222bc31c",
+        "episode": 543,
+        "zip_path": "543/Engineering-Mysteries-543-Narration.txt",
+        "url": "media/543/Engineering-Mysteries-543-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-543-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 269264,
+        "sha256": "9503a17b236314ca39475b1bbf3dca796a143c0df8a11bf40512d406baa376ef",
+        "episode": 543,
+        "zip_path": "543/Engineering-Mysteries-543-Thumbnail.jpg",
+        "url": "media/543/Engineering-Mysteries-543-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-543-Why-Hanging-Power-Lines-Curve.mp4",
+        "role": "video",
+        "size": 11855952,
+        "sha256": "41108fc2f5ee1cfcc208b8a1b67fd26569c0dfc8a1fbcc69dc53e8659ef9bfc7",
+        "episode": 543,
+        "zip_path": "543/Engineering-Mysteries-543-Why-Hanging-Power-Lines-Curve.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-543-Why-Hanging-Power-Lines-Curve.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-543-YouTube.txt",
+        "role": "youtube",
+        "size": 1580,
+        "sha256": "9634b6ee197c992f761b1d09207e263e46174e6625113043aaa05c40e1f3422b",
+        "episode": 543,
+        "zip_path": "543/Engineering-Mysteries-543-YouTube.txt",
+        "url": "media/543/Engineering-Mysteries-543-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-543-Why-Hanging-Power-Lines-Curve.mp4",
+    "sha256": "41108fc2f5ee1cfcc208b8a1b67fd26569c0dfc8a1fbcc69dc53e8659ef9bfc7",
+    "bytes": 11855952,
+    "thumbnail": "media/543/Engineering-Mysteries-543-Thumbnail.jpg"
+  },
+  {
+    "number": 544,
+    "title": "How Composite Electricity Poles Resist the Weather",
+    "description": "Glass-fibre-reinforced polymers combine reinforcement and resin into lightweight poles with distinct outdoor durability properties, without fabrication or access details.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17942850,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-544-Captions.srt",
+        "role": "captions",
+        "size": 2618,
+        "sha256": "42b7650ffe9894531f018a39272f7e29b9fd68563e292d015d8eaafa3e7dc323",
+        "episode": 544,
+        "zip_path": "544/Engineering-Mysteries-544-Captions.srt",
+        "url": "media/544/Engineering-Mysteries-544-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-544-Credits.txt",
+        "role": "credits",
+        "size": 1829,
+        "sha256": "198e48fb67d10e9a796fa17c862743fb5308f3d2556861d0e4a24d4e9642a144",
+        "episode": 544,
+        "zip_path": "544/Engineering-Mysteries-544-Credits.txt",
+        "url": "media/544/Engineering-Mysteries-544-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-544-How-Composite-Electricity-Poles-Resist-Weather.mp4",
+        "role": "video",
+        "size": 17483643,
+        "sha256": "3c19b5a10babafe6163f69635eed2100b73a738f83f0224211fd3161fe9a1827",
+        "episode": 544,
+        "zip_path": "544/Engineering-Mysteries-544-How-Composite-Electricity-Poles-Resist-Weather.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-544-How-Composite-Electricity-Poles-Resist-Weather.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-544-Narration.txt",
+        "role": "narration",
+        "size": 1655,
+        "sha256": "dd12f7e51fa53c9694e80db5df68454001c3fc31f988f5c446c724b87e2cce79",
+        "episode": 544,
+        "zip_path": "544/Engineering-Mysteries-544-Narration.txt",
+        "url": "media/544/Engineering-Mysteries-544-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-544-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 451408,
+        "sha256": "7779fae006ae3b8b28547477aaf0bdd82a6f2a8c4a627c206ac48bc70533e1fb",
+        "episode": 544,
+        "zip_path": "544/Engineering-Mysteries-544-Thumbnail.jpg",
+        "url": "media/544/Engineering-Mysteries-544-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-544-YouTube.txt",
+        "role": "youtube",
+        "size": 1697,
+        "sha256": "e0fccf6abed50480cfd993aab2f769beb0267b23a05a779a0e78ab53f51bb128",
+        "episode": 544,
+        "zip_path": "544/Engineering-Mysteries-544-YouTube.txt",
+        "url": "media/544/Engineering-Mysteries-544-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-544-How-Composite-Electricity-Poles-Resist-Weather.mp4",
+    "sha256": "3c19b5a10babafe6163f69635eed2100b73a738f83f0224211fd3161fe9a1827",
+    "bytes": 17483643,
+    "thumbnail": "media/544/Engineering-Mysteries-544-Thumbnail.jpg"
+  },
+  {
+    "number": 545,
+    "title": "Why Streetlights Switch On When It Gets Dark",
+    "description": "Why Streetlights Switch On When It Gets Dark — the engineering behind everyday electricity, with credited real imagery and original schematic explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12293868,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-545-Captions.srt",
+        "role": "captions",
+        "size": 2918,
+        "sha256": "945ab418ea4df0f0eaa338d9582bd828aecb0e54fd4daa4c0005fe54a52029d1",
+        "episode": 545,
+        "zip_path": "545/Engineering-Mysteries-545-Captions.srt",
+        "url": "media/545/Engineering-Mysteries-545-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-545-Credits.txt",
+        "role": "credits",
+        "size": 1935,
+        "sha256": "f19f69d0a8e01be328a12a6c44f599e7b4d71269b4173bca3212a84f6f9ccd9a",
+        "episode": 545,
+        "zip_path": "545/Engineering-Mysteries-545-Credits.txt",
+        "url": "media/545/Engineering-Mysteries-545-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-545-Narration.txt",
+        "role": "narration",
+        "size": 1819,
+        "sha256": "5fc0d295bf7f200672df1be95ec4561f63876fad50d3061644b25e5e3b3a6a19",
+        "episode": 545,
+        "zip_path": "545/Engineering-Mysteries-545-Narration.txt",
+        "url": "media/545/Engineering-Mysteries-545-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-545-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 398013,
+        "sha256": "6daf01eaa37d56fff8836737475bb1a01644b4f6393e5d0bfdf7e8d214ab1c6f",
+        "episode": 545,
+        "zip_path": "545/Engineering-Mysteries-545-Thumbnail.jpg",
+        "url": "media/545/Engineering-Mysteries-545-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-545-Why-Streetlights-Sense-Daylight.mp4",
+        "role": "video",
+        "size": 11887393,
+        "sha256": "fbdd4f76ccdd5f5ef79e032632b227bf1aa6d4701e77a2f3b531eb66c809a4f5",
+        "episode": 545,
+        "zip_path": "545/Engineering-Mysteries-545-Why-Streetlights-Sense-Daylight.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-545-Why-Streetlights-Sense-Daylight.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-545-YouTube.txt",
+        "role": "youtube",
+        "size": 1790,
+        "sha256": "9825ec12c36021ea911bff45bbd462ad3e517dcc0c6b9c03a137baec7bad804c",
+        "episode": 545,
+        "zip_path": "545/Engineering-Mysteries-545-YouTube.txt",
+        "url": "media/545/Engineering-Mysteries-545-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-545-Why-Streetlights-Sense-Daylight.mp4",
+    "sha256": "fbdd4f76ccdd5f5ef79e032632b227bf1aa6d4701e77a2f3b531eb66c809a4f5",
+    "bytes": 11887393,
+    "thumbnail": "media/545/Engineering-Mysteries-545-Thumbnail.jpg"
+  },
+  {
+    "number": 546,
+    "title": "How Streetlights Direct Light Where It Is Needed",
+    "description": "How Streetlights Direct Light Where It Is Needed — the engineering behind everyday electricity, with credited real imagery and original schematic explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13163980,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-546-Captions.srt",
+        "role": "captions",
+        "size": 2891,
+        "sha256": "393571d274ad8940721b13fba1ecac9e6f7be79c6db2304b3111b804deabe8b4",
+        "episode": 546,
+        "zip_path": "546/Engineering-Mysteries-546-Captions.srt",
+        "url": "media/546/Engineering-Mysteries-546-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-546-Credits.txt",
+        "role": "credits",
+        "size": 1937,
+        "sha256": "0ffe20ad608bf5b6399174411614530272573551623207f68a131de7e661f344",
+        "episode": 546,
+        "zip_path": "546/Engineering-Mysteries-546-Credits.txt",
+        "url": "media/546/Engineering-Mysteries-546-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-546-How-Streetlights-Direct-Light.mp4",
+        "role": "video",
+        "size": 12873264,
+        "sha256": "e2de5af45780843b5022c07acdfb11f18cd8060633a1f63d527acb8a1fbc8ffc",
+        "episode": 546,
+        "zip_path": "546/Engineering-Mysteries-546-How-Streetlights-Direct-Light.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-546-How-Streetlights-Direct-Light.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-546-Narration.txt",
+        "role": "narration",
+        "size": 1758,
+        "sha256": "bc8e71335c004e1b877d6969478b4c3549c71cd05212dc0459edaf9779ab1d42",
+        "episode": 546,
+        "zip_path": "546/Engineering-Mysteries-546-Narration.txt",
+        "url": "media/546/Engineering-Mysteries-546-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-546-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 282334,
+        "sha256": "22058718760ba922561892549c2be0da0270e1626da5070472c932fa669ebce6",
+        "episode": 546,
+        "zip_path": "546/Engineering-Mysteries-546-Thumbnail.jpg",
+        "url": "media/546/Engineering-Mysteries-546-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-546-YouTube.txt",
+        "role": "youtube",
+        "size": 1796,
+        "sha256": "f0ae3087ab79f6943009d51765a7cb18c853407a598f0d8aa121c09ee9d9d465",
+        "episode": 546,
+        "zip_path": "546/Engineering-Mysteries-546-YouTube.txt",
+        "url": "media/546/Engineering-Mysteries-546-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-546-How-Streetlights-Direct-Light.mp4",
+    "sha256": "e2de5af45780843b5022c07acdfb11f18cd8060633a1f63d527acb8a1fbc8ffc",
+    "bytes": 12873264,
+    "thumbnail": "media/546/Engineering-Mysteries-546-Thumbnail.jpg"
+  },
+  {
+    "number": 547,
+    "title": "How an Electricity Meter Counts Kilowatt Hours",
+    "description": "How an Electricity Meter Counts Kilowatt Hours — the engineering behind everyday electricity, with credited real imagery and original schematic explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14203935,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-547-Captions.srt",
+        "role": "captions",
+        "size": 2889,
+        "sha256": "26fc62311fbcbc96b6f7ed56cb63f0c581dc8e0f8e09526e332bda158144c288",
+        "episode": 547,
+        "zip_path": "547/Engineering-Mysteries-547-Captions.srt",
+        "url": "media/547/Engineering-Mysteries-547-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-547-Credits.txt",
+        "role": "credits",
+        "size": 1481,
+        "sha256": "55a3066e9bf01135e0c5b529201ce1956c652795330a1f83679056c9ca424415",
+        "episode": 547,
+        "zip_path": "547/Engineering-Mysteries-547-Credits.txt",
+        "url": "media/547/Engineering-Mysteries-547-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-547-How-Electricity-Meters-Count-Kilowatt-Hours.mp4",
+        "role": "video",
+        "size": 13866179,
+        "sha256": "e131a3a684c342772a8806392af5392f83a138fa09ca5241632ef6576e932611",
+        "episode": 547,
+        "zip_path": "547/Engineering-Mysteries-547-How-Electricity-Meters-Count-Kilowatt-Hours.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-547-How-Electricity-Meters-Count-Kilowatt-Hours.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-547-Narration.txt",
+        "role": "narration",
+        "size": 1756,
+        "sha256": "a0c0c88e6f4811625ca72a0c862883ff1ceaa311c050e206a60a664a905f618e",
+        "episode": 547,
+        "zip_path": "547/Engineering-Mysteries-547-Narration.txt",
+        "url": "media/547/Engineering-Mysteries-547-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-547-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 330292,
+        "sha256": "23da196d4a3d09ab8ce3f3ee3ca537874893d6c9cb79afadf9e2b29e144e373a",
+        "episode": 547,
+        "zip_path": "547/Engineering-Mysteries-547-Thumbnail.jpg",
+        "url": "media/547/Engineering-Mysteries-547-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-547-YouTube.txt",
+        "role": "youtube",
+        "size": 1338,
+        "sha256": "c7ef2ccbcce6a91909e4b48a25365f647dfcc307bbbaa469059eb78349e88a57",
+        "episode": 547,
+        "zip_path": "547/Engineering-Mysteries-547-YouTube.txt",
+        "url": "media/547/Engineering-Mysteries-547-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-547-How-Electricity-Meters-Count-Kilowatt-Hours.mp4",
+    "sha256": "e131a3a684c342772a8806392af5392f83a138fa09ca5241632ef6576e932611",
+    "bytes": 13866179,
+    "thumbnail": "media/547/Engineering-Mysteries-547-Thumbnail.jpg"
+  },
+  {
+    "number": 548,
+    "title": "Why Smart Electricity Meters Record Use Over Time",
+    "description": "Why Smart Electricity Meters Record Use Over Time — the engineering behind everyday electricity, with credited real imagery and original schematic explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13416094,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-548-Captions.srt",
+        "role": "captions",
+        "size": 3110,
+        "sha256": "8ad808aa25dafab1692177cff8e05a02b314d537acb925dc8e84cad6f738193f",
+        "episode": 548,
+        "zip_path": "548/Engineering-Mysteries-548-Captions.srt",
+        "url": "media/548/Engineering-Mysteries-548-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-548-Credits.txt",
+        "role": "credits",
+        "size": 1516,
+        "sha256": "f37e9e8cc6a67819ada107671739de0e74109391cbf4f82e0adc5f9966e79be0",
+        "episode": 548,
+        "zip_path": "548/Engineering-Mysteries-548-Credits.txt",
+        "url": "media/548/Engineering-Mysteries-548-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-548-Narration.txt",
+        "role": "narration",
+        "size": 1909,
+        "sha256": "21cec2e72f4bc14b2e809bfb8a7618dd2b502221d5fad4d0297d9d87abcec97c",
+        "episode": 548,
+        "zip_path": "548/Engineering-Mysteries-548-Narration.txt",
+        "url": "media/548/Engineering-Mysteries-548-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-548-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 295247,
+        "sha256": "f186f8fb85e4ae31cdd9bdd961e882d82ac7d8f82753b6d836e2997a279fa88f",
+        "episode": 548,
+        "zip_path": "548/Engineering-Mysteries-548-Thumbnail.jpg",
+        "url": "media/548/Engineering-Mysteries-548-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-548-Why-Smart-Electricity-Meters-Record-Use-Over-Time.mp4",
+        "role": "video",
+        "size": 13112936,
+        "sha256": "3fe8261c000238fa609d656b2723e39da789f593a52b3ed84cff1c16c0c62197",
+        "episode": 548,
+        "zip_path": "548/Engineering-Mysteries-548-Why-Smart-Electricity-Meters-Record-Use-Over-Time.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-548-Why-Smart-Electricity-Meters-Record-Use-Over-Time.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-548-YouTube.txt",
+        "role": "youtube",
+        "size": 1376,
+        "sha256": "ce909c297fa38c2452f65d4a37936f8ea791dbb743124f1c0bfcb62770dad90b",
+        "episode": 548,
+        "zip_path": "548/Engineering-Mysteries-548-YouTube.txt",
+        "url": "media/548/Engineering-Mysteries-548-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-548-Why-Smart-Electricity-Meters-Record-Use-Over-Time.mp4",
+    "sha256": "3fe8261c000238fa609d656b2723e39da789f593a52b3ed84cff1c16c0c62197",
+    "bytes": 13112936,
+    "thumbnail": "media/548/Engineering-Mysteries-548-Thumbnail.jpg"
+  },
+  {
+    "number": 549,
+    "title": "How Microgrids Share Locally Produced Energy",
+    "description": "How Microgrids Share Locally Produced Energy — discover the hidden systems behind everyday life, with authentic credited visuals and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16705448,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-549-Captions.srt",
+        "role": "captions",
+        "size": 2756,
+        "sha256": "8c4c0ad4b3cc22049118bf323aa4c9660e00ad0d04ee44cde1455ec99ed32193",
+        "episode": 549,
+        "zip_path": "549/Engineering-Mysteries-549-Captions.srt",
+        "url": "media/549/Engineering-Mysteries-549-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-549-Credits.txt",
+        "role": "credits",
+        "size": 1787,
+        "sha256": "1950ce7a0632e15dd9d77fa5e637d70c551c3cbe47c76bb0ffad7cda8a41854d",
+        "episode": 549,
+        "zip_path": "549/Engineering-Mysteries-549-Credits.txt",
+        "url": "media/549/Engineering-Mysteries-549-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-549-How-Microgrids-Share-Local-Energy.mp4",
+        "role": "video",
+        "size": 16173047,
+        "sha256": "b5cbde7ac361ddc0d509df1ce2e940d3e2062a18be61ecfb02d41a6d2e229d4b",
+        "episode": 549,
+        "zip_path": "549/Engineering-Mysteries-549-How-Microgrids-Share-Local-Energy.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-549-How-Microgrids-Share-Local-Energy.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-549-Narration.txt",
+        "role": "narration",
+        "size": 1691,
+        "sha256": "cbd807ace2e9502f9aac31a09b3851d1a23f8d2b4c0b5f702844872217970f2d",
+        "episode": 549,
+        "zip_path": "549/Engineering-Mysteries-549-Narration.txt",
+        "url": "media/549/Engineering-Mysteries-549-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-549-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 524534,
+        "sha256": "c7332a38ac3772f46bfa6a032d664ec876a056946fdf9217a2dea187d2c41bd0",
+        "episode": 549,
+        "zip_path": "549/Engineering-Mysteries-549-Thumbnail.jpg",
+        "url": "media/549/Engineering-Mysteries-549-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-549-YouTube.txt",
+        "role": "youtube",
+        "size": 1633,
+        "sha256": "09874662fcc6d426e45890dc3eaef2f9dba10d55aa84ee8c899ab39db6e16181",
+        "episode": 549,
+        "zip_path": "549/Engineering-Mysteries-549-YouTube.txt",
+        "url": "media/549/Engineering-Mysteries-549-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-549-How-Microgrids-Share-Local-Energy.mp4",
+    "sha256": "b5cbde7ac361ddc0d509df1ce2e940d3e2062a18be61ecfb02d41a6d2e229d4b",
+    "bytes": 16173047,
+    "thumbnail": "media/549/Engineering-Mysteries-549-Thumbnail.jpg"
+  },
+  {
+    "number": 550,
+    "title": "How One Power Plant Produces Both Heat and Electricity",
+    "description": "How One Power Plant Produces Both Heat and Electricity — discover the hidden systems behind everyday life, with authentic credited visuals and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14505506,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-550-Captions.srt",
+        "role": "captions",
+        "size": 2807,
+        "sha256": "6b2c9fccba83cd3bf283540ab5473dfc9e1d779628e47f2113babbade97951c7",
+        "episode": 550,
+        "zip_path": "550/Engineering-Mysteries-550-Captions.srt",
+        "url": "media/550/Engineering-Mysteries-550-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-550-Credits.txt",
+        "role": "credits",
+        "size": 1846,
+        "sha256": "025cf05977df161ddb9e109fd0209e3ce7cae43f66dda82cdf251343a378df28",
+        "episode": 550,
+        "zip_path": "550/Engineering-Mysteries-550-Credits.txt",
+        "url": "media/550/Engineering-Mysteries-550-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-550-How-Power-Plants-Produce-Heat-And-Electricity.mp4",
+        "role": "video",
+        "size": 14073113,
+        "sha256": "31553eb072081f5719278d037ea02afb446f089af11dcc455db1740b3e6868b6",
+        "episode": 550,
+        "zip_path": "550/Engineering-Mysteries-550-How-Power-Plants-Produce-Heat-And-Electricity.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-550-How-Power-Plants-Produce-Heat-And-Electricity.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-550-Narration.txt",
+        "role": "narration",
+        "size": 1742,
+        "sha256": "378b8f2bc4a501a34d6b7d23f0e15b126539b06ab12b9b6d1b2e4b84a6f3ba8d",
+        "episode": 550,
+        "zip_path": "550/Engineering-Mysteries-550-Narration.txt",
+        "url": "media/550/Engineering-Mysteries-550-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-550-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 424296,
+        "sha256": "c067dd92be9cc9cece3baf96506babe70f75e348632a96b5bed5dc4d626765e5",
+        "episode": 550,
+        "zip_path": "550/Engineering-Mysteries-550-Thumbnail.jpg",
+        "url": "media/550/Engineering-Mysteries-550-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-550-YouTube.txt",
+        "role": "youtube",
+        "size": 1702,
+        "sha256": "3ca40e56fd74e021f9542fe284341ccf6b9bd803c54268c7d7439535fbd3169c",
+        "episode": 550,
+        "zip_path": "550/Engineering-Mysteries-550-YouTube.txt",
+        "url": "media/550/Engineering-Mysteries-550-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-550-How-Power-Plants-Produce-Heat-And-Electricity.mp4",
+    "sha256": "31553eb072081f5719278d037ea02afb446f089af11dcc455db1740b3e6868b6",
+    "bytes": 14073113,
+    "thumbnail": "media/550/Engineering-Mysteries-550-Thumbnail.jpg"
+  },
+  {
+    "number": 551,
+    "title": "How an Internet Cable Crosses the Ocean",
+    "description": "How an Internet Cable Crosses the Ocean — discover the hidden systems behind everyday life, with authentic credited visuals and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15682536,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-551-Captions.srt",
+        "role": "captions",
+        "size": 2910,
+        "sha256": "adfd7d37058e70a81e638f70c41313d359f9c60b65aa446d12fab4c165e4fc64",
+        "episode": 551,
+        "zip_path": "551/Engineering-Mysteries-551-Captions.srt",
+        "url": "media/551/Engineering-Mysteries-551-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-551-Credits.txt",
+        "role": "credits",
+        "size": 1883,
+        "sha256": "26dd66960125ddfbb013ec98be8464c5c4015347d0d5fc37ad95b5bdf8cd7f83",
+        "episode": 551,
+        "zip_path": "551/Engineering-Mysteries-551-Credits.txt",
+        "url": "media/551/Engineering-Mysteries-551-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-551-How-Internet-Cables-Cross-Oceans.mp4",
+        "role": "video",
+        "size": 15243732,
+        "sha256": "85cd529e24c46da26f14431b50e63d84bf33508fd2dfa4200501eeaee58a1dc5",
+        "episode": 551,
+        "zip_path": "551/Engineering-Mysteries-551-How-Internet-Cables-Cross-Oceans.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-551-How-Internet-Cables-Cross-Oceans.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-551-Narration.txt",
+        "role": "narration",
+        "size": 1777,
+        "sha256": "bed1765777915e7ef8e1edf4a673815d34d47be2a0a58f644e63807cb623d3df",
+        "episode": 551,
+        "zip_path": "551/Engineering-Mysteries-551-Narration.txt",
+        "url": "media/551/Engineering-Mysteries-551-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-551-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 430510,
+        "sha256": "8fe388ae9eb961f73979c5dca507c5054bf12c45d3278784c81420526355c767",
+        "episode": 551,
+        "zip_path": "551/Engineering-Mysteries-551-Thumbnail.jpg",
+        "url": "media/551/Engineering-Mysteries-551-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-551-YouTube.txt",
+        "role": "youtube",
+        "size": 1724,
+        "sha256": "93f28edd581a11bbe83d3e8c99488d551b04183845a982be256af706879562e6",
+        "episode": 551,
+        "zip_path": "551/Engineering-Mysteries-551-YouTube.txt",
+        "url": "media/551/Engineering-Mysteries-551-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-551-How-Internet-Cables-Cross-Oceans.mp4",
+    "sha256": "85cd529e24c46da26f14431b50e63d84bf33508fd2dfa4200501eeaee58a1dc5",
+    "bytes": 15243732,
+    "thumbnail": "media/551/Engineering-Mysteries-551-Thumbnail.jpg"
+  },
+  {
+    "number": 552,
+    "title": "How Internet Devices Turn Data Into Light",
+    "description": "How Internet Devices Turn Data Into Light — discover the hidden systems behind everyday life, with authentic credited visuals and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13485375,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-552-Captions.srt",
+        "role": "captions",
+        "size": 2935,
+        "sha256": "77ab0eae3601d41373b7e4325f677ce854e524a6fad0f0d8fe69274f5b58e047",
+        "episode": 552,
+        "zip_path": "552/Engineering-Mysteries-552-Captions.srt",
+        "url": "media/552/Engineering-Mysteries-552-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-552-Credits.txt",
+        "role": "credits",
+        "size": 1608,
+        "sha256": "e7d1a7aefb198da2fd15d1d2e6b8fc49d0ce2fc59534d455bebf278cc89a3586",
+        "episode": 552,
+        "zip_path": "552/Engineering-Mysteries-552-Credits.txt",
+        "url": "media/552/Engineering-Mysteries-552-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-552-How-Internet-Devices-Turn-Data-Into-Light.mp4",
+        "role": "video",
+        "size": 13049965,
+        "sha256": "1eb3cee0760411c39029dc00ee2031852f8f70585972c5d040bfc5298ab7c358",
+        "episode": 552,
+        "zip_path": "552/Engineering-Mysteries-552-How-Internet-Devices-Turn-Data-Into-Light.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-552-How-Internet-Devices-Turn-Data-Into-Light.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-552-Narration.txt",
+        "role": "narration",
+        "size": 1802,
+        "sha256": "2cda7c732030d103b204c1b4087fd47b3c8de6f1ca90cf925cd63affa16a4eb1",
+        "episode": 552,
+        "zip_path": "552/Engineering-Mysteries-552-Narration.txt",
+        "url": "media/552/Engineering-Mysteries-552-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-552-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 427614,
+        "sha256": "8dababa3c7747575a9b9d65d59e9a232ea12cb3f158fc6657aa7edd49b56c3c1",
+        "episode": 552,
+        "zip_path": "552/Engineering-Mysteries-552-Thumbnail.jpg",
+        "url": "media/552/Engineering-Mysteries-552-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-552-YouTube.txt",
+        "role": "youtube",
+        "size": 1451,
+        "sha256": "fc7c2f034f6a67d06abaa755118a96f6f407442d8374798daee0e406cf568f7c",
+        "episode": 552,
+        "zip_path": "552/Engineering-Mysteries-552-YouTube.txt",
+        "url": "media/552/Engineering-Mysteries-552-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-552-How-Internet-Devices-Turn-Data-Into-Light.mp4",
+    "sha256": "1eb3cee0760411c39029dc00ee2031852f8f70585972c5d040bfc5298ab7c358",
+    "bytes": 13049965,
+    "thumbnail": "media/552/Engineering-Mysteries-552-Thumbnail.jpg"
+  },
+  {
+    "number": 553,
+    "title": "Why Long Internet Cables Need Optical Amplifiers",
+    "description": "Why Long Internet Cables Need Optical Amplifiers — discover the hidden engineering of everyday communications with credited real photographs and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12474090,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-553-Captions.srt",
+        "role": "captions",
+        "size": 3129,
+        "sha256": "7f0b9634b9be783994e9a11dee90e7ccb7be323a5c07331de1cdbc7d7f2adc8f",
+        "episode": 553,
+        "zip_path": "553/Engineering-Mysteries-553-Captions.srt",
+        "url": "media/553/Engineering-Mysteries-553-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-553-Credits.txt",
+        "role": "credits",
+        "size": 1457,
+        "sha256": "5c83409ee6e930de03b103422f12fcaa777d0534ccdd0cb6b9eebe7894dee846",
+        "episode": 553,
+        "zip_path": "553/Engineering-Mysteries-553-Credits.txt",
+        "url": "media/553/Engineering-Mysteries-553-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-553-Narration.txt",
+        "role": "narration",
+        "size": 1860,
+        "sha256": "d1851dc42e84586dd2dbab4332da322af1b29dc070fcde17210b15dc92d05719",
+        "episode": 553,
+        "zip_path": "553/Engineering-Mysteries-553-Narration.txt",
+        "url": "media/553/Engineering-Mysteries-553-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-553-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 361250,
+        "sha256": "035a40ebc941fcab216595fa2fb473fa340db0629c2e798a0b99cf90f645786d",
+        "episode": 553,
+        "zip_path": "553/Engineering-Mysteries-553-Thumbnail.jpg",
+        "url": "media/553/Engineering-Mysteries-553-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-553-Why-Long-Internet-Cables-Need-Optical-Amplifiers.mp4",
+        "role": "video",
+        "size": 12105060,
+        "sha256": "5c1f25762e9ad6dd996ccd3eb3f1a2d69bed4be9ed1da8698fedd59d8cd7c0aa",
+        "episode": 553,
+        "zip_path": "553/Engineering-Mysteries-553-Why-Long-Internet-Cables-Need-Optical-Amplifiers.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-553-Why-Long-Internet-Cables-Need-Optical-Amplifiers.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-553-YouTube.txt",
+        "role": "youtube",
+        "size": 1334,
+        "sha256": "66640ff658819ed7d09f07f84e2002bdc2fef3f919c6d73c5ff20a10e9eec103",
+        "episode": 553,
+        "zip_path": "553/Engineering-Mysteries-553-YouTube.txt",
+        "url": "media/553/Engineering-Mysteries-553-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-553-Why-Long-Internet-Cables-Need-Optical-Amplifiers.mp4",
+    "sha256": "5c1f25762e9ad6dd996ccd3eb3f1a2d69bed4be9ed1da8698fedd59d8cd7c0aa",
+    "bytes": 12105060,
+    "thumbnail": "media/553/Engineering-Mysteries-553-Thumbnail.jpg"
+  },
+  {
+    "number": 554,
+    "title": "How Internet Hubs Exchange Data Between Networks",
+    "description": "How Internet Hubs Exchange Data Between Networks — discover the hidden engineering of everyday communications with credited real photographs and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13179011,
+    "archive": "engineering-mysteries-archive-47",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-554-Captions.srt",
+        "role": "captions",
+        "size": 3066,
+        "sha256": "ea29fa727d7c0ccf8cdc28899cb79c60a70293346c3a6d60e91ea48cd965fded",
+        "episode": 554,
+        "zip_path": "554/Engineering-Mysteries-554-Captions.srt",
+        "url": "media/554/Engineering-Mysteries-554-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-554-Credits.txt",
+        "role": "credits",
+        "size": 1446,
+        "sha256": "573fad82bc4240bf5a708df079373692de33ce80edb07808191c380b7c08ae7d",
+        "episode": 554,
+        "zip_path": "554/Engineering-Mysteries-554-Credits.txt",
+        "url": "media/554/Engineering-Mysteries-554-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-554-How-Internet-Hubs-Exchange-Data.mp4",
+        "role": "video",
+        "size": 12737428,
+        "sha256": "cde943669fa10d6c77b8efa46f31f2741987f85de13b769d7e8e3ffce3b9b517",
+        "episode": 554,
+        "zip_path": "554/Engineering-Mysteries-554-How-Internet-Hubs-Exchange-Data.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-554-How-Internet-Hubs-Exchange-Data.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-554-Narration.txt",
+        "role": "narration",
+        "size": 1865,
+        "sha256": "528fc37994e5a4d91ecbfa8d1619c4a2c03750e76a14ddf7ac6ca87969fec8ad",
+        "episode": 554,
+        "zip_path": "554/Engineering-Mysteries-554-Narration.txt",
+        "url": "media/554/Engineering-Mysteries-554-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-554-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 433883,
+        "sha256": "f5c0f66ce1b7164fc311f74f32d56361ccdd6211ed444268c6d799f6422b690c",
+        "episode": 554,
+        "zip_path": "554/Engineering-Mysteries-554-Thumbnail.jpg",
+        "url": "media/554/Engineering-Mysteries-554-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-554-YouTube.txt",
+        "role": "youtube",
+        "size": 1323,
+        "sha256": "ce3e0b47f1762546d0229d1261b1953b7d046caf911ed0242112ab359e50a9ab",
+        "episode": 554,
+        "zip_path": "554/Engineering-Mysteries-554-YouTube.txt",
+        "url": "media/554/Engineering-Mysteries-554-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-47/releases/download/archive-v1/Engineering-Mysteries-554-How-Internet-Hubs-Exchange-Data.mp4",
+    "sha256": "cde943669fa10d6c77b8efa46f31f2741987f85de13b769d7e8e3ffce3b9b517",
+    "bytes": 12737428,
+    "thumbnail": "media/554/Engineering-Mysteries-554-Thumbnail.jpg"
   }
 ]

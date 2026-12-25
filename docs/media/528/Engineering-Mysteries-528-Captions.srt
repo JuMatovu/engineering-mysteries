@@ -1,0 +1,206 @@
+1
+00:00:00,040 --> 00:00:02,909
+Batteries typically supply
+direct current. Most
+electricity
+
+2
+00:00:02,909 --> 00:00:05,791
+travelling through
+conventional power
+networks is alternating
+
+3
+00:00:05,791 --> 00:00:07,190
+current. What is different?
+
+4
+00:00:07,332 --> 00:00:10,145
+Direct current flows
+consistently in one
+direction.
+
+5
+00:00:10,145 --> 00:00:13,923
+Its strength can vary, but its
+direction does not
+repeatedly reverse.
+
+6
+00:00:14,063 --> 00:00:17,330
+Alternating current
+repeatedly changes
+direction. A simple
+
+7
+00:00:17,330 --> 00:00:20,073
+drawing of a wave shows
+how it varies over time.
+
+8
+00:00:20,217 --> 00:00:22,636
+A complete repeated
+pattern is called a cycle.
+
+9
+00:00:22,636 --> 00:00:26,173
+The number of cycles per
+second is the frequency,
+measured in hertz.
+
+10
+00:00:26,310 --> 00:00:29,937
+Many conventional rotating
+generators produce
+alternating voltage
+
+11
+00:00:29,937 --> 00:00:32,893
+naturally, because the
+magnetic field changes
+relative
+
+12
+00:00:32,893 --> 00:00:34,490
+to the electrical windings.
+
+13
+00:00:34,637 --> 00:00:37,667
+Alternating current let early
+engineers change voltage
+
+14
+00:00:37,667 --> 00:00:39,866
+readily using transformers,
+helping make
+
+15
+00:00:39,866 --> 00:00:42,707
+long-distance electricity
+delivery more practical.
+
+16
+00:00:42,841 --> 00:00:45,871
+As networks grew,
+alternating current became
+established.
+
+17
+00:00:45,871 --> 00:00:48,414
+This historic museum
+generator shows how long
+the
+
+18
+00:00:48,414 --> 00:00:49,790
+principle has been used.
+
+19
+00:00:49,925 --> 00:00:53,374
+Direct current remains
+extremely important.
+Batteries supply
+
+20
+00:00:53,374 --> 00:00:57,773
+it, and many electronic
+devices use direct-current
+electrical systems inside.
+
+21
+00:00:57,921 --> 00:01:01,073
+Photovoltaic solar panels
+also produce direct current.
+
+22
+00:01:01,073 --> 00:01:04,090
+That is why new sources of
+power often need
+equipment
+
+23
+00:01:04,090 --> 00:01:05,640
+to convert between forms.
+
+24
+00:01:05,781 --> 00:01:08,618
+An inverter can turn
+direct-current electricity
+into
+
+25
+00:01:08,618 --> 00:01:10,490
+alternating-current
+electricity for
+
+26
+00:01:10,490 --> 00:01:12,778
+suitable applications,
+including connection
+
+27
+00:01:12,778 --> 00:01:14,440
+of solar systems to the grid.
+
+28
+00:01:14,578 --> 00:01:17,742
+Other electrical equipment
+converts alternating current
+into
+
+29
+00:01:17,742 --> 00:01:20,220
+direct current. Both forms
+are useful, depending
+
+30
+00:01:20,220 --> 00:01:22,140
+on the device and its
+requirements.
+
+31
+00:01:22,280 --> 00:01:25,025
+Modern engineering can
+also use high voltage direct
+
+32
+00:01:25,025 --> 00:01:28,099
+current for some
+transmission projects.
+Alternating current
+
+33
+00:01:28,099 --> 00:01:29,990
+is not the only possible
+solution.
+
+34
+00:01:30,132 --> 00:01:32,677
+The important idea is that
+electricity travels in
+
+35
+00:01:32,677 --> 00:01:35,339
+different forms, while
+converters connect sources
+and
+
+36
+00:01:35,339 --> 00:01:37,023
+equipment that use those
+forms.
+
+37
+00:01:37,156 --> 00:01:39,794
+The grid’s widespread use
+of alternating current
+
+38
+00:01:39,794 --> 00:01:42,509
+reflects its history and
+advantages. Direct current
+
+39
+00:01:42,509 --> 00:01:44,940
+complements it across
+many technologies.

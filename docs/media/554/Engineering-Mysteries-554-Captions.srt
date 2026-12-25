@@ -1,0 +1,196 @@
+1
+00:00:00,040 --> 00:00:02,814
+When you send a message
+to someone using a
+different
+
+2
+00:00:02,814 --> 00:00:06,373
+internet provider, your data
+may pass between
+independent networks.
+
+3
+00:00:06,512 --> 00:00:09,737
+No single internet company
+operates the entire
+internet.
+
+4
+00:00:09,737 --> 00:00:12,441
+Different networks need
+ways to exchange traffic
+
+5
+00:00:12,441 --> 00:00:14,757
+to reach people and
+services elsewhere.
+
+6
+00:00:14,889 --> 00:00:17,969
+An internet exchange point
+is a place where
+participants
+
+7
+00:00:17,969 --> 00:00:21,640
+can exchange traffic with
+each other. Think of a
+shared crossroads.
+
+8
+00:00:21,788 --> 00:00:24,842
+This is ordinary networking
+equipment, not a specific
+
+9
+00:00:24,842 --> 00:00:28,857
+exchange facility. Switches
+are one kind of device that
+forwards data.
+
+10
+00:00:28,992 --> 00:00:32,188
+The exchange provides a
+shared interconnection
+environment
+
+11
+00:00:32,188 --> 00:00:34,935
+in which multiple
+participants can exchange
+traffic
+
+12
+00:00:34,935 --> 00:00:36,773
+according to their
+arrangements.
+
+13
+00:00:36,918 --> 00:00:40,105
+For participants,
+exchanging suitable traffic
+directly can
+
+14
+00:00:40,105 --> 00:00:41,421
+reduce the need to carry
+
+15
+00:00:41,421 --> 00:00:44,423
+that traffic through
+additional intermediary
+networks.
+
+16
+00:00:44,557 --> 00:00:47,912
+Data still travels through
+physical infrastructure,
+including
+
+17
+00:00:47,912 --> 00:00:50,607
+electrical or optical
+connections. The exchange
+is
+
+18
+00:00:50,607 --> 00:00:53,090
+about how independent
+networks interconnect.
+
+19
+00:00:53,224 --> 00:00:56,139
+A more direct path can
+sometimes reduce the
+travel
+
+20
+00:00:56,139 --> 00:00:59,790
+time for data, improving the
+responsiveness of online
+services.
+
+21
+00:00:59,937 --> 00:01:02,929
+Keeping appropriate data
+exchanges local can also
+
+22
+00:01:02,929 --> 00:01:05,259
+reduce reliance on distant
+connections,
+
+23
+00:01:05,259 --> 00:01:08,157
+potentially making
+connectivity less expensive.
+
+24
+00:01:08,295 --> 00:01:11,580
+Exchange points are part of
+a larger internet ecosystem.
+
+25
+00:01:11,580 --> 00:01:15,440
+Networks also maintain
+other connections according
+to their needs.
+
+26
+00:01:15,588 --> 00:01:18,653
+While equipment moves the
+information, the usefulness
+
+27
+00:01:18,653 --> 00:01:22,240
+of exchanges also depends
+on cooperation between
+participants.
+
+28
+00:01:22,376 --> 00:01:25,199
+An exchange gives
+independent operators a
+common
+
+29
+00:01:25,199 --> 00:01:28,054
+opportunity to interconnect
+while allowing each to
+
+30
+00:01:28,054 --> 00:01:29,940
+continue serving its own
+users.
+
+31
+00:01:30,086 --> 00:01:32,804
+For people browsing,
+messaging or streaming,
+well
+
+32
+00:01:32,804 --> 00:01:35,547
+designed interconnection
+can contribute to a faster
+
+33
+00:01:35,547 --> 00:01:37,807
+and more affordable
+internet experience.
+
+34
+00:01:37,950 --> 00:01:40,625
+The amazing part is that
+thousands of separately
+
+35
+00:01:40,625 --> 00:01:42,479
+operated networks can
+cooperate to
+
+36
+00:01:42,479 --> 00:01:44,940
+create an internet that feels
+connected.

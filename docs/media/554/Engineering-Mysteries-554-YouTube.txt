@@ -1,0 +1,26 @@
+How Internet Hubs Exchange Data Between Networks
+
+How Internet Hubs Exchange Data Between Networks — discover the hidden engineering of everyday communications with credited real photographs and original conceptual diagrams.
+
+#EngineeringMysteries #InvisibleInfrastructure #Communications #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Typing on a laptop (Unsplash).jpg — Simon Hattinga Verschure — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_%28Unsplash%29.jpg
+Typing on a laptop (Unsplash).jpg
+
+EthernetSwitch.jpg — Raysonho @ Open Grid Scheduler / Grid Engine — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:EthernetSwitch.jpg
+EthernetSwitch.jpg
+
+EthernetCableGreen.jpg — Raysonho @ Open Grid Scheduler / Grid Engine — CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:EthernetCableGreen.jpg
+EthernetCableGreen.jpg
+
+FACT SOURCES
+Internet Society: https://www.internetsociety.org/issues/ixps/
+Internet Society: https://www.internetsociety.org/our-work/connectivity/peering/
+ICANN glossary of internet terms: https://www.icann.org/en/icann-acronyms-and-terms?nav-letter=i&page=3

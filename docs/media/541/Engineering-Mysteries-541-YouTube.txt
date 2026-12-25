@@ -1,0 +1,25 @@
+Why Electricity Is Often Generated in Three Phases
+
+Three equally offset alternating waves and the reason balanced three-phase systems can deliver steady combined power.
+
+#EngineeringMysteries #InvisibleInfrastructure #Engineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Three-phase alternating current generator, ASEA, 1890s, view 1, used in Hellsjo power station, TM2907 - Tekniska museet - Stockholm, Sweden - DSC01478.JPG — Daderot — CC0 https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Three-phase_alternating_current_generator%2C_ASEA%2C_1890s%2C_view_1%2C_used_in_Hellsjo_power_station%2C_TM2907_-_Tekniska_museet_-_Stockholm%2C_Sweden_-_DSC01478.JPG
+Historical three-phase generator museum exhibit
+
+Lauffen-Frankfurt 1891e.jpg — Unknown 1891 artist — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Lauffen-Frankfurt_1891e.jpg
+1891 engraving depicting three-phase dynamo exhibited that year
+
+Tesla's three-phase asynchronous motor.jpg — Ctac — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Tesla%27s_three-phase_asynchronous_motor.jpg
+Museum exhibit of a historical three-phase motor
+
+FACT SOURCES
+University of Louisville, ECE252 Lesson 13B — https://engineering.louisville.edu/raise/ECE252/L13B.htm
+Georgia State University, HyperPhysics, Three Phase Electric Power — https://hyperphysics.gsu.edu/hbase/electric/phase3.html

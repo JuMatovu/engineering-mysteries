@@ -1,0 +1,179 @@
+1
+00:00:00,040 --> 00:00:02,647
+Have you ever wondered
+how streetlights know when
+
+2
+00:00:02,647 --> 00:00:05,377
+daylight is disappearing,
+without someone going
+along
+
+3
+00:00:05,377 --> 00:00:06,990
+every road to switch them
+on?
+
+4
+00:00:07,134 --> 00:00:10,265
+The amount of natural light
+changes through the day,
+
+5
+00:00:10,265 --> 00:00:13,590
+with sunrise and sunset
+varying by season and
+location.
+
+6
+00:00:13,730 --> 00:00:16,287
+This is an actual light
+sensitive component.
+
+7
+00:00:16,287 --> 00:00:20,240
+It illustrates the principle of
+sensing changes in
+surrounding light.
+
+8
+00:00:20,382 --> 00:00:23,491
+A light sensor responds to
+illumination and converts
+
+9
+00:00:23,491 --> 00:00:27,823
+the change into an
+electrical signal which can
+inform a lighting control.
+
+10
+00:00:27,959 --> 00:00:31,186
+A lighting control can
+respond automatically to
+changes
+
+11
+00:00:31,186 --> 00:00:35,157
+in illumination, rather than
+needing someone to
+operate it manually.
+
+12
+00:00:35,303 --> 00:00:38,259
+Different streetlights use
+different light sources and
+
+13
+00:00:38,259 --> 00:00:41,187
+control technologies. These
+modern fixtures can provide
+
+14
+00:00:41,187 --> 00:00:43,007
+light for streets and
+footpaths.
+
+15
+00:00:43,154 --> 00:00:46,269
+As surrounding daylight
+fades, a daylight responsive
+
+16
+00:00:46,269 --> 00:00:50,373
+system can provide artificial
+lighting to serve nighttime
+visibility.
+
+17
+00:00:50,519 --> 00:00:53,500
+When daylight returns, the
+process can respond in
+
+18
+00:00:53,500 --> 00:00:56,110
+the opposite direction,
+reducing unnecessary
+
+19
+00:00:56,110 --> 00:00:58,940
+artificial illumination during
+daylight hours.
+
+20
+00:00:59,077 --> 00:01:02,051
+The timing of darkness is
+not identical every day.
+
+21
+00:01:02,051 --> 00:01:06,073
+Responding to available
+natural light can account for
+those changes.
+
+22
+00:01:06,207 --> 00:01:09,072
+Other lighting systems may
+use time schedules rather
+
+23
+00:01:09,072 --> 00:01:13,007
+than light measurements,
+or combine these different
+information sources.
+
+24
+00:01:13,148 --> 00:01:16,185
+Modern lighting controls
+can also vary illumination
+
+25
+00:01:16,185 --> 00:01:18,858
+when appropriate,
+balancing energy
+consumption
+
+26
+00:01:18,858 --> 00:01:20,890
+with the intended lighting
+needs.
+
+27
+00:01:21,032 --> 00:01:24,109
+When streetlights operate
+together they create useful
+
+28
+00:01:24,109 --> 00:01:27,161
+visibility across public
+spaces, although the
+specific
+
+29
+00:01:27,161 --> 00:01:29,373
+equipment varies from
+place to place.
+
+30
+00:01:29,511 --> 00:01:33,083
+Automatic daylight
+responsive lighting helps
+avoid consuming
+
+31
+00:01:33,083 --> 00:01:37,357
+electricity for artificial light
+when natural light is
+already adequate.
+
+32
+00:01:37,504 --> 00:01:40,588
+A simple measurement of
+light helps an ordinary
+piece
+
+33
+00:01:40,588 --> 00:01:44,940
+of infrastructure respond
+automatically to the
+changing world around it.

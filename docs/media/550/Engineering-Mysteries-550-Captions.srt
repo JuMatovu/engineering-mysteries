@@ -1,0 +1,172 @@
+1
+00:00:00,040 --> 00:00:03,087
+This power station was
+designed to make electricity
+
+2
+00:00:03,087 --> 00:00:05,598
+and useful heat. Rather
+than losing warmth,
+
+3
+00:00:05,598 --> 00:00:07,173
+engineers put it to work.
+
+4
+00:00:07,321 --> 00:00:10,077
+Buildings often need both
+electricity and heat.
+
+5
+00:00:10,077 --> 00:00:13,590
+Conventionally these are
+supplied separately,
+consuming energy
+
+6
+00:00:13,590 --> 00:00:15,090
+in two different places.
+
+7
+00:00:15,223 --> 00:00:18,890
+Many thermal electricity
+generators produce
+substantial heat
+
+8
+00:00:18,890 --> 00:00:22,523
+during energy conversion.
+Much of it may otherwise be
+lost.
+
+9
+00:00:22,657 --> 00:00:25,741
+Combined heat and power,
+also called cogeneration,
+
+10
+00:00:25,741 --> 00:00:28,980
+captures useful heat while
+generating electricity from
+
+11
+00:00:28,980 --> 00:00:30,490
+the same energy source.
+
+12
+00:00:30,633 --> 00:00:33,813
+This engine is part of a
+combined heat and power
+
+13
+00:00:33,813 --> 00:00:37,707
+installation using biogas.
+Engines are one technology
+used.
+
+14
+00:00:37,848 --> 00:00:41,054
+One output supplies
+electricity. A second
+provides
+
+15
+00:00:41,054 --> 00:00:45,207
+thermal energy, such as
+heated water or steam, for
+suitable uses.
+
+16
+00:00:45,339 --> 00:00:48,418
+Larger combined heat and
+power plants can contribute
+
+17
+00:00:48,418 --> 00:00:52,090
+to district energy systems,
+serving needs beyond one
+building.
+
+18
+00:00:52,222 --> 00:00:55,566
+District heating distributes
+heat to connected
+buildings,
+
+19
+00:00:55,566 --> 00:00:59,940
+rather than requiring each
+building to generate its own
+heat independently.
+
+20
+00:01:00,083 --> 00:01:02,993
+This equipment illustrates
+heat transfer to another
+
+21
+00:01:02,993 --> 00:01:06,740
+water circuit. The useful
+result is heat for a
+connected building.
+
+22
+00:01:06,879 --> 00:01:10,259
+Factories can require heat
+for processing materials.
+
+23
+00:01:10,259 --> 00:01:15,207
+Cogeneration can supply
+electricity alongside those
+industrial process needs.
+
+24
+00:01:15,354 --> 00:01:18,730
+When recovered heat is
+actually used, combined
+production
+
+25
+00:01:18,730 --> 00:01:22,873
+can require less fuel than
+generating electricity and
+heat separately.
+
+26
+00:01:23,005 --> 00:01:25,412
+Benefits depend on how
+much heat users need,
+
+27
+00:01:25,412 --> 00:01:28,673
+when they need it, and the
+characteristics of the
+equipment.
+
+28
+00:01:28,806 --> 00:01:32,115
+Cogeneration can use
+different engines, turbines
+and
+
+29
+00:01:32,115 --> 00:01:34,370
+fuels. Environmental
+performance and
+
+30
+00:01:34,370 --> 00:01:37,707
+appropriate applications
+vary between installations.
+
+31
+00:01:37,838 --> 00:01:40,878
+The clever principle is
+making two useful products
+
+32
+00:01:40,878 --> 00:01:44,940
+from a single energy
+source, reducing the heat
+otherwise wasted.

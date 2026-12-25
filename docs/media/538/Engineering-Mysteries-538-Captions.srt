@@ -1,0 +1,170 @@
+1
+00:00:00,040 --> 00:00:02,883
+This real facility stores
+energy in flywheels.
+
+2
+00:00:02,883 --> 00:00:05,823
+Instead of relying on
+chemical storage, flywheels
+
+3
+00:00:05,823 --> 00:00:07,973
+store energy as rotational
+motion.
+
+4
+00:00:08,121 --> 00:00:11,504
+A spinning object has
+kinetic energy. Its rotational
+
+5
+00:00:11,504 --> 00:00:15,407
+energy depends on mass
+distribution and how fast it
+rotates.
+
+6
+00:00:15,547 --> 00:00:18,771
+An electric motor
+accelerates the flywheel,
+converting
+
+7
+00:00:18,771 --> 00:00:21,907
+electrical energy into
+motion in the spinning
+rotor.
+
+8
+00:00:22,042 --> 00:00:25,253
+This published model
+illustrates how rotating
+machinery
+
+9
+00:00:25,253 --> 00:00:28,105
+works with electrical
+equipment to exchange
+energy
+
+10
+00:00:28,105 --> 00:00:29,657
+within a flywheel system.
+
+11
+00:00:29,799 --> 00:00:32,844
+As the rotor gains speed, it
+gains kinetic energy.
+
+12
+00:00:32,844 --> 00:00:36,140
+The stored energy is
+mechanical, rather than
+chemical.
+
+13
+00:00:36,283 --> 00:00:39,685
+Real systems lose energy
+through friction, air
+resistance
+
+14
+00:00:39,685 --> 00:00:43,273
+and electrical losses.
+Engineering helps limit
+these losses.
+
+15
+00:00:43,419 --> 00:00:46,811
+This published exploded
+model shows a flywheel
+concept
+
+16
+00:00:46,811 --> 00:00:51,373
+for solar storage. Actual
+designs differ by application
+and manufacturer.
+
+17
+00:00:51,508 --> 00:00:54,590
+When electricity is needed,
+the motor generator can
+
+18
+00:00:54,590 --> 00:00:58,957
+act as a generator, drawing
+energy from motion and
+supplying electricity.
+
+19
+00:00:59,103 --> 00:01:02,181
+As energy is extracted, the
+flywheel slows down.
+
+20
+00:01:02,181 --> 00:01:05,423
+Recovering electricity
+reduces its rotation, just as
+
+21
+00:01:05,423 --> 00:01:07,173
+charging had increased it.
+
+22
+00:01:07,316 --> 00:01:10,677
+This authentic flywheel
+storage plant illustrates
+that
+
+23
+00:01:10,677 --> 00:01:15,140
+rotating energy storage is
+not limited to laboratories
+or small devices.
+
+24
+00:01:15,272 --> 00:01:18,713
+Flywheels can be useful for
+short duration applications,
+
+25
+00:01:18,713 --> 00:01:22,873
+where rapid power changes
+help balance electrical
+supply and demand.
+
+26
+00:01:23,022 --> 00:01:26,024
+This actual flywheel comes
+from a vehicle energy
+
+27
+00:01:26,024 --> 00:01:30,607
+recovery system. Storing
+energy in rotation is used in
+other technologies.
+
+28
+00:01:30,739 --> 00:01:34,460
+Electrical energy increases
+rotation, rotational energy
+is
+
+29
+00:01:34,460 --> 00:01:38,207
+held, and a generator
+converts some back into
+electricity.
+
+30
+00:01:38,341 --> 00:01:41,506
+A flywheel shows that
+energy storage does not
+always
+
+31
+00:01:41,506 --> 00:01:44,940
+need chemistry. Sometimes
+it is simply stored motion.
