@@ -1,0 +1,201 @@
+1
+00:00:00,040 --> 00:00:02,617
+A normal vending machine
+gives you a product.
+
+2
+00:00:02,617 --> 00:00:05,330
+A reverse vending machine
+accepts used containers
+
+3
+00:00:05,330 --> 00:00:07,107
+and may help return a
+deposit.
+
+4
+00:00:07,255 --> 00:00:10,410
+In deposit return systems, a
+consumer pays a refundable
+
+5
+00:00:10,410 --> 00:00:13,210
+amount with an eligible
+beverage container and can
+
+6
+00:00:13,210 --> 00:00:14,523
+get that amount back.
+
+7
+00:00:14,660 --> 00:00:17,737
+This is an return machine
+used for beverage
+containers.
+
+8
+00:00:17,737 --> 00:00:20,990
+Different machines and
+programs accept types of
+packaging.
+
+9
+00:00:21,136 --> 00:00:23,955
+The machine recognizes
+information about a
+returned
+
+10
+00:00:23,955 --> 00:00:26,589
+container to determine
+whether it is suitable for
+
+11
+00:00:26,589 --> 00:00:28,223
+the specific deposit system.
+
+12
+00:00:28,358 --> 00:00:31,314
+The automated system
+maintains a count of
+accepted
+
+13
+00:00:31,314 --> 00:00:34,359
+containers, allowing it to
+determine the return value
+
+14
+00:00:34,359 --> 00:00:35,923
+according to the program.
+
+15
+00:00:36,067 --> 00:00:39,212
+This documentary clip
+shows the public facing
+equipment
+
+16
+00:00:39,212 --> 00:00:41,019
+in use. The system
+automatically
+
+17
+00:00:41,019 --> 00:00:43,357
+counts and collects
+accepted containers.
+
+18
+00:00:43,505 --> 00:00:46,581
+Some return programs
+collect plastic bottles, metal
+
+19
+00:00:46,581 --> 00:00:49,578
+cans and glass bottles. The
+accepted categories are
+
+20
+00:00:49,578 --> 00:00:51,057
+defined by each system.
+
+21
+00:00:51,202 --> 00:00:53,985
+Collected containers can be
+directed into suitable
+
+22
+00:00:53,985 --> 00:00:56,634
+material groups, helping
+prepare them for further
+
+23
+00:00:56,634 --> 00:00:58,907
+collection, recycling or
+other recovery.
+
+24
+00:00:59,049 --> 00:01:02,194
+In systems designed for
+refillable containers,
+suitable
+
+25
+00:01:02,194 --> 00:01:05,096
+bottles can be collected for
+reuse rather than being
+
+26
+00:01:05,096 --> 00:01:07,107
+processed as single use
+materials.
+
+27
+00:01:07,254 --> 00:01:10,316
+The recorded returns
+support the applicable
+deposit
+
+28
+00:01:10,316 --> 00:01:13,355
+refund. Systems differ in
+how the return information
+
+29
+00:01:13,355 --> 00:01:15,173
+is presented to the
+customer.
+
+30
+00:01:15,317 --> 00:01:18,665
+Return machines are one
+part of a process also
+involving
+
+31
+00:01:18,665 --> 00:01:22,840
+collection, transport and
+manufacturers recovering
+beverage packaging.
+
+32
+00:01:22,977 --> 00:01:26,206
+Collecting beverage
+containers separately can
+help provide
+
+33
+00:01:26,206 --> 00:01:29,034
+cleaner material streams,
+depending on the operation
+
+34
+00:01:29,034 --> 00:01:30,357
+of the return program.
+
+35
+00:01:30,504 --> 00:01:33,388
+These systems combine
+recognition and accounting
+with
+
+36
+00:01:33,388 --> 00:01:36,245
+the physical collection of
+packaging, helping organize
+
+37
+00:01:36,245 --> 00:01:38,373
+containers for their next
+destination.
+
+38
+00:01:38,512 --> 00:01:41,279
+A reverse vending machine
+links accepted container
+
+39
+00:01:41,279 --> 00:01:44,940
+counts to a refund, while
+collecting materials for
+further use.

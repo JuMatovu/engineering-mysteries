@@ -1289,5 +1289,38 @@
       604,
       605
     ]
+  },
+  {
+    "number": 50,
+    "repo": "engineering-mysteries-archive-50",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-50.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-50/releases/download/archive-v1/Engineering-Mysteries-Archive-50.zip",
+    "zip_sha256": "7167d65d15960c2c2497bcf8e96619216e9863717724f9219a635ed2eba2fe37",
+    "zip_bytes": 318516424,
+    "source_bytes": 318417988,
+    "release_bytes": 627358783,
+    "files": 114,
+    "episodes": [
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619,
+      620,
+      621,
+      622,
+      623,
+      624
+    ]
   }
 ]

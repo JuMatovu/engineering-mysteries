@@ -1,0 +1,162 @@
+1
+00:00:00,040 --> 00:00:03,415
+This published photograph
+shows an office test room
+
+2
+00:00:03,415 --> 00:00:08,007
+using a chilled beam. Some
+cooling systems use water
+near the ceiling.
+
+3
+00:00:08,155 --> 00:00:11,578
+People, sunlight and
+electronic equipment can
+warm
+
+4
+00:00:11,578 --> 00:00:14,069
+rooms. Cooling systems
+remove thermal
+
+5
+00:00:14,069 --> 00:00:17,257
+energy to maintain suitable
+indoor conditions.
+
+6
+00:00:17,391 --> 00:00:20,843
+Chilled beams use water to
+absorb and transport heat.
+
+7
+00:00:20,843 --> 00:00:23,823
+They exchange heat with air
+near the ceiling.
+
+8
+00:00:23,957 --> 00:00:27,275
+This real tube and fin heat
+exchanger illustrates
+
+9
+00:00:27,275 --> 00:00:31,257
+a heat transfer surface. It is
+not a chilled beam
+assembly.
+
+10
+00:00:31,402 --> 00:00:34,567
+Inside a chilled beam, heat
+moves from warmer room
+
+11
+00:00:34,567 --> 00:00:37,640
+air to the cooler heat
+exchanger carrying water.
+
+12
+00:00:37,774 --> 00:00:40,805
+A passive chilled beam uses
+natural convection.
+
+13
+00:00:40,805 --> 00:00:44,657
+Air cooled at the beam
+becomes denser and can
+move downward.
+
+14
+00:00:44,797 --> 00:00:48,119
+This is Cornell Tech’s
+Bloomberg Center. Active
+chilled
+
+15
+00:00:48,119 --> 00:00:51,007
+beams form part of its
+building cooling design.
+
+16
+00:00:51,140 --> 00:00:54,305
+An active chilled beam also
+uses supplied air to
+
+17
+00:00:54,305 --> 00:00:58,623
+draw room air through its
+heat exchanger, improving
+heat transfer.
+
+18
+00:00:58,766 --> 00:01:02,375
+This office ceiling shows
+conventional air
+distribution.
+
+19
+00:01:02,375 --> 00:01:05,823
+Chilled beams are not the
+same as every ceiling vent.
+
+20
+00:01:05,961 --> 00:01:09,210
+Chilled beam cooling
+removes heat. Buildings
+must
+
+21
+00:01:09,210 --> 00:01:13,307
+also provide appropriate
+fresh air and manage indoor
+moisture.
+
+22
+00:01:13,446 --> 00:01:16,934
+Cooling surfaces can collect
+condensation under some
+
+23
+00:01:16,934 --> 00:01:20,857
+conditions. Designers
+consider humidity and
+temperature when
+
+24
+00:01:20,857 --> 00:01:22,757
+selecting a cooling system.
+
+25
+00:01:22,899 --> 00:01:25,906
+Chilled water carries heat
+away from the space.
+
+26
+00:01:25,906 --> 00:01:29,607
+Other equipment removes
+that heat so cooling can
+continue.
+
+27
+00:01:29,746 --> 00:01:32,806
+This view shows the
+Bloomberg Center exterior.
+
+28
+00:01:32,806 --> 00:01:37,657
+Chilled beam technology
+forms part of its broader
+energy efficient design.
+
+29
+00:01:37,805 --> 00:01:41,115
+Chilled beams show that
+cooling need not depend
+only
+
+30
+00:01:41,115 --> 00:01:44,940
+on moving large amounts of
+conditioned air through
+rooms.

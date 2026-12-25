@@ -1,0 +1,27 @@
+A normal vending machine gives you a product. A reverse vending machine accepts used containers and may help return a deposit.
+
+In deposit return systems, a consumer pays a refundable amount with an eligible beverage container and can get that amount back.
+
+This is an return machine used for beverage containers. Different machines and programs accept types of packaging.
+
+The machine recognizes information about a returned container to determine whether it is suitable for the specific deposit system.
+
+The automated system maintains a count of accepted containers, allowing it to determine the return value according to the program.
+
+This documentary clip shows the public facing equipment in use. The system automatically counts and collects accepted containers.
+
+Some return programs collect plastic bottles, metal cans and glass bottles. The accepted categories are defined by each system.
+
+Collected containers can be directed into suitable material groups, helping prepare them for further collection, recycling or other recovery.
+
+In systems designed for refillable containers, suitable bottles can be collected for reuse rather than being processed as single use materials.
+
+The recorded returns support the applicable deposit refund. Systems differ in how the return information is presented to the customer.
+
+Return machines are one part of a process also involving collection, transport and manufacturers recovering beverage packaging.
+
+Collecting beverage containers separately can help provide cleaner material streams, depending on the operation of the return program.
+
+These systems combine recognition and accounting with the physical collection of packaging, helping organize containers for their next destination.
+
+A reverse vending machine links accepted container counts to a refund, while collecting materials for further use.

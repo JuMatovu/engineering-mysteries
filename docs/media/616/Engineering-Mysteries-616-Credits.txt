@@ -1,0 +1,35 @@
+ENGINEERING MYSTERIES EPISODE 616 — Why Tall Buildings Have Mechanical Floors
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Authentic photos and footage are separately documented examples; conceptual diagrams are not real facility layouts or operating guidance.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+City skyline from Tower Bridge, London.jpg — The wub — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:City_skyline_from_Tower_Bridge,_London.jpg
+City skyline from Tower Bridge, London
+
+Skyline of London in September 2024.jpg — Choinowski — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Skyline_of_London_in_September_2024.jpg
+Skyline with of the City London with skyscrapers around Leadenhall Street in September 2024.
+The visible towers are from left to right: 20 Fenchurch Street, 1 Leadenhall Street, 8 Bishopgate, 22 Bishopsgate (tallest), The Leadenhall Building, The Scalpel, 40 Leadenhall Street, The Gherkin (30 St Mar
+
+Air Handling Unit.jpg — NanoCOOL project — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Air_Handling_Unit.jpg
+Air Handling Unit
+
+Air handling unit.JPG — P199 — Public domain 
+https://commons.wikimedia.org/wiki/File:Air_handling_unit.JPG
+Air handling unit (AHU). Typical AHU components:
+Supply duct
+Fan compartment
+Flexible connection
+Heating and/or cooling coil
+Filter compartment
+Return and fresh air duct
+
+Air Cooled Liquid Chiller.jpg — Saud — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Air_Cooled_Liquid_Chiller.jpg
+A liquid (glycol based) liquid chiller with an air cooled condenser on the rooftop of a medium size commercial building.
+
+FACT SOURCES
+ASHRAE Handbook, Tall Buildings chapter: https://handbook.ashrae.org/Handbooks/A23/SI/A23_Ch04/a23_ch04_si.aspx
+CTBUH, Designing High Performance MEP Systems for Supertall Buildings: https://global.ctbuh.org/resources/papers/download/3577-designing-high-performance-mep-systems-for-supertall-buildings-a-review-of-challenges-and-opportunities.pdf

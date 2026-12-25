@@ -1,0 +1,153 @@
+1
+00:00:00,040 --> 00:00:03,146
+This device photographed
+by NIST can recover some
+
+2
+00:00:03,146 --> 00:00:07,307
+heat from air leaving a
+building, instead of
+throwing energy away.
+
+3
+00:00:07,441 --> 00:00:10,734
+Ventilation replaces some
+indoor air with outdoor
+
+4
+00:00:10,734 --> 00:00:15,007
+air. But the air leaving a
+warm building carries
+thermal energy.
+
+5
+00:00:15,150 --> 00:00:17,524
+If a building has heated
+indoor air,
+
+6
+00:00:17,524 --> 00:00:21,590
+replacing it with cold
+outdoor air can increase
+heating demand.
+
+7
+00:00:21,734 --> 00:00:25,460
+A heat recovery ventilator
+can transfer energy
+between
+
+8
+00:00:25,460 --> 00:00:29,473
+streams of air, without
+retaining the outgoing air
+itself.
+
+9
+00:00:29,612 --> 00:00:33,302
+This real plate heat
+exchanger illustrates heat
+transfer
+
+10
+00:00:33,302 --> 00:00:37,573
+equipment. The shape of
+actual air-to-air recovery
+cores differs.
+
+11
+00:00:37,721 --> 00:00:41,196
+A heat exchanger lets
+energy pass through a
+separating
+
+12
+00:00:41,196 --> 00:00:45,240
+surface. The air streams do
+not need to be intentionally
+mixed.
+
+13
+00:00:45,386 --> 00:00:48,663
+In cold weather, warmer
+exhaust air transfers some
+
+14
+00:00:48,663 --> 00:00:52,523
+heat to colder incoming air,
+helping reduce heating
+demand.
+
+15
+00:00:52,664 --> 00:00:56,458
+This genuine air handling
+system includes heat
+recovery
+
+16
+00:00:56,458 --> 00:01:01,340
+technology. Different
+designs use different
+methods to transfer energy.
+
+17
+00:01:01,474 --> 00:01:04,783
+When outdoor air is hotter
+than indoor exhaust air,
+
+18
+00:01:04,783 --> 00:01:07,740
+heat exchange can help cool
+the incoming air.
+
+19
+00:01:07,880 --> 00:01:11,289
+A recovery system typically
+uses fans to move air.
+
+20
+00:01:11,289 --> 00:01:15,307
+Heat recovery does not
+make ventilation free of
+energy use.
+
+21
+00:01:15,446 --> 00:01:18,672
+This labeled photograph
+shows general air handling
+
+22
+00:01:18,672 --> 00:01:22,907
+equipment. Heat recovery
+can be part of a broader
+building system.
+
+23
+00:01:23,046 --> 00:01:26,885
+A real exchanger does not
+recover every bit of energy.
+
+24
+00:01:26,885 --> 00:01:30,740
+Its effect depends on design
+and operating conditions.
+
+25
+00:01:30,885 --> 00:01:34,353
+The goal is ventilation while
+reducing some of the
+
+26
+00:01:34,353 --> 00:01:37,707
+energy needed to condition
+incoming outdoor air.
+
+27
+00:01:37,848 --> 00:01:41,289
+The surprising idea is
+replacing air while retaining
+
+28
+00:01:41,289 --> 00:01:44,940
+part of the thermal energy
+from the outgoing stream.
