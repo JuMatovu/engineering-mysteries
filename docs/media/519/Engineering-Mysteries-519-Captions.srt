@@ -1,0 +1,175 @@
+1
+00:00:00,040 --> 00:00:02,566
+These huge vessels are not
+water towers.
+
+2
+00:00:02,566 --> 00:00:04,416
+They can recover useful
+energy
+
+3
+00:00:04,416 --> 00:00:07,140
+from organic material in
+wastewater solids.
+
+4
+00:00:07,283 --> 00:00:10,574
+Wastewater treatment
+separates solids from liquid.
+Some
+
+5
+00:00:10,574 --> 00:00:14,640
+of those solids contain
+organic matter that
+microbes can break down.
+
+6
+00:00:14,773 --> 00:00:18,137
+An anaerobic digester is an
+engineered environment
+
+7
+00:00:18,137 --> 00:00:20,519
+where groups of
+microorganisms break
+
+8
+00:00:20,519 --> 00:00:22,940
+down organic matter
+without oxygen.
+
+9
+00:00:23,078 --> 00:00:26,362
+Different groups of
+organisms convert complex
+material
+
+10
+00:00:26,362 --> 00:00:29,790
+into simpler compounds,
+with gas produced along
+the way.
+
+11
+00:00:29,925 --> 00:00:33,351
+Biogas consists mainly of
+methane and carbon
+dioxide,
+
+12
+00:00:33,351 --> 00:00:36,790
+with smaller amounts of
+other gases and water
+vapour.
+
+13
+00:00:36,939 --> 00:00:40,102
+Engineered digestion
+systems can collect this
+gas,
+
+14
+00:00:40,102 --> 00:00:43,065
+rather than treating all
+incoming organic matter
+
+15
+00:00:43,065 --> 00:00:44,923
+as waste requiring disposal.
+
+16
+00:00:45,060 --> 00:00:48,596
+After appropriate
+processing, biogas can
+provide energy.
+
+17
+00:00:48,596 --> 00:00:52,523
+Some facilities use it to
+supply heat or generate
+electricity.
+
+18
+00:00:52,658 --> 00:00:55,974
+Digestion does not make
+everything disappear. A
+solid
+
+19
+00:00:55,974 --> 00:00:59,373
+and liquid residue remains,
+commonly called digestate.
+
+20
+00:00:59,511 --> 00:01:02,835
+Digestion can stabilise
+wastewater solids and
+reduce
+
+21
+00:01:02,835 --> 00:01:07,340
+unpleasant odours. These
+are benefits in addition to
+recovering energy.
+
+22
+00:01:07,483 --> 00:01:10,386
+Residue may need further
+treatment or management
+
+23
+00:01:10,386 --> 00:01:14,173
+before permitted use or
+disposal. It is not
+automatically safe.
+
+24
+00:01:14,316 --> 00:01:17,576
+Organic material for
+digestion can come from
+different
+
+25
+00:01:17,576 --> 00:01:22,190
+waste streams, including
+wastewater solids and other
+biodegradable materials.
+
+26
+00:01:22,329 --> 00:01:25,000
+Not every treatment plant
+uses this process.
+
+27
+00:01:25,000 --> 00:01:27,705
+Engineers consider
+resources, costs, treatment
+
+28
+00:01:27,705 --> 00:01:30,290
+requirements and possible
+energy benefits.
+
+29
+00:01:30,423 --> 00:01:33,508
+Treatment facilities can
+become places that recover
+
+30
+00:01:33,508 --> 00:01:37,823
+useful resources as well as
+reducing pollution entering
+the environment.
+
+31
+00:01:37,969 --> 00:01:40,619
+The achievement is not
+magic inside a tank.
+
+32
+00:01:40,619 --> 00:01:44,940
+It is using naturally
+occurring biology to recover
+value from waste.

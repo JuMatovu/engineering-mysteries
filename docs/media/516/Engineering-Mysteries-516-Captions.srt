@@ -1,0 +1,196 @@
+1
+00:00:00,040 --> 00:00:04,057
+The ground, temperature
+and forces around water
+pipelines can change.
+
+2
+00:00:04,203 --> 00:00:07,126
+Buried pipes are part of a
+larger engineered system.
+
+3
+00:00:07,126 --> 00:00:10,022
+The pipe material,
+surrounding ground and
+connections
+
+4
+00:00:10,022 --> 00:00:11,940
+all help determine its
+behaviour.
+
+5
+00:00:12,087 --> 00:00:14,676
+Ground can settle or shift
+slightly over time.
+
+6
+00:00:14,676 --> 00:00:17,666
+Engineers consider possible
+movements when choosing
+the
+
+7
+00:00:17,666 --> 00:00:19,740
+pipe and its supporting
+environment.
+
+8
+00:00:19,883 --> 00:00:22,819
+A rigid element resists
+changing shape, while some
+
+9
+00:00:22,819 --> 00:00:24,778
+flexible materials can
+accommodate
+
+10
+00:00:24,778 --> 00:00:27,057
+limited deformation without
+breaking .
+
+11
+00:00:27,204 --> 00:00:30,187
+High density polyethylene is
+a ductile, flexible
+
+12
+00:00:30,187 --> 00:00:33,269
+pipe material. Its flexibility
+can help accommodate
+
+13
+00:00:33,269 --> 00:00:35,390
+uneven terrain and some
+movement.
+
+14
+00:00:35,525 --> 00:00:38,604
+Ductile iron pipes are
+another widely used
+material.
+
+15
+00:00:38,604 --> 00:00:41,602
+Engineers can choose pipe
+connections appropriate to
+
+16
+00:00:41,602 --> 00:00:43,340
+the conditions of a project.
+
+17
+00:00:43,485 --> 00:00:46,194
+A pipeline made of separate
+sections needs joints
+
+18
+00:00:46,194 --> 00:00:48,823
+that create a continuous
+passage and preserve the
+
+19
+00:00:48,823 --> 00:00:51,023
+connection between
+neighbouring pieces.
+
+20
+00:00:51,168 --> 00:00:54,346
+Certain joint designs use
+resilient gaskets to
+maintain
+
+21
+00:00:54,346 --> 00:00:56,061
+a seal, allowing the
+connected
+
+22
+00:00:56,061 --> 00:00:59,090
+components to
+accommodate limited
+relative movement.
+
+23
+00:00:59,235 --> 00:01:02,520
+Selected connections permit
+small alignment changes,
+with
+
+24
+00:01:02,520 --> 00:01:06,440
+permitted movement
+depending on design and
+engineering requirements.
+
+25
+00:01:06,576 --> 00:01:09,735
+Specialised restrained joints
+can resist separation while
+
+26
+00:01:09,735 --> 00:01:12,973
+accommodating certain
+movements, with different
+types chosen
+
+27
+00:01:12,973 --> 00:01:15,040
+to meet specific service
+conditions.
+
+28
+00:01:15,179 --> 00:01:18,306
+This real example of an
+expansion joint and a
+supporting
+
+29
+00:01:18,306 --> 00:01:21,085
+roller illustrates the
+accommodation of
+movement in
+
+30
+00:01:21,085 --> 00:01:22,357
+an above ground pipe.
+
+31
+00:01:22,502 --> 00:01:25,476
+The behaviour of buried
+pipes depends partly on the
+
+32
+00:01:25,476 --> 00:01:29,473
+surrounding ground and
+how the entire installation
+responds to loads.
+
+33
+00:01:29,613 --> 00:01:32,623
+Engineers choose an
+appropriate material and
+connection
+
+34
+00:01:32,623 --> 00:01:34,350
+system for the expected
+service,
+
+35
+00:01:34,350 --> 00:01:37,073
+environment and applicable
+engineering standards.
+
+36
+00:01:37,209 --> 00:01:40,394
+A durable water network is
+not necessarily completely
+
+37
+00:01:40,394 --> 00:01:44,940
+rigid. Its components are
+designed to work together
+as conditions change.

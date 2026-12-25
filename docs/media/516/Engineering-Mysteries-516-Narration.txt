@@ -1,0 +1,27 @@
+The ground, temperature and forces around water pipelines can change.
+
+Buried pipes are part of a larger engineered system. The pipe material, surrounding ground and connections all help determine its behaviour.
+
+Ground can settle or shift slightly over time. Engineers consider possible movements when choosing the pipe and its supporting environment.
+
+A rigid element resists changing shape, while some flexible materials can accommodate limited deformation without breaking .
+
+High density polyethylene is a ductile, flexible pipe material. Its flexibility can help accommodate uneven terrain and some movement.
+
+Ductile iron pipes are another widely used material. Engineers can choose pipe connections appropriate to the conditions of a project.
+
+A pipeline made of separate sections needs joints that create a continuous passage and preserve the connection between neighbouring pieces.
+
+Certain joint designs use resilient gaskets to maintain a seal, allowing the connected components to accommodate limited relative movement.
+
+Selected connections permit small alignment changes, with permitted movement depending on design and engineering requirements.
+
+Specialised restrained joints can resist separation while accommodating certain movements, with different types chosen to meet specific service conditions.
+
+This real example of an expansion joint and a supporting roller illustrates the accommodation of movement in an above ground pipe.
+
+The behaviour of buried pipes depends partly on the surrounding ground and how the entire installation responds to loads.
+
+Engineers choose an appropriate material and connection system for the expected service, environment and applicable engineering standards.
+
+A durable water network is not necessarily completely rigid. Its components are designed to work together as conditions change.

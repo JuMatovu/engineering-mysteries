@@ -1,0 +1,22 @@
+How a Water Meter Counts Every Litre
+
+How a Water Meter Counts Every Litre — water-network engineering explained with authentic credited visuals and original conceptual diagrams.
+
+#EngineeringMysteries #InvisibleInfrastructure #WaterEngineering #Engineering #Shorts
+
+Source credit and reuse license: see accompanying Credits.txt.
+
+
+VISUAL MEDIA
+Wasseruhr hg.jpg — Hgrobe — CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Wasseruhr_hg.jpg
+Wasseruhr hg.jpg
+
+Wasserzähler (Schnitt).jpg — Journey234 (attributed by Commons) — Public domain https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:Wasserz%C3%A4hler_%28Schnitt%29.jpg
+Wasserzähler (Schnitt).jpg
+
+FACT SOURCES
+Pacific Northwest National Laboratory: https://www.pnnl.gov/projects/femp-metering-best-practices/water-metering
+Seventh City of Otsego Water Meter Basics: https://otsegomn.gov/DocumentCenter/View/234/Water-Meter-Basics-PDF
+EPA WaterSense metering guide: https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P1018ST5.txt

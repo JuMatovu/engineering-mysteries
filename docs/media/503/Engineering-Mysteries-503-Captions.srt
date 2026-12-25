@@ -1,0 +1,213 @@
+1
+00:00:00,120 --> 00:00:02,939
+Even after screening,
+wastewater can contain
+tiny stones
+
+2
+00:00:02,939 --> 00:00:05,758
+and sand. Why are plants
+designed to catch
+
+3
+00:00:05,758 --> 00:00:06,111
+them?
+
+4
+00:00:06,433 --> 00:00:09,682
+Sand and gravel are
+generally denser than
+water
+
+5
+00:00:09,682 --> 00:00:12,932
+and many organic solids.
+That difference makes
+physical
+
+6
+00:00:12,932 --> 00:00:13,744
+separation possible.
+
+7
+00:00:14,066 --> 00:00:17,814
+Mineral material includes
+sand and gravel,
+particularly where
+
+8
+00:00:17,814 --> 00:00:19,689
+stormwater also enters
+sewers.
+
+9
+00:00:20,010 --> 00:00:22,891
+A treatment plant may
+contain a dedicated
+chamber
+
+10
+00:00:22,891 --> 00:00:25,772
+to separate gritty
+particles from the rest of
+
+11
+00:00:25,772 --> 00:00:26,853
+the moving wastewater.
+
+12
+00:00:27,174 --> 00:00:30,114
+The basic idea is
+selective separation:
+dense grit
+
+13
+00:00:30,114 --> 00:00:33,054
+can settle out while
+much of the lighter
+
+14
+00:00:33,054 --> 00:00:34,524
+organic matter stays
+suspended.
+
+15
+00:00:34,846 --> 00:00:37,590
+A grain of sand
+experiences a downward
+pull
+
+16
+00:00:37,590 --> 00:00:40,334
+in water. Its journey
+depends on the forces
+
+17
+00:00:40,334 --> 00:00:41,706
+acting on that particle.
+
+18
+00:00:42,028 --> 00:00:45,192
+Some systems use
+horizontal flow, others
+aeration or
+
+19
+00:00:45,192 --> 00:00:48,356
+swirling flow. They
+perform the same
+general task.
+
+20
+00:00:48,678 --> 00:00:51,701
+Grit is abrasive. If
+carried onward, dense
+mineral
+
+21
+00:00:51,701 --> 00:00:54,724
+particles can wear
+pumps and other
+equipment or
+
+22
+00:00:54,724 --> 00:00:56,236
+accumulate in treatment
+tanks.
+
+23
+00:00:56,558 --> 00:00:59,435
+The separated material
+is collected from the
+chamber
+
+24
+00:00:59,435 --> 00:01:02,313
+and managed as a
+distinct stream rather
+than
+
+25
+00:01:02,313 --> 00:01:04,111
+left indefinitely in the
+process.
+
+26
+00:01:04,433 --> 00:01:08,042
+Mostly mineral grit
+differs from the
+organic-rich solids
+
+27
+00:01:08,042 --> 00:01:11,650
+removed in later stages.
+Their separation can
+simplify
+
+28
+00:01:11,650 --> 00:01:12,553
+downstream treatment.
+
+29
+00:01:12,874 --> 00:01:16,454
+A grit chamber removes
+only certain particles.
+Fine
+
+30
+00:01:16,454 --> 00:01:20,033
+suspended matter,
+dissolved substances
+and microorganisms may
+all
+
+31
+00:01:20,033 --> 00:01:21,375
+still be present.
+
+32
+00:01:21,697 --> 00:01:25,187
+Screening removes
+bigger objects, grit
+removal targets dense
+
+33
+00:01:25,187 --> 00:01:28,677
+particles, and the
+following stages address
+other forms
+
+34
+00:01:28,677 --> 00:01:29,549
+of contamination.
+
+35
+00:01:29,871 --> 00:01:32,831
+The clever part is making
+use of ordinary
+
+36
+00:01:32,831 --> 00:01:35,792
+physical differences
+between materials
+instead of trying to
+
+37
+00:01:35,792 --> 00:01:37,272
+remove everything at
+once.
+
+38
+00:01:37,593 --> 00:01:40,565
+With grit removed, the
+next tank can separate
+
+39
+00:01:40,565 --> 00:01:43,536
+much finer settleable
+solids. That is the job
+
+40
+00:01:43,536 --> 00:01:44,650
+of primary
+sedimentation.

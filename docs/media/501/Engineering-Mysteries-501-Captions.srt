@@ -1,0 +1,221 @@
+1
+00:00:00,120 --> 00:00:02,522
+Flush a toilet, and the
+water seems to
+
+2
+00:00:02,522 --> 00:00:04,925
+vanish. But in a sewered
+city, its journey
+
+3
+00:00:04,925 --> 00:00:05,826
+is only beginning.
+
+4
+00:00:06,146 --> 00:00:09,031
+The water carries waste
+and paper into the
+
+5
+00:00:09,031 --> 00:00:11,916
+building's drainage
+pipes, joining dirty water
+from sinks,
+
+6
+00:00:11,916 --> 00:00:13,359
+showers and washing
+machines.
+
+7
+00:00:13,679 --> 00:00:16,922
+Instead of disappearing
+into soil, wastewater
+from connected
+
+8
+00:00:16,922 --> 00:00:20,166
+buildings enters a
+network designed to
+collect and
+
+9
+00:00:20,166 --> 00:00:20,977
+transport sewage.
+
+10
+00:00:21,297 --> 00:00:24,130
+Gravity moves water
+towards lower ground in
+many
+
+11
+00:00:24,130 --> 00:00:26,962
+parts of the system,
+much like streams
+collecting
+
+12
+00:00:26,962 --> 00:00:28,025
+into a river.
+
+13
+00:00:28,345 --> 00:00:31,666
+Small contributions from
+individual buildings
+combine into much
+
+14
+00:00:31,666 --> 00:00:34,987
+larger flows, so the
+network connects an
+entire
+
+15
+00:00:34,987 --> 00:00:35,402
+neighbourhood.
+
+16
+00:00:35,722 --> 00:00:39,124
+Cities do not always have
+conveniently sloping
+ground.
+
+17
+00:00:39,124 --> 00:00:42,526
+Pumping stations can
+move wastewater
+onward where gravity
+
+18
+00:00:42,526 --> 00:00:43,377
+alone cannot.
+
+19
+00:00:43,697 --> 00:00:46,755
+The pipes carrying
+household sewage are
+not necessarily
+
+20
+00:00:46,755 --> 00:00:49,813
+the same ones carrying
+rainfall from streets and
+
+21
+00:00:49,813 --> 00:00:50,195
+rooftops.
+
+22
+00:00:50,515 --> 00:00:53,805
+Some older cities have
+combined sewers, which
+historically
+
+23
+00:00:53,805 --> 00:00:57,095
+collected both
+wastewater and
+stormwater. Other cities
+keep
+
+24
+00:00:57,095 --> 00:00:58,329
+the two separate.
+
+25
+00:00:58,649 --> 00:01:01,378
+The network of installed
+pipes makes this public
+
+26
+00:01:01,378 --> 00:01:04,108
+service possible. Much of
+the entire journey
+happens
+
+27
+00:01:04,108 --> 00:01:05,131
+out of sight.
+
+28
+00:01:05,451 --> 00:01:09,299
+Eventually the collected
+wastewater reaches a
+treatment plant,
+
+29
+00:01:09,299 --> 00:01:13,146
+where successive
+processes remove
+different types of
+unwanted
+
+30
+00:01:13,146 --> 00:01:13,627
+material.
+
+31
+00:01:13,947 --> 00:01:17,215
+Large floating objects
+and dense mineral
+particles are
+
+32
+00:01:17,215 --> 00:01:20,484
+often removed early,
+before the water moves
+through
+
+33
+00:01:20,484 --> 00:01:21,301
+additional treatment.
+
+34
+00:01:21,621 --> 00:01:25,269
+Further treatment may
+involve settling,
+biological processes and
+
+35
+00:01:25,269 --> 00:01:28,918
+disinfection, depending
+on the system and its
+water
+
+36
+00:01:28,918 --> 00:01:29,830
+quality requirements.
+
+37
+00:01:30,150 --> 00:01:33,465
+Homes outside sewer
+networks may instead
+use onsite
+
+38
+00:01:33,465 --> 00:01:36,780
+systems, such as septic
+tanks with appropriate
+downstream
+
+39
+00:01:36,780 --> 00:01:37,195
+treatment.
+
+40
+00:01:37,515 --> 00:01:40,369
+So the humble flush is
+really the beginning
+
+41
+00:01:40,369 --> 00:01:43,223
+of a substantial
+engineering journey.
+Next, see what
+
+42
+00:01:43,223 --> 00:01:44,650
+catches the largest
+debris.

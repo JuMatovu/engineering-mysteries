@@ -1,0 +1,183 @@
+1
+00:00:00,040 --> 00:00:03,064
+Your water bill begins with
+an ingenious device that
+
+2
+00:00:03,064 --> 00:00:05,390
+measures the volume
+passing through it.
+
+3
+00:00:05,530 --> 00:00:08,777
+This cutaway reveals the
+mechanical components
+hidden
+
+4
+00:00:08,777 --> 00:00:11,826
+inside one example, where
+water flow creates motion
+
+5
+00:00:11,826 --> 00:00:13,157
+that can be counted.
+
+6
+00:00:13,302 --> 00:00:16,642
+Volume is total water used,
+while flow rate describes
+
+7
+00:00:16,642 --> 00:00:20,673
+how quickly it passes. A
+meter can record the
+cumulative volume.
+
+8
+00:00:20,811 --> 00:00:23,935
+One type, the positive
+displacement meter, uses a
+
+9
+00:00:23,935 --> 00:00:26,979
+chamber of known volume
+that repeatedly fills and
+
+10
+00:00:26,979 --> 00:00:28,607
+empties as water passes.
+
+11
+00:00:28,745 --> 00:00:31,742
+The movement associated
+with each cycle represents
+
+12
+00:00:31,742 --> 00:00:35,957
+a known quantity of water.
+The register adds these
+increments together.
+
+13
+00:00:36,104 --> 00:00:39,133
+Other meters measure
+velocity instead. A rotating
+
+14
+00:00:39,133 --> 00:00:42,318
+turbine or similar moving
+component responds to
+water
+
+15
+00:00:42,318 --> 00:00:44,657
+flowing through the
+measuring region.
+
+16
+00:00:44,803 --> 00:00:47,967
+In a mechanical design,
+transmission components
+connect
+
+17
+00:00:47,967 --> 00:00:50,885
+the motion of the sensing
+element to a register that
+
+18
+00:00:50,885 --> 00:00:52,257
+keeps a running total.
+
+19
+00:00:52,396 --> 00:00:55,553
+The register converts the
+measurement into a display
+
+20
+00:00:55,553 --> 00:00:59,540
+of cumulative water use,
+often measured in litres or
+cubic metres.
+
+21
+00:00:59,688 --> 00:01:03,106
+Modern designs can use
+ultrasound. By examining
+sound
+
+22
+00:01:03,106 --> 00:01:06,382
+signals moving through
+water, they can estimate
+flow
+
+23
+00:01:06,382 --> 00:01:08,340
+without a rotating
+mechanism.
+
+24
+00:01:08,481 --> 00:01:11,934
+Electronic registers can
+convert measurements into
+readings
+
+25
+00:01:11,934 --> 00:01:14,856
+that are displayed digitally,
+stored or transmitted
+
+26
+00:01:14,856 --> 00:01:16,707
+for routine water use
+records.
+
+27
+00:01:16,843 --> 00:01:19,762
+Engineers choose different
+designs for different flow
+
+28
+00:01:19,762 --> 00:01:21,971
+conditions, balancing
+accuracy, practical
+
+29
+00:01:21,971 --> 00:01:24,440
+maintenance and the
+measurement application.
+
+30
+00:01:24,581 --> 00:01:28,145
+Whether using repeated
+measured quantities or a
+continuous
+
+31
+00:01:28,145 --> 00:01:31,907
+flow estimate, the meter
+ultimately adds water use
+over time.
+
+32
+00:01:32,050 --> 00:01:35,195
+Water utilities use these
+cumulative readings to
+
+33
+00:01:35,195 --> 00:01:39,307
+account for consumption
+and help understand how
+demand changes.
+
+34
+00:01:39,443 --> 00:01:42,421
+Behind a reading is the
+conversion of moving liquid
+
+35
+00:01:42,421 --> 00:01:44,940
+into a useful quantitative
+measurement.

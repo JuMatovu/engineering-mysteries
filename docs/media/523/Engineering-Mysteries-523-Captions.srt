@@ -1,0 +1,188 @@
+1
+00:00:00,040 --> 00:00:02,805
+These tanks use tiny
+bubbles to clarify water.
+
+2
+00:00:02,805 --> 00:00:06,507
+The surprising idea is
+making particles float
+instead of sink.
+
+3
+00:00:06,644 --> 00:00:09,802
+Heavy suspended particles
+may settle toward the
+bottom.
+
+4
+00:00:09,802 --> 00:00:13,690
+Some lighter material is
+less suited to removal by
+gravity settling.
+
+5
+00:00:13,832 --> 00:00:16,668
+Dissolved air flotation
+creates very fine bubbles
+
+6
+00:00:16,668 --> 00:00:20,673
+in water. These bubbles can
+attach to particles
+throughout the liquid.
+
+7
+00:00:20,820 --> 00:00:23,829
+Attaching bubbles changes
+how particle clusters
+behave.
+
+8
+00:00:23,829 --> 00:00:27,690
+Their combined buoyancy
+can carry them upward
+toward the water surface.
+
+9
+00:00:27,834 --> 00:00:30,764
+Rather than drifting
+downwards, particles are
+transported
+
+10
+00:00:30,764 --> 00:00:34,307
+upward by attached
+bubbles, separating them
+from the remaining water.
+
+11
+00:00:34,444 --> 00:00:37,197
+Many bubble and particle
+clusters collect near the
+
+12
+00:00:37,197 --> 00:00:39,347
+surface, forming a
+concentrated floating
+
+13
+00:00:39,347 --> 00:00:41,340
+layer which can contain
+impurities.
+
+14
+00:00:41,473 --> 00:00:44,434
+This real flotation tank
+illustrates an industrial
+
+15
+00:00:44,434 --> 00:00:47,767
+application of the
+technology: removing
+suitable suspended
+
+16
+00:00:47,767 --> 00:00:50,123
+material from
+manufacturing wastewater.
+
+17
+00:00:50,266 --> 00:00:53,407
+The concentrated material
+is separated at the surface.
+
+18
+00:00:53,407 --> 00:00:57,123
+Clarified water can progress
+through other stages of
+processing.
+
+19
+00:00:57,264 --> 00:01:00,219
+Water containing algae can
+be difficult to clarify
+
+20
+00:01:00,219 --> 00:01:03,150
+by sedimentation alone.
+Flotation can help separate
+
+21
+00:01:03,150 --> 00:01:04,990
+certain low density
+particles.
+
+22
+00:01:05,137 --> 00:01:08,071
+This example combines
+flotation and filtration of
+
+23
+00:01:08,071 --> 00:01:10,868
+treated sewage water. The
+wider treatment system
+
+24
+00:01:10,868 --> 00:01:12,790
+determines final water
+quality.
+
+25
+00:01:12,934 --> 00:01:16,240
+Removing floating particles
+does not necessarily
+eliminate
+
+26
+00:01:16,240 --> 00:01:19,684
+dissolved contaminants or
+pathogens. Further
+treatment depends
+
+27
+00:01:19,684 --> 00:01:20,940
+on the intended use.
+
+28
+00:01:21,071 --> 00:01:24,237
+Settling transfers suitable
+material toward the bottom.
+
+29
+00:01:24,237 --> 00:01:27,268
+Flotation transports certain
+material upward. Both are
+
+30
+00:01:27,268 --> 00:01:29,457
+ways to separate solids
+from liquids.
+
+31
+00:01:29,601 --> 00:01:32,638
+Engineers select separation
+technologies to suit the
+
+32
+00:01:32,638 --> 00:01:35,650
+material. Flotation is useful
+when suitable particles
+
+33
+00:01:35,650 --> 00:01:37,040
+do not readily settle.
+
+34
+00:01:37,173 --> 00:01:40,147
+The essential principle is
+remarkable: bubbles attach
+
+35
+00:01:40,147 --> 00:01:43,149
+to particles and carry them
+upward, allowing impurities
+
+36
+00:01:43,149 --> 00:01:44,940
+to be separated from water.

@@ -34100,5 +34100,1855 @@
     "sha256": "110812f255160c408572228cc4dac93537d0039aa696d1f13b53b26ba3ec3e99",
     "bytes": 47342648,
     "thumbnail": "media/500/Engineering-Mysteries-500-Thumbnail.jpg"
+  },
+  {
+    "number": 501,
+    "title": "Where Does the Water Go After You Flush?",
+    "description": "Flush a toilet, and the water seems to vanish. But in a sewered city, its journey is only beginning. So the humble flush is really the beginning of a substantial engineering journey. Next, see what catches the largest debris.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11014824,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-501-Captions.srt",
+        "role": "captions",
+        "size": 3165,
+        "sha256": "b4a5ec73ef4754c2ba0b80f3a11f7b8335d25c8af06326cb6bbc54aa8733bc00",
+        "episode": 501,
+        "zip_path": "501/Engineering-Mysteries-501-Captions.srt",
+        "url": "media/501/Engineering-Mysteries-501-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-501-Credits.txt",
+        "role": "credits",
+        "size": 1265,
+        "sha256": "6d40085bc335e19569ebcc0c1bd89c07730e48180380ca8a6fb05417f5277e94",
+        "episode": 501,
+        "zip_path": "501/Engineering-Mysteries-501-Credits.txt",
+        "url": "media/501/Engineering-Mysteries-501-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-501-Narration.txt",
+        "role": "narration",
+        "size": 1759,
+        "sha256": "74835262fd7aa3189033b0f31a1e017f537c554d3850787b8c6b062fd7dc2040",
+        "episode": 501,
+        "zip_path": "501/Engineering-Mysteries-501-Narration.txt",
+        "url": "media/501/Engineering-Mysteries-501-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-501-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 209078,
+        "sha256": "cb44d4caf6d74b731d88beddff30d05d3e6f6f36c5a9e381aaa60ff3bcd50186",
+        "episode": 501,
+        "zip_path": "501/Engineering-Mysteries-501-Thumbnail.jpg",
+        "url": "media/501/Engineering-Mysteries-501-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-501-Where-Water-Goes-After-You-Flush.mp4",
+        "role": "video",
+        "size": 10797968,
+        "sha256": "139ad363c6456580036a6de6be4086d25313f8b98375e50757268e7fc083ef86",
+        "episode": 501,
+        "zip_path": "501/Engineering-Mysteries-501-Where-Water-Goes-After-You-Flush.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-501-Where-Water-Goes-After-You-Flush.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-501-YouTube.txt",
+        "role": "youtube",
+        "size": 1589,
+        "sha256": "0ae50abb62ed3a19bba0c8aa885ff48cb4eff85bd13f21283ca7238e1fff1b53",
+        "episode": 501,
+        "zip_path": "501/Engineering-Mysteries-501-YouTube.txt",
+        "url": "media/501/Engineering-Mysteries-501-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-501-Where-Water-Goes-After-You-Flush.mp4",
+    "sha256": "139ad363c6456580036a6de6be4086d25313f8b98375e50757268e7fc083ef86",
+    "bytes": 10797968,
+    "thumbnail": "media/501/Engineering-Mysteries-501-Thumbnail.jpg"
+  },
+  {
+    "number": 502,
+    "title": "Why Wastewater Plants Catch Rags Before Cleaning Water",
+    "description": "Before wastewater can be cleaned, something surprising must happen. Treatment plants often catch rubbish that should never have entered sewage. The screen catches big objects, but sand can slip between its bars. Next, discover how engineers separate that tiny grit.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12128901,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-502-Captions.srt",
+        "role": "captions",
+        "size": 3034,
+        "sha256": "019f77e5c2ba60f0f70cf0de49807923923f0182d4b627c014fa062870c8983c",
+        "episode": 502,
+        "zip_path": "502/Engineering-Mysteries-502-Captions.srt",
+        "url": "media/502/Engineering-Mysteries-502-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-502-Credits.txt",
+        "role": "credits",
+        "size": 1528,
+        "sha256": "6efe5e1d2454e9447d5d2eef78dac74c081fd7d60df6b4ecdebde104794ebd53",
+        "episode": 502,
+        "zip_path": "502/Engineering-Mysteries-502-Credits.txt",
+        "url": "media/502/Engineering-Mysteries-502-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-502-Narration.txt",
+        "role": "narration",
+        "size": 1730,
+        "sha256": "f39f992450bd30636d7470579d90e28a1cdc8fdf645951c09c5e2a4efc904bd4",
+        "episode": 502,
+        "zip_path": "502/Engineering-Mysteries-502-Narration.txt",
+        "url": "media/502/Engineering-Mysteries-502-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-502-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 390837,
+        "sha256": "a110445b6308d349d3d491590e3020aed2f2435cc235bb3a77896219755d3c19",
+        "episode": 502,
+        "zip_path": "502/Engineering-Mysteries-502-Thumbnail.jpg",
+        "url": "media/502/Engineering-Mysteries-502-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-502-Wastewater-Plants-Catch-Rags.mp4",
+        "role": "video",
+        "size": 11729866,
+        "sha256": "32d7388d18061896f10ca06189cfd663454e86cbd2dffd7fef1fd92a3f2dae25",
+        "episode": 502,
+        "zip_path": "502/Engineering-Mysteries-502-Wastewater-Plants-Catch-Rags.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-502-Wastewater-Plants-Catch-Rags.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-502-YouTube.txt",
+        "role": "youtube",
+        "size": 1906,
+        "sha256": "a5ae2fbb442465aeef3936a635018a95cad62caa696d3cb323b947d675e7317f",
+        "episode": 502,
+        "zip_path": "502/Engineering-Mysteries-502-YouTube.txt",
+        "url": "media/502/Engineering-Mysteries-502-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-502-Wastewater-Plants-Catch-Rags.mp4",
+    "sha256": "32d7388d18061896f10ca06189cfd663454e86cbd2dffd7fef1fd92a3f2dae25",
+    "bytes": 11729866,
+    "thumbnail": "media/502/Engineering-Mysteries-502-Thumbnail.jpg"
+  },
+  {
+    "number": 503,
+    "title": "How Wastewater Plants Catch Tiny Sand Grains",
+    "description": "Even after screening, wastewater can contain tiny stones and sand. Why are plants designed to catch them? With grit removed, the next tank can separate much finer settleable solids. That is the job of primary sedimentation.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10517906,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-503-Captions.srt",
+        "role": "captions",
+        "size": 3048,
+        "sha256": "d63cc3edb9bd40b710bee338d3de89703814b039cb7a6a64ee115c70e5317757",
+        "episode": 503,
+        "zip_path": "503/Engineering-Mysteries-503-Captions.srt",
+        "url": "media/503/Engineering-Mysteries-503-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-503-Credits.txt",
+        "role": "credits",
+        "size": 1322,
+        "sha256": "0a669b3630f31bfecd8f7eb730259bb3b44cce396de63be4ec56acc1bb3531fd",
+        "episode": 503,
+        "zip_path": "503/Engineering-Mysteries-503-Credits.txt",
+        "url": "media/503/Engineering-Mysteries-503-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-503-How-Wastewater-Plants-Catch-Sand.mp4",
+        "role": "video",
+        "size": 10156257,
+        "sha256": "01448c7023850bd88953dc3901fd9589d4ad7d219a37db6d89977761f101af13",
+        "episode": 503,
+        "zip_path": "503/Engineering-Mysteries-503-How-Wastewater-Plants-Catch-Sand.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-503-How-Wastewater-Plants-Catch-Sand.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-503-Narration.txt",
+        "role": "narration",
+        "size": 1710,
+        "sha256": "1286d73d0561ccf0170563a5be45818cdcab244f08caf86ae0c8540fe770447e",
+        "episode": 503,
+        "zip_path": "503/Engineering-Mysteries-503-Narration.txt",
+        "url": "media/503/Engineering-Mysteries-503-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-503-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 353921,
+        "sha256": "0b7927e7848d311435e1584d5440f51e84f0f38576c6934e38ff179867911018",
+        "episode": 503,
+        "zip_path": "503/Engineering-Mysteries-503-Thumbnail.jpg",
+        "url": "media/503/Engineering-Mysteries-503-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-503-YouTube.txt",
+        "role": "youtube",
+        "size": 1648,
+        "sha256": "adb67a97811dbb24532c64232070780e485967d29ecba93927b9132c4340ab61",
+        "episode": 503,
+        "zip_path": "503/Engineering-Mysteries-503-YouTube.txt",
+        "url": "media/503/Engineering-Mysteries-503-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-503-How-Wastewater-Plants-Catch-Sand.mp4",
+    "sha256": "01448c7023850bd88953dc3901fd9589d4ad7d219a37db6d89977761f101af13",
+    "bytes": 10156257,
+    "thumbnail": "media/503/Engineering-Mysteries-503-Thumbnail.jpg"
+  },
+  {
+    "number": 504,
+    "title": "Why Wastewater Clarifiers Are Giant Settling Tanks",
+    "description": "Imagine separating a mixture into floating material, settled solids and water. Primary clarifiers do exactly that. A wastewater treatment plant is a chain of different tasks. No single settling tank can do all the work alone.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12306718,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-504-Captions.srt",
+        "role": "captions",
+        "size": 3129,
+        "sha256": "634a4d71a73aed01a7bd0333cbc43d8da4ef66ec6d0662eaaf136ff278d2a3d1",
+        "episode": 504,
+        "zip_path": "504/Engineering-Mysteries-504-Captions.srt",
+        "url": "media/504/Engineering-Mysteries-504-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-504-Credits.txt",
+        "role": "credits",
+        "size": 1160,
+        "sha256": "319dea7c47f226d3c90a2a9608336df740c99ee250e727524d2826947d197ade",
+        "episode": 504,
+        "zip_path": "504/Engineering-Mysteries-504-Credits.txt",
+        "url": "media/504/Engineering-Mysteries-504-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-504-Narration.txt",
+        "role": "narration",
+        "size": 1757,
+        "sha256": "7abd35b14da38afbceb50c1350f654465d34ed39ee752fb3b5050e4576ae8a65",
+        "episode": 504,
+        "zip_path": "504/Engineering-Mysteries-504-Narration.txt",
+        "url": "media/504/Engineering-Mysteries-504-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-504-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 410844,
+        "sha256": "fc281c6677f28c239f8ec9923f1edbd6634de0dfeedd9d866e1b2a9f1ee4315e",
+        "episode": 504,
+        "zip_path": "504/Engineering-Mysteries-504-Thumbnail.jpg",
+        "url": "media/504/Engineering-Mysteries-504-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-504-Why-Wastewater-Clarifiers-Settle-Solids.mp4",
+        "role": "video",
+        "size": 11888334,
+        "sha256": "f11e7d83ffb984a05bab8c3d0febe6d23f40eb2efdb3f39b58b1e5d98a48fafa",
+        "episode": 504,
+        "zip_path": "504/Engineering-Mysteries-504-Why-Wastewater-Clarifiers-Settle-Solids.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-504-Why-Wastewater-Clarifiers-Settle-Solids.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-504-YouTube.txt",
+        "role": "youtube",
+        "size": 1494,
+        "sha256": "5fa51e9a93962ee7eb39ad553501abe7f866a02881b3c6817713302af78bedcc",
+        "episode": 504,
+        "zip_path": "504/Engineering-Mysteries-504-YouTube.txt",
+        "url": "media/504/Engineering-Mysteries-504-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-504-Why-Wastewater-Clarifiers-Settle-Solids.mp4",
+    "sha256": "f11e7d83ffb984a05bab8c3d0febe6d23f40eb2efdb3f39b58b1e5d98a48fafa",
+    "bytes": 11888334,
+    "thumbnail": "media/504/Engineering-Mysteries-504-Thumbnail.jpg"
+  },
+  {
+    "number": 505,
+    "title": "Why Invisible Dirt Clumps Together Before Water Is Filtered",
+    "description": "Why Invisible Dirt Clumps Together Before Water Is Filtered | Drinking-water science, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16022374,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-505-Captions.srt",
+        "role": "captions",
+        "size": 2896,
+        "sha256": "95cf1cced87c8cc03daff6d903b9713333e68b64aea5024d0bcd02a3e3dba1ac",
+        "episode": 505,
+        "zip_path": "505/Engineering-Mysteries-505-Captions.srt",
+        "url": "media/505/Engineering-Mysteries-505-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-505-Credits.txt",
+        "role": "credits",
+        "size": 2692,
+        "sha256": "da9a799ca94bad745e1969edf049b5fc828f6f88d699b93b9aabaca7463e9512",
+        "episode": 505,
+        "zip_path": "505/Engineering-Mysteries-505-Credits.txt",
+        "url": "media/505/Engineering-Mysteries-505-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-505-How-Coagulation-Makes-Tiny-Water-Particles-Clump.mp4",
+        "role": "video",
+        "size": 15565376,
+        "sha256": "e190ccd9dd62987b2bd83b2fa3b8d0607b94d84baa3ceff0ab236c07f29d8764",
+        "episode": 505,
+        "zip_path": "505/Engineering-Mysteries-505-How-Coagulation-Makes-Tiny-Water-Particles-Clump.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-505-How-Coagulation-Makes-Tiny-Water-Particles-Clump.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-505-Narration.txt",
+        "role": "narration",
+        "size": 1763,
+        "sha256": "f750c744c40859cd69359b91c0e9c78a7186dc5e86a011787c8eb0c57f5b7bc0",
+        "episode": 505,
+        "zip_path": "505/Engineering-Mysteries-505-Narration.txt",
+        "url": "media/505/Engineering-Mysteries-505-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-505-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 447151,
+        "sha256": "16b95eb9f26f91f19611072627d6815a5f7748e2d4b42ad686b3fbf72b4e13bc",
+        "episode": 505,
+        "zip_path": "505/Engineering-Mysteries-505-Thumbnail.jpg",
+        "url": "media/505/Engineering-Mysteries-505-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-505-YouTube.txt",
+        "role": "youtube",
+        "size": 2496,
+        "sha256": "7e1113e7643fea7bf7236ec9ecccd6c077582b46a9ee98ed2b69eeab645e665f",
+        "episode": 505,
+        "zip_path": "505/Engineering-Mysteries-505-YouTube.txt",
+        "url": "media/505/Engineering-Mysteries-505-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-505-How-Coagulation-Makes-Tiny-Water-Particles-Clump.mp4",
+    "sha256": "e190ccd9dd62987b2bd83b2fa3b8d0607b94d84baa3ceff0ab236c07f29d8764",
+    "bytes": 15565376,
+    "thumbnail": "media/505/Engineering-Mysteries-505-Thumbnail.jpg"
+  },
+  {
+    "number": 506,
+    "title": "How Invisible Light Helps Disinfect Drinking Water",
+    "description": "How Invisible Light Helps Disinfect Drinking Water | Drinking-water science, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17877881,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-506-Captions.srt",
+        "role": "captions",
+        "size": 3167,
+        "sha256": "513de6dad666e5eec492aa484334a5963e7674925cfbd31a2e25f2311865c457",
+        "episode": 506,
+        "zip_path": "506/Engineering-Mysteries-506-Captions.srt",
+        "url": "media/506/Engineering-Mysteries-506-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-506-Credits.txt",
+        "role": "credits",
+        "size": 1782,
+        "sha256": "c9aa409868056a445241098904554934dc20520f1433deb069f60281696578b7",
+        "episode": 506,
+        "zip_path": "506/Engineering-Mysteries-506-Credits.txt",
+        "url": "media/506/Engineering-Mysteries-506-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-506-How-Ultraviolet-Light-Disinfects-Water.mp4",
+        "role": "video",
+        "size": 17558264,
+        "sha256": "ca63e88cd3e12d5792e935785f162b4f435a417acc52c6f9040e6ccd98cb05f0",
+        "episode": 506,
+        "zip_path": "506/Engineering-Mysteries-506-How-Ultraviolet-Light-Disinfects-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-506-How-Ultraviolet-Light-Disinfects-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-506-Narration.txt",
+        "role": "narration",
+        "size": 1898,
+        "sha256": "b19a096b5faec177ceea9d5c65e5726e49b5f9e1c3708e038e598c68553ca3db",
+        "episode": 506,
+        "zip_path": "506/Engineering-Mysteries-506-Narration.txt",
+        "url": "media/506/Engineering-Mysteries-506-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-506-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 311193,
+        "sha256": "c0f3cf6f86a129ba0de14eb57c582c8d67bc156b653ce9001e9a9eb1e6bbbc3c",
+        "episode": 506,
+        "zip_path": "506/Engineering-Mysteries-506-Thumbnail.jpg",
+        "url": "media/506/Engineering-Mysteries-506-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-506-YouTube.txt",
+        "role": "youtube",
+        "size": 1577,
+        "sha256": "c639d4d4dfccce3b1dfb6242e4120182ab537ac6f3d98fc6e8a97d3ef46c4987",
+        "episode": 506,
+        "zip_path": "506/Engineering-Mysteries-506-YouTube.txt",
+        "url": "media/506/Engineering-Mysteries-506-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-506-How-Ultraviolet-Light-Disinfects-Water.mp4",
+    "sha256": "ca63e88cd3e12d5792e935785f162b4f435a417acc52c6f9040e6ccd98cb05f0",
+    "bytes": 17558264,
+    "thumbnail": "media/506/Engineering-Mysteries-506-Thumbnail.jpg"
+  },
+  {
+    "number": 507,
+    "title": "Why Black Carbon Can Remove Dissolved Compounds From Water",
+    "description": "Why Black Carbon Can Remove Dissolved Compounds From Water | Drinking-water science, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17907607,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-507-Captions.srt",
+        "role": "captions",
+        "size": 2867,
+        "sha256": "482f19cf209b574c65496dbacd1cb591f0ee091c31b91dd4750a232b2cbcc96b",
+        "episode": 507,
+        "zip_path": "507/Engineering-Mysteries-507-Captions.srt",
+        "url": "media/507/Engineering-Mysteries-507-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-507-Credits.txt",
+        "role": "credits",
+        "size": 2136,
+        "sha256": "dcf59d33756ab56d56c9b9565a82ab6fb6d526bb0930118502d8dcce283bbbbf",
+        "episode": 507,
+        "zip_path": "507/Engineering-Mysteries-507-Credits.txt",
+        "url": "media/507/Engineering-Mysteries-507-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-507-How-Activated-Carbon-Adsorbs-Water-Compounds.mp4",
+        "role": "video",
+        "size": 17464605,
+        "sha256": "fe7e8948e49649a578e29a34f381bbfb5a69a9ace09c8b1d9bb832e70f7e0bf5",
+        "episode": 507,
+        "zip_path": "507/Engineering-Mysteries-507-How-Activated-Carbon-Adsorbs-Water-Compounds.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-507-How-Activated-Carbon-Adsorbs-Water-Compounds.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-507-Narration.txt",
+        "role": "narration",
+        "size": 1734,
+        "sha256": "9bff750352bcefa20767960d7ae54cad7f4b6f956e56b0456834a626c430ba4f",
+        "episode": 507,
+        "zip_path": "507/Engineering-Mysteries-507-Narration.txt",
+        "url": "media/507/Engineering-Mysteries-507-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-507-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 434326,
+        "sha256": "8479c70fc4b341655ae1d30615fa90d0b6c3a3dbd26ba1fb95f4987ed67ea333",
+        "episode": 507,
+        "zip_path": "507/Engineering-Mysteries-507-Thumbnail.jpg",
+        "url": "media/507/Engineering-Mysteries-507-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-507-YouTube.txt",
+        "role": "youtube",
+        "size": 1939,
+        "sha256": "0aaedbf137d9dc1d69956ecd072ddc512fba6ee423b3fa4738cfbac23abfdeef",
+        "episode": 507,
+        "zip_path": "507/Engineering-Mysteries-507-YouTube.txt",
+        "url": "media/507/Engineering-Mysteries-507-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-507-How-Activated-Carbon-Adsorbs-Water-Compounds.mp4",
+    "sha256": "fe7e8948e49649a578e29a34f381bbfb5a69a9ace09c8b1d9bb832e70f7e0bf5",
+    "bytes": 17464605,
+    "thumbnail": "media/507/Engineering-Mysteries-507-Thumbnail.jpg"
+  },
+  {
+    "number": 508,
+    "title": "How Trees Upstream Help Protect Your City’s Drinking Water",
+    "description": "How Trees Upstream Help Protect Your City’s Drinking Water | Drinking-water science, authentic credited images and original educational schematics.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 38686014,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-508-Captions.srt",
+        "role": "captions",
+        "size": 2880,
+        "sha256": "3b2655a08f478b121608f9897311a6c685169d047206ec09395e7cbf7f71dad2",
+        "episode": 508,
+        "zip_path": "508/Engineering-Mysteries-508-Captions.srt",
+        "url": "media/508/Engineering-Mysteries-508-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-508-Credits.txt",
+        "role": "credits",
+        "size": 3064,
+        "sha256": "c9bd99825f57bc0e5c29f7f5cd3b7741abaf7b3f93f839b91dcf56fa024bc67c",
+        "episode": 508,
+        "zip_path": "508/Engineering-Mysteries-508-Credits.txt",
+        "url": "media/508/Engineering-Mysteries-508-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-508-How-Riparian-Buffers-Protect-Source-Water.mp4",
+        "role": "video",
+        "size": 37946814,
+        "sha256": "bb21005c37f38470db769b2bcbb1c30a470f4b8b60119da8d72bdae5fed3447e",
+        "episode": 508,
+        "zip_path": "508/Engineering-Mysteries-508-How-Riparian-Buffers-Protect-Source-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-508-How-Riparian-Buffers-Protect-Source-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-508-Narration.txt",
+        "role": "narration",
+        "size": 1713,
+        "sha256": "407cf0a68bb216b82be64b9538bdb3c1b401a905bb2bece4ccff8d1d592ed0b5",
+        "episode": 508,
+        "zip_path": "508/Engineering-Mysteries-508-Narration.txt",
+        "url": "media/508/Engineering-Mysteries-508-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-508-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 728674,
+        "sha256": "4806890ca50cb9c859cb7693f50f3079837798d16c654213207e0ccfe0b59e86",
+        "episode": 508,
+        "zip_path": "508/Engineering-Mysteries-508-Thumbnail.jpg",
+        "url": "media/508/Engineering-Mysteries-508-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-508-YouTube.txt",
+        "role": "youtube",
+        "size": 2869,
+        "sha256": "c91e6cf239ee83bec244617cd3b146361f0293e5191be18ae3e79be8ad1ab8d7",
+        "episode": 508,
+        "zip_path": "508/Engineering-Mysteries-508-YouTube.txt",
+        "url": "media/508/Engineering-Mysteries-508-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-508-How-Riparian-Buffers-Protect-Source-Water.mp4",
+    "sha256": "bb21005c37f38470db769b2bcbb1c30a470f4b8b60119da8d72bdae5fed3447e",
+    "bytes": 37946814,
+    "thumbnail": "media/508/Engineering-Mysteries-508-Thumbnail.jpg"
+  },
+  {
+    "number": 509,
+    "title": "Why Some City Ponds Stay Empty Until It Rains",
+    "description": "Why Some City Ponds Stay Empty Until It Rains — a stormwater engineering story with credited authentic imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16568231,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-509-Captions.srt",
+        "role": "captions",
+        "size": 2664,
+        "sha256": "e2500271cd643ffc72c5c2a5ab0c2a38d8ba79c77aabab672dda0336e35feb30",
+        "episode": 509,
+        "zip_path": "509/Engineering-Mysteries-509-Captions.srt",
+        "url": "media/509/Engineering-Mysteries-509-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-509-Credits.txt",
+        "role": "credits",
+        "size": 2449,
+        "sha256": "c73be1f2ea49161cd233aedf10e1f5f7a19cb7d1aac163991c30a18791af21c7",
+        "episode": 509,
+        "zip_path": "509/Engineering-Mysteries-509-Credits.txt",
+        "url": "media/509/Engineering-Mysteries-509-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-509-Narration.txt",
+        "role": "narration",
+        "size": 1633,
+        "sha256": "58abe60d33dfe6e5ea046faf06e0b7d9a1c912bff1678dc4c63c2d1500fac686",
+        "episode": 509,
+        "zip_path": "509/Engineering-Mysteries-509-Narration.txt",
+        "url": "media/509/Engineering-Mysteries-509-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-509-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 721131,
+        "sha256": "327a9e5af76289489d36850ad9436e4910ddb9705f625289486754d2fb31e6f5",
+        "episode": 509,
+        "zip_path": "509/Engineering-Mysteries-509-Thumbnail.jpg",
+        "url": "media/509/Engineering-Mysteries-509-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-509-Why-Detention-Ponds-Stay-Empty.mp4",
+        "role": "video",
+        "size": 15838062,
+        "sha256": "3603a6b2aff0c616d7c3afe619a2c95787a18af4b95295532ca1266ee55092bd",
+        "episode": 509,
+        "zip_path": "509/Engineering-Mysteries-509-Why-Detention-Ponds-Stay-Empty.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-509-Why-Detention-Ponds-Stay-Empty.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-509-YouTube.txt",
+        "role": "youtube",
+        "size": 2292,
+        "sha256": "08d18d45f77fcc4afebbe12d0e453209111096c010cd9ead7b7ff89d94c278a1",
+        "episode": 509,
+        "zip_path": "509/Engineering-Mysteries-509-YouTube.txt",
+        "url": "media/509/Engineering-Mysteries-509-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-509-Why-Detention-Ponds-Stay-Empty.mp4",
+    "sha256": "3603a6b2aff0c616d7c3afe619a2c95787a18af4b95295532ca1266ee55092bd",
+    "bytes": 15838062,
+    "thumbnail": "media/509/Engineering-Mysteries-509-Thumbnail.jpg"
+  },
+  {
+    "number": 510,
+    "title": "How Living Roofs Capture Rainwater",
+    "description": "How Living Roofs Capture Rainwater — a stormwater engineering story with credited authentic imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17873603,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-510-Captions.srt",
+        "role": "captions",
+        "size": 2689,
+        "sha256": "58cbf90d2527192ece126fbad22453f27b799175cf768052408e1c854da887ac",
+        "episode": 510,
+        "zip_path": "510/Engineering-Mysteries-510-Captions.srt",
+        "url": "media/510/Engineering-Mysteries-510-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-510-Credits.txt",
+        "role": "credits",
+        "size": 2140,
+        "sha256": "951c027c8c854c2b64c1a0eee5f0c247d75fc11b1801899a774fe2c370b43333",
+        "episode": 510,
+        "zip_path": "510/Engineering-Mysteries-510-Credits.txt",
+        "url": "media/510/Engineering-Mysteries-510-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-510-How-Living-Roofs-Capture-Rainwater.mp4",
+        "role": "video",
+        "size": 17045734,
+        "sha256": "f8743d8709c97907c43cf9444e2db15fc09aca0333bc502642f0334f915dcdff",
+        "episode": 510,
+        "zip_path": "510/Engineering-Mysteries-510-How-Living-Roofs-Capture-Rainwater.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-510-How-Living-Roofs-Capture-Rainwater.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-510-Narration.txt",
+        "role": "narration",
+        "size": 1658,
+        "sha256": "714244b411de81f680d4ae982b2b3edd56d2a04c6a495a208e17385fa1680dc5",
+        "episode": 510,
+        "zip_path": "510/Engineering-Mysteries-510-Narration.txt",
+        "url": "media/510/Engineering-Mysteries-510-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-510-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 819410,
+        "sha256": "89e10ede1f92805ac4b6ad907acf22e3cbfd673038e693f13493098a4852ec55",
+        "episode": 510,
+        "zip_path": "510/Engineering-Mysteries-510-Thumbnail.jpg",
+        "url": "media/510/Engineering-Mysteries-510-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-510-YouTube.txt",
+        "role": "youtube",
+        "size": 1972,
+        "sha256": "3b45662b71677dfe37556855a8bffd2334a3185a4a8ae7fab23b8884d12324b7",
+        "episode": 510,
+        "zip_path": "510/Engineering-Mysteries-510-YouTube.txt",
+        "url": "media/510/Engineering-Mysteries-510-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-510-How-Living-Roofs-Capture-Rainwater.mp4",
+    "sha256": "f8743d8709c97907c43cf9444e2db15fc09aca0333bc502642f0334f915dcdff",
+    "bytes": 17045734,
+    "thumbnail": "media/510/Engineering-Mysteries-510-Thumbnail.jpg"
+  },
+  {
+    "number": 511,
+    "title": "Why Streets Have Gardens Designed to Flood",
+    "description": "Why Streets Have Gardens Designed to Flood — a stormwater engineering story with credited authentic imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17117533,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-511-Captions.srt",
+        "role": "captions",
+        "size": 2891,
+        "sha256": "0bb3e22ec583798d554b564d42b07f0dfbeeb25786b9bc274b10b197e986512d",
+        "episode": 511,
+        "zip_path": "511/Engineering-Mysteries-511-Captions.srt",
+        "url": "media/511/Engineering-Mysteries-511-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-511-Credits.txt",
+        "role": "credits",
+        "size": 2414,
+        "sha256": "2d5658b6a0dd5826ccc1a14356e09e190dfb1c9d289c3f0574064d7f9b3ae89a",
+        "episode": 511,
+        "zip_path": "511/Engineering-Mysteries-511-Credits.txt",
+        "url": "media/511/Engineering-Mysteries-511-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-511-Narration.txt",
+        "role": "narration",
+        "size": 1724,
+        "sha256": "4635a9b9942d0b06f055ce47f3f94141def4c2df3a59f38bedc3af3c9a1cc18a",
+        "episode": 511,
+        "zip_path": "511/Engineering-Mysteries-511-Narration.txt",
+        "url": "media/511/Engineering-Mysteries-511-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-511-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 701296,
+        "sha256": "b7951d67ceb36e6d6fa9dc630dff8910ceed7af88da7956b860dc9f67a4b840c",
+        "episode": 511,
+        "zip_path": "511/Engineering-Mysteries-511-Thumbnail.jpg",
+        "url": "media/511/Engineering-Mysteries-511-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-511-Why-Street-Gardens-Manage-Stormwater.mp4",
+        "role": "video",
+        "size": 16406954,
+        "sha256": "fd92dc675b6a94b42a4fcd6c8f073f755b97b7cb9ef69ca2747d06f507f37132",
+        "episode": 511,
+        "zip_path": "511/Engineering-Mysteries-511-Why-Street-Gardens-Manage-Stormwater.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-511-Why-Street-Gardens-Manage-Stormwater.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-511-YouTube.txt",
+        "role": "youtube",
+        "size": 2254,
+        "sha256": "53ddd6c254efb20e70ffe73a302d56d226f61499ba6b8b5e8070e20a6e496f42",
+        "episode": 511,
+        "zip_path": "511/Engineering-Mysteries-511-YouTube.txt",
+        "url": "media/511/Engineering-Mysteries-511-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-511-Why-Street-Gardens-Manage-Stormwater.mp4",
+    "sha256": "fd92dc675b6a94b42a4fcd6c8f073f755b97b7cb9ef69ca2747d06f507f37132",
+    "bytes": 16406954,
+    "thumbnail": "media/511/Engineering-Mysteries-511-Thumbnail.jpg"
+  },
+  {
+    "number": 512,
+    "title": "Why Cities Keep Rainwater and Sewage in Separate Pipes",
+    "description": "Why Cities Keep Rainwater and Sewage in Separate Pipes — a stormwater engineering story with credited authentic imagery and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 19740031,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-512-Captions.srt",
+        "role": "captions",
+        "size": 2900,
+        "sha256": "74036cbcd45c8eb5c087436a697c4f5b83f4727acd15a727b17f942abcf8e16f",
+        "episode": 512,
+        "zip_path": "512/Engineering-Mysteries-512-Captions.srt",
+        "url": "media/512/Engineering-Mysteries-512-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-512-Credits.txt",
+        "role": "credits",
+        "size": 2348,
+        "sha256": "516e560ea7a00acb2aaefc24c5223191ac0581f1aadc47ca296a7281d3bf1063",
+        "episode": 512,
+        "zip_path": "512/Engineering-Mysteries-512-Credits.txt",
+        "url": "media/512/Engineering-Mysteries-512-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-512-Narration.txt",
+        "role": "narration",
+        "size": 1767,
+        "sha256": "d6d182fd9c363134b05f5ac30a721eee57e05cd65b548a3323509e44ada79d01",
+        "episode": 512,
+        "zip_path": "512/Engineering-Mysteries-512-Narration.txt",
+        "url": "media/512/Engineering-Mysteries-512-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-512-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 774056,
+        "sha256": "6ebd9c1b8581c918469944fe62dbb3462574b735bf2b5bc2011e871a8bee05eb",
+        "episode": 512,
+        "zip_path": "512/Engineering-Mysteries-512-Thumbnail.jpg",
+        "url": "media/512/Engineering-Mysteries-512-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-512-Why-Cities-Separate-Rainwater-And-Sewage.mp4",
+        "role": "video",
+        "size": 18956760,
+        "sha256": "67df723d4999d525aef3a33f837b51e368a30af63397ea62d3579de54a0609b1",
+        "episode": 512,
+        "zip_path": "512/Engineering-Mysteries-512-Why-Cities-Separate-Rainwater-And-Sewage.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-512-Why-Cities-Separate-Rainwater-And-Sewage.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-512-YouTube.txt",
+        "role": "youtube",
+        "size": 2200,
+        "sha256": "da5e2828df6b3a14f8fdc3cf3fc9d4c247c63b0ee83fe001efac9c683b92c36e",
+        "episode": 512,
+        "zip_path": "512/Engineering-Mysteries-512-YouTube.txt",
+        "url": "media/512/Engineering-Mysteries-512-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-512-Why-Cities-Separate-Rainwater-And-Sewage.mp4",
+    "sha256": "67df723d4999d525aef3a33f837b51e368a30af63397ea62d3579de54a0609b1",
+    "bytes": 18956760,
+    "thumbnail": "media/512/Engineering-Mysteries-512-Thumbnail.jpg"
+  },
+  {
+    "number": 513,
+    "title": "How a Water Meter Counts Every Litre",
+    "description": "How a Water Meter Counts Every Litre — water-network engineering explained with authentic credited visuals and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13413725,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-513-Captions.srt",
+        "role": "captions",
+        "size": 2908,
+        "sha256": "594132ede2f307ca3d9e51b15e02c1f36e70a00cc55cd4444cb1967b4d68d77a",
+        "episode": 513,
+        "zip_path": "513/Engineering-Mysteries-513-Captions.srt",
+        "url": "media/513/Engineering-Mysteries-513-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-513-Credits.txt",
+        "role": "credits",
+        "size": 1230,
+        "sha256": "b07770830e772d51bc32cf403c5efe2a09389c115f362dd49e5addcf07eed398",
+        "episode": 513,
+        "zip_path": "513/Engineering-Mysteries-513-Credits.txt",
+        "url": "media/513/Engineering-Mysteries-513-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-513-How-Water-Meters-Count-Litres.mp4",
+        "role": "video",
+        "size": 13030562,
+        "sha256": "ace29dd0407623758bb8355b64872002fcc8a136fa38ad37003bc8328602191d",
+        "episode": 513,
+        "zip_path": "513/Engineering-Mysteries-513-How-Water-Meters-Count-Litres.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-513-How-Water-Meters-Count-Litres.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-513-Narration.txt",
+        "role": "narration",
+        "size": 1741,
+        "sha256": "69aba345d92a3f84be347cc14162112aa467c307add9776e963470f5a646b6af",
+        "episode": 513,
+        "zip_path": "513/Engineering-Mysteries-513-Narration.txt",
+        "url": "media/513/Engineering-Mysteries-513-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-513-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 376209,
+        "sha256": "806de016cbdf7ffd96b8dc25780e0b6b21b014c82964dc30b8f97ec03a97d9d6",
+        "episode": 513,
+        "zip_path": "513/Engineering-Mysteries-513-Thumbnail.jpg",
+        "url": "media/513/Engineering-Mysteries-513-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-513-YouTube.txt",
+        "role": "youtube",
+        "size": 1075,
+        "sha256": "7c995402c6e8ab4d62362a1f700d939317e8c2e8bf2cfe49543598e092116897",
+        "episode": 513,
+        "zip_path": "513/Engineering-Mysteries-513-YouTube.txt",
+        "url": "media/513/Engineering-Mysteries-513-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-513-How-Water-Meters-Count-Litres.mp4",
+    "sha256": "ace29dd0407623758bb8355b64872002fcc8a136fa38ad37003bc8328602191d",
+    "bytes": 13030562,
+    "thumbnail": "media/513/Engineering-Mysteries-513-Thumbnail.jpg"
+  },
+  {
+    "number": 514,
+    "title": "How Engineers Listen for Invisible Water Leaks",
+    "description": "How Engineers Listen for Invisible Water Leaks — water-network engineering explained with authentic credited visuals and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17281638,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-514-Captions.srt",
+        "role": "captions",
+        "size": 2925,
+        "sha256": "2807e35e435a37e7a2029f187b07987819ee16fabb582bc62cc26f5b180d5e16",
+        "episode": 514,
+        "zip_path": "514/Engineering-Mysteries-514-Captions.srt",
+        "url": "media/514/Engineering-Mysteries-514-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-514-Credits.txt",
+        "role": "credits",
+        "size": 1561,
+        "sha256": "e44eae62cbd67450e0aa9411b4266f464b3c538d6a0e3f10b9aa1917f6c03520",
+        "episode": 514,
+        "zip_path": "514/Engineering-Mysteries-514-Credits.txt",
+        "url": "media/514/Engineering-Mysteries-514-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-514-How-Engineers-Listen-for-Water-Leaks.mp4",
+        "role": "video",
+        "size": 16946438,
+        "sha256": "44d3eab308394d6a4ffb976e891dff082dd3d978da204c265c0323c77ea97ee9",
+        "episode": 514,
+        "zip_path": "514/Engineering-Mysteries-514-How-Engineers-Listen-for-Water-Leaks.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-514-How-Engineers-Listen-for-Water-Leaks.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-514-Narration.txt",
+        "role": "narration",
+        "size": 1758,
+        "sha256": "7830a803b6024bcac6f33f66a7153bece4a197bd3a5fa7c1e7099db93574593e",
+        "episode": 514,
+        "zip_path": "514/Engineering-Mysteries-514-Narration.txt",
+        "url": "media/514/Engineering-Mysteries-514-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-514-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 327540,
+        "sha256": "e76411293e1fa1d804703700b85484445bf3a726adc45d9813d7477390e4fa72",
+        "episode": 514,
+        "zip_path": "514/Engineering-Mysteries-514-Thumbnail.jpg",
+        "url": "media/514/Engineering-Mysteries-514-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-514-YouTube.txt",
+        "role": "youtube",
+        "size": 1416,
+        "sha256": "a87c979847919f421356572441c20850eb428e8a460dc215790e994d2bba9257",
+        "episode": 514,
+        "zip_path": "514/Engineering-Mysteries-514-YouTube.txt",
+        "url": "media/514/Engineering-Mysteries-514-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-514-How-Engineers-Listen-for-Water-Leaks.mp4",
+    "sha256": "44d3eab308394d6a4ffb976e891dff082dd3d978da204c265c0323c77ea97ee9",
+    "bytes": 16946438,
+    "thumbnail": "media/514/Engineering-Mysteries-514-Thumbnail.jpg"
+  },
+  {
+    "number": 515,
+    "title": "What Happens to Water Samples in a Laboratory",
+    "description": "What Happens to Water Samples in a Laboratory — water-network engineering explained with authentic credited visuals and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14958316,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-515-Captions.srt",
+        "role": "captions",
+        "size": 3137,
+        "sha256": "fa38840e5ca70c6bf4b18f235ee75f664e496ced66414ec65ce94090e57c0cdd",
+        "episode": 515,
+        "zip_path": "515/Engineering-Mysteries-515-Captions.srt",
+        "url": "media/515/Engineering-Mysteries-515-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-515-Credits.txt",
+        "role": "credits",
+        "size": 2063,
+        "sha256": "2f5ed929096c9fd7f6e63924641fcb76c359aa0d817215b03920c566f7645138",
+        "episode": 515,
+        "zip_path": "515/Engineering-Mysteries-515-Credits.txt",
+        "url": "media/515/Engineering-Mysteries-515-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-515-How-Water-Quality-Laboratories-Test-Samples.mp4",
+        "role": "video",
+        "size": 14550618,
+        "sha256": "0d93346598e55f46d9af144b7c380368563b97c5d1a0f5d048cd9345628d1202",
+        "episode": 515,
+        "zip_path": "515/Engineering-Mysteries-515-How-Water-Quality-Laboratories-Test-Samples.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-515-How-Water-Quality-Laboratories-Test-Samples.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-515-Narration.txt",
+        "role": "narration",
+        "size": 1902,
+        "sha256": "1285abff1252926a20082f1fce86216eada52941256f49419cf3862697e5a409",
+        "episode": 515,
+        "zip_path": "515/Engineering-Mysteries-515-Narration.txt",
+        "url": "media/515/Engineering-Mysteries-515-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-515-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 398679,
+        "sha256": "19728c95d845eaf5bb723e0e01bef5b3207d11591979d0c3942da5b6df447a28",
+        "episode": 515,
+        "zip_path": "515/Engineering-Mysteries-515-Thumbnail.jpg",
+        "url": "media/515/Engineering-Mysteries-515-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-515-YouTube.txt",
+        "role": "youtube",
+        "size": 1917,
+        "sha256": "1db29f48aa1ce72df677b9e6dc65c86333d6a53a8ff7509c8648a7a932a6f04b",
+        "episode": 515,
+        "zip_path": "515/Engineering-Mysteries-515-YouTube.txt",
+        "url": "media/515/Engineering-Mysteries-515-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-515-How-Water-Quality-Laboratories-Test-Samples.mp4",
+    "sha256": "0d93346598e55f46d9af144b7c380368563b97c5d1a0f5d048cd9345628d1202",
+    "bytes": 14550618,
+    "thumbnail": "media/515/Engineering-Mysteries-515-Thumbnail.jpg"
+  },
+  {
+    "number": 516,
+    "title": "Why Underground Water Pipes Can Move Without Breaking",
+    "description": "Why Underground Water Pipes Can Move Without Breaking — water-network engineering explained with authentic credited visuals and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16183435,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-516-Captions.srt",
+        "role": "captions",
+        "size": 3077,
+        "sha256": "a150a69a82b731d3fd771534424485e8a8776246552be0df6d2edf9dbe7be54f",
+        "episode": 516,
+        "zip_path": "516/Engineering-Mysteries-516-Captions.srt",
+        "url": "media/516/Engineering-Mysteries-516-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-516-Credits.txt",
+        "role": "credits",
+        "size": 1667,
+        "sha256": "8e1a3072508be8b186d38f7ad58ee97240754673382237bb575a60f8eb492962",
+        "episode": 516,
+        "zip_path": "516/Engineering-Mysteries-516-Credits.txt",
+        "url": "media/516/Engineering-Mysteries-516-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-516-Narration.txt",
+        "role": "narration",
+        "size": 1842,
+        "sha256": "f1a89066c024e8e7031cc9ada9274c04d09275f4f5ab9c38370744639e0789ca",
+        "episode": 516,
+        "zip_path": "516/Engineering-Mysteries-516-Narration.txt",
+        "url": "media/516/Engineering-Mysteries-516-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-516-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 690536,
+        "sha256": "e5b1e53ecb996d1be5472689480e4608496c0a7671c0e8b4ce4e022ffafdfbd8",
+        "episode": 516,
+        "zip_path": "516/Engineering-Mysteries-516-Thumbnail.jpg",
+        "url": "media/516/Engineering-Mysteries-516-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-516-Why-Water-Pipes-Accommodate-Movement.mp4",
+        "role": "video",
+        "size": 15484784,
+        "sha256": "988e5c876855215d2b8f40d240b5ca4c4856d7d3eac4ff8c970ba7cfc6619816",
+        "episode": 516,
+        "zip_path": "516/Engineering-Mysteries-516-Why-Water-Pipes-Accommodate-Movement.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-516-Why-Water-Pipes-Accommodate-Movement.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-516-YouTube.txt",
+        "role": "youtube",
+        "size": 1529,
+        "sha256": "c0b2717d312e3e8ada48985783fef1e69fc3a3709a1b4bac8ffcfe5ea712e88c",
+        "episode": 516,
+        "zip_path": "516/Engineering-Mysteries-516-YouTube.txt",
+        "url": "media/516/Engineering-Mysteries-516-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-516-Why-Water-Pipes-Accommodate-Movement.mp4",
+    "sha256": "988e5c876855215d2b8f40d240b5ca4c4856d7d3eac4ff8c970ba7cfc6619816",
+    "bytes": 15484784,
+    "thumbnail": "media/516/Engineering-Mysteries-516-Thumbnail.jpg"
+  },
+  {
+    "number": 517,
+    "title": "How Mountain Snow Becomes a City’s Summer Water Supply",
+    "description": "How winter snowpack stores water, how snow water equivalent helps estimate that storage, and why seasonal melt timing matters for water supply.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 19337425,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-517-Captions.srt",
+        "role": "captions",
+        "size": 2622,
+        "sha256": "ed89af0a003ead06d355d71b6019470a231ca3ac977edbcc70e1d1975c768fd7",
+        "episode": 517,
+        "zip_path": "517/Engineering-Mysteries-517-Captions.srt",
+        "url": "media/517/Engineering-Mysteries-517-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-517-Credits.txt",
+        "role": "credits",
+        "size": 1506,
+        "sha256": "65b40d019959ae5a22bfe362b914a1dcbfe37a6c38dbc7f59785838e55cdd08b",
+        "episode": 517,
+        "zip_path": "517/Engineering-Mysteries-517-Credits.txt",
+        "url": "media/517/Engineering-Mysteries-517-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-517-Mountain-Snow-to-Summer-Water.mp4",
+        "role": "video",
+        "size": 18590648,
+        "sha256": "85a2dba15a03f7ccaa4ce8deab2121ed52b21b3afa892f5baf8a4739cd33f191",
+        "episode": 517,
+        "zip_path": "517/Engineering-Mysteries-517-Mountain-Snow-to-Summer-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-517-Mountain-Snow-to-Summer-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-517-Narration.txt",
+        "role": "narration",
+        "size": 1625,
+        "sha256": "2a4dc8a82dfa89da508d06c5f417b617dbd938632ceb1bb892a28e70c04411c8",
+        "episode": 517,
+        "zip_path": "517/Engineering-Mysteries-517-Narration.txt",
+        "url": "media/517/Engineering-Mysteries-517-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-517-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 739672,
+        "sha256": "fde3d1ef99bb2021fe5a31be14aad537099cee77133f32526a9aad03e4ee4b39",
+        "episode": 517,
+        "zip_path": "517/Engineering-Mysteries-517-Thumbnail.jpg",
+        "url": "media/517/Engineering-Mysteries-517-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-517-YouTube.txt",
+        "role": "youtube",
+        "size": 1352,
+        "sha256": "9ec1d4d193b81926489c7245daad0582e366ca04e93a62500b6c1d65c8c8cfdf",
+        "episode": 517,
+        "zip_path": "517/Engineering-Mysteries-517-YouTube.txt",
+        "url": "media/517/Engineering-Mysteries-517-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-517-Mountain-Snow-to-Summer-Water.mp4",
+    "sha256": "85a2dba15a03f7ccaa4ce8deab2121ed52b21b3afa892f5baf8a4739cd33f191",
+    "bytes": 18590648,
+    "thumbnail": "media/517/Engineering-Mysteries-517-Thumbnail.jpg"
+  },
+  {
+    "number": 518,
+    "title": "How a City Can Clean Used Water for a Second Use",
+    "description": "Why used water may become a second supply, with fit-for-purpose treatment and responsible reuse.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18041753,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-518-Captions.srt",
+        "role": "captions",
+        "size": 2737,
+        "sha256": "1bdf3b434c6ac7000d63685370f51167c77449e286401648efbe311f5504b4cb",
+        "episode": 518,
+        "zip_path": "518/Engineering-Mysteries-518-Captions.srt",
+        "url": "media/518/Engineering-Mysteries-518-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-518-Credits.txt",
+        "role": "credits",
+        "size": 1778,
+        "sha256": "179cfb525910f43eb1fcb9550b55a9b88db6e1562398e00aa9863683fe665f80",
+        "episode": 518,
+        "zip_path": "518/Engineering-Mysteries-518-Credits.txt",
+        "url": "media/518/Engineering-Mysteries-518-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-518-Narration.txt",
+        "role": "narration",
+        "size": 1672,
+        "sha256": "0019ae083678ec807956ce80722ebbf56c827fc4366f407581271ea77a9f61da",
+        "episode": 518,
+        "zip_path": "518/Engineering-Mysteries-518-Narration.txt",
+        "url": "media/518/Engineering-Mysteries-518-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-518-Reclaimed-Water-A-Second-Use.mp4",
+        "role": "video",
+        "size": 17507188,
+        "sha256": "76ac18aea22a8442fc059ac28e7903b3a45cc892ff67c07e6ea0b32d8dd9b0b0",
+        "episode": 518,
+        "zip_path": "518/Engineering-Mysteries-518-Reclaimed-Water-A-Second-Use.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-518-Reclaimed-Water-A-Second-Use.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-518-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 526801,
+        "sha256": "e5845e05c4df96302f900c9464a779df7a565374f89c76cacb6c4b3d994617a4",
+        "episode": 518,
+        "zip_path": "518/Engineering-Mysteries-518-Thumbnail.jpg",
+        "url": "media/518/Engineering-Mysteries-518-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-518-YouTube.txt",
+        "role": "youtube",
+        "size": 1577,
+        "sha256": "1d569e5f1e063c884691ff7da33b10e2980a9a663c2b5cdfa40c2474203f8a14",
+        "episode": 518,
+        "zip_path": "518/Engineering-Mysteries-518-YouTube.txt",
+        "url": "media/518/Engineering-Mysteries-518-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-518-Reclaimed-Water-A-Second-Use.mp4",
+    "sha256": "76ac18aea22a8442fc059ac28e7903b3a45cc892ff67c07e6ea0b32d8dd9b0b0",
+    "bytes": 17507188,
+    "thumbnail": "media/518/Engineering-Mysteries-518-Thumbnail.jpg"
+  },
+  {
+    "number": 519,
+    "title": "Why Sewage Plants Turn Waste Into Biogas",
+    "description": "An educational overview of natural microbial digestion and useful energy recovery from wastewater solids.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 12666306,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-519-Captions.srt",
+        "role": "captions",
+        "size": 2765,
+        "sha256": "d6becc978602722322bcb404843c483f00e29922d4afc061bf4132aafacd237a",
+        "episode": 519,
+        "zip_path": "519/Engineering-Mysteries-519-Captions.srt",
+        "url": "media/519/Engineering-Mysteries-519-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-519-Credits.txt",
+        "role": "credits",
+        "size": 1356,
+        "sha256": "62ec3fe24baa6d4c3e7d953c4ea13db799a01057fc0e761d404a69f592d3a7ee",
+        "episode": 519,
+        "zip_path": "519/Engineering-Mysteries-519-Credits.txt",
+        "url": "media/519/Engineering-Mysteries-519-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-519-Narration.txt",
+        "role": "narration",
+        "size": 1700,
+        "sha256": "99a8a5f3ce0112b8e52523a46a180f842f57a1ea9b84894a9c0963dd1aa4b929",
+        "episode": 519,
+        "zip_path": "519/Engineering-Mysteries-519-Narration.txt",
+        "url": "media/519/Engineering-Mysteries-519-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-519-Sewage-Sludge-to-Biogas.mp4",
+        "role": "video",
+        "size": 12331630,
+        "sha256": "cb297704a0dd49edc0423001ab9ce9a12aee1cafd15cdff7cf63d41c8062d2d7",
+        "episode": 519,
+        "zip_path": "519/Engineering-Mysteries-519-Sewage-Sludge-to-Biogas.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-519-Sewage-Sludge-to-Biogas.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-519-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 327691,
+        "sha256": "668b5a48e05c25c12917dc455fd271f440b447a0fbfe1088dcd4765efc7fa6e1",
+        "episode": 519,
+        "zip_path": "519/Engineering-Mysteries-519-Thumbnail.jpg",
+        "url": "media/519/Engineering-Mysteries-519-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-519-YouTube.txt",
+        "role": "youtube",
+        "size": 1164,
+        "sha256": "54bdb132a13a500ac7ef7ddfa2ed6b0b6650bd040a91885f8c63c1b22d3fb56a",
+        "episode": 519,
+        "zip_path": "519/Engineering-Mysteries-519-YouTube.txt",
+        "url": "media/519/Engineering-Mysteries-519-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-519-Sewage-Sludge-to-Biogas.mp4",
+    "sha256": "cb297704a0dd49edc0423001ab9ce9a12aee1cafd15cdff7cf63d41c8062d2d7",
+    "bytes": 12331630,
+    "thumbnail": "media/519/Engineering-Mysteries-519-Thumbnail.jpg"
+  },
+  {
+    "number": 520,
+    "title": "How Wet Sludge Becomes Transportable Cake",
+    "description": "Why wastewater solids are mechanically dewatered and why a drier cake reduces the material moved and stored.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17751672,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-520-Captions.srt",
+        "role": "captions",
+        "size": 2841,
+        "sha256": "3f7c9842ca2bd5c14bbf98b217bb5e9f4afa77178835e0c8739058f46318973f",
+        "episode": 520,
+        "zip_path": "520/Engineering-Mysteries-520-Captions.srt",
+        "url": "media/520/Engineering-Mysteries-520-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-520-Credits.txt",
+        "role": "credits",
+        "size": 1450,
+        "sha256": "75cdc6493f2e136ab8b89658edac0931d32fa25b94fe032fa3e6a25ed8a640e4",
+        "episode": 520,
+        "zip_path": "520/Engineering-Mysteries-520-Credits.txt",
+        "url": "media/520/Engineering-Mysteries-520-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-520-Narration.txt",
+        "role": "narration",
+        "size": 1708,
+        "sha256": "801cfb27e3909bc177ced1378d963e9d65d9101ac1a2c0d02110ac9a2efea47b",
+        "episode": 520,
+        "zip_path": "520/Engineering-Mysteries-520-Narration.txt",
+        "url": "media/520/Engineering-Mysteries-520-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-520-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 563295,
+        "sha256": "d62900a46733eb48ec2b5bb25b98a8fb61b827aca98abbb094a462743d2a0b45",
+        "episode": 520,
+        "zip_path": "520/Engineering-Mysteries-520-Thumbnail.jpg",
+        "url": "media/520/Engineering-Mysteries-520-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-520-Wet-Sludge-to-Filter-Cake.mp4",
+        "role": "video",
+        "size": 17181117,
+        "sha256": "642151d287a9dca67e00dc207922e1892bb055734985363b8eb947cb145e25fb",
+        "episode": 520,
+        "zip_path": "520/Engineering-Mysteries-520-Wet-Sludge-to-Filter-Cake.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-520-Wet-Sludge-to-Filter-Cake.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-520-YouTube.txt",
+        "role": "youtube",
+        "size": 1261,
+        "sha256": "8400b9d93fb326fddc4de0319740c3a3fd2c28bdab8991920757410671654af6",
+        "episode": 520,
+        "zip_path": "520/Engineering-Mysteries-520-YouTube.txt",
+        "url": "media/520/Engineering-Mysteries-520-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-520-Wet-Sludge-to-Filter-Cake.mp4",
+    "sha256": "642151d287a9dca67e00dc207922e1892bb055734985363b8eb947cb145e25fb",
+    "bytes": 17181117,
+    "thumbnail": "media/520/Engineering-Mysteries-520-Thumbnail.jpg"
+  },
+  {
+    "number": 521,
+    "title": "Why Some Cities Let Wetlands Clean Their Water",
+    "description": "Why Some Cities Let Wetlands Clean Their Water — how hidden city systems work, with authentic credited photographs and original labeled explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 26094127,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-521-Captions.srt",
+        "role": "captions",
+        "size": 2961,
+        "sha256": "eebb6012d69bf3f87bd34c8dd3f44a0a616a4926f3dc0d34060d36d7e615817e",
+        "episode": 521,
+        "zip_path": "521/Engineering-Mysteries-521-Captions.srt",
+        "url": "media/521/Engineering-Mysteries-521-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-521-Credits.txt",
+        "role": "credits",
+        "size": 1910,
+        "sha256": "ed9742a26d77dbeb4830db931130385b84795c356a5eb9bb4c0bf27578ee87a3",
+        "episode": 521,
+        "zip_path": "521/Engineering-Mysteries-521-Credits.txt",
+        "url": "media/521/Engineering-Mysteries-521-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-521-How-Constructed-Wetlands-Clean-Water.mp4",
+        "role": "video",
+        "size": 25288782,
+        "sha256": "e9242c86210a591a708dcd168f0aa99b4a77b17dd83f6ada39219eb867e6fc93",
+        "episode": 521,
+        "zip_path": "521/Engineering-Mysteries-521-How-Constructed-Wetlands-Clean-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-521-How-Constructed-Wetlands-Clean-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-521-Narration.txt",
+        "role": "narration",
+        "size": 1794,
+        "sha256": "b07ab44a34055a7fe1653408c91ca99c8875722a682f1c00dc67edfadd204432",
+        "episode": 521,
+        "zip_path": "521/Engineering-Mysteries-521-Narration.txt",
+        "url": "media/521/Engineering-Mysteries-521-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-521-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 796912,
+        "sha256": "ef102591cead0789fdba3a7449224efccd4499f6b6225ce686499dee3e5e5b8e",
+        "episode": 521,
+        "zip_path": "521/Engineering-Mysteries-521-Thumbnail.jpg",
+        "url": "media/521/Engineering-Mysteries-521-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-521-YouTube.txt",
+        "role": "youtube",
+        "size": 1768,
+        "sha256": "adbede3bbe097dce652ce8354ca3dc01563dfa313253a6d295a4d94b73769fda",
+        "episode": 521,
+        "zip_path": "521/Engineering-Mysteries-521-YouTube.txt",
+        "url": "media/521/Engineering-Mysteries-521-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-521-How-Constructed-Wetlands-Clean-Water.mp4",
+    "sha256": "e9242c86210a591a708dcd168f0aa99b4a77b17dd83f6ada39219eb867e6fc93",
+    "bytes": 25288782,
+    "thumbnail": "media/521/Engineering-Mysteries-521-Thumbnail.jpg"
+  },
+  {
+    "number": 522,
+    "title": "How Tiny Membranes Can Clean Fresh Water",
+    "description": "How Tiny Membranes Can Clean Fresh Water — how hidden city systems work, with authentic credited photographs and original labeled explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17828605,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-522-Captions.srt",
+        "role": "captions",
+        "size": 3058,
+        "sha256": "3039759d150896c988a2380bb5370c7babcdcd0bce4a712d22b61fe556775b92",
+        "episode": 522,
+        "zip_path": "522/Engineering-Mysteries-522-Captions.srt",
+        "url": "media/522/Engineering-Mysteries-522-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-522-Credits.txt",
+        "role": "credits",
+        "size": 2219,
+        "sha256": "5d93474ec3940c8c7248cf4de6d57aad596d126afc00554fa6457bdfc9c827fc",
+        "episode": 522,
+        "zip_path": "522/Engineering-Mysteries-522-Credits.txt",
+        "url": "media/522/Engineering-Mysteries-522-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-522-How-Tiny-Membranes-Clean-Fresh-Water.mp4",
+        "role": "video",
+        "size": 17218905,
+        "sha256": "6bf1aa7865235904bb9bad32c77475f92bb0284c974d20b807eba290ce49f04e",
+        "episode": 522,
+        "zip_path": "522/Engineering-Mysteries-522-How-Tiny-Membranes-Clean-Fresh-Water.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-522-How-Tiny-Membranes-Clean-Fresh-Water.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-522-Narration.txt",
+        "role": "narration",
+        "size": 1891,
+        "sha256": "beb1d59d46cb11151d32315758f55dde4605ccb7846b4ec149210b5a97eb0745",
+        "episode": 522,
+        "zip_path": "522/Engineering-Mysteries-522-Narration.txt",
+        "url": "media/522/Engineering-Mysteries-522-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-522-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 600461,
+        "sha256": "61765779b06e2013dc1bd287069f50b918847ad088ca5fc6af2b42e1f4342fa0",
+        "episode": 522,
+        "zip_path": "522/Engineering-Mysteries-522-Thumbnail.jpg",
+        "url": "media/522/Engineering-Mysteries-522-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-522-YouTube.txt",
+        "role": "youtube",
+        "size": 2071,
+        "sha256": "c03bec135924fa120edcbf3834746f6c20bd7a07b82bdc4a097ec66f46ae9847",
+        "episode": 522,
+        "zip_path": "522/Engineering-Mysteries-522-YouTube.txt",
+        "url": "media/522/Engineering-Mysteries-522-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-522-How-Tiny-Membranes-Clean-Fresh-Water.mp4",
+    "sha256": "6bf1aa7865235904bb9bad32c77475f92bb0284c974d20b807eba290ce49f04e",
+    "bytes": 17218905,
+    "thumbnail": "media/522/Engineering-Mysteries-522-Thumbnail.jpg"
+  },
+  {
+    "number": 523,
+    "title": "How Floating Air Bubbles Carry Impurities Away",
+    "description": "How Floating Air Bubbles Carry Impurities Away — how hidden city systems work, with authentic credited photographs and original labeled explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 13472749,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-523-Captions.srt",
+        "role": "captions",
+        "size": 3049,
+        "sha256": "ac24f4211ce8464d72c1f4356ef578fe35dc7265096e7873d2bb614f25680f51",
+        "episode": 523,
+        "zip_path": "523/Engineering-Mysteries-523-Captions.srt",
+        "url": "media/523/Engineering-Mysteries-523-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-523-Credits.txt",
+        "role": "credits",
+        "size": 1438,
+        "sha256": "a0c58db221104a2a3902e86c51b57fafe669a4bb28634079b6dca4b78e9ab28b",
+        "episode": 523,
+        "zip_path": "523/Engineering-Mysteries-523-Credits.txt",
+        "url": "media/523/Engineering-Mysteries-523-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-523-How-Air-Bubbles-Lift-Water-Impurities.mp4",
+        "role": "video",
+        "size": 13055683,
+        "sha256": "a3c4d958bb79c0d441c10d1b1bb8f58ebe83d1d3c3fca5fe5e481b2e85280389",
+        "episode": 523,
+        "zip_path": "523/Engineering-Mysteries-523-How-Air-Bubbles-Lift-Water-Impurities.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-523-How-Air-Bubbles-Lift-Water-Impurities.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-523-Narration.txt",
+        "role": "narration",
+        "size": 1848,
+        "sha256": "6b63cfb71a53f19a212c4cb2b620d4baf49a675a74b17eabbac57ba82492fcee",
+        "episode": 523,
+        "zip_path": "523/Engineering-Mysteries-523-Narration.txt",
+        "url": "media/523/Engineering-Mysteries-523-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-523-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 409457,
+        "sha256": "d08fbc15c5b89e3a9f1778994ed9e3a2ba8cf530885be27e0292af5058302506",
+        "episode": 523,
+        "zip_path": "523/Engineering-Mysteries-523-Thumbnail.jpg",
+        "url": "media/523/Engineering-Mysteries-523-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-523-YouTube.txt",
+        "role": "youtube",
+        "size": 1274,
+        "sha256": "30f1768a3225006d6c6bfdc5f310e82a09938f328e6f5a47681503fd58578a2f",
+        "episode": 523,
+        "zip_path": "523/Engineering-Mysteries-523-YouTube.txt",
+        "url": "media/523/Engineering-Mysteries-523-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-523-How-Air-Bubbles-Lift-Water-Impurities.mp4",
+    "sha256": "a3c4d958bb79c0d441c10d1b1bb8f58ebe83d1d3c3fca5fe5e481b2e85280389",
+    "bytes": 13055683,
+    "thumbnail": "media/523/Engineering-Mysteries-523-Thumbnail.jpg"
+  },
+  {
+    "number": 524,
+    "title": "Why Dirty Reservoirs Need Dredging",
+    "description": "Why Dirty Reservoirs Need Dredging — how hidden city systems work, with authentic credited photographs and original labeled explanations.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15752877,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-524-Captions.srt",
+        "role": "captions",
+        "size": 3046,
+        "sha256": "a4f7e3c153a72b6b69f0db3f55e97f658ae84aaf156a3a8a13ede0008694c185",
+        "episode": 524,
+        "zip_path": "524/Engineering-Mysteries-524-Captions.srt",
+        "url": "media/524/Engineering-Mysteries-524-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-524-Credits.txt",
+        "role": "credits",
+        "size": 1906,
+        "sha256": "bdacc6769b8dd80d96d947ad28c8b0c37b84e6220c64848f3b97a05ccd9a72dc",
+        "episode": 524,
+        "zip_path": "524/Engineering-Mysteries-524-Credits.txt",
+        "url": "media/524/Engineering-Mysteries-524-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-524-Narration.txt",
+        "role": "narration",
+        "size": 1845,
+        "sha256": "26dcc6d7a4d145cad6deeba0df1ded86525f9e228fdf60b6b6ff8cf36b9b7239",
+        "episode": 524,
+        "zip_path": "524/Engineering-Mysteries-524-Narration.txt",
+        "url": "media/524/Engineering-Mysteries-524-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-524-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 667934,
+        "sha256": "d5d4eba98c8f5b2ae2c9e2ce33996b707d4cd6bec6c706141040db36439cf654",
+        "episode": 524,
+        "zip_path": "524/Engineering-Mysteries-524-Thumbnail.jpg",
+        "url": "media/524/Engineering-Mysteries-524-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-524-Why-Reservoirs-Need-Dredging.mp4",
+        "role": "video",
+        "size": 15076416,
+        "sha256": "bece06b0e6b7f5495b6ff5b3876179a13a82ac5ecc9cc909b9dbea0c2ca22edc",
+        "episode": 524,
+        "zip_path": "524/Engineering-Mysteries-524-Why-Reservoirs-Need-Dredging.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-524-Why-Reservoirs-Need-Dredging.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-524-YouTube.txt",
+        "role": "youtube",
+        "size": 1730,
+        "sha256": "1baaeb67c545f72386ccd1ff72849e6c2ebbccef994a132b3f4649c45ce0ccc4",
+        "episode": 524,
+        "zip_path": "524/Engineering-Mysteries-524-YouTube.txt",
+        "url": "media/524/Engineering-Mysteries-524-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-524-Why-Reservoirs-Need-Dredging.mp4",
+    "sha256": "bece06b0e6b7f5495b6ff5b3876179a13a82ac5ecc9cc909b9dbea0c2ca22edc",
+    "bytes": 15076416,
+    "thumbnail": "media/524/Engineering-Mysteries-524-Thumbnail.jpg"
+  },
+  {
+    "number": 525,
+    "title": "How Cities Store Drinking Water Without a Tower",
+    "description": "Why covered ground-level reservoirs help balance changing demand and supply, independently of tall water towers.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14514572,
+    "archive": "engineering-mysteries-archive-46",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-525-Captions.srt",
+        "role": "captions",
+        "size": 2840,
+        "sha256": "268e509643f956bcbee1e243ac023a22a14f29c9a983dc1f8c3fd2c941b761d9",
+        "episode": 525,
+        "zip_path": "525/Engineering-Mysteries-525-Captions.srt",
+        "url": "media/525/Engineering-Mysteries-525-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-525-Credits.txt",
+        "role": "credits",
+        "size": 1533,
+        "sha256": "331adde462296979a08299e421858d224fe35d934289749260b9d3e22e77dd31",
+        "episode": 525,
+        "zip_path": "525/Engineering-Mysteries-525-Credits.txt",
+        "url": "media/525/Engineering-Mysteries-525-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-525-Drinking-Water-Storage-Without-Towers.mp4",
+        "role": "video",
+        "size": 14179401,
+        "sha256": "7af63b084b3b8ab2fdd0a3e2ae99fe725f7a12c03b7fdae0a4b32b1d9ea4d9e1",
+        "episode": 525,
+        "zip_path": "525/Engineering-Mysteries-525-Drinking-Water-Storage-Without-Towers.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-525-Drinking-Water-Storage-Without-Towers.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-525-Narration.txt",
+        "role": "narration",
+        "size": 1707,
+        "sha256": "fa970838cb2e6769d16070ce7b45733a58c1bef2b6666cbd52254d77f2955d5b",
+        "episode": 525,
+        "zip_path": "525/Engineering-Mysteries-525-Narration.txt",
+        "url": "media/525/Engineering-Mysteries-525-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-525-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 327748,
+        "sha256": "f3e332e60a60d0b30db3dfdc83c1c86613e7014eedc5b359cd614ab16c8673bc",
+        "episode": 525,
+        "zip_path": "525/Engineering-Mysteries-525-Thumbnail.jpg",
+        "url": "media/525/Engineering-Mysteries-525-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-525-YouTube.txt",
+        "role": "youtube",
+        "size": 1343,
+        "sha256": "6d02e6b880af5b3185797f4386c3a4d40e306f342c94f6e2dab76d9b58b63429",
+        "episode": 525,
+        "zip_path": "525/Engineering-Mysteries-525-YouTube.txt",
+        "url": "media/525/Engineering-Mysteries-525-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-46/releases/download/archive-v1/Engineering-Mysteries-525-Drinking-Water-Storage-Without-Towers.mp4",
+    "sha256": "7af63b084b3b8ab2fdd0a3e2ae99fe725f7a12c03b7fdae0a4b32b1d9ea4d9e1",
+    "bytes": 14179401,
+    "thumbnail": "media/525/Engineering-Mysteries-525-Thumbnail.jpg"
   }
 ]

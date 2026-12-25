@@ -1,0 +1,190 @@
+1
+00:00:00,040 --> 00:00:03,110
+These tiny fibre-like tubes
+form a remarkable filtering
+
+2
+00:00:03,110 --> 00:00:05,779
+technology. Water can pass
+through membrane walls
+
+3
+00:00:05,779 --> 00:00:07,540
+while particles remain
+behind.
+
+4
+00:00:07,674 --> 00:00:10,538
+Some drinking water
+treatment plants use
+membranes
+
+5
+00:00:10,538 --> 00:00:13,430
+to remove fine particles and
+selected microorganisms
+
+6
+00:00:13,430 --> 00:00:15,173
+before other treatment
+steps.
+
+7
+00:00:15,308 --> 00:00:18,948
+Microfiltration and
+ultrafiltration use barriers
+containing very
+
+8
+00:00:18,948 --> 00:00:21,687
+small pores. Separation
+depends on the properties
+
+9
+00:00:21,687 --> 00:00:23,590
+of the membrane and
+contaminant.
+
+10
+00:00:23,735 --> 00:00:26,570
+A pressure difference drives
+water through the
+membrane.
+
+11
+00:00:26,570 --> 00:00:30,207
+Larger suspended material
+can be prevented from
+crossing with the water.
+
+12
+00:00:30,339 --> 00:00:33,181
+A single membrane provides
+limited filtering area.
+
+13
+00:00:33,181 --> 00:00:37,340
+Grouping many modules
+allows plants to process
+larger quantities of water.
+
+14
+00:00:37,483 --> 00:00:40,356
+Hollow fibre designs pack
+significant surface area
+
+15
+00:00:40,356 --> 00:00:43,478
+into a compact space.
+Multiple fibres perform
+filtration
+
+16
+00:00:43,478 --> 00:00:45,173
+together within each
+module.
+
+17
+00:00:45,307 --> 00:00:48,545
+This pilot greywater system
+illustrates another
+application
+
+18
+00:00:48,545 --> 00:00:53,007
+of the membrane separation
+principle, outside municipal
+drinking water production.
+
+19
+00:00:53,153 --> 00:00:56,159
+These processes can
+remove cloudiness caused
+by fine
+
+20
+00:00:56,159 --> 00:01:00,290
+particles, together with
+many bacteria and certain
+other microorganisms.
+
+21
+00:01:00,429 --> 00:01:03,170
+Dissolved salts and some
+very small contaminants
+
+22
+00:01:03,170 --> 00:01:07,173
+can pass through. This is
+not the same as reverse
+osmosis desalination.
+
+23
+00:01:07,321 --> 00:01:10,486
+Membrane filtration also
+appears in wastewater
+treatment.
+
+24
+00:01:10,486 --> 00:01:14,673
+This installation illustrates
+how the same principle
+serves another purpose.
+
+25
+00:01:14,821 --> 00:01:17,717
+Material can accumulate on
+membranes. Maintenance is
+
+26
+00:01:17,717 --> 00:01:20,746
+essential to preserve the
+intended filtering
+performance
+
+27
+00:01:20,746 --> 00:01:22,123
+over the system's life.
+
+28
+00:01:22,262 --> 00:01:25,804
+Water treatment combines
+multiple protective barriers.
+Membranes
+
+29
+00:01:25,804 --> 00:01:28,413
+alone do not necessarily
+remove all contaminants
+
+30
+00:01:28,413 --> 00:01:30,423
+or replace every
+disinfection step.
+
+31
+00:01:30,571 --> 00:01:33,475
+This is a real ultrafiltration
+system. Systems like
+
+32
+00:01:33,475 --> 00:01:36,890
+this use membranes to
+provide a practical filtering
+surface.
+
+33
+00:01:37,028 --> 00:01:40,198
+By collecting microscopic
+filtering surfaces into
+modules,
+
+34
+00:01:40,198 --> 00:01:42,764
+engineers make fine particle
+removal possible at
+
+35
+00:01:42,764 --> 00:01:44,940
+the scale of public
+infrastructure.
