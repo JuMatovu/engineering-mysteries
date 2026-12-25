@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,040
+This compact unit helps a car remain steerable
+
+2
+00:00:03,040 --> 00:00:06,690
+while braking hard. The secret is not simply stronger brakes.
+
+3
+00:00:07,011 --> 00:00:09,811
+A tire rolling along the road can still
+
+4
+00:00:09,811 --> 00:00:13,661
+generate the sideways force needed to change the direction of travel.
+
+5
+00:00:13,982 --> 00:00:16,594
+If a wheel stops turning while the car
+
+6
+00:00:16,594 --> 00:00:18,226
+is moving, it slides instead.
+
+7
+00:00:18,226 --> 00:00:20,186
+Its ability to steer is reduced.
+
+8
+00:00:20,507 --> 00:00:23,018
+The anti-lock braking system, or ABS,
+
+9
+00:00:23,018 --> 00:00:25,111
+tracks wheel rotation using sensors.
+
+10
+00:00:25,111 --> 00:00:27,622
+Here is a real automotive sensor.
+
+11
+00:00:27,943 --> 00:00:30,895
+The measurements help its computer identify a wheel
+
+12
+00:00:30,895 --> 00:00:34,953
+slowing unusually quickly, indicating that it may be about to lock.
+
+13
+00:00:35,274 --> 00:00:38,058
+Wheel speed sensors come in different designs.
+
+14
+00:00:38,058 --> 00:00:42,433
+This genuine Volvo sensor is one example of the hardware involved.
+
+15
+00:00:42,754 --> 00:00:45,299
+A hydraulic unit can adjust the pressure delivered
+
+16
+00:00:45,299 --> 00:00:48,798
+to a brake. Its goal is to keep that wheel turning.
+
+17
+00:00:49,119 --> 00:00:51,166
+If a wheel approaches lockup,
+
+18
+00:00:51,166 --> 00:00:54,442
+the system briefly reduces the brake pressure rather
+
+19
+00:00:54,442 --> 00:00:56,489
+than allowing prolonged uncontrolled sliding.
+
+20
+00:00:56,810 --> 00:01:00,665
+As the wheel recovers rotation, pressure can rise again.
+
+21
+00:01:00,665 --> 00:01:04,520
+The controller continuously adjusts its response to changing traction.
+
+22
+00:01:04,841 --> 00:01:07,730
+These adjustments can repeat rapidly while braking.
+
+23
+00:01:07,730 --> 00:01:11,857
+This drawing represents the cycle, not an exact pressure waveform.
+
+24
+00:01:12,178 --> 00:01:15,573
+Keeping wheels rotating preserves some ability to steer
+
+25
+00:01:15,573 --> 00:01:19,816
+while slowing down, although available grip ultimately limits both actions.
+
+26
+00:01:20,137 --> 00:01:24,362
+Sensors, electronic control and hydraulic components work together.
+
+27
+00:01:24,362 --> 00:01:29,114
+Individual systems vary between different vehicle models and generations.
+
+28
+00:01:29,435 --> 00:01:32,122
+ABS cannot create grip that the tires and
+
+29
+00:01:32,122 --> 00:01:33,802
+road surface do not provide.
+
+30
+00:01:33,802 --> 00:01:36,489
+It is not a guarantee against a collision.
+
+31
+00:01:36,810 --> 00:01:40,294
+The clever engineering is feedback: measure wheel motion,
+
+32
+00:01:40,294 --> 00:01:44,650
+adjust braking, and repeat, while preserving steering control where possible.
+

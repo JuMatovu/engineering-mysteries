@@ -1,0 +1,21 @@
+Engineering-Mysteries-293 — How Does ABS Keep Your Wheels From Locking?
+Edited video and thumbnail licensed CC BY-SA 4.0; underlying media retains its original license.
+
+Visual sources:
+- Samf4u: ABS module April, 2018.jpg
+  https://commons.wikimedia.org/wiki/File:ABS_module_April,_2018.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; cropped/panned
+- Samf4u: ABS HCU April 2018.jpg
+  https://commons.wikimedia.org/wiki/File:ABS_HCU_April_2018.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; cropped/panned
+- Hans Haase: ABS Sensor VAG IMG 0562.JPG
+  https://commons.wikimedia.org/wiki/File:ABS_Sensor_VAG_IMG_0562.JPG
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; cropped/panned
+- OnionBulb: VolvoABSSensor20221121191304.jpg
+  https://commons.wikimedia.org/wiki/File:VolvoABSSensor20221121191304.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/; cropped/panned
+
+Primary sources used for narration (not footage):
+https://www.nhtsa.gov/sites/nhtsa.gov/files/absperformancefinalreport.pdf
+https://www.nhtsa.gov/sites/nhtsa.gov/files/documents/13497a_812574_hydraulicbrakingsystem.pdf
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.

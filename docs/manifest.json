@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 292,
+  "count": 295,
   "episodes": [
     {
       "number": 1,
@@ -19756,6 +19756,210 @@
       "sha256": "d2cc626c7c845e0c0d3803543745531cbb91b7175ae4995836cdf2ae89f74fea",
       "bytes": 13176566,
       "thumbnail": "media/292/Engineering-Mysteries-292-Thumbnail.jpg"
+    },
+    {
+      "number": 293,
+      "title": "How Does ABS Keep Your Wheels From Locking?",
+      "description": "See genuine ABS components and conceptual illustrations explaining why wheel motion improves braking stability. No repair or modification advice.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 26123389,
+      "archive": "engineering-mysteries-archive-33",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-293-Captions.srt",
+          "role": "captions",
+          "size": 2746,
+          "sha256": "55fc83f41ae925f213cad5bb3ac5f30102d5550928d720656a5201d0d7739cf8",
+          "episode": 293,
+          "zip_path": "293/Engineering-Mysteries-293-Captions.srt",
+          "url": "media/293/Engineering-Mysteries-293-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-293-Credits.txt",
+          "role": "credits",
+          "size": 1398,
+          "sha256": "040b7fc84ef16d5c9e3f323b1bd4f37a421b8eaa140de5c04f0da3b5efb7f15e",
+          "episode": 293,
+          "zip_path": "293/Engineering-Mysteries-293-Credits.txt",
+          "url": "media/293/Engineering-Mysteries-293-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-293-How-ABS-Helps-Wheels-Keep-Rolling.mp4",
+          "role": "video",
+          "size": 25615405,
+          "sha256": "63bf47eb8bf8e0ef8013f6121e06e9f0852d013cfa33b12a769944984791e528",
+          "episode": 293,
+          "zip_path": "293/Engineering-Mysteries-293-How-ABS-Helps-Wheels-Keep-Rolling.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-293-How-ABS-Helps-Wheels-Keep-Rolling.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-293-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 502157,
+          "sha256": "e3b6aba557ae9444cc44c2036edefca18ec46578b50c64324c8a31535a03ffdd",
+          "episode": 293,
+          "zip_path": "293/Engineering-Mysteries-293-Thumbnail.jpg",
+          "url": "media/293/Engineering-Mysteries-293-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-293-YouTube.txt",
+          "role": "youtube",
+          "size": 1683,
+          "sha256": "fcf48b4b610c463fb5f34f4e1fd8e208af4b6eff47933bb6fe3b27b577c38d3d",
+          "episode": 293,
+          "zip_path": "293/Engineering-Mysteries-293-YouTube.txt",
+          "url": "media/293/Engineering-Mysteries-293-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-293-How-ABS-Helps-Wheels-Keep-Rolling.mp4",
+      "sha256": "63bf47eb8bf8e0ef8013f6121e06e9f0852d013cfa33b12a769944984791e528",
+      "bytes": 25615405,
+      "thumbnail": "media/293/Engineering-Mysteries-293-Thumbnail.jpg"
+    },
+    {
+      "number": 294,
+      "title": "How Does Wheat Become Fine White Flour?",
+      "description": "Real USDA wheat harvest footage, working traditional stream-powered wheat mill in India, actual wheat roller stand, original diagrams of conditioning and separation stages, actual flour, whole grain flour and bread. Modern roller process differs from historical stone milling.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 24790816,
+      "archive": "engineering-mysteries-archive-33",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-294-Captions.srt",
+          "role": "captions",
+          "size": 2640,
+          "sha256": "1c01d8d9fba1d293163ba443fb55da7540e5be3603df0d107b8118521aa863c5",
+          "episode": 294,
+          "zip_path": "294/Engineering-Mysteries-294-Captions.srt",
+          "url": "media/294/Engineering-Mysteries-294-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-294-Credits.txt",
+          "role": "credits",
+          "size": 2585,
+          "sha256": "e92f561078fcb51198ac4f896aed3c6274425199a0176e7d1345eb495f831bb2",
+          "episode": 294,
+          "zip_path": "294/Engineering-Mysteries-294-Credits.txt",
+          "url": "media/294/Engineering-Mysteries-294-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-294-How-Wheat-Becomes-Fine-White-Flour.mp4",
+          "role": "video",
+          "size": 24253919,
+          "sha256": "23ebe5f8d2d843c665db979137cb36c58f00cbaccc8c63ccff3f894569927b30",
+          "episode": 294,
+          "zip_path": "294/Engineering-Mysteries-294-How-Wheat-Becomes-Fine-White-Flour.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-294-How-Wheat-Becomes-Fine-White-Flour.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-294-Narration.txt",
+          "role": "narration",
+          "size": 1753,
+          "sha256": "ea85da655f46d2254e7276942e6c74bfc035e1f322251080bb04421016feb409",
+          "episode": 294,
+          "zip_path": "294/Engineering-Mysteries-294-Narration.txt",
+          "url": "media/294/Engineering-Mysteries-294-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-294-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 527360,
+          "sha256": "ebe83297119acd8901c46b91759bdc4f6d2b0cafa00f12894a8bf62777373216",
+          "episode": 294,
+          "zip_path": "294/Engineering-Mysteries-294-Thumbnail.jpg",
+          "url": "media/294/Engineering-Mysteries-294-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-294-YouTube.txt",
+          "role": "youtube",
+          "size": 2559,
+          "sha256": "9d558b28c11ae00babfefb40e8da93835c2c70b35c416609331b97789f3504ee",
+          "episode": 294,
+          "zip_path": "294/Engineering-Mysteries-294-YouTube.txt",
+          "url": "media/294/Engineering-Mysteries-294-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-294-How-Wheat-Becomes-Fine-White-Flour.mp4",
+      "sha256": "23ebe5f8d2d843c665db979137cb36c58f00cbaccc8c63ccff3f894569927b30",
+      "bytes": 24253919,
+      "thumbnail": "media/294/Engineering-Mysteries-294-Thumbnail.jpg"
+    },
+    {
+      "number": 295,
+      "title": "How Washing Machine Drums Are Made",
+      "description": "How perforated sheet steel becomes a shaped, joined and inspected washer drum.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17185877,
+      "archive": "engineering-mysteries-archive-33",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-295-Captions.srt",
+          "role": "captions",
+          "size": 3242,
+          "sha256": "1fb5b364e919d01dfaff567d2e3e75868b1b2b7893beb906e7f95e73d355628f",
+          "episode": 295,
+          "zip_path": "295/Engineering-Mysteries-295-Captions.srt",
+          "url": "media/295/Engineering-Mysteries-295-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-295-Credits.txt",
+          "role": "credits",
+          "size": 3062,
+          "sha256": "6c5df0192f709a41dbca39d0458b3951bdb3b506b1435c4f05aca8fbcaced1a9",
+          "episode": 295,
+          "zip_path": "295/Engineering-Mysteries-295-Credits.txt",
+          "url": "media/295/Engineering-Mysteries-295-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-295-How-Washing-Machine-Drums-Are-Made.mp4",
+          "role": "video",
+          "size": 16681707,
+          "sha256": "a1536c1e1fbda5f0f8169758bf5aa23751eda4a1dce340aa9e357f4731c26618",
+          "episode": 295,
+          "zip_path": "295/Engineering-Mysteries-295-How-Washing-Machine-Drums-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-295-How-Washing-Machine-Drums-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-295-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 495681,
+          "sha256": "64391e24bd7a8a8c3df80f54e762ebefb0cc1f3c1a888de0e8926e435ca3ee14",
+          "episode": 295,
+          "zip_path": "295/Engineering-Mysteries-295-Thumbnail.jpg",
+          "url": "media/295/Engineering-Mysteries-295-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-295-YouTube.txt",
+          "role": "youtube",
+          "size": 2185,
+          "sha256": "5d81e46b8d4be9df5cbbf491dbe6cc45c7868ad5b10ec977c61ce25de4afc09b",
+          "episode": 295,
+          "zip_path": "295/Engineering-Mysteries-295-YouTube.txt",
+          "url": "media/295/Engineering-Mysteries-295-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-295-How-Washing-Machine-Drums-Are-Made.mp4",
+      "sha256": "a1536c1e1fbda5f0f8169758bf5aa23751eda4a1dce340aa9e357f4731c26618",
+      "bytes": 16681707,
+      "thumbnail": "media/295/Engineering-Mysteries-295-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -20497,6 +20701,23 @@
         290,
         291,
         292
+      ]
+    },
+    {
+      "number": 33,
+      "repo": "engineering-mysteries-archive-33",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-33.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-33/releases/download/archive-v1/Engineering-Mysteries-Archive-33.zip",
+      "zip_sha256": "ce64c139855969b2043bcaff19accd9a8c34f4324dc6b7408d68b2769d60dea2",
+      "zip_bytes": 68114242,
+      "source_bytes": 68100082,
+      "release_bytes": 134665273,
+      "files": 16,
+      "episodes": [
+        293,
+        294,
+        295
       ]
     }
   ]
