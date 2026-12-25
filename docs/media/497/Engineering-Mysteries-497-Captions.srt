@@ -1,0 +1,170 @@
+1
+00:00:00,040 --> 00:00:02,695
+Imagine making thousands
+of tiny gear wheels,
+
+2
+00:00:02,695 --> 00:00:06,323
+each with teeth that have to
+mesh correctly with another
+gear.
+
+3
+00:00:06,463 --> 00:00:09,618
+Inside this actual printer,
+plastic gears transmit
+
+4
+00:00:09,618 --> 00:00:13,356
+motion between rotating
+components. Consistent
+tooth geometry
+
+5
+00:00:13,356 --> 00:00:15,740
+helps the mechanism
+operate smoothly.
+
+6
+00:00:15,889 --> 00:00:19,048
+Tooth geometry controls
+how gears engage, allowing
+
+7
+00:00:19,048 --> 00:00:23,623
+rotation and force to
+transfer between them at
+the intended relationship.
+
+8
+00:00:23,756 --> 00:00:26,649
+For mass production, an
+injection mold contains a
+
+9
+00:00:26,649 --> 00:00:30,857
+cavity shaped to produce
+the gear, including its
+repeated tooth profile.
+
+10
+00:00:30,996 --> 00:00:34,442
+This general purpose
+injection molding machine
+illustrates
+
+11
+00:00:34,442 --> 00:00:38,473
+equipment used to
+manufacture many different
+kinds of plastic parts.
+
+12
+00:00:38,620 --> 00:00:41,805
+Molten polymer is injected
+into the closed mold under
+
+13
+00:00:41,805 --> 00:00:45,923
+controlled conditions, filling
+the cavity to form the
+miniature gear.
+
+14
+00:00:46,072 --> 00:00:49,276
+As the material cools,
+dimensions change. Mold
+design
+
+15
+00:00:49,276 --> 00:00:52,515
+and processing conditions
+must account for the
+behavior
+
+16
+00:00:52,515 --> 00:00:54,057
+of the selected polymer.
+
+17
+00:00:54,202 --> 00:00:57,105
+Once the gear solidifies, the
+tool opens and the
+
+18
+00:00:57,105 --> 00:01:00,723
+molded part is removed for
+inspection or further
+processing.
+
+19
+00:01:00,860 --> 00:01:04,086
+This genuine photograph
+shows a micro molded gear.
+
+20
+00:01:04,086 --> 00:01:08,190
+Its tiny teeth illustrate the
+detail modern molding can
+deliver.
+
+21
+00:01:08,337 --> 00:01:11,760
+Manufacturers inspect tooth
+thickness and other
+important
+
+22
+00:01:11,760 --> 00:01:16,073
+dimensions, comparing each
+measured feature with the
+specified geometry.
+
+23
+00:01:16,209 --> 00:01:19,289
+Gear testing machines can
+roll a manufactured gear
+
+24
+00:01:19,289 --> 00:01:23,323
+against a reference gear,
+checking variations as the
+teeth engage.
+
+25
+00:01:23,471 --> 00:01:26,496
+This real car mirror
+mechanism shows how
+plastic
+
+26
+00:01:26,496 --> 00:01:29,357
+gears help transmit motion
+in compact spaces.
+
+27
+00:01:29,502 --> 00:01:32,529
+Plastic gears appear in toys,
+household appliances
+
+28
+00:01:32,529 --> 00:01:35,708
+and many other
+mechanisms. Their shapes
+and tolerances
+
+29
+00:01:35,708 --> 00:01:37,373
+depend on the application.
+
+30
+00:01:37,510 --> 00:01:40,414
+The achievement is
+repeating a carefully
+controlled
+
+31
+00:01:40,414 --> 00:01:44,940
+gear geometry, so the tiny
+plastic teeth work smoothly
+alongside other gears.

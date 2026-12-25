@@ -1,0 +1,27 @@
+Imagine making thousands of tiny gear wheels, each with teeth that have to mesh correctly with another gear.
+
+Inside this actual printer, plastic gears transmit motion between rotating components. Consistent tooth geometry helps the mechanism operate smoothly.
+
+Tooth geometry controls how gears engage, allowing rotation and force to transfer between them at the intended relationship.
+
+For mass production, an injection mold contains a cavity shaped to produce the gear, including its repeated tooth profile.
+
+This general purpose injection molding machine illustrates equipment used to manufacture many different kinds of plastic parts.
+
+Molten polymer is injected into the closed mold under controlled conditions, filling the cavity to form the miniature gear.
+
+As the material cools, dimensions change. Mold design and processing conditions must account for the behavior of the selected polymer.
+
+Once the gear solidifies, the tool opens and the molded part is removed for inspection or further processing.
+
+This genuine photograph shows a micro molded gear. Its tiny teeth illustrate the detail modern molding can deliver.
+
+Manufacturers inspect tooth thickness and other important dimensions, comparing each measured feature with the specified geometry.
+
+Gear testing machines can roll a manufactured gear against a reference gear, checking variations as the teeth engage.
+
+This real car mirror mechanism shows how plastic gears help transmit motion in compact spaces.
+
+Plastic gears appear in toys, household appliances and many other mechanisms. Their shapes and tolerances depend on the application.
+
+The achievement is repeating a carefully controlled gear geometry, so the tiny plastic teeth work smoothly alongside other gears.
