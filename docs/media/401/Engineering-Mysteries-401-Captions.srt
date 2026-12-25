@@ -1,0 +1,178 @@
+1
+00:00:00,120 --> 00:00:02,665
+Open a laptop. Its screen
+usually stops
+
+2
+00:00:02,665 --> 00:00:05,798
+where you leave it instead of
+falling shut. Why?
+
+3
+00:00:06,122 --> 00:00:08,974
+These real hinge assemblies
+show the small
+
+4
+00:00:08,974 --> 00:00:11,689
+metal components that
+support a display.
+
+5
+00:00:12,014 --> 00:00:14,321
+A loose hinge would let the
+weight
+
+6
+00:00:14,321 --> 00:00:16,899
+of the screen rotate it.
+Laptop hinges
+
+7
+00:00:16,899 --> 00:00:19,613
+deliberately resist that
+motion instead.
+
+8
+00:00:19,938 --> 00:00:23,572
+Surfaces pressed together
+resist sliding. A friction
+
+9
+00:00:23,572 --> 00:00:25,949
+hinge uses that resistance to
+hold
+
+10
+00:00:25,949 --> 00:00:27,347
+a panel at an angle.
+
+11
+00:00:27,672 --> 00:00:30,386
+Metal hinge brackets connect
+the display and
+
+12
+00:00:30,386 --> 00:00:33,286
+base structure. They support
+repeated movement.
+
+13
+00:00:33,610 --> 00:00:36,954
+Engineers choose rotational
+resistance to hold the
+
+14
+00:00:36,954 --> 00:00:40,031
+panel, accounting for its
+weight and geometry.
+
+15
+00:00:40,031 --> 00:00:42,171
+The resistance is called
+torque.
+
+16
+00:00:42,496 --> 00:00:45,651
+This exterior shows the
+moving joint. Internal
+
+17
+00:00:45,651 --> 00:00:49,149
+arrangements vary between
+manufacturers and models.
+
+18
+00:00:49,474 --> 00:00:52,079
+The user applies enough
+force to change
+
+19
+00:00:52,079 --> 00:00:54,351
+the angle. Friction then holds
+the
+
+20
+00:00:54,351 --> 00:00:56,222
+display in its new position.
+
+21
+00:00:56,547 --> 00:00:59,238
+Some designs use separate
+hinges on both
+
+22
+00:00:59,238 --> 00:01:02,938
+sides. Their mounts transfer
+movement into the chassis.
+
+23
+00:01:03,263 --> 00:01:05,999
+Too little resistance allows
+the screen to
+
+24
+00:01:05,999 --> 00:01:08,345
+fall; too much makes it
+difficult to
+
+25
+00:01:08,345 --> 00:01:10,365
+open comfortably with one
+hand.
+
+26
+00:01:10,690 --> 00:01:14,227
+Hinges and mounts
+experience repeated use.
+Damage
+
+27
+00:01:14,227 --> 00:01:17,619
+can affect whether a display
+stays in position.
+
+28
+00:01:17,943 --> 00:01:21,512
+Friction surfaces, shafts and
+supporting metal parts
+
+29
+00:01:21,512 --> 00:01:24,874
+are designed to maintain
+resistance over repeated
+
+30
+00:01:24,874 --> 00:01:29,060
+motion. Different hinges use
+different internal
+arrangements.
+
+31
+00:01:29,385 --> 00:01:32,284
+Small hidden hinges balance
+an easy movement
+
+32
+00:01:32,284 --> 00:01:34,128
+with the ability to hold the
+
+33
+00:01:34,128 --> 00:01:35,841
+screen where you leave it.
+
+34
+00:01:36,166 --> 00:01:38,617
+What looks like a simple
+rotating joint
+
+35
+00:01:38,617 --> 00:01:41,948
+is actually a carefully
+designed mechanical
+component
+
+36
+00:01:41,948 --> 00:01:44,650
+that lets the screen stay
+where you put it.

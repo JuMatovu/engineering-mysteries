@@ -1,0 +1,30 @@
+How Traffic Lights Respond to Waiting Cars
+
+Ordinary public traffic signals may operate with fixed timing or demand-responsive control. General detector concepts and public traffic photos explain the distinction, with no signal manipulation, bypass, configuration or detector placement instructions.
+
+#EngineeringMysteries #HowItWorks #Technology #Shorts
+
+Visual adaptation: CC BY-SA 4.0 (public-domain materials remain public domain).
+Media sources and licences:
+SALightIntersection.jpg — Dazzafar at en.wikipedia; CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:SALightIntersection.jpg
+http://creativecommons.org/licenses/by-sa/3.0/
+Edited for vertical framing, captions and contextual labels.
+Detection camera and radio on a traffic signal mast arm.jpg — Millertime83; CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Detection_camera_and_radio_on_a_traffic_signal_mast_arm.jpg
+https://creativecommons.org/licenses/by-sa/3.0
+Edited for vertical framing, captions and contextual labels.
+Cars and Red Traffic light Kigali.jpg — Mrbobax; CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Cars_and_Red_Traffic_light_Kigali.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+Edited for vertical framing, captions and contextual labels.
+Traffic Stop Light Video Signal Timing, Houston, Texas (47472957152).jpg — Tony Webster from Minneapolis, Minnesota, United States; CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Traffic_Stop_Light_Video_Signal_Timing%2C_Houston%2C_Texas_%2847472957152%29.jpg
+https://creativecommons.org/licenses/by/2.0
+Edited for vertical framing, captions and contextual labels.
+
+Facts:
+US Federal Highway Administration: signal timing manual, modes of operation: https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter5.htm
+FHWA: traffic signal program handbook: https://ops-dr.fhwa.dot.gov/publications/fhwahop23041/fhwahop23041.pdf#page=170
+FHWA: traffic detector handbook: https://www.fhwa.dot.gov/publications/research/operations/its/06108/03.cfm
+Original explanatory illustrations; no source audio or music.

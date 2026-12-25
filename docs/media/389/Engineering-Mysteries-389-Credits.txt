@@ -1,0 +1,59 @@
+ENGINEERING MYSTERIES EPISODE 389 — How Train Wheels Grip an Axle Without Separate Fasteners
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Train Wheels in Manggarai Railway Workshop for Maintenance.jpg — NFarras — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Train_Wheels_in_Manggarai_Railway_Workshop_for_Maintenance.jpg
+TB 398, TB 1014, and another train wheel part in Manggarai railway workshop. This part of building in the workshop is dedicated for wheel maintenance.
+
+New wheelsets for a freight wagon P4280010.jpg — Juhani Pirttilahti — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:New_wheelsets_for_a_freight_wagon_P4280010.jpg
+New wheelsets for a freight wagon
+
+Workers at railroad shop with wheel press, BW Timber Company, Oregon, ca 1927 (KINSEY 2075).jpg — Clark Kinsey — Public domain 
+https://commons.wikimedia.org/wiki/File:Workers_at_railroad_shop_with_wheel_press,_BW_Timber_Company,_Oregon,_ca_1927_(KINSEY_2075).jpg
+The B.W. Timber Company had operations in Astoria, Jewell, and Kerry, Oregon and also in both Clatsop and Columbia Counties. B.W. stood for Brix-Woodard. The company was sold to the Tide Port Lumber Company in 1929.
+Caption on image: Briwood: B + W Timber Co., No. 9
+PH Coll 516.35
+
+
+The B.W. Timber 
+
+Sierra Railroad Machine Shop, Jamestown, CA.jpg — DTParker1000 — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Sierra_Railroad_Machine_Shop,_Jamestown,_CA.jpg
+Machine shop, Sierra Railroad (Railtown - 1897), Jamestown, CA.  Wheel press and hand car in foreground.  Shaper and two engine lathes in background.  Machines driven by overhead flat-belt line shaft.
+
+Electric railway journal (1911) (14778599333).jpg — Internet Archive Book Images — No restrictions https://www.flickr.com/commons/usage/
+https://commons.wikimedia.org/wiki/File:Electric_railway_journal_(1911)_(14778599333).jpg
+Identifier: electricrailway371911newy (find matches)
+Title: Electric railway journal
+Year: 1908 (1900s)
+Authors: 
+Subjects:  Electric railroads
+Publisher:  (New York) McGraw Hill Pub. Co
+Contributing Library:  Smithsonian Libraries
+Digitizing Sponsor:  Smithsonian Libraries
+
+View Book Page: Book Vie
+
+C00 327 Radsatzdetail.jpg — Falk2 — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:C00_327_Radsatzdetail.jpg
+Auf dem Achsschenkel sitzen zwei Pendelrollenlager nebeneinander. Damit sind Relativbewegungen zwischen der Achswelle und dem Achslagergehäuse zwar nicht möglich, die Lager laufen jedoch verspannungsfrei.
+
+2013-09-15 14-11-09 Lauffläche an neuem Radsatz.jpg — Manuel Schneider — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:2013-09-15_14-11-09_Lauffl%C3%A4che_an_neuem_Radsatz.jpg
+Lauffläche an neuem Radsatz
+
+Radsatzdrehmaschine Hegenscheidt Radsatzwerkstatt Aw Dessau.jpg — Rainerhaufe — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Radsatzdrehmaschine_Hegenscheidt_Radsatzwerkstatt_Aw_Dessau.jpg
+Radsatzdrehmaschine Hegenscheidt in der Radsatzwerkstatt des AW Dessau
+
+Mounting a new axle.jpg — Kecko — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Mounting_a_new_axle.jpg
+The new axle with the cogwheel gearing is positioned under the train. Everything is finished in one evening and on the next day the course drives again. Rheineck, Switzerland.
+
+FACT SOURCES
+Engineering research on interference fitting: https://www.mdpi.com/2076-3417/11/19/8862
+Australian Rail Track Corporation maintenance standard: https://extranet.artc.com.au/docs/eng/rolling-stock/maintain/RSS0031.pdf
+Wheel press manufacturer: https://www.bbm-railway.com/products/wheel-presses/

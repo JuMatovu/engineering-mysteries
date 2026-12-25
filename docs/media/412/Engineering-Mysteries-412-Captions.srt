@@ -1,0 +1,128 @@
+1
+00:00:00,120 --> 00:00:03,093
+Millions of cables are organised with little plastic
+
+2
+00:00:03,093 --> 00:00:06,066
+ties like these. They combine a flexible strap
+
+3
+00:00:06,066 --> 00:00:08,296
+and a compact molded fastening head.
+
+4
+00:00:08,619 --> 00:00:11,391
+Many ordinary cable ties use polyamide,
+
+5
+00:00:11,391 --> 00:00:16,010
+commonly known as nylon. Different grades suit different product requirements.
+
+6
+00:00:16,333 --> 00:00:19,095
+The polymer is supplied as small granules.
+
+7
+00:00:19,095 --> 00:00:22,250
+Their material properties influence the strength and flexibility
+
+8
+00:00:22,250 --> 00:00:23,828
+of the final piece.
+
+9
+00:00:24,152 --> 00:00:27,128
+Cable tie manufacturers use injection molding,
+
+10
+00:00:27,128 --> 00:00:32,089
+a process that forms plastic inside precisely shaped mold cavities.
+
+11
+00:00:32,413 --> 00:00:35,772
+This is an injection molding machine making other
+
+12
+00:00:35,772 --> 00:00:39,130
+plastic products. Similar machine principles are used to
+
+13
+00:00:39,130 --> 00:00:40,810
+produce ordinary cable ties.
+
+14
+00:00:41,133 --> 00:00:44,231
+Inside a molding machine, the plastic granules are
+
+15
+00:00:44,231 --> 00:00:46,168
+heated into a flowable material.
+
+16
+00:00:46,491 --> 00:00:49,071
+The molten material fills the cavities of a
+
+17
+00:00:49,071 --> 00:00:52,617
+tool that defines the narrow strap and head of each part.
+
+18
+00:00:52,941 --> 00:00:56,682
+Manufacturers use molds with multiple cavities because these
+
+19
+00:00:56,682 --> 00:01:00,890
+components are relatively small and produced in high volumes.
+
+20
+00:01:01,214 --> 00:01:04,625
+The finished part must bend around ordinary cable
+
+21
+00:01:04,625 --> 00:01:08,889
+bundles without breaking. This is one reason material selection matters.
+
+22
+00:01:09,212 --> 00:01:11,983
+The fastening head and small teeth are formed
+
+23
+00:01:11,983 --> 00:01:15,792
+as part of the geometry of many ordinary self locking ties.
+
+24
+00:01:16,116 --> 00:01:18,296
+After the material has solidified sufficiently,
+
+25
+00:01:18,296 --> 00:01:21,565
+the mold opens and the parts can be removed.
+
+26
+00:01:21,889 --> 00:01:25,343
+Quality control checks that the molded product meets
+
+27
+00:01:25,343 --> 00:01:28,366
+its intended dimensions and required holding strength.
+
+28
+00:01:28,690 --> 00:01:31,184
+Products come in many sizes and colours,
+
+29
+00:01:31,184 --> 00:01:35,104
+depending on the application and the properties of the nylon compound.
+
+30
+00:01:35,427 --> 00:01:38,825
+The engineering challenge is combining flexible material,
+
+31
+00:01:38,825 --> 00:01:42,708
+a delicate shape and consistent mass production in
+
+32
+00:01:42,708 --> 00:01:44,650
+one remarkably inexpensive component.
+

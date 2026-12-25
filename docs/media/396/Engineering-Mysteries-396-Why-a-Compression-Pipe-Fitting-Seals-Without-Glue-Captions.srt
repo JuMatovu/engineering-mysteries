@@ -1,0 +1,195 @@
+1
+00:00:00,120 --> 00:00:02,724
+Some water pipes are connected by small
+
+2
+00:00:02,724 --> 00:00:05,329
+metal fittings that can seal without glue,
+
+3
+00:00:05,329 --> 00:00:06,445
+solder or welding.
+
+4
+00:00:06,769 --> 00:00:09,723
+The design appears in household plumbing
+
+5
+00:00:09,723 --> 00:00:12,184
+connections, including water supply valves.
+
+6
+00:00:12,508 --> 00:00:14,746
+A typical fitting comprises a body,
+
+7
+00:00:14,746 --> 00:00:17,357
+threaded nut, and sealing ring called a
+
+8
+00:00:17,357 --> 00:00:17,730
+ferrule.
+
+9
+00:00:18,054 --> 00:00:20,576
+The ring surrounds the pipe where it passes
+
+10
+00:00:20,576 --> 00:00:21,837
+into the fitting body.
+
+11
+00:00:22,161 --> 00:00:25,050
+The thread lets the nut develop force along
+
+12
+00:00:25,050 --> 00:00:26,134
+the fitting's axis.
+
+13
+00:00:26,458 --> 00:00:29,019
+That axial force is transferred through
+
+14
+00:00:29,019 --> 00:00:31,153
+carefully shaped surfaces to create
+
+15
+00:00:31,153 --> 00:00:32,861
+compression around the pipe.
+
+16
+00:00:33,185 --> 00:00:35,774
+The ferrule, sometimes called an olive, is
+
+17
+00:00:35,774 --> 00:00:38,363
+the component that creates the main sealing
+
+18
+00:00:38,363 --> 00:00:38,732
+contact.
+
+19
+00:00:39,057 --> 00:00:41,472
+Matching surfaces help the compressed
+
+20
+00:00:41,472 --> 00:00:43,887
+ferrule form a leak-resistant interface.
+
+21
+00:00:44,211 --> 00:00:46,659
+An isolating valve with compression
+
+22
+00:00:46,659 --> 00:00:49,596
+connections uses the same general principle
+
+23
+00:00:49,596 --> 00:00:51,065
+of mechanical sealing.
+
+24
+00:00:51,389 --> 00:00:53,784
+Unlike a tapered thread joint, a typical
+
+25
+00:00:53,784 --> 00:00:56,521
+ferrule fitting is not designed to seal at
+
+26
+00:00:56,521 --> 00:00:57,889
+the nut threads themselves.
+
+27
+00:00:58,213 --> 00:01:00,410
+The compressed ring helps seal the fluid
+
+28
+00:01:00,410 --> 00:01:02,920
+path and can provide a mechanical grip on
+
+29
+00:01:02,920 --> 00:01:03,548
+the tube.
+
+30
+00:01:03,872 --> 00:01:06,722
+The material and shape of the ferrule and
+
+31
+00:01:06,722 --> 00:01:08,859
+fitting body are selected for their
+
+32
+00:01:08,859 --> 00:01:09,572
+intended interaction.
+
+33
+00:01:09,896 --> 00:01:12,290
+Compression fittings also exist in
+
+34
+00:01:12,290 --> 00:01:14,684
+specialist industrial designs, which may
+
+35
+00:01:14,684 --> 00:01:17,079
+use different shapes and additional
+
+36
+00:01:17,079 --> 00:01:17,558
+ferrules.
+
+37
+00:01:17,882 --> 00:01:20,255
+Similar-looking components are not
+
+38
+00:01:20,255 --> 00:01:22,035
+necessarily interchangeable, because
+
+39
+00:01:22,035 --> 00:01:25,002
+designs differ among manufacturers and
+
+40
+00:01:25,002 --> 00:01:25,595
+applications.
+
+41
+00:01:25,919 --> 00:01:28,924
+The chosen fitting must be suitable for the
+
+42
+00:01:28,924 --> 00:01:31,177
+pipe material and the intended temperature
+
+43
+00:01:31,177 --> 00:01:31,928
+and pressure.
+
+44
+00:01:32,252 --> 00:01:35,046
+For actual plumbing work, use approved
+
+45
+00:01:35,046 --> 00:01:37,374
+components and follow the manufacturer's
+
+46
+00:01:37,374 --> 00:01:39,702
+instructions or consult a qualified
+
+47
+00:01:39,702 --> 00:01:40,168
+installer.
+
+48
+00:01:40,492 --> 00:01:42,760
+Threads supply force, while the sealing
+
+49
+00:01:42,760 --> 00:01:44,650
+interface closes the fluid path.

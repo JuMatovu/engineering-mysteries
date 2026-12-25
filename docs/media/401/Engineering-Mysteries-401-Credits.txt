@@ -1,0 +1,23 @@
+Engineering Mysteries 401 — Why Your Laptop Screen Stays Where You Leave It
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL SOURCES
+Lenovo ThinkPad X220 LCD hinges Kashui FRU 04W2185 vs Foxconn FRU 04W1406.jpg — Siarhei V. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_X220_LCD_hinges_Kashui_FRU_04W2185_vs_Foxconn_FRU_04W1406.jpg
+Disassembled LCD screen assembly of a Lenovo ThinkPad X220.jpg — Siarhei Besarab. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Disassembled_LCD_screen_assembly_of_a_Lenovo_ThinkPad_X220.jpg
+Apple PowerBook G4 Titanium close-up hinge-2006-07-24.jpg — Rudolf Schuba. CC BY 2.0 https://creativecommons.org/licenses/by/2.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Apple_PowerBook_G4_Titanium_close-up_hinge-2006-07-24.jpg
+Framework Laptop 13 - 2023 AMD Ryzen - Internal motherboard and component view.jpg — Ogidya. CC BY 4.0 https://creativecommons.org/licenses/by/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Framework_Laptop_13_-_2023_AMD_Ryzen_-_Internal_motherboard_and_component_view.jpg
+RANDY BROKEN LAPTOP 02.jpg — Randybaah. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:RANDY_BROKEN_LAPTOP_02.jpg
+Opening and Turning on Laptop — Matthew Twin. Pexels license https://www.pexels.com/license/; excerpt muted/cropped.
+https://www.pexels.com/video/14470912/
+Person Opening His Laptop — Eren Li. Pexels license https://www.pexels.com/license/; excerpt muted/cropped.
+https://www.pexels.com/video/7236875/
+
+FACT SOURCES
+Southco friction/torque hinge manufacturer explanation https://southco.com/en_any_int/resources/what-is-a-torque-hinge
+Actronic constant torque hinge product technical explanation https://actronic-solutions.de/files/actronic/FTPROOT/Friciton_Hinges_flyer_e.pdf

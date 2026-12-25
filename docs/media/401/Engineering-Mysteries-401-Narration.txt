@@ -1,0 +1,27 @@
+Open a laptop. Its screen usually stops where you leave it instead of falling shut. Why?
+
+These real hinge assemblies show the small metal components that support a display.
+
+A loose hinge would let the weight of the screen rotate it. Laptop hinges deliberately resist that motion instead.
+
+Surfaces pressed together resist sliding. A friction hinge uses that resistance to hold a panel at an angle.
+
+Metal hinge brackets connect the display and base structure. They support repeated movement.
+
+Engineers choose rotational resistance to hold the panel, accounting for its weight and geometry. The resistance is called torque.
+
+This exterior shows the moving joint. Internal arrangements vary between manufacturers and models.
+
+The user applies enough force to change the angle. Friction then holds the display in its new position.
+
+Some designs use separate hinges on both sides. Their mounts transfer movement into the chassis.
+
+Too little resistance allows the screen to fall; too much makes it difficult to open comfortably with one hand.
+
+Hinges and mounts experience repeated use. Damage can affect whether a display stays in position.
+
+Friction surfaces, shafts and supporting metal parts are designed to maintain resistance over repeated motion. Different hinges use different internal arrangements.
+
+Small hidden hinges balance an easy movement with the ability to hold the screen where you leave it.
+
+What looks like a simple rotating joint is actually a carefully designed mechanical component that lets the screen stay where you put it.

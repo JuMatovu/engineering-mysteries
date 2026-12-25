@@ -1,0 +1,191 @@
+1
+00:00:00,120 --> 00:00:02,947
+When a railway crossing warns you to stop,
+
+2
+00:00:02,947 --> 00:00:04,714
+several safety principles are working
+
+3
+00:00:04,714 --> 00:00:05,068
+together.
+
+4
+00:00:05,388 --> 00:00:08,272
+A level crossing is a place where road
+
+5
+00:00:08,272 --> 00:00:10,795
+users and trains share the same physical
+
+6
+00:00:10,795 --> 00:00:11,156
+intersection.
+
+7
+00:00:11,476 --> 00:00:14,336
+Trains need considerable stopping distance,
+
+8
+00:00:14,336 --> 00:00:16,624
+making conflict avoidance particularly
+
+9
+00:00:16,624 --> 00:00:17,196
+important.
+
+10
+00:00:17,517 --> 00:00:19,695
+Crossings differ across countries and
+
+11
+00:00:19,695 --> 00:00:22,308
+railway designs. Not all use automatic
+
+12
+00:00:22,308 --> 00:00:22,744
+barriers.
+
+13
+00:00:23,064 --> 00:00:25,843
+Some rely on passive signs and road
+
+14
+00:00:25,843 --> 00:00:28,224
+markings instead of active warning devices.
+
+15
+00:00:28,544 --> 00:00:30,569
+Others use active features including
+
+16
+00:00:30,569 --> 00:00:32,998
+warning lights, audible signals and gates
+
+17
+00:00:32,998 --> 00:00:35,831
+to communicate that a train is approaching.
+
+18
+00:00:36,152 --> 00:00:38,339
+These devices attract attention and warn
+
+19
+00:00:38,339 --> 00:00:40,890
+people to stay away from the tracks.
+
+20
+00:00:41,211 --> 00:00:43,154
+Safety systems coordinate protective
+
+21
+00:00:43,154 --> 00:00:46,069
+warnings and barriers with railway traffic.
+
+22
+00:00:46,390 --> 00:00:49,419
+Road users must give way to trains and
+
+23
+00:00:49,419 --> 00:00:51,691
+obey the crossing's warning signs, signals
+
+24
+00:00:51,691 --> 00:00:52,448
+and barriers.
+
+25
+00:00:52,769 --> 00:00:54,632
+A fail-safe design principle means
+
+26
+00:00:54,632 --> 00:00:57,241
+engineers aim for a safer state if
+
+27
+00:00:57,241 --> 00:00:59,104
+something in the system fails.
+
+28
+00:00:59,425 --> 00:01:02,048
+Active warning systems may include
+
+29
+00:01:02,048 --> 00:01:04,146
+additional protection under abnormal
+
+30
+00:01:04,146 --> 00:01:04,671
+conditions.
+
+31
+00:01:04,992 --> 00:01:07,368
+Nevertheless, no system is infallible. A
+
+32
+00:01:07,368 --> 00:01:09,744
+quiet or apparently inactive crossing is
+
+33
+00:01:09,744 --> 00:01:12,516
+not proof that no train is coming.
+
+34
+00:01:12,837 --> 00:01:14,928
+Railway operators use inspections,
+
+35
+00:01:14,928 --> 00:01:17,542
+maintenance and reporting procedures to
+
+36
+00:01:17,542 --> 00:01:19,111
+address equipment faults.
+
+37
+00:01:19,431 --> 00:01:21,454
+Anyone approaching a crossing must follow
+
+38
+00:01:21,454 --> 00:01:23,815
+the warnings, look for trains and stay
+
+39
+00:01:23,815 --> 00:01:25,163
+clear of the tracks.
+
+40
+00:01:25,484 --> 00:01:28,040
+Never go around a lowered gate or enter
+
+41
+00:01:28,040 --> 00:01:30,596
+the crossing until it is safe and permitted
+
+42
+00:01:30,596 --> 00:01:31,235
+to proceed.
+
+43
+00:01:31,556 --> 00:01:33,941
+If a crossing appears damaged or
+
+44
+00:01:33,941 --> 00:01:35,929
+malfunctioning, report it to the
+
+45
+00:01:35,929 --> 00:01:38,315
+responsible authority from a safe location.
+
+46
+00:01:38,635 --> 00:01:41,141
+The achievement is engineering combined
+
+47
+00:01:41,141 --> 00:01:43,647
+with responsible road-user behaviour to
+
+48
+00:01:43,647 --> 00:01:44,650
+prevent conflicts.

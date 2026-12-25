@@ -1,0 +1,191 @@
+1
+00:00:00,120 --> 00:00:02,984
+Some traffic lights respond to waiting cars
+
+2
+00:00:02,984 --> 00:00:05,029
+because they receive information about
+
+3
+00:00:05,029 --> 00:00:05,847
+traffic demand.
+
+4
+00:00:06,170 --> 00:00:08,406
+Traffic volumes change throughout the day,
+
+5
+00:00:08,406 --> 00:00:10,642
+creating different needs for road space.
+
+6
+00:00:10,965 --> 00:00:13,188
+A fixed-time traffic signal follows a
+
+7
+00:00:13,188 --> 00:00:15,041
+predetermined sequence with intervals that
+
+8
+00:00:15,041 --> 00:00:17,265
+are set for its operating plan.
+
+9
+00:00:17,588 --> 00:00:20,176
+An actuated signal can respond to demand
+
+10
+00:00:20,176 --> 00:00:22,764
+rather than rely on fixed timing alone.
+
+11
+00:00:23,088 --> 00:00:25,217
+Traffic engineers can use different kinds
+
+12
+00:00:25,217 --> 00:00:27,702
+of sensors to detect vehicles that are
+
+13
+00:00:27,702 --> 00:00:28,767
+present or passing.
+
+14
+00:00:29,090 --> 00:00:31,621
+An inductive detector senses changes caused
+
+15
+00:00:31,621 --> 00:00:34,575
+by a vehicle's metal, allowing the system
+
+16
+00:00:34,575 --> 00:00:36,262
+to identify traffic presence.
+
+17
+00:00:36,585 --> 00:00:39,363
+Other systems use video detection designed
+
+18
+00:00:39,363 --> 00:00:41,214
+to observe traffic conditions.
+
+19
+00:00:41,538 --> 00:00:43,338
+Video processing extracts traffic
+
+20
+00:00:43,338 --> 00:00:46,039
+information for the signal control system.
+
+21
+00:00:46,362 --> 00:00:48,617
+The controller uses this information
+
+22
+00:00:48,617 --> 00:00:50,872
+together with programmed requirements for
+
+23
+00:00:50,872 --> 00:00:52,676
+the intersection's different traffic
+
+24
+00:00:52,676 --> 00:00:53,127
+movements.
+
+25
+00:00:53,450 --> 00:00:55,890
+Demand may request service for a traffic
+
+26
+00:00:55,890 --> 00:00:58,331
+movement or help determine when a phase
+
+27
+00:00:58,331 --> 00:00:58,679
+continues.
+
+28
+00:00:59,002 --> 00:01:01,010
+However, the controller must coordinate
+
+29
+00:01:01,010 --> 00:01:03,018
+traffic movements so that conflicting
+
+30
+00:01:03,018 --> 00:01:05,428
+movements are not freely released together.
+
+31
+00:01:05,751 --> 00:01:08,284
+Not all intersections use the same control
+
+32
+00:01:08,284 --> 00:01:10,816
+approach or the same types of detection
+
+33
+00:01:10,816 --> 00:01:11,178
+equipment.
+
+34
+00:01:11,501 --> 00:01:13,918
+Some also handle pedestrian movement
+
+35
+00:01:13,918 --> 00:01:16,336
+requests and provide suitable crossing
+
+36
+00:01:16,336 --> 00:01:17,786
+indications when required.
+
+37
+00:01:18,109 --> 00:01:20,383
+Coordinated systems consider multiple
+
+38
+00:01:20,383 --> 00:01:23,226
+intersections rather than every signal
+
+39
+00:01:23,226 --> 00:01:23,795
+independently.
+
+40
+00:01:24,118 --> 00:01:26,556
+Detection does not make every decision
+
+41
+00:01:26,556 --> 00:01:29,400
+perfect, and traffic is still affected by
+
+42
+00:01:29,400 --> 00:01:31,025
+congestion and local conditions.
+
+43
+00:01:31,348 --> 00:01:33,734
+Drivers must always obey the actual
+
+44
+00:01:33,734 --> 00:01:36,120
+displayed signal and other roadway rules,
+
+45
+00:01:36,120 --> 00:01:38,108
+regardless of how detection works.
+
+46
+00:01:38,431 --> 00:01:41,333
+The engineering goal is to allocate road
+
+47
+00:01:41,333 --> 00:01:43,406
+space more effectively while maintaining
+
+48
+00:01:43,406 --> 00:01:44,650
+predictable traffic control.

@@ -1,0 +1,203 @@
+1
+00:00:00,120 --> 00:00:03,301
+A small rubber ring prevents fluid leaking
+
+2
+00:00:03,301 --> 00:00:05,573
+between components. Its seemingly simple
+
+3
+00:00:05,573 --> 00:00:06,936
+manufacture requires precision.
+
+4
+00:00:07,260 --> 00:00:10,092
+Industrial seals come in many sizes, shapes
+
+5
+00:00:10,092 --> 00:00:12,116
+and materials for different working
+
+6
+00:00:12,116 --> 00:00:12,521
+conditions.
+
+7
+00:00:12,844 --> 00:00:15,165
+The traditional O-ring has a round shape
+
+8
+00:00:15,165 --> 00:00:17,154
+and a generally circular cross section
+
+9
+00:00:17,154 --> 00:00:18,149
+through its body.
+
+10
+00:00:18,472 --> 00:00:21,076
+Its elasticity allows it to deform when
+
+11
+00:00:21,076 --> 00:00:23,308
+compressed in a properly designed sealing
+
+12
+00:00:23,308 --> 00:00:23,680
+groove.
+
+13
+00:00:24,004 --> 00:00:26,556
+In a static seal, this compression helps
+
+14
+00:00:26,556 --> 00:00:29,108
+close the space between mating surfaces and
+
+15
+00:00:29,108 --> 00:00:29,837
+resist leakage.
+
+16
+00:00:30,161 --> 00:00:32,743
+Manufacturers choose an elastomer suited to
+
+17
+00:00:32,743 --> 00:00:34,894
+the fluid, temperature and service
+
+18
+00:00:34,894 --> 00:00:35,324
+conditions.
+
+19
+00:00:35,648 --> 00:00:37,676
+The material is prepared for moulding,
+
+20
+00:00:37,676 --> 00:00:40,380
+sometimes as a measured blank placed into a
+
+21
+00:00:40,380 --> 00:00:41,056
+heated tool.
+
+22
+00:00:41,380 --> 00:00:43,575
+A precision mould contains cavities
+
+23
+00:00:43,575 --> 00:00:46,208
+corresponding to the desired ring geometry,
+
+24
+00:00:46,208 --> 00:00:48,403
+often with multiple cavities for
+
+25
+00:00:48,403 --> 00:00:48,842
+production.
+
+26
+00:00:49,166 --> 00:00:51,013
+During compression moulding, the press
+
+27
+00:00:51,013 --> 00:00:53,229
+closes the mould, forcing rubber material
+
+28
+00:00:53,229 --> 00:00:55,076
+to fill the shaped cavity.
+
+29
+00:00:55,400 --> 00:00:57,834
+Heat and the compound's curing process
+
+30
+00:00:57,834 --> 00:01:00,268
+transform the material into the required
+
+31
+00:01:00,268 --> 00:01:01,080
+elastic form.
+
+32
+00:01:01,403 --> 00:01:03,978
+After moulding, the rings are removed for
+
+33
+00:01:03,978 --> 00:01:04,713
+further processing.
+
+34
+00:01:05,037 --> 00:01:07,992
+Extra material at the mould parting line is
+
+35
+00:01:07,992 --> 00:01:10,578
+called flash. It may need mechanical or
+
+36
+00:01:10,578 --> 00:01:11,317
+cryogenic removal.
+
+37
+00:01:11,641 --> 00:01:13,619
+Finishing matters because unwanted material
+
+38
+00:01:13,619 --> 00:01:16,785
+or surface defects can affect how a seal
+
+39
+00:01:16,785 --> 00:01:17,972
+fits and performs.
+
+40
+00:01:18,295 --> 00:01:20,622
+Manufacturers check dimensions and examine
+
+41
+00:01:20,622 --> 00:01:22,949
+finished parts for visible defects
+
+42
+00:01:22,949 --> 00:01:24,811
+according to production requirements.
+
+43
+00:01:25,135 --> 00:01:26,975
+Different rubber compounds offer different
+
+44
+00:01:26,975 --> 00:01:29,551
+properties. A ring that works in one
+
+45
+00:01:29,551 --> 00:01:31,759
+application may be unsuitable in another.
+
+46
+00:01:32,083 --> 00:01:34,600
+The same industry makes many other shapes
+
+47
+00:01:34,600 --> 00:01:37,116
+of seals, depending on the movement and
+
+48
+00:01:37,116 --> 00:01:38,554
+geometry of connected components.
+
+49
+00:01:38,878 --> 00:01:42,026
+The O-ring is precise materials engineering
+
+50
+00:01:42,026 --> 00:01:44,125
+hidden inside an ordinary-looking
+
+51
+00:01:44,125 --> 00:01:44,649
+component.

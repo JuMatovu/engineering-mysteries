@@ -1,0 +1,203 @@
+1
+00:00:00,120 --> 00:00:02,394
+Guangzhou's Canton Tower looks like a
+
+2
+00:00:02,394 --> 00:00:04,290
+transparent sculpture because its exposed
+
+3
+00:00:04,290 --> 00:00:06,564
+steel framework forms part of its
+
+4
+00:00:06,564 --> 00:00:06,943
+structure.
+
+5
+00:00:07,268 --> 00:00:09,469
+This real photograph shows the unfinished
+
+6
+00:00:09,469 --> 00:00:12,037
+tower, with steel and concrete taking shape
+
+7
+00:00:12,037 --> 00:00:12,404
+together.
+
+8
+00:00:12,729 --> 00:00:15,040
+The interior reinforced concrete core
+
+9
+00:00:15,040 --> 00:00:17,814
+contains the tower's services and vertical
+
+10
+00:00:17,814 --> 00:00:18,276
+circulation.
+
+11
+00:00:18,600 --> 00:00:20,819
+Around that core, engineers designed an
+
+12
+00:00:20,819 --> 00:00:23,408
+open lattice that forms a second structural
+
+13
+00:00:23,408 --> 00:00:23,778
+tube.
+
+14
+00:00:24,102 --> 00:00:26,106
+The inclined concrete-filled steel columns
+
+15
+00:00:26,106 --> 00:00:28,510
+give the outer tube its skeletal
+
+16
+00:00:28,510 --> 00:00:28,911
+appearance.
+
+17
+00:00:29,235 --> 00:00:31,444
+Structural rings link the columns at
+
+18
+00:00:31,444 --> 00:00:33,284
+different levels, with their geometry
+
+19
+00:00:33,284 --> 00:00:35,493
+related to the tower's elliptical shape.
+
+20
+00:00:35,818 --> 00:00:38,389
+Diagonal members connect the frame into a
+
+21
+00:00:38,389 --> 00:00:40,960
+lattice, rather than leaving the columns as
+
+22
+00:00:40,960 --> 00:00:41,695
+isolated supports.
+
+23
+00:00:42,019 --> 00:00:44,702
+Looking closely at the actual tower reveals
+
+24
+00:00:44,702 --> 00:00:47,001
+this open network of intersecting steel
+
+25
+00:00:47,001 --> 00:00:47,385
+elements.
+
+26
+00:00:47,709 --> 00:00:49,473
+Those intersections create complicated
+
+27
+00:00:49,473 --> 00:00:51,678
+connections because their geometry changes
+
+28
+00:00:51,678 --> 00:00:54,325
+at different positions in the structure.
+
+29
+00:00:54,649 --> 00:00:57,393
+To manage that complexity, engineers used
+
+30
+00:00:57,393 --> 00:00:59,679
+parametric software to connect geometric
+
+31
+00:00:59,679 --> 00:01:01,965
+models with engineering analysis and
+
+32
+00:01:01,965 --> 00:01:02,423
+drafting.
+
+33
+00:01:02,747 --> 00:01:05,331
+This meant variations in the design could
+
+34
+00:01:05,331 --> 00:01:07,545
+be coordinated without treating every part
+
+35
+00:01:07,545 --> 00:01:09,021
+as an unrelated drawing.
+
+36
+00:01:09,346 --> 00:01:11,606
+This photograph shows the actual structure
+
+37
+00:01:11,606 --> 00:01:13,867
+under construction in two thousand nine.
+
+38
+00:01:14,191 --> 00:01:16,845
+The concrete core and lattice work as a
+
+39
+00:01:16,845 --> 00:01:18,835
+composite tube within a tube structural
+
+40
+00:01:18,835 --> 00:01:19,166
+system.
+
+41
+00:01:19,491 --> 00:01:21,987
+Occupied spaces are arranged at different
+
+42
+00:01:21,987 --> 00:01:24,483
+elevations within the frame, with floor
+
+43
+00:01:24,483 --> 00:01:26,563
+plates of changing elliptical orientation.
+
+44
+00:01:26,887 --> 00:01:29,065
+The resulting structure is unusually
+
+45
+00:01:29,065 --> 00:01:31,678
+transparent in places where steel members
+
+46
+00:01:31,678 --> 00:01:32,984
+frame open spaces.
+
+47
+00:01:33,309 --> 00:01:35,548
+The challenge was connecting the
+
+48
+00:01:35,548 --> 00:01:37,788
+architectural form to practical structural
+
+49
+00:01:37,788 --> 00:01:39,580
+analysis and fabrication geometry.
+
+50
+00:01:39,904 --> 00:01:42,672
+A coherent steel skeleton and concrete core
+
+51
+00:01:42,672 --> 00:01:44,649
+make this expressive structure possible.

@@ -1,0 +1,203 @@
+1
+00:00:00,120 --> 00:00:02,216
+These cups are made from polylactic acid,
+
+2
+00:00:02,216 --> 00:00:04,611
+or PLA, a polymer that can begin with
+
+3
+00:00:04,611 --> 00:00:05,210
+plant sugars.
+
+4
+00:00:05,529 --> 00:00:07,730
+Corn is one commercially used feedstock,
+
+5
+00:00:07,730 --> 00:00:10,297
+although other crops can also provide the
+
+6
+00:00:10,297 --> 00:00:11,031
+required sugars.
+
+7
+00:00:11,349 --> 00:00:13,648
+Corn starch contains many linked sugar
+
+8
+00:00:13,648 --> 00:00:16,330
+units. The industrial process begins with a
+
+9
+00:00:16,330 --> 00:00:17,097
+sugar feedstock.
+
+10
+00:00:17,415 --> 00:00:20,296
+The starch can be converted into simpler
+
+11
+00:00:20,296 --> 00:00:22,354
+fermentable sugars, providing material that
+
+12
+00:00:22,354 --> 00:00:23,589
+microorganisms can use.
+
+13
+00:00:23,908 --> 00:00:26,068
+A fermentation process converts those
+
+14
+00:00:26,068 --> 00:00:28,660
+sugars into a chemical intermediate rather
+
+15
+00:00:28,660 --> 00:00:30,388
+than directly creating plastic.
+
+16
+00:00:30,707 --> 00:00:32,843
+The intermediate produced in this process
+
+17
+00:00:32,843 --> 00:00:35,692
+is lactic acid, a chemical that can be
+
+18
+00:00:35,692 --> 00:00:36,761
+made by fermentation.
+
+19
+00:00:37,079 --> 00:00:39,955
+The lactic acid is refined for subsequent
+
+20
+00:00:39,955 --> 00:00:42,010
+chemical processing in a controlled
+
+21
+00:00:42,010 --> 00:00:42,831
+industrial facility.
+
+22
+00:00:43,150 --> 00:00:45,533
+In one commercial route, lactic acid
+
+23
+00:00:45,533 --> 00:00:47,916
+molecules are transformed into a cyclic
+
+24
+00:00:47,916 --> 00:00:49,107
+intermediate called lactide.
+
+25
+00:00:49,426 --> 00:00:51,303
+This existing chemical illustration shows
+
+26
+00:00:51,303 --> 00:00:53,555
+the relationship between lactide and the
+
+27
+00:00:53,555 --> 00:00:55,057
+polymer formed from it.
+
+28
+00:00:55,375 --> 00:00:57,884
+Polymerisation opens the lactide rings and
+
+29
+00:00:57,884 --> 00:01:00,393
+links the repeating chemical units into
+
+30
+00:01:00,393 --> 00:01:01,648
+long molecular chains.
+
+31
+00:01:01,967 --> 00:01:04,286
+The resulting polylactic acid polymer can
+
+32
+00:01:04,286 --> 00:01:06,606
+be made into pellets suitable for
+
+33
+00:01:06,606 --> 00:01:08,152
+transportation and further manufacture.
+
+34
+00:01:08,470 --> 00:01:11,284
+Those pellets can be processed into various
+
+35
+00:01:11,284 --> 00:01:12,892
+products using manufacturing methods
+
+36
+00:01:12,892 --> 00:01:14,901
+appropriate to the material grade.
+
+37
+00:01:15,220 --> 00:01:18,108
+PLA is used in applications such as
+
+38
+00:01:18,108 --> 00:01:19,758
+filament for three-dimensional printing,
+
+39
+00:01:19,758 --> 00:01:21,821
+shown in these genuine photographs.
+
+40
+00:01:22,140 --> 00:01:23,901
+Some food-service products and packaging
+
+41
+00:01:23,901 --> 00:01:26,367
+are made from PLA, including the cup
+
+42
+00:01:26,367 --> 00:01:27,424
+examples shown here.
+
+43
+00:01:27,743 --> 00:01:29,866
+However, being plant-derived is not the
+
+44
+00:01:29,866 --> 00:01:32,343
+same as breaking down rapidly in any
+
+45
+00:01:32,343 --> 00:01:32,697
+environment.
+
+46
+00:01:33,015 --> 00:01:35,340
+Industrial compostability depends on the
+
+47
+00:01:35,340 --> 00:01:37,666
+product and conditions. Check certification
+
+48
+00:01:37,666 --> 00:01:39,526
+and local disposal options.
+
+49
+00:01:39,845 --> 00:01:41,767
+Biological fermentation creates the
+
+50
+00:01:41,767 --> 00:01:44,169
+starting chemistry for this industrial
+
+51
+00:01:44,169 --> 00:01:44,649
+polymer.

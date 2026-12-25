@@ -1,0 +1,136 @@
+1
+00:00:00,120 --> 00:00:02,698
+Look at a measuring cup from two heights.
+
+2
+00:00:02,698 --> 00:00:05,920
+The liquid has not moved, yet the reading can change.
+
+3
+00:00:06,243 --> 00:00:09,224
+The measurement scale is printed or molded onto
+
+4
+00:00:09,224 --> 00:00:12,577
+the container, while the liquid surface lies inside it.
+
+5
+00:00:12,900 --> 00:00:15,608
+That means the mark and the surface may
+
+6
+00:00:15,608 --> 00:00:17,977
+be at different distances from your eye.
+
+7
+00:00:18,300 --> 00:00:20,981
+From above, the line of sight passes through
+
+8
+00:00:20,981 --> 00:00:23,661
+the front scale at a different height before
+
+9
+00:00:23,661 --> 00:00:25,002
+reaching the liquid surface.
+
+10
+00:00:25,325 --> 00:00:28,619
+From below, the line of sight changes again.
+
+11
+00:00:28,619 --> 00:00:32,324
+This apparent shift in relative position is called parallax.
+
+12
+00:00:32,648 --> 00:00:36,302
+At eye level, the horizontal sightline aligns the
+
+13
+00:00:36,302 --> 00:00:38,586
+graduation with the liquid surface.
+
+14
+00:00:38,909 --> 00:00:41,903
+There is another detail. Water in glass does
+
+15
+00:00:41,903 --> 00:00:45,646
+not always have a perfectly flat surface near the walls.
+
+16
+00:00:45,969 --> 00:00:49,304
+Attraction to glass and surface tension create a
+
+17
+00:00:49,304 --> 00:00:51,805
+curved boundary known as a meniscus.
+
+18
+00:00:51,805 --> 00:00:55,139
+This real coloured water image makes it visible.
+
+19
+00:00:55,462 --> 00:00:58,679
+For the usual concave meniscus of water in glass,
+
+20
+00:00:58,679 --> 00:01:01,895
+readings are taken at the bottom of that curve.
+
+21
+00:01:02,218 --> 00:01:06,247
+Laboratory graduated cylinders make the same principle especially
+
+22
+00:01:06,247 --> 00:01:11,284
+obvious because the liquid is in a narrow transparent container.
+
+23
+00:01:11,607 --> 00:01:14,940
+A measuring cup needs a level supporting surface
+
+24
+00:01:14,940 --> 00:01:18,273
+as well, so its graduations can be used
+
+25
+00:01:18,273 --> 00:01:19,940
+in the intended orientation.
+
+26
+00:01:20,263 --> 00:01:22,933
+A separate dry measuring cup may be filled
+
+27
+00:01:22,933 --> 00:01:24,602
+and levelled at its rim,
+
+28
+00:01:24,602 --> 00:01:26,605
+rather than read through the side.
+
+29
+00:01:26,928 --> 00:01:30,235
+Kitchen measuring cups are not laboratory instruments.
+
+30
+00:01:30,235 --> 00:01:33,541
+Their markings are intended for practical volumes,
+
+31
+00:01:33,541 --> 00:01:35,902
+not the highest scientific precision.
+
+32
+00:01:36,226 --> 00:01:39,156
+The surprising feature is not a hidden error
+
+33
+00:01:39,156 --> 00:01:42,086
+in the recipe. It is the relationship between
+
+34
+00:01:42,086 --> 00:01:44,650
+your eye, the scale and the liquid.
+
