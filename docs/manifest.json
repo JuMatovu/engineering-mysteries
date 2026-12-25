@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "collection": "Engineering Mysteries",
-  "count": 431,
+  "count": 445,
   "episodes": [
     {
       "number": 1,
@@ -29268,6 +29268,970 @@
       "sha256": "4629ff2ecd6b12fdc54794fe66a405efb691eb7e73be182a2e49434cf2c67cab",
       "bytes": 20565322,
       "thumbnail": "media/431/Engineering-Mysteries-431-Thumbnail.jpg"
+    },
+    {
+      "number": 432,
+      "title": "How a Single Wire Becomes a Paper Clip",
+      "description": "How a Single Wire Becomes a Paper Clip — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17535687,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-432-Captions.srt",
+          "role": "captions",
+          "size": 2527,
+          "sha256": "582a897bc769f48491de48b32c843ce10c5791140d5c962165389ef279f11921",
+          "episode": 432,
+          "zip_path": "432/Engineering-Mysteries-432-Captions.srt",
+          "url": "media/432/Engineering-Mysteries-432-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-432-Credits.txt",
+          "role": "credits",
+          "size": 1421,
+          "sha256": "4fb89c3c3206aae6933219696fb8e18feb33dd07ada2700459db3a61934a1f11",
+          "episode": 432,
+          "zip_path": "432/Engineering-Mysteries-432-Credits.txt",
+          "url": "media/432/Engineering-Mysteries-432-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-432-How-Paper-Clips-Are-Made.mp4",
+          "role": "video",
+          "size": 16822974,
+          "sha256": "97a8772eb26abf6cc165723d65a9bc6266d685d5e77d76d78902987a9953b5ac",
+          "episode": 432,
+          "zip_path": "432/Engineering-Mysteries-432-How-Paper-Clips-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-432-How-Paper-Clips-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-432-Narration.txt",
+          "role": "narration",
+          "size": 1530,
+          "sha256": "5c1274709bcf320d026a00c62b8d79d5aa063f3fab80d2c2a2ba032c6af4dbd5",
+          "episode": 432,
+          "zip_path": "432/Engineering-Mysteries-432-Narration.txt",
+          "url": "media/432/Engineering-Mysteries-432-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-432-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 705963,
+          "sha256": "de99b9422adafbf8c54faf3f75a31bc2799531ae7ec30e78015eebdb4ae1c7d8",
+          "episode": 432,
+          "zip_path": "432/Engineering-Mysteries-432-Thumbnail.jpg",
+          "url": "media/432/Engineering-Mysteries-432-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-432-YouTube.txt",
+          "role": "youtube",
+          "size": 1272,
+          "sha256": "150b950fa6fafec5fa5b27c91ebd0e5b8d58b328599a9346643bb1c4620aab05",
+          "episode": 432,
+          "zip_path": "432/Engineering-Mysteries-432-YouTube.txt",
+          "url": "media/432/Engineering-Mysteries-432-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-432-How-Paper-Clips-Are-Made.mp4",
+      "sha256": "97a8772eb26abf6cc165723d65a9bc6266d685d5e77d76d78902987a9953b5ac",
+      "bytes": 16822974,
+      "thumbnail": "media/432/Engineering-Mysteries-432-Thumbnail.jpg"
+    },
+    {
+      "number": 433,
+      "title": "How Dates Travel From Tall Palm Trees to Your Packet",
+      "description": "How Dates Travel From Tall Palm Trees to Your Packet — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 48000764,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-433-Captions.srt",
+          "role": "captions",
+          "size": 2756,
+          "sha256": "0d3f18965bc3d2a052af40c398e6b0c336a9ff0da2fa558e60ddaaded3620514",
+          "episode": 433,
+          "zip_path": "433/Engineering-Mysteries-433-Captions.srt",
+          "url": "media/433/Engineering-Mysteries-433-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-433-Credits.txt",
+          "role": "credits",
+          "size": 2953,
+          "sha256": "4401d7201d952317f73621b02f19548972d06747c24e4abba8b7b82298e15ce1",
+          "episode": 433,
+          "zip_path": "433/Engineering-Mysteries-433-Credits.txt",
+          "url": "media/433/Engineering-Mysteries-433-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-433-From-Date-Palm-To-Packed-Dates.mp4",
+          "role": "video",
+          "size": 47008863,
+          "sha256": "7416ed4aafc8031b2a8e029852546ed5cf133e128229e2307af23730816802d5",
+          "episode": 433,
+          "zip_path": "433/Engineering-Mysteries-433-From-Date-Palm-To-Packed-Dates.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-433-From-Date-Palm-To-Packed-Dates.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-433-Narration.txt",
+          "role": "narration",
+          "size": 1691,
+          "sha256": "37ade193696d33ac7da770483b9c8856fd91d1b0b88146066f38d45a8776f476",
+          "episode": 433,
+          "zip_path": "433/Engineering-Mysteries-433-Narration.txt",
+          "url": "media/433/Engineering-Mysteries-433-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-433-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 981785,
+          "sha256": "a70a59c5580d0973f002f5545d07810fcfb6359bb06387aa800ef3d8848afcba",
+          "episode": 433,
+          "zip_path": "433/Engineering-Mysteries-433-Thumbnail.jpg",
+          "url": "media/433/Engineering-Mysteries-433-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-433-YouTube.txt",
+          "role": "youtube",
+          "size": 2716,
+          "sha256": "a29a7dbf3fe65c9f14bebbe4ea053dbf019732b25b5163202b309bb2519532ed",
+          "episode": 433,
+          "zip_path": "433/Engineering-Mysteries-433-YouTube.txt",
+          "url": "media/433/Engineering-Mysteries-433-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-433-From-Date-Palm-To-Packed-Dates.mp4",
+      "sha256": "7416ed4aafc8031b2a8e029852546ed5cf133e128229e2307af23730816802d5",
+      "bytes": 47008863,
+      "thumbnail": "media/433/Engineering-Mysteries-433-Thumbnail.jpg"
+    },
+    {
+      "number": 434,
+      "title": "How Ferries Load Cars When the Tide Keeps Moving",
+      "description": "How Ferries Load Cars When the Tide Keeps Moving — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23333414,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-434-Captions.srt",
+          "role": "captions",
+          "size": 2449,
+          "sha256": "b0c2a6064b60e0e581ed0b55bf9f70b0c2090ee35eed35a3556518649948e623",
+          "episode": 434,
+          "zip_path": "434/Engineering-Mysteries-434-Captions.srt",
+          "url": "media/434/Engineering-Mysteries-434-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-434-Credits.txt",
+          "role": "credits",
+          "size": 3024,
+          "sha256": "7f6ece942e5aa5ab008d62356c8d84494a020d0bfd54fa9f830bd09d3bfa740d",
+          "episode": 434,
+          "zip_path": "434/Engineering-Mysteries-434-Credits.txt",
+          "url": "media/434/Engineering-Mysteries-434-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-434-How-Ferry-Linkspans-Follow-The-Tide.mp4",
+          "role": "video",
+          "size": 22846685,
+          "sha256": "9454bb028b1566c2813230b4c696b7539e5502b0d673537cb3d9e2ffc95d9542",
+          "episode": 434,
+          "zip_path": "434/Engineering-Mysteries-434-How-Ferry-Linkspans-Follow-The-Tide.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-434-How-Ferry-Linkspans-Follow-The-Tide.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-434-Narration.txt",
+          "role": "narration",
+          "size": 1520,
+          "sha256": "7db7d6d20c60bd8d3e917d23e3dd5a1c5e8df7e3aa41bf9052554b966db2a5da",
+          "episode": 434,
+          "zip_path": "434/Engineering-Mysteries-434-Narration.txt",
+          "url": "media/434/Engineering-Mysteries-434-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-434-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 476953,
+          "sha256": "6716cd2f76af224d08a16fea5616ecff2e2fd2695413dfedd70e44ecf7fa21c5",
+          "episode": 434,
+          "zip_path": "434/Engineering-Mysteries-434-Thumbnail.jpg",
+          "url": "media/434/Engineering-Mysteries-434-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-434-YouTube.txt",
+          "role": "youtube",
+          "size": 2783,
+          "sha256": "82583c69a55688784aad8931c34eebab96cd55613548a4b2df820ad5e080b707",
+          "episode": 434,
+          "zip_path": "434/Engineering-Mysteries-434-YouTube.txt",
+          "url": "media/434/Engineering-Mysteries-434-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-434-How-Ferry-Linkspans-Follow-The-Tide.mp4",
+      "sha256": "9454bb028b1566c2813230b4c696b7539e5502b0d673537cb3d9e2ffc95d9542",
+      "bytes": 22846685,
+      "thumbnail": "media/434/Engineering-Mysteries-434-Thumbnail.jpg"
+    },
+    {
+      "number": 435,
+      "title": "Spain: How Bilbao Builds Port Land With Floating Concrete",
+      "description": "Authentic Bilbao harbor context and clearly labeled caisson comparisons, with conceptual illustrations of AZ-0 dock and Central Breakwater construction.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 45837656,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-435-Captions.srt",
+          "role": "captions",
+          "size": 2738,
+          "sha256": "f83cc604cdfda6d98c2f305b32929fb3b7eba4395a23cadeff8d111f088d3b5b",
+          "episode": 435,
+          "zip_path": "435/Engineering-Mysteries-435-Captions.srt",
+          "url": "media/435/Engineering-Mysteries-435-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-435-Credits.txt",
+          "role": "credits",
+          "size": 2341,
+          "sha256": "553ee232b4a06fdbaafc3648a777829611f5ab0a53e9d27700142a9e7457bbff",
+          "episode": 435,
+          "zip_path": "435/Engineering-Mysteries-435-Credits.txt",
+          "url": "media/435/Engineering-Mysteries-435-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-435-Spain-Bilbao-Floating-Concrete-Caissons.mp4",
+          "role": "video",
+          "size": 45208864,
+          "sha256": "9309ba7efb1a57cfaa8aa1893ed64dc783083d6b32e2ca79e6e5a1040ae242c1",
+          "episode": 435,
+          "zip_path": "435/Engineering-Mysteries-435-Spain-Bilbao-Floating-Concrete-Caissons.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-435-Spain-Bilbao-Floating-Concrete-Caissons.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-435-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 621065,
+          "sha256": "f077f5f68dc88f25f56019322c9ac4795a5491092c70fd83c4d45ee47b054bb0",
+          "episode": 435,
+          "zip_path": "435/Engineering-Mysteries-435-Thumbnail.jpg",
+          "url": "media/435/Engineering-Mysteries-435-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-435-YouTube.txt",
+          "role": "youtube",
+          "size": 2648,
+          "sha256": "86a8bf13cc82460fd50612ba7f2efce6a048cf73dd97b9d5b5d0baf06ab8487f",
+          "episode": 435,
+          "zip_path": "435/Engineering-Mysteries-435-YouTube.txt",
+          "url": "media/435/Engineering-Mysteries-435-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-435-Spain-Bilbao-Floating-Concrete-Caissons.mp4",
+      "sha256": "9309ba7efb1a57cfaa8aa1893ed64dc783083d6b32e2ca79e6e5a1040ae242c1",
+      "bytes": 45208864,
+      "thumbnail": "media/435/Engineering-Mysteries-435-Thumbnail.jpg"
+    },
+    {
+      "number": 436,
+      "title": "Why Thermal Receipts Print Without Ink",
+      "description": "Actual direct thermal printer footage and printhead macro photos, with diagrams of the heat-sensitive paper coating.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23317581,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-436-Captions.srt",
+          "role": "captions",
+          "size": 2701,
+          "sha256": "87a695196af9876fed12fd580cb0300da576a6ffc6a1393356a82e1d944bc133",
+          "episode": 436,
+          "zip_path": "436/Engineering-Mysteries-436-Captions.srt",
+          "url": "media/436/Engineering-Mysteries-436-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-436-Credits.txt",
+          "role": "credits",
+          "size": 2372,
+          "sha256": "9f3e7b9f911c85b02d96b0d5bec40f83dffcae62d674670abd6f9caa66969bf5",
+          "episode": 436,
+          "zip_path": "436/Engineering-Mysteries-436-Credits.txt",
+          "url": "media/436/Engineering-Mysteries-436-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-436-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 284169,
+          "sha256": "ae136747eacfa752482ffdeaa80677a4a3644ba6cec17ba666d5ca5422ba5228",
+          "episode": 436,
+          "zip_path": "436/Engineering-Mysteries-436-Thumbnail.jpg",
+          "url": "media/436/Engineering-Mysteries-436-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-436-Why-Thermal-Receipts-Need-No-Ink.mp4",
+          "role": "video",
+          "size": 23025715,
+          "sha256": "7ba6f96502f76d5ca4910c666ee95a4a5358c3dae107f2aad978b486de7499e7",
+          "episode": 436,
+          "zip_path": "436/Engineering-Mysteries-436-Why-Thermal-Receipts-Need-No-Ink.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-436-Why-Thermal-Receipts-Need-No-Ink.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-436-YouTube.txt",
+          "role": "youtube",
+          "size": 2624,
+          "sha256": "91864c74476cacf59ca4d0a0570ece38e274e454ddde3ddde4821bcffc68f900",
+          "episode": 436,
+          "zip_path": "436/Engineering-Mysteries-436-YouTube.txt",
+          "url": "media/436/Engineering-Mysteries-436-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-436-Why-Thermal-Receipts-Need-No-Ink.mp4",
+      "sha256": "7ba6f96502f76d5ca4910c666ee95a4a5358c3dae107f2aad978b486de7499e7",
+      "bytes": 23025715,
+      "thumbnail": "media/436/Engineering-Mysteries-436-Thumbnail.jpg"
+    },
+    {
+      "number": 437,
+      "title": "How Light-Sensitive Photographic Paper Is Made",
+      "description": "Authentic museum photographic paper packaging, genuine paper machinery comparison, and original coating and exposure diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33614204,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-437-Captions.srt",
+          "role": "captions",
+          "size": 2867,
+          "sha256": "2c26c2cd158210102d070a3d605d1c291ea8803a8e88371dd09bf8b669750696",
+          "episode": 437,
+          "zip_path": "437/Engineering-Mysteries-437-Captions.srt",
+          "url": "media/437/Engineering-Mysteries-437-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-437-Credits.txt",
+          "role": "credits",
+          "size": 2687,
+          "sha256": "619fedf56f673de0c73fe04c2392f76465f0ace61147a8b7abbb64184b102dae",
+          "episode": 437,
+          "zip_path": "437/Engineering-Mysteries-437-Credits.txt",
+          "url": "media/437/Engineering-Mysteries-437-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-437-How-Light-Sensitive-Photographic-Paper-Is-Made.mp4",
+          "role": "video",
+          "size": 33028574,
+          "sha256": "9c8b5fa7d7a46614b983e9eedce7392829a1ac03a3a8e1cd57c2bc0852fb4f9c",
+          "episode": 437,
+          "zip_path": "437/Engineering-Mysteries-437-How-Light-Sensitive-Photographic-Paper-Is-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-437-How-Light-Sensitive-Photographic-Paper-Is-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-437-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 577119,
+          "sha256": "2b98e6e0728be35e73360339ef54aeda0fab37999be9b0836bea479468b74846",
+          "episode": 437,
+          "zip_path": "437/Engineering-Mysteries-437-Thumbnail.jpg",
+          "url": "media/437/Engineering-Mysteries-437-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-437-YouTube.txt",
+          "role": "youtube",
+          "size": 2957,
+          "sha256": "81ba07ecff720af85cb84cd76dd2546555508646ec3cff9536b8f2820882aabe",
+          "episode": 437,
+          "zip_path": "437/Engineering-Mysteries-437-YouTube.txt",
+          "url": "media/437/Engineering-Mysteries-437-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-437-How-Light-Sensitive-Photographic-Paper-Is-Made.mp4",
+      "sha256": "9c8b5fa7d7a46614b983e9eedce7392829a1ac03a3a8e1cd57c2bc0852fb4f9c",
+      "bytes": 33028574,
+      "thumbnail": "media/437/Engineering-Mysteries-437-Thumbnail.jpg"
+    },
+    {
+      "number": 438,
+      "title": "How Apples Become Cloudy Apple Juice",
+      "description": "Real cloudy apple juice comparison, apple pulp, and actual juice presses with original processing diagrams. Non-alcoholic juice only.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33603277,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-438-Captions.srt",
+          "role": "captions",
+          "size": 2706,
+          "sha256": "182d49511c5d5e3e3377ccccac0fb6edcdd213f4245d0052bf787ef5d0174144",
+          "episode": 438,
+          "zip_path": "438/Engineering-Mysteries-438-Captions.srt",
+          "url": "media/438/Engineering-Mysteries-438-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-438-Credits.txt",
+          "role": "credits",
+          "size": 2493,
+          "sha256": "8fed5fdfae45a3eaa976b92bd6071d8a4145f8baee93e0dc1a9fcaccc1677529",
+          "episode": 438,
+          "zip_path": "438/Engineering-Mysteries-438-Credits.txt",
+          "url": "media/438/Engineering-Mysteries-438-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-438-How-Cloudy-Apple-Juice-Is-Made.mp4",
+          "role": "video",
+          "size": 33211503,
+          "sha256": "c1515a6837d62dce471ddb06bcc29b1a194551a53605f055acf89ce9678f31a0",
+          "episode": 438,
+          "zip_path": "438/Engineering-Mysteries-438-How-Cloudy-Apple-Juice-Is-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-438-How-Cloudy-Apple-Juice-Is-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-438-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 383815,
+          "sha256": "4a5771d89670609a76816174e06fa80e68036767675ae99975c56e874e156521",
+          "episode": 438,
+          "zip_path": "438/Engineering-Mysteries-438-Thumbnail.jpg",
+          "url": "media/438/Engineering-Mysteries-438-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-438-YouTube.txt",
+          "role": "youtube",
+          "size": 2760,
+          "sha256": "074c28d30dfa3566610a6b385b3252a2f840b513bfd288f113db972820659937",
+          "episode": 438,
+          "zip_path": "438/Engineering-Mysteries-438-YouTube.txt",
+          "url": "media/438/Engineering-Mysteries-438-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-438-How-Cloudy-Apple-Juice-Is-Made.mp4",
+      "sha256": "c1515a6837d62dce471ddb06bcc29b1a194551a53605f055acf89ce9678f31a0",
+      "bytes": 33211503,
+      "thumbnail": "media/438/Engineering-Mysteries-438-Thumbnail.jpg"
+    },
+    {
+      "number": 439,
+      "title": "Why Civilian Ships Have Twisted Propeller Blades",
+      "description": "Why Civilian Ships Have Twisted Propeller Blades. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10355827,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Captions.srt",
+          "role": "captions",
+          "size": 2182,
+          "sha256": "4cfe41c21ecece84b73d2d56f8658ac92ffcf0bc2d31499e4434799fc0bf74e3",
+          "episode": 439,
+          "zip_path": "439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Captions.srt",
+          "url": "media/439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Credits.txt",
+          "role": "credits",
+          "size": 1857,
+          "sha256": "99500c81eb64ee8123f86b478386d29f3cfdab8d29fc8ac652c715a1c957205b",
+          "episode": 439,
+          "zip_path": "439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Credits.txt",
+          "url": "media/439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 262254,
+          "sha256": "66c3da36ad1eddd93ec418a03e36afc37afb2b5eda26c7cc71a584cbbf5a665d",
+          "episode": 439,
+          "zip_path": "439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Thumbnail.jpg",
+          "url": "media/439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-YouTube.txt",
+          "role": "youtube",
+          "size": 2094,
+          "sha256": "f7793d5d90e8afcf0cdeeaedeac333fdee7f00179b07abc3f317c17da2970413",
+          "episode": 439,
+          "zip_path": "439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-YouTube.txt",
+          "url": "media/439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades.mp4",
+          "role": "video",
+          "size": 10087440,
+          "sha256": "e66a1572fa4d170052c75b2e1991164fe3093cde65dbb380b652fef83e1e3610",
+          "episode": 439,
+          "zip_path": "439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades.mp4",
+      "sha256": "e66a1572fa4d170052c75b2e1991164fe3093cde65dbb380b652fef83e1e3610",
+      "bytes": 10087440,
+      "thumbnail": "media/439/Engineering-Mysteries-439-Why-Civilian-Ships-Have-Twisted-Propeller-Blades-Thumbnail.jpg"
+    },
+    {
+      "number": 440,
+      "title": "Portugal — How the Vasco da Gama Bridge Was Built in Sections",
+      "description": "Portugal — How the Vasco da Gama Bridge Was Built in Sections. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 10925661,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Captions.srt",
+          "role": "captions",
+          "size": 2234,
+          "sha256": "f69fc34d35e838b0941018136c4e7de388039a8d4747f51a42b3c2d6b626e90b",
+          "episode": 440,
+          "zip_path": "440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Captions.srt",
+          "url": "media/440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Credits.txt",
+          "role": "credits",
+          "size": 2438,
+          "sha256": "5215368a28f79f75c3759201a8c138694ab3e1abe295fb976f7c1c2d3843f584",
+          "episode": 440,
+          "zip_path": "440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Credits.txt",
+          "url": "media/440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 335799,
+          "sha256": "235e2ceb8a79adf180f8340b25f81a0f662ecf64a1300d023c17daca1e6ef4e0",
+          "episode": 440,
+          "zip_path": "440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Thumbnail.jpg",
+          "url": "media/440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-YouTube.txt",
+          "role": "youtube",
+          "size": 2705,
+          "sha256": "e93ca841b4df6890f4953a4e717e038bb430812c2530e622808175d20776857f",
+          "episode": 440,
+          "zip_path": "440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-YouTube.txt",
+          "url": "media/440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections.mp4",
+          "role": "video",
+          "size": 10582485,
+          "sha256": "b7dbc30c483fd1344c1df8eb269731d1f6ae041bb8f187d6675fa68d03db9282",
+          "episode": 440,
+          "zip_path": "440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections.mp4",
+      "sha256": "b7dbc30c483fd1344c1df8eb269731d1f6ae041bb8f187d6675fa68d03db9282",
+      "bytes": 10582485,
+      "thumbnail": "media/440/Engineering-Mysteries-440-Portugal-How-the-Vasco-da-Gama-Bridge-Was-Built-in-Sections-Thumbnail.jpg"
+    },
+    {
+      "number": 441,
+      "title": "Why Some Retractable Key Reels Pull With Nearly Constant Force",
+      "description": "Why Some Retractable Key Reels Pull With Nearly Constant Force. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 11142088,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Captions.srt",
+          "role": "captions",
+          "size": 2014,
+          "sha256": "a47c317a12b45258592b0d6665e339b3296aa39cc2293cababb98272d3b773c1",
+          "episode": 441,
+          "zip_path": "441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Captions.srt",
+          "url": "media/441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Credits.txt",
+          "role": "credits",
+          "size": 1526,
+          "sha256": "083627bb9046c1647d4115c73d6892301a98ecb3befd760677c30bf678590f36",
+          "episode": 441,
+          "zip_path": "441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Credits.txt",
+          "url": "media/441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 378264,
+          "sha256": "4c6b2664499a9e52cde8f17fed1c41afd3fcb4fe4e0cadc2542d80983372f342",
+          "episode": 441,
+          "zip_path": "441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Thumbnail.jpg",
+          "url": "media/441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-YouTube.txt",
+          "role": "youtube",
+          "size": 1791,
+          "sha256": "0ccb3bda91ed9b7ac0c08d5e37abf2f6531bd8776f5868a1c3f1956cab168642",
+          "episode": 441,
+          "zip_path": "441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-YouTube.txt",
+          "url": "media/441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force.mp4",
+          "role": "video",
+          "size": 10758493,
+          "sha256": "9cced6d908a1bf5669508ee9a8f26016dba3538382ee75fb5b1c7c90249786d3",
+          "episode": 441,
+          "zip_path": "441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force.mp4",
+      "sha256": "9cced6d908a1bf5669508ee9a8f26016dba3538382ee75fb5b1c7c90249786d3",
+      "bytes": 10758493,
+      "thumbnail": "media/441/Engineering-Mysteries-441-Why-Some-Retractable-Key-Reels-Pull-With-Nearly-Constant-Force-Thumbnail.jpg"
+    },
+    {
+      "number": 442,
+      "title": "How Microscope Slides Are Cut, Ground and Cleaned",
+      "description": "How Microscope Slides Are Cut, Ground and Cleaned. Real credited photographs and clearly labelled original conceptual diagrams.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 8892937,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Captions.srt",
+          "role": "captions",
+          "size": 2249,
+          "sha256": "ccc2b087ed4d22a25bd56a9cdfc245bad6d994765f151f9a547aa1f6572b9201",
+          "episode": 442,
+          "zip_path": "442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Captions.srt",
+          "url": "media/442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Credits.txt",
+          "role": "credits",
+          "size": 1529,
+          "sha256": "b83b4dd1f704ceea70380d66a2c74a89c57c1abe5dee184d2a532a14771b3ea5",
+          "episode": 442,
+          "zip_path": "442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Credits.txt",
+          "url": "media/442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 261988,
+          "sha256": "42f1bbd897bf7768289299463a8cb420961004b7eb50a8578ae696cb487e16c0",
+          "episode": 442,
+          "zip_path": "442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Thumbnail.jpg",
+          "url": "media/442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-YouTube.txt",
+          "role": "youtube",
+          "size": 1768,
+          "sha256": "86771a1a3f39d4bf4c7264c89a30cc78b2ad74578be8db8429f7c9e6f711804c",
+          "episode": 442,
+          "zip_path": "442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-YouTube.txt",
+          "url": "media/442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned.mp4",
+          "role": "video",
+          "size": 8625403,
+          "sha256": "60e349d1e83e5ed75936fc51417f2917107e7bd57db85522bb4fbb9f906dd26a",
+          "episode": 442,
+          "zip_path": "442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned.mp4",
+      "sha256": "60e349d1e83e5ed75936fc51417f2917107e7bd57db85522bb4fbb9f906dd26a",
+      "bytes": 8625403,
+      "thumbnail": "media/442/Engineering-Mysteries-442-How-Microscope-Slides-Are-Cut-Ground-and-Cleaned-Thumbnail.jpg"
+    },
+    {
+      "number": 443,
+      "title": "How Tiny Mustard Seeds Become a Smooth, Tangy Sauce",
+      "description": "How Tiny Mustard Seeds Become a Smooth, Tangy Sauce — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 39937929,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-443-Captions.srt",
+          "role": "captions",
+          "size": 2689,
+          "sha256": "3ac75bb1cfeaf998ebc96accad920714cfd0d42bf2e32310a36b47f9f78a20a2",
+          "episode": 443,
+          "zip_path": "443/Engineering-Mysteries-443-Captions.srt",
+          "url": "media/443/Engineering-Mysteries-443-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-443-Credits.txt",
+          "role": "credits",
+          "size": 3285,
+          "sha256": "9e7c796ddbcf755db338d22daacf64a724494d5105949f3bdef9a3ead15880ff",
+          "episode": 443,
+          "zip_path": "443/Engineering-Mysteries-443-Credits.txt",
+          "url": "media/443/Engineering-Mysteries-443-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-443-From-Mustard-Seeds-To-Condiment.mp4",
+          "role": "video",
+          "size": 39392682,
+          "sha256": "e344382d2f04e7c5a98e481021095709c7d05b0af8bd6e357aef318cc44733ba",
+          "episode": 443,
+          "zip_path": "443/Engineering-Mysteries-443-From-Mustard-Seeds-To-Condiment.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-443-From-Mustard-Seeds-To-Condiment.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-443-Narration.txt",
+          "role": "narration",
+          "size": 1658,
+          "sha256": "98e7203a0d2ef29fc16bad9da5f2f752355ecb4579f7cbb13be914950a2ebf41",
+          "episode": 443,
+          "zip_path": "443/Engineering-Mysteries-443-Narration.txt",
+          "url": "media/443/Engineering-Mysteries-443-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-443-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 534568,
+          "sha256": "77f92f58c7452071c4b4862a48d54e404846790803b5404cc5fce2147c52f84f",
+          "episode": 443,
+          "zip_path": "443/Engineering-Mysteries-443-Thumbnail.jpg",
+          "url": "media/443/Engineering-Mysteries-443-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-443-YouTube.txt",
+          "role": "youtube",
+          "size": 3047,
+          "sha256": "fd108c0325f5f7e3dfe0ae876bf64a23916d5f310aca140bfb1df66be0157bdc",
+          "episode": 443,
+          "zip_path": "443/Engineering-Mysteries-443-YouTube.txt",
+          "url": "media/443/Engineering-Mysteries-443-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-443-From-Mustard-Seeds-To-Condiment.mp4",
+      "sha256": "e344382d2f04e7c5a98e481021095709c7d05b0af8bd6e357aef318cc44733ba",
+      "bytes": 39392682,
+      "thumbnail": "media/443/Engineering-Mysteries-443-Thumbnail.jpg"
+    },
+    {
+      "number": 444,
+      "title": "Why Cruise Ships Have Hidden Underwater Fins",
+      "description": "Why Cruise Ships Have Hidden Underwater Fins — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 50117401,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-444-Captions.srt",
+          "role": "captions",
+          "size": 2489,
+          "sha256": "7aaf0749593451779e15ba004bf2874999449a1c4a4af02940c7a98eaa4d4c51",
+          "episode": 444,
+          "zip_path": "444/Engineering-Mysteries-444-Captions.srt",
+          "url": "media/444/Engineering-Mysteries-444-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-444-Credits.txt",
+          "role": "credits",
+          "size": 2761,
+          "sha256": "61f69d59dcc08928d2ab4f41c37c137057e124baf1b1eee7b2787bf7bf56d9bf",
+          "episode": 444,
+          "zip_path": "444/Engineering-Mysteries-444-Credits.txt",
+          "url": "media/444/Engineering-Mysteries-444-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-444-Narration.txt",
+          "role": "narration",
+          "size": 1526,
+          "sha256": "b79c143d55b5d9343cf9433ff959f8b2bfe817ef00a035d9621eab373682a8b7",
+          "episode": 444,
+          "zip_path": "444/Engineering-Mysteries-444-Narration.txt",
+          "url": "media/444/Engineering-Mysteries-444-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-444-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 579576,
+          "sha256": "e3a2375d73056bff610ecd67fa3e9860ab8815b67fedefb9282220e625c1432e",
+          "episode": 444,
+          "zip_path": "444/Engineering-Mysteries-444-Thumbnail.jpg",
+          "url": "media/444/Engineering-Mysteries-444-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-444-Why-Cruise-Ship-Fins-Reduce-Roll.mp4",
+          "role": "video",
+          "size": 49528533,
+          "sha256": "d333fd59f66867656ced6565044436e0ee5298913ef69e0509fc862dd0494942",
+          "episode": 444,
+          "zip_path": "444/Engineering-Mysteries-444-Why-Cruise-Ship-Fins-Reduce-Roll.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-444-Why-Cruise-Ship-Fins-Reduce-Roll.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-444-YouTube.txt",
+          "role": "youtube",
+          "size": 2516,
+          "sha256": "4068b62759c511ebd8b2f4247a25a89ff473f7070c7373665a0d40b4d8d41964",
+          "episode": 444,
+          "zip_path": "444/Engineering-Mysteries-444-YouTube.txt",
+          "url": "media/444/Engineering-Mysteries-444-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-444-Why-Cruise-Ship-Fins-Reduce-Roll.mp4",
+      "sha256": "d333fd59f66867656ced6565044436e0ee5298913ef69e0509fc862dd0494942",
+      "bytes": 49528533,
+      "thumbnail": "media/444/Engineering-Mysteries-444-Thumbnail.jpg"
+    },
+    {
+      "number": 445,
+      "title": "Switzerland: How Tunnel Crews Met Deep Inside the Alps",
+      "description": "Switzerland: How Tunnel Crews Met Deep Inside the Alps — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 41419622,
+      "archive": "engineering-mysteries-archive-41",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-445-Captions.srt",
+          "role": "captions",
+          "size": 2945,
+          "sha256": "5a90c711c384dc662be6b4a10cf1d5acf519ead551def0754e43e81a18146b74",
+          "episode": 445,
+          "zip_path": "445/Engineering-Mysteries-445-Captions.srt",
+          "url": "media/445/Engineering-Mysteries-445-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-445-Credits.txt",
+          "role": "credits",
+          "size": 4035,
+          "sha256": "538576be84f759f12563f368f1e835f10fe7e6c952b25260ad7018d53724dfba",
+          "episode": 445,
+          "zip_path": "445/Engineering-Mysteries-445-Credits.txt",
+          "url": "media/445/Engineering-Mysteries-445-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-445-Narration.txt",
+          "role": "narration",
+          "size": 1812,
+          "sha256": "b1135434767b7833b8c2a64ed1ede064cdc2e3e11eb35b0f83a2857ddbc783a0",
+          "episode": 445,
+          "zip_path": "445/Engineering-Mysteries-445-Narration.txt",
+          "url": "media/445/Engineering-Mysteries-445-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-445-Switzerland-Gotthard-Base-Tunnel-Alignment.mp4",
+          "role": "video",
+          "size": 40631171,
+          "sha256": "1434e109861bdd84a3f0a8e2a69dc53a766371f14ee298d9ddc1454eee427176",
+          "episode": 445,
+          "zip_path": "445/Engineering-Mysteries-445-Switzerland-Gotthard-Base-Tunnel-Alignment.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-445-Switzerland-Gotthard-Base-Tunnel-Alignment.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-445-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 775756,
+          "sha256": "cfb455cd8fd69e343bcd56504631ebc7543470e24fc40dd0251926544c3cc206",
+          "episode": 445,
+          "zip_path": "445/Engineering-Mysteries-445-Thumbnail.jpg",
+          "url": "media/445/Engineering-Mysteries-445-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-445-YouTube.txt",
+          "role": "youtube",
+          "size": 3903,
+          "sha256": "b352606a914399064c56f107ce24891836240f4f0bc85805d025b4b25c3c92d9",
+          "episode": 445,
+          "zip_path": "445/Engineering-Mysteries-445-YouTube.txt",
+          "url": "media/445/Engineering-Mysteries-445-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-445-Switzerland-Gotthard-Base-Tunnel-Alignment.mp4",
+      "sha256": "1434e109861bdd84a3f0a8e2a69dc53a766371f14ee298d9ddc1454eee427176",
+      "bytes": 40631171,
+      "thumbnail": "media/445/Engineering-Mysteries-445-Thumbnail.jpg"
     }
   ],
   "archives": [
@@ -30260,6 +31224,34 @@
         429,
         430,
         431
+      ]
+    },
+    {
+      "number": 41,
+      "repo": "engineering-mysteries-archive-41",
+      "tag": "archive-v1",
+      "zip": "Engineering-Mysteries-Archive-41.zip",
+      "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-41/releases/download/archive-v1/Engineering-Mysteries-Archive-41.zip",
+      "zip_sha256": "65af5a2d4522554fe7997048b8aee99b032af79e9303c656e0f5d29dcc1212a6",
+      "zip_bytes": 398106069,
+      "source_bytes": 398034048,
+      "release_bytes": 788865454,
+      "files": 76,
+      "episodes": [
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445
       ]
     }
   ]

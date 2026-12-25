@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:07,116
+A cargo ship moves across the sea using a rotating propeller. Why are its blades such complicated shapes?
+
+2
+00:00:07,436 --> 00:00:12,075
+A conventional ship propeller sits below the water near the rear of the vessel.
+
+3
+00:00:12,396 --> 00:00:19,564
+As the shaft turns, the propeller accelerates water behind the ship, and the ship experiences a forward reaction force.
+
+4
+00:00:19,884 --> 00:00:26,918
+Most conventional ship propellers have multiple blades arranged around a central hub that is connected to the shaft.
+
+5
+00:00:27,239 --> 00:00:34,369
+A closer look reveals that an individual blade has a curved shape, with different orientations along its length.
+
+6
+00:00:34,690 --> 00:00:41,530
+Every part of the rotating propeller completes one turn together, but the tip travels farther than the inner portions.
+
+7
+00:00:41,851 --> 00:00:47,843
+This means the outer portion moves faster through its circular path than a portion closer to the shaft.
+
+8
+00:00:48,164 --> 00:00:53,829
+A propeller blade is therefore not just a flat paddle. Its angle changes along its length.
+
+9
+00:00:54,150 --> 00:00:59,282
+The changing angles create the twisted appearance visible on many marine propellers.
+
+10
+00:00:59,603 --> 00:01:05,991
+A shipyard propeller can be enormous, requiring heavy equipment just to handle the individual components.
+
+11
+00:01:06,312 --> 00:01:12,042
+As the hub turns, all its blades interact with water, producing the thrust that moves the vessel.
+
+12
+00:01:12,362 --> 00:01:18,922
+Propeller forms differ among ships because the size and operating circumstances of each vessel are different.
+
+13
+00:01:19,242 --> 00:01:26,327
+Early screw propellers demonstrate the historic relationship between a turning screw shape and movement through water.
+
+14
+00:01:26,648 --> 00:01:32,961
+The modern propeller still follows that broad principle of transferring energy from machinery to water.
+
+15
+00:01:33,282 --> 00:01:37,665
+Most passengers never see these shapes once the ship returns to water.
+
+16
+00:01:37,986 --> 00:01:44,650
+The blades below the water are a remarkable example of transforming rotary motion into forward movement.

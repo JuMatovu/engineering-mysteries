@@ -1,0 +1,136 @@
+1
+00:00:00,120 --> 00:00:03,939
+Traditional photographic paper can record light through a
+
+2
+00:00:03,939 --> 00:00:07,758
+sensitive coating. Producing this material requires conditions very
+
+3
+00:00:07,758 --> 00:00:10,145
+different from ordinary paper manufacturing.
+
+4
+00:00:10,467 --> 00:00:12,612
+The paper base provides mechanical support.
+
+5
+00:00:12,612 --> 00:00:15,473
+The light sensitive emulsion does a different job:
+
+6
+00:00:15,473 --> 00:00:17,261
+it helps capture an image.
+
+7
+00:00:17,582 --> 00:00:20,886
+Paper manufacturers produce large rolls of material.
+
+8
+00:00:20,886 --> 00:00:23,717
+This photograph shows ordinary paper machinery,
+
+9
+00:00:23,717 --> 00:00:26,077
+not a photographic coating factory.
+
+10
+00:00:26,398 --> 00:00:29,970
+Silver halide photographic paper uses light sensitive silver
+
+11
+00:00:29,970 --> 00:00:33,095
+salt grains suspended in a gelatin layer.
+
+12
+00:00:33,417 --> 00:00:36,641
+Some black and white papers have a fibre base;
+
+13
+00:00:36,641 --> 00:00:39,149
+others have polyethylene coatings around the paper,
+
+14
+00:00:39,149 --> 00:00:40,940
+providing a resin coated base.
+
+15
+00:00:41,261 --> 00:00:44,669
+Fujifilm describes applying its photographic coating to paper
+
+16
+00:00:44,669 --> 00:00:47,651
+rolls reaching six thousand metres in length.
+
+17
+00:00:47,973 --> 00:00:49,951
+The coating reacts to light,
+
+18
+00:00:49,951 --> 00:00:53,117
+so production has to control illumination that could
+
+19
+00:00:53,117 --> 00:00:55,096
+expose the sensitive material prematurely.
+
+20
+00:00:55,418 --> 00:00:57,281
+Depending on the photographic product,
+
+21
+00:00:57,281 --> 00:01:00,262
+several thin layers can be applied to the
+
+22
+00:01:00,262 --> 00:01:02,498
+moving paper in specialised coating machinery.
+
+23
+00:01:02,820 --> 00:01:06,144
+After coating, manufacturers cut the large rolls into
+
+24
+00:01:06,144 --> 00:01:10,716
+smaller ones. This real paper cutter illustrates the general finishing idea.
+
+25
+00:01:11,038 --> 00:01:13,836
+The product must be packed in material that
+
+26
+00:01:13,836 --> 00:01:16,633
+prevents unwanted light from reaching the sensitive layers.
+
+27
+00:01:16,955 --> 00:01:20,116
+In traditional photographic printing, an enlarger projects a
+
+28
+00:01:20,116 --> 00:01:23,277
+controlled pattern of light onto the sensitive paper.
+
+29
+00:01:23,598 --> 00:01:27,190
+Exposure creates an invisible change in the sensitive
+
+30
+00:01:27,190 --> 00:01:30,781
+layer that later becomes visible through photographic processing.
+
+31
+00:01:31,102 --> 00:01:35,129
+This coating makes the material unlike ordinary printer paper.
+
+32
+00:01:35,129 --> 00:01:38,261
+It must remain protected until intentionally exposed.
+
+33
+00:01:38,583 --> 00:01:41,616
+Making a photographic print possible starts long before
+
+34
+00:01:41,616 --> 00:01:44,650
+the darkroom, with a carefully coated paper surface.
+

@@ -1,0 +1,35 @@
+Engineering-Mysteries-436 — Why Thermal Receipts Print Without Ink
+Edited video and thumbnail CC BY-SA 4.0; original sources retain individual licenses.
+
+Visual sources:
+- Unsu27
+
+jflacombe.com: Kortunefookie receipt.jpg
+  https://commons.wikimedia.org/wiki/File:Kortunefookie_receipt.jpg
+  CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/panned, source audio omitted
+- Gravis: Thermal printhead.jpg
+  https://commons.wikimedia.org/wiki/File:Thermal_printhead.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Gravis: Thermal printhead macro.jpg
+  https://commons.wikimedia.org/wiki/File:Thermal_printhead_macro.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Mister rf: Canon Pocketronic Thermal Printhead Close up.jpg
+  https://commons.wikimedia.org/wiki/File:Canon_Pocketronic_Thermal_Printhead_Close_up.jpg
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- oomlout: TPRI-01 (14335248671).jpg
+  https://commons.wikimedia.org/wiki/File:TPRI-01_(14335248671).jpg
+  CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0; cropped/panned, source audio omitted
+- (User:Kevinin / de:Benutzer:Kevinin): Sharp CE-126P.jpg
+  https://commons.wikimedia.org/wiki/File:Sharp_CE-126P.jpg
+  CC BY 2.5 https://creativecommons.org/licenses/by/2.5; cropped/panned, source audio omitted
+- ~fjpaz-net: Wiki article receipt being printed.webm
+  https://commons.wikimedia.org/wiki/File:Wiki_article_receipt_being_printed.webm
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/panned, source audio omitted
+- Wikipedia contributors: Parietal eye (Wikireceipt demonstration text)
+  https://en.wikipedia.org/wiki/Parietal_eye
+  CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+
+Primary sources used for narration (not footage):
+https://www.jujothermal.com/technical-guide/thermal-paper-technology/
+https://prod.solenis.com/en/the-solenis-way/innovation-solenis/our-product-innovations/pergafast-color-developer-for-thermal-papers/
+All source clip audio muted. Explanatory diagrams created for this episode, not filmed or to scale. Cropping, excerpting, limited playback-speed adjustments, pan and on-screen text added. Narration: Kokoro, English. No background music.

@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,284
+Pull a retractable key or badge reel and release it. The cord winds back into its housing.
+
+2
+00:00:06,614 --> 00:00:11,216
+In a retractor, a cord wraps around a spool that rotates when you pull.
+
+3
+00:00:11,546 --> 00:00:16,730
+Pulling the cord unwinds part of it from the spool, causing the spool to rotate.
+
+4
+00:00:17,060 --> 00:00:23,587
+A flat metal spring stores energy in a small space, as this related clock mechanism shows.
+
+5
+00:00:23,917 --> 00:00:30,186
+In the key reel, stored spring energy provides the return torque that winds the cord back up.
+
+6
+00:00:30,516 --> 00:00:36,344
+A nineteen twenty three patent described using a spring and drums to retract keys.
+
+7
+00:00:36,674 --> 00:00:44,512
+Ordinary springs can exert increasing force as they extend. Others are designed to give nearly constant force.
+
+8
+00:00:44,842 --> 00:00:50,902
+A constant force spring uses a metal strip formed into a coil with a preferred curvature.
+
+9
+00:00:51,232 --> 00:00:56,815
+When pulled, fresh strip material moves from the coil into its straighter extended region.
+
+10
+00:00:57,145 --> 00:01:03,936
+The spring resists changing shape, maintaining nearly constant force across much of its working range.
+
+11
+00:01:04,266 --> 00:01:12,086
+Related spring arrangements can transfer a strip between two spools to produce nearly constant rotational torque.
+
+12
+00:01:12,416 --> 00:01:19,108
+Some patented retractors use constant force springs to maintain cord tension during movement.
+
+13
+00:01:19,438 --> 00:01:26,292
+Not every badge reel uses a constant force spring. Other spring arrangements are also widely used.
+
+14
+00:01:26,622 --> 00:01:31,604
+Manufacturers choose the returning force for the load the product will carry.
+
+15
+00:01:31,934 --> 00:01:38,124
+Once pulling stops, the spring rotates the spool in the opposite direction and takes up the cord.
+
+16
+00:01:38,454 --> 00:01:44,650
+A retractable reel converts the energy from your pull into an automatic return mechanism.
