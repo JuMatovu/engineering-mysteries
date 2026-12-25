@@ -1,0 +1,190 @@
+1
+00:00:00,040 --> 00:00:03,211
+Imagine needing station
+information without being
+able
+
+2
+00:00:03,211 --> 00:00:05,964
+to see a printed sign. Some
+transit systems turn
+
+3
+00:00:05,964 --> 00:00:07,690
+sign information into audio.
+
+4
+00:00:07,838 --> 00:00:11,179
+Railway announcements
+have long provided spoken
+information
+
+5
+00:00:11,179 --> 00:00:14,059
+about services. For
+passengers who are blind or
+have
+
+6
+00:00:14,059 --> 00:00:16,607
+low vision, this can be
+particularly useful.
+
+7
+00:00:16,748 --> 00:00:19,846
+Public address systems
+convert spoken information
+into
+
+8
+00:00:19,846 --> 00:00:22,307
+sound which can be heard
+by people nearby.
+
+9
+00:00:22,449 --> 00:00:26,149
+Station loudspeakers
+reproduce messages about
+services and
+
+10
+00:00:26,149 --> 00:00:29,940
+changes. Audible messages
+do not require reading a
+display.
+
+11
+00:00:30,074 --> 00:00:33,349
+Some accessible wayfinding
+systems deliver speech
+through
+
+12
+00:00:33,349 --> 00:00:35,388
+a personal device,
+supplementing the
+
+13
+00:00:35,388 --> 00:00:37,757
+spoken information offered
+to everybody.
+
+14
+00:00:37,890 --> 00:00:41,160
+The MTA in New York uses
+NaviLens markers which can
+
+15
+00:00:41,160 --> 00:00:44,533
+provide passengers with
+station information in
+audible
+
+16
+00:00:44,533 --> 00:00:46,657
+form on a compatible
+smartphone.
+
+17
+00:00:46,801 --> 00:00:50,321
+This official MTA photograph
+illustrates a demonstration
+
+18
+00:00:50,321 --> 00:00:53,623
+of the same technology in a
+bus accessibility pilot.
+
+19
+00:00:53,765 --> 00:00:57,107
+The visible marker links to
+information which a
+compatible
+
+20
+00:00:57,107 --> 00:01:00,093
+device can present in
+speech, making that
+information
+
+21
+00:01:00,093 --> 00:01:02,407
+available without reading
+printed text.
+
+22
+00:01:02,549 --> 00:01:05,675
+Depending on the system,
+spoken information can
+include
+
+23
+00:01:05,675 --> 00:01:09,040
+directions, service
+information and the arrival
+of a train.
+
+24
+00:01:09,184 --> 00:01:12,166
+A station speaker offers
+shared announcements,
+while
+
+25
+00:01:12,166 --> 00:01:15,287
+personal audio services can
+provide information
+selected
+
+26
+00:01:15,287 --> 00:01:16,873
+for an individual journey.
+
+27
+00:01:17,009 --> 00:01:19,767
+Accessible information can
+be available in audio
+
+28
+00:01:19,767 --> 00:01:22,828
+and visual formats.
+Different passengers need
+different
+
+29
+00:01:22,828 --> 00:01:24,957
+means of receiving the
+same message.
+
+30
+00:01:25,094 --> 00:01:27,985
+Personal devices are one
+option, not a replacement
+
+31
+00:01:27,985 --> 00:01:32,273
+for every other accessibility
+feature or for useful
+assistance from people.
+
+32
+00:01:32,417 --> 00:01:35,076
+When people can receive
+information in a form they
+
+33
+00:01:35,076 --> 00:01:38,557
+understand, they have more
+independence in using
+public transport.
+
+34
+00:01:38,707 --> 00:01:41,472
+These technologies show
+how engineering can turn
+
+35
+00:01:41,472 --> 00:01:44,940
+a station sign into
+information that passengers
+can hear.

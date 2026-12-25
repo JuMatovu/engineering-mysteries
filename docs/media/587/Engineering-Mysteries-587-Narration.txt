@@ -1,0 +1,27 @@
+Imagine needing station information without being able to see a printed sign. Some transit systems turn sign information into audio.
+
+Railway announcements have long provided spoken information about services. For passengers who are blind or have low vision, this can be particularly useful.
+
+Public address systems convert spoken information into sound which can be heard by people nearby.
+
+Station loudspeakers reproduce messages about services and changes. Audible messages do not require reading a display.
+
+Some accessible wayfinding systems deliver speech through a personal device, supplementing the spoken information offered to everybody.
+
+The MTA in New York uses NaviLens markers which can provide passengers with station information in audible form on a compatible smartphone.
+
+This official MTA photograph illustrates a demonstration of the same technology in a bus accessibility pilot.
+
+The visible marker links to information which a compatible device can present in speech, making that information available without reading printed text.
+
+Depending on the system, spoken information can include directions, service information and the arrival of a train.
+
+A station speaker offers shared announcements, while personal audio services can provide information selected for an individual journey.
+
+Accessible information can be available in audio and visual formats. Different passengers need different means of receiving the same message.
+
+Personal devices are one option, not a replacement for every other accessibility feature or for useful assistance from people.
+
+When people can receive information in a form they understand, they have more independence in using public transport.
+
+These technologies show how engineering can turn a station sign into information that passengers can hear.

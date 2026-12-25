@@ -1,0 +1,172 @@
+1
+00:00:00,040 --> 00:00:02,930
+A train station beneath a
+city can feel humid.
+
+2
+00:00:02,930 --> 00:00:06,623
+Engineers manage moisture
+in its air, not just
+temperature.
+
+3
+00:00:06,761 --> 00:00:10,297
+Air contains invisible water
+vapor. Humidity describes
+
+4
+00:00:10,297 --> 00:00:14,040
+the amount of moisture
+associated with the air
+around us.
+
+5
+00:00:14,185 --> 00:00:17,232
+These droplets are an
+example of condensation.
+
+6
+00:00:17,232 --> 00:00:21,440
+Invisible vapor has become
+liquid water on a cool glass
+surface.
+
+7
+00:00:21,580 --> 00:00:24,612
+Dew point is the
+temperature at which air
+becomes
+
+8
+00:00:24,612 --> 00:00:28,307
+saturated with water vapor
+when cooled at constant
+pressure.
+
+9
+00:00:28,457 --> 00:00:31,616
+Relative humidity depends
+on temperature and vapor
+
+10
+00:00:31,616 --> 00:00:36,123
+content. Two spaces at the
+same temperature can have
+different humidity.
+
+11
+00:00:36,268 --> 00:00:39,335
+This photo illustrates an
+underground public space.
+
+12
+00:00:39,335 --> 00:00:41,748
+Weather, people and
+physical surroundings
+
+13
+00:00:41,748 --> 00:00:44,040
+can influence its indoor
+environment.
+
+14
+00:00:44,175 --> 00:00:47,601
+A published underground
+station study measured
+changing
+
+15
+00:00:47,601 --> 00:00:51,068
+humidity even when
+temperature remained
+relatively stable
+
+16
+00:00:51,068 --> 00:00:52,657
+during the study period.
+
+17
+00:00:52,806 --> 00:00:56,607
+A cool surface below the
+dew point can cause
+condensation.
+
+18
+00:00:56,607 --> 00:00:59,990
+Removing the liquid water
+can help reduce humidity.
+
+19
+00:01:00,132 --> 00:01:03,462
+This is a small dehumidifier,
+not station equipment.
+
+20
+00:01:03,462 --> 00:01:07,557
+It illustrates technology for
+removing moisture from
+indoor air.
+
+21
+00:01:07,692 --> 00:01:10,876
+Changing air temperature
+alone does not always solve
+
+22
+00:01:10,876 --> 00:01:12,809
+moisture problems.
+Buildings may
+
+23
+00:01:12,809 --> 00:01:15,190
+need humidity and
+temperature control.
+
+24
+00:01:15,338 --> 00:01:19,485
+This industrial dehumidifier
+illustrates larger moisture
+removal
+
+25
+00:01:19,485 --> 00:01:23,773
+equipment. Engineering
+solutions vary with the
+needs of buildings.
+
+26
+00:01:23,921 --> 00:01:27,618
+Humidity control helps
+provide suitable conditions.
+Designers
+
+27
+00:01:27,618 --> 00:01:29,834
+consider the environment,
+comfort and
+
+28
+00:01:29,834 --> 00:01:32,390
+physical characteristics of
+the building.
+
+29
+00:01:32,528 --> 00:01:35,066
+Water droplets do not
+appear from nothing.
+
+30
+00:01:35,066 --> 00:01:39,457
+Water vapor changes into
+liquid when the physical
+conditions are suitable.
+
+31
+00:01:39,598 --> 00:01:42,613
+Making air cool and making
+it less humid are not
+
+32
+00:01:42,613 --> 00:01:44,940
+always the same
+engineering task.

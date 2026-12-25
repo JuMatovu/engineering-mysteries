@@ -40242,5 +40242,1633 @@
     "sha256": "220c8f5b037ced1170712d9971ca3b1d2be8437260e247f71f72f66c16658c08",
     "bytes": 10801541,
     "thumbnail": "media/583/Engineering-Mysteries-583-Thumbnail.jpg"
+  },
+  {
+    "number": 584,
+    "title": "Why Some Underground Platforms Have Moving Gap Fillers",
+    "description": "At some stations, part of the platform moves to help passengers board a train. Why? That moving piece of platform is engineering made for people. A small change makes travel more accessible.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 10983548,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-584-Captions.srt",
+        "role": "captions",
+        "size": 2602,
+        "sha256": "e59479ba34633bcc4c48044137333f6c6966b2ca7abbf7b0233f369e0d123ed6",
+        "episode": 584,
+        "zip_path": "584/Engineering-Mysteries-584-Captions.srt",
+        "url": "media/584/Engineering-Mysteries-584-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-584-Credits.txt",
+        "role": "credits",
+        "size": 1229,
+        "sha256": "4b3c76efecfeab32b63233aafe28d10abef46b9cd0f56d8d277df75110a6d9e8",
+        "episode": 584,
+        "zip_path": "584/Engineering-Mysteries-584-Credits.txt",
+        "url": "media/584/Engineering-Mysteries-584-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-584-Narration.txt",
+        "role": "narration",
+        "size": 1468,
+        "sha256": "3c51bf4089842205451a363d3a49403303184d69b652afd047eb98a3b2db8e64",
+        "episode": 584,
+        "zip_path": "584/Engineering-Mysteries-584-Narration.txt",
+        "url": "media/584/Engineering-Mysteries-584-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-584-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 291832,
+        "sha256": "4454994a5307f51d30563da20df4a5c72f9b16c76dc6bd6fbf035f700476f439",
+        "episode": 584,
+        "zip_path": "584/Engineering-Mysteries-584-Thumbnail.jpg",
+        "url": "media/584/Engineering-Mysteries-584-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-584-Why-Some-Platforms-Have-Moving-Gap-Fillers.mp4",
+        "role": "video",
+        "size": 10684885,
+        "sha256": "7103eeb3b345914377e5e7440f7e0a0ee5b587b4b03fc274c3067e0c8b3460aa",
+        "episode": 584,
+        "zip_path": "584/Engineering-Mysteries-584-Why-Some-Platforms-Have-Moving-Gap-Fillers.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-584-Why-Some-Platforms-Have-Moving-Gap-Fillers.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-584-YouTube.txt",
+        "role": "youtube",
+        "size": 1532,
+        "sha256": "31905c5e1df2712eeab2366b6fa510ab7c2d0085e50cbf2b9be19542b92706f1",
+        "episode": 584,
+        "zip_path": "584/Engineering-Mysteries-584-YouTube.txt",
+        "url": "media/584/Engineering-Mysteries-584-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-584-Why-Some-Platforms-Have-Moving-Gap-Fillers.mp4",
+    "sha256": "7103eeb3b345914377e5e7440f7e0a0ee5b587b4b03fc274c3067e0c8b3460aa",
+    "bytes": 10684885,
+    "thumbnail": "media/584/Engineering-Mysteries-584-Thumbnail.jpg"
+  },
+  {
+    "number": 585,
+    "title": "Why Metro Stations Need Vast Vertical Spaces",
+    "description": "Why Metro Stations Need Vast Vertical Spaces | The engineering behind passenger comfort and inclusive public stations, authentic credited visual examples and original education diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 25052287,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-585-Captions.srt",
+        "role": "captions",
+        "size": 2890,
+        "sha256": "910703caab087bff2407ffb3922e44926e4dc1cc59cae8d5ed7d9104105085e8",
+        "episode": 585,
+        "zip_path": "585/Engineering-Mysteries-585-Captions.srt",
+        "url": "media/585/Engineering-Mysteries-585-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-585-Credits.txt",
+        "role": "credits",
+        "size": 2977,
+        "sha256": "75fe530f097b9a17b7de36103d4f6de6b5daea52f65e7d98e230b8912c0158d5",
+        "episode": 585,
+        "zip_path": "585/Engineering-Mysteries-585-Credits.txt",
+        "url": "media/585/Engineering-Mysteries-585-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-585-Narration.txt",
+        "role": "narration",
+        "size": 1723,
+        "sha256": "9e1160348dcd49621b32148ba72bf71074b9b8b258d6976301311818e836668b",
+        "episode": 585,
+        "zip_path": "585/Engineering-Mysteries-585-Narration.txt",
+        "url": "media/585/Engineering-Mysteries-585-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-585-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 548323,
+        "sha256": "39108c8177bbb4b14d24ac7879a47f45adc27056cf8387673f77c340156308cc",
+        "episode": 585,
+        "zip_path": "585/Engineering-Mysteries-585-Thumbnail.jpg",
+        "url": "media/585/Engineering-Mysteries-585-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-585-Why-Metro-Stations-Need-Vast-Vertical-Spaces.mp4",
+        "role": "video",
+        "size": 24493573,
+        "sha256": "674b3bc643f46156072d4f6df6443922cfe129d852cbf9b354adcdacdb799d65",
+        "episode": 585,
+        "zip_path": "585/Engineering-Mysteries-585-Why-Metro-Stations-Need-Vast-Vertical-Spaces.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-585-Why-Metro-Stations-Need-Vast-Vertical-Spaces.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-585-YouTube.txt",
+        "role": "youtube",
+        "size": 2801,
+        "sha256": "1df370909ee89a012ed35c4d308a7896afe5c973d00047fd2a957f067845d23a",
+        "episode": 585,
+        "zip_path": "585/Engineering-Mysteries-585-YouTube.txt",
+        "url": "media/585/Engineering-Mysteries-585-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-585-Why-Metro-Stations-Need-Vast-Vertical-Spaces.mp4",
+    "sha256": "674b3bc643f46156072d4f6df6443922cfe129d852cbf9b354adcdacdb799d65",
+    "bytes": 24493573,
+    "thumbnail": "media/585/Engineering-Mysteries-585-Thumbnail.jpg"
+  },
+  {
+    "number": 586,
+    "title": "Why Some Train Stations Have Quiet Walls",
+    "description": "Why Some Train Stations Have Quiet Walls | The engineering behind passenger comfort and inclusive public stations, authentic credited visual examples and original education diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 17529045,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-586-Captions.srt",
+        "role": "captions",
+        "size": 2893,
+        "sha256": "e4a7fc8ad67f3fcf24aa9b651403d33fa89dcd3c9f5d9d1dcf3d8833af703681",
+        "episode": 586,
+        "zip_path": "586/Engineering-Mysteries-586-Captions.srt",
+        "url": "media/586/Engineering-Mysteries-586-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-586-Credits.txt",
+        "role": "credits",
+        "size": 3100,
+        "sha256": "307f05867126eea8e853f1a73439df5bc26bd62ff6f666532a0129ae20eb3617",
+        "episode": 586,
+        "zip_path": "586/Engineering-Mysteries-586-Credits.txt",
+        "url": "media/586/Engineering-Mysteries-586-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-586-Narration.txt",
+        "role": "narration",
+        "size": 1760,
+        "sha256": "f5ae78464090f9eaed8f433526b17a7caf946b1c28726b04e9385eb18e504812",
+        "episode": 586,
+        "zip_path": "586/Engineering-Mysteries-586-Narration.txt",
+        "url": "media/586/Engineering-Mysteries-586-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-586-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 488845,
+        "sha256": "f14874a056100300c29ea41b673444be4bd6e72251b20196bc8bff3a967dc3e7",
+        "episode": 586,
+        "zip_path": "586/Engineering-Mysteries-586-Thumbnail.jpg",
+        "url": "media/586/Engineering-Mysteries-586-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-586-Why-Some-Train-Stations-Have-Quiet-Walls.mp4",
+        "role": "video",
+        "size": 17029527,
+        "sha256": "0ad3e837ad65247c3c24e3a785d8e2e82044735059789823adf0c16ac8f4000d",
+        "episode": 586,
+        "zip_path": "586/Engineering-Mysteries-586-Why-Some-Train-Stations-Have-Quiet-Walls.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-586-Why-Some-Train-Stations-Have-Quiet-Walls.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-586-YouTube.txt",
+        "role": "youtube",
+        "size": 2920,
+        "sha256": "608de5cc054e962071c01910a0bc326797b3da9eb0e0c0a4fb52eb7dca106502",
+        "episode": 586,
+        "zip_path": "586/Engineering-Mysteries-586-YouTube.txt",
+        "url": "media/586/Engineering-Mysteries-586-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-586-Why-Some-Train-Stations-Have-Quiet-Walls.mp4",
+    "sha256": "0ad3e837ad65247c3c24e3a785d8e2e82044735059789823adf0c16ac8f4000d",
+    "bytes": 17029527,
+    "thumbnail": "media/586/Engineering-Mysteries-586-Thumbnail.jpg"
+  },
+  {
+    "number": 587,
+    "title": "How Train Station Signs Can Speak to Blind Passengers",
+    "description": "How Train Station Signs Can Speak to Blind Passengers | The engineering behind passenger comfort and inclusive public stations, authentic credited visual examples and original education diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16993615,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-587-Captions.srt",
+        "role": "captions",
+        "size": 2974,
+        "sha256": "0159d3f3abc224677eca57bcb3ae95765aed91fcff47841f7084de5133cfaaf3",
+        "episode": 587,
+        "zip_path": "587/Engineering-Mysteries-587-Captions.srt",
+        "url": "media/587/Engineering-Mysteries-587-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-587-Credits.txt",
+        "role": "credits",
+        "size": 2532,
+        "sha256": "6f5f002c44695f1d0d2fb1c0d4fe22250f26c2412d64f4b02dfa72e9a9f2e87d",
+        "episode": 587,
+        "zip_path": "587/Engineering-Mysteries-587-Credits.txt",
+        "url": "media/587/Engineering-Mysteries-587-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-587-How-Train-Station-Signs-Can-Speak.mp4",
+        "role": "video",
+        "size": 16532116,
+        "sha256": "b140782d85166e9ff5ff4fef7a6f18d29ff7361d127feabc325f7f4105742858",
+        "episode": 587,
+        "zip_path": "587/Engineering-Mysteries-587-How-Train-Station-Signs-Can-Speak.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-587-How-Train-Station-Signs-Can-Speak.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-587-Narration.txt",
+        "role": "narration",
+        "size": 1807,
+        "sha256": "9d4cedf146281e30fd41d7925336499a5b9cd3c9b09121a16e09e7d46e59a060",
+        "episode": 587,
+        "zip_path": "587/Engineering-Mysteries-587-Narration.txt",
+        "url": "media/587/Engineering-Mysteries-587-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-587-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 451821,
+        "sha256": "71ff3325d1a8e6944e78f04a562bb4e6a9fbc58446cac98eaf6c1303e64ce7ed",
+        "episode": 587,
+        "zip_path": "587/Engineering-Mysteries-587-Thumbnail.jpg",
+        "url": "media/587/Engineering-Mysteries-587-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-587-YouTube.txt",
+        "role": "youtube",
+        "size": 2365,
+        "sha256": "3f4aaf8dc9929e04f5cedff11533b5850f289e23cf6c6ef555be95b7f9f94e89",
+        "episode": 587,
+        "zip_path": "587/Engineering-Mysteries-587-YouTube.txt",
+        "url": "media/587/Engineering-Mysteries-587-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-587-How-Train-Station-Signs-Can-Speak.mp4",
+    "sha256": "b140782d85166e9ff5ff4fef7a6f18d29ff7361d127feabc325f7f4105742858",
+    "bytes": 16532116,
+    "thumbnail": "media/587/Engineering-Mysteries-587-Thumbnail.jpg"
+  },
+  {
+    "number": 588,
+    "title": "Why Metro Stations Separate Passenger Flows",
+    "description": "Why Metro Stations Separate Passenger Flows | The engineering behind passenger comfort and inclusive public stations, authentic credited visual examples and original education diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 40090185,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-588-Captions.srt",
+        "role": "captions",
+        "size": 2789,
+        "sha256": "c48d42832b3b0cdf0f41fb5c1858eba8c33ad9d0be65e74967dc90f92012290c",
+        "episode": 588,
+        "zip_path": "588/Engineering-Mysteries-588-Captions.srt",
+        "url": "media/588/Engineering-Mysteries-588-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-588-Credits.txt",
+        "role": "credits",
+        "size": 3013,
+        "sha256": "80c34616267fa52938a6edc373b568f4a1c2f7f19a6b27d83c7a5855b37220e1",
+        "episode": 588,
+        "zip_path": "588/Engineering-Mysteries-588-Credits.txt",
+        "url": "media/588/Engineering-Mysteries-588-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-588-Narration.txt",
+        "role": "narration",
+        "size": 1724,
+        "sha256": "15f3082558ce34d1d973971576d5fe319d0f636508e91767eff7f141e940a725",
+        "episode": 588,
+        "zip_path": "588/Engineering-Mysteries-588-Narration.txt",
+        "url": "media/588/Engineering-Mysteries-588-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-588-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 469913,
+        "sha256": "9ddbc5f2d254ce608f7f742dde021c1301c172bdd67aee5e5dc719b43df959ce",
+        "episode": 588,
+        "zip_path": "588/Engineering-Mysteries-588-Thumbnail.jpg",
+        "url": "media/588/Engineering-Mysteries-588-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-588-Why-Metro-Stations-Separate-Passenger-Flows.mp4",
+        "role": "video",
+        "size": 39609910,
+        "sha256": "68374ca40feb8a7bd22140d60c9d805d7eb303d11b354b712ce70b2e21624f8c",
+        "episode": 588,
+        "zip_path": "588/Engineering-Mysteries-588-Why-Metro-Stations-Separate-Passenger-Flows.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-588-Why-Metro-Stations-Separate-Passenger-Flows.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-588-YouTube.txt",
+        "role": "youtube",
+        "size": 2836,
+        "sha256": "314c2301b332636168b8da57b3c7a061d954e0f846fa7ddd79eeeecd3285ca8a",
+        "episode": 588,
+        "zip_path": "588/Engineering-Mysteries-588-YouTube.txt",
+        "url": "media/588/Engineering-Mysteries-588-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-588-Why-Metro-Stations-Separate-Passenger-Flows.mp4",
+    "sha256": "68374ca40feb8a7bd22140d60c9d805d7eb303d11b354b712ce70b2e21624f8c",
+    "bytes": 39609910,
+    "thumbnail": "media/588/Engineering-Mysteries-588-Thumbnail.jpg"
+  },
+  {
+    "number": 589,
+    "title": "How Cities Investigate the Ground Before Construction",
+    "description": "How Cities Investigate the Ground Before Construction — civilian city engineering explained through licensed documentary images and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16468627,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-589-Captions.srt",
+        "role": "captions",
+        "size": 2807,
+        "sha256": "90e7bc544e863e7ab38849f0f38e58ee8e57c887ac43cf8c75f132e15c46cb22",
+        "episode": 589,
+        "zip_path": "589/Engineering-Mysteries-589-Captions.srt",
+        "url": "media/589/Engineering-Mysteries-589-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-589-Credits.txt",
+        "role": "credits",
+        "size": 2509,
+        "sha256": "941193d290871f4f159fc2fdb9938a1cccca065f86a8175b0a73f2c888195f9b",
+        "episode": 589,
+        "zip_path": "589/Engineering-Mysteries-589-Credits.txt",
+        "url": "media/589/Engineering-Mysteries-589-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-589-How-Cities-Investigate-the-Ground-Before-Construction.mp4",
+        "role": "video",
+        "size": 15872854,
+        "sha256": "92f3f86b7ee0e6c60ed6c55bbd1c854098e284cf515a036f44379d4d2c3d9b48",
+        "episode": 589,
+        "zip_path": "589/Engineering-Mysteries-589-How-Cities-Investigate-the-Ground-Before-Construction.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-589-How-Cities-Investigate-the-Ground-Before-Construction.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-589-Narration.txt",
+        "role": "narration",
+        "size": 1776,
+        "sha256": "8f8da720c28d23420113b58ce0a1ec9014096e1527f2f0b55d7dfc8289c402c2",
+        "episode": 589,
+        "zip_path": "589/Engineering-Mysteries-589-Narration.txt",
+        "url": "media/589/Engineering-Mysteries-589-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-589-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 586309,
+        "sha256": "71e2aa76324bee96060e937f9269abcc03e484b158183908195c08dfe6cba2f6",
+        "episode": 589,
+        "zip_path": "589/Engineering-Mysteries-589-Thumbnail.jpg",
+        "url": "media/589/Engineering-Mysteries-589-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-589-YouTube.txt",
+        "role": "youtube",
+        "size": 2372,
+        "sha256": "bbf490571ceb99424bb6417d875f0fac429d3cbaec4fa02aeee353a2c9a2dc07",
+        "episode": 589,
+        "zip_path": "589/Engineering-Mysteries-589-YouTube.txt",
+        "url": "media/589/Engineering-Mysteries-589-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-589-How-Cities-Investigate-the-Ground-Before-Construction.mp4",
+    "sha256": "92f3f86b7ee0e6c60ed6c55bbd1c854098e284cf515a036f44379d4d2c3d9b48",
+    "bytes": 15872854,
+    "thumbnail": "media/589/Engineering-Mysteries-589-Thumbnail.jpg"
+  },
+  {
+    "number": 590,
+    "title": "How Old Railway Tunnels Are Checked Over Time",
+    "description": "How Old Railway Tunnels Are Checked Over Time — civilian city engineering explained through licensed documentary images and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14781685,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-590-Captions.srt",
+        "role": "captions",
+        "size": 2709,
+        "sha256": "7da50eaa2e32dfc53dbe5dfacfff8c16061305d4fdd46f8ebaaa2fd053f4be9a",
+        "episode": 590,
+        "zip_path": "590/Engineering-Mysteries-590-Captions.srt",
+        "url": "media/590/Engineering-Mysteries-590-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-590-Credits.txt",
+        "role": "credits",
+        "size": 2797,
+        "sha256": "ff02da26cc9fea6a9921949fff8ffbd9e26f900dba7ed817d44b748c651a4ea0",
+        "episode": 590,
+        "zip_path": "590/Engineering-Mysteries-590-Credits.txt",
+        "url": "media/590/Engineering-Mysteries-590-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-590-How-Old-Railway-Tunnels-Are-Checked-Over-Time.mp4",
+        "role": "video",
+        "size": 14302866,
+        "sha256": "e4120d09ef0840dbd68a9d579b1f64a55a5861273273677b7231bfc39996660e",
+        "episode": 590,
+        "zip_path": "590/Engineering-Mysteries-590-How-Old-Railway-Tunnels-Are-Checked-Over-Time.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-590-How-Old-Railway-Tunnels-Are-Checked-Over-Time.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-590-Narration.txt",
+        "role": "narration",
+        "size": 1746,
+        "sha256": "efe32b77151a69f186c7dfcafdd642c07d5c09f538e96584f05c0e8bcd30bc6e",
+        "episode": 590,
+        "zip_path": "590/Engineering-Mysteries-590-Narration.txt",
+        "url": "media/590/Engineering-Mysteries-590-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-590-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 468915,
+        "sha256": "95e9651ccb2f32bbb9be935833e8bdcff50e2e59dc130781d4dff2477a2456f3",
+        "episode": 590,
+        "zip_path": "590/Engineering-Mysteries-590-Thumbnail.jpg",
+        "url": "media/590/Engineering-Mysteries-590-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-590-YouTube.txt",
+        "role": "youtube",
+        "size": 2652,
+        "sha256": "3fa137a361821805e39d6d49f06a1d4bd67687bd7247a994f50da6e6b39ac177",
+        "episode": 590,
+        "zip_path": "590/Engineering-Mysteries-590-YouTube.txt",
+        "url": "media/590/Engineering-Mysteries-590-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-590-How-Old-Railway-Tunnels-Are-Checked-Over-Time.mp4",
+    "sha256": "e4120d09ef0840dbd68a9d579b1f64a55a5861273273677b7231bfc39996660e",
+    "bytes": 14302866,
+    "thumbnail": "media/590/Engineering-Mysteries-590-Thumbnail.jpg"
+  },
+  {
+    "number": 591,
+    "title": "Why Underground Train Stations Need Humidity Control",
+    "description": "Why Underground Train Stations Need Humidity Control — civilian city engineering explained through licensed documentary images and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18236522,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-591-Captions.srt",
+        "role": "captions",
+        "size": 2745,
+        "sha256": "7faae707ef28e3460f9ea981f4dac8623274a0be630272061b36a6d72f34ef94",
+        "episode": 591,
+        "zip_path": "591/Engineering-Mysteries-591-Captions.srt",
+        "url": "media/591/Engineering-Mysteries-591-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-591-Credits.txt",
+        "role": "credits",
+        "size": 2363,
+        "sha256": "a1458612a268be67d26cbc9b955b83ef7a01901008159997ec92c8aa0dc9e21a",
+        "episode": 591,
+        "zip_path": "591/Engineering-Mysteries-591-Credits.txt",
+        "url": "media/591/Engineering-Mysteries-591-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-591-Narration.txt",
+        "role": "narration",
+        "size": 1680,
+        "sha256": "50ea2c1f73f14cdea5a72934595b9e840f63d6a8d60cd3e93ac973661ba78242",
+        "episode": 591,
+        "zip_path": "591/Engineering-Mysteries-591-Narration.txt",
+        "url": "media/591/Engineering-Mysteries-591-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-591-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 641430,
+        "sha256": "1848bd04cd289ae142ffc6b6747ce1931de6802e64b8baae991ccf6170113cbc",
+        "episode": 591,
+        "zip_path": "591/Engineering-Mysteries-591-Thumbnail.jpg",
+        "url": "media/591/Engineering-Mysteries-591-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-591-Why-Underground-Train-Stations-Need-Humidity-Control.mp4",
+        "role": "video",
+        "size": 17586079,
+        "sha256": "55f71c7c366f0900d11bf978df3835d60ac52550e6e88c11c92472359a1e0d5d",
+        "episode": 591,
+        "zip_path": "591/Engineering-Mysteries-591-Why-Underground-Train-Stations-Need-Humidity-Control.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-591-Why-Underground-Train-Stations-Need-Humidity-Control.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-591-YouTube.txt",
+        "role": "youtube",
+        "size": 2225,
+        "sha256": "cf2b437d77d5725645487a8546349c74742bc73288e9b1091f161439f75e4a98",
+        "episode": 591,
+        "zip_path": "591/Engineering-Mysteries-591-YouTube.txt",
+        "url": "media/591/Engineering-Mysteries-591-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-591-Why-Underground-Train-Stations-Need-Humidity-Control.mp4",
+    "sha256": "55f71c7c366f0900d11bf978df3835d60ac52550e6e88c11c92472359a1e0d5d",
+    "bytes": 17586079,
+    "thumbnail": "media/591/Engineering-Mysteries-591-Thumbnail.jpg"
+  },
+  {
+    "number": 592,
+    "title": "How Bicycle Parking Can Go Underground",
+    "description": "How Bicycle Parking Can Go Underground — civilian city engineering explained through licensed documentary images and original concept diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 20883550,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-592-Captions.srt",
+        "role": "captions",
+        "size": 2592,
+        "sha256": "9a64147a0cd8432479dc877b642e57ff59db049891575b106798d3127acb83dd",
+        "episode": 592,
+        "zip_path": "592/Engineering-Mysteries-592-Captions.srt",
+        "url": "media/592/Engineering-Mysteries-592-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-592-Credits.txt",
+        "role": "credits",
+        "size": 1897,
+        "sha256": "3dccf7e734afef7c65fc900284b52a8cbc57300d0193d8c85f04fcd09913dea6",
+        "episode": 592,
+        "zip_path": "592/Engineering-Mysteries-592-Credits.txt",
+        "url": "media/592/Engineering-Mysteries-592-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-592-How-Bicycle-Parking-Can-Go-Underground.mp4",
+        "role": "video",
+        "size": 20133653,
+        "sha256": "d55eb2238c7c2fc69fad3509ce7dc2e74878b93a11739e4db2627d668043320d",
+        "episode": 592,
+        "zip_path": "592/Engineering-Mysteries-592-How-Bicycle-Parking-Can-Go-Underground.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-592-How-Bicycle-Parking-Can-Go-Underground.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-592-Narration.txt",
+        "role": "narration",
+        "size": 1595,
+        "sha256": "9847fb948d2fcbb9fb03d3288081400c2d419666afa0fd6042450c68434f69a1",
+        "episode": 592,
+        "zip_path": "592/Engineering-Mysteries-592-Narration.txt",
+        "url": "media/592/Engineering-Mysteries-592-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-592-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 742068,
+        "sha256": "4aa39072a39afb6d4b06820b5a44490829f0bc1e0048a715e3fbca259f5b652d",
+        "episode": 592,
+        "zip_path": "592/Engineering-Mysteries-592-Thumbnail.jpg",
+        "url": "media/592/Engineering-Mysteries-592-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-592-YouTube.txt",
+        "role": "youtube",
+        "size": 1745,
+        "sha256": "4e7236ea31ff4d4fac7aaab757208dbf7d213010e37bdc6a1fe0f9e7ca094cbf",
+        "episode": 592,
+        "zip_path": "592/Engineering-Mysteries-592-YouTube.txt",
+        "url": "media/592/Engineering-Mysteries-592-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-592-How-Bicycle-Parking-Can-Go-Underground.mp4",
+    "sha256": "d55eb2238c7c2fc69fad3509ce7dc2e74878b93a11739e4db2627d668043320d",
+    "bytes": 20133653,
+    "thumbnail": "media/592/Engineering-Mysteries-592-Thumbnail.jpg"
+  },
+  {
+    "number": 593,
+    "title": "How Public Underground Walkways Connect a City",
+    "description": "Public pedestrian networks can connect shops and public buildings and protect walking journeys from weather. Montreal’s RÉSO illustrates the concept without route maps.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 20595602,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-593-Captions.srt",
+        "role": "captions",
+        "size": 2978,
+        "sha256": "4a3acf77116e4bf7b3177eea8d12316c5b4f2d6e9a4a88dcd783901c5fca9fd0",
+        "episode": 593,
+        "zip_path": "593/Engineering-Mysteries-593-Captions.srt",
+        "url": "media/593/Engineering-Mysteries-593-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-593-Credits.txt",
+        "role": "credits",
+        "size": 1656,
+        "sha256": "d1b8e0863d2afe2e6ed2a87919ca9d60c46c72d9bc71d8a7e2291c96cde5c85b",
+        "episode": 593,
+        "zip_path": "593/Engineering-Mysteries-593-Credits.txt",
+        "url": "media/593/Engineering-Mysteries-593-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-593-How-Underground-Walkways-Connect-Cities.mp4",
+        "role": "video",
+        "size": 20025604,
+        "sha256": "f134e6be17847ea1b3e31558682231706215eec3335f804dbd56987d0aac06ff",
+        "episode": 593,
+        "zip_path": "593/Engineering-Mysteries-593-How-Underground-Walkways-Connect-Cities.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-593-How-Underground-Walkways-Connect-Cities.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-593-Narration.txt",
+        "role": "narration",
+        "size": 1777,
+        "sha256": "341667f68423e0b678e27d5485eef501889a26c775e2a9cddb30aa8a27a84209",
+        "episode": 593,
+        "zip_path": "593/Engineering-Mysteries-593-Narration.txt",
+        "url": "media/593/Engineering-Mysteries-593-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-593-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 562062,
+        "sha256": "8ae9f1a74aac694fce93743d78c8817ff92548744dd6c63b48be864d99e79c20",
+        "episode": 593,
+        "zip_path": "593/Engineering-Mysteries-593-Thumbnail.jpg",
+        "url": "media/593/Engineering-Mysteries-593-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-593-YouTube.txt",
+        "role": "youtube",
+        "size": 1525,
+        "sha256": "a77416e5cc1081627b4415e318e037db659033e855b130c6ace2534d619a8b30",
+        "episode": 593,
+        "zip_path": "593/Engineering-Mysteries-593-YouTube.txt",
+        "url": "media/593/Engineering-Mysteries-593-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-593-How-Underground-Walkways-Connect-Cities.mp4",
+    "sha256": "f134e6be17847ea1b3e31558682231706215eec3335f804dbd56987d0aac06ff",
+    "bytes": 20025604,
+    "thumbnail": "media/593/Engineering-Mysteries-593-Thumbnail.jpg"
+  },
+  {
+    "number": 594,
+    "title": "Why Concrete Walls Have Deliberate Movement Joints",
+    "description": "Concrete changes dimensions with temperature and moisture, and structures may settle differently. Deliberate engineered separations accommodate movement without treating them as flaws or giving design specifications.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16890755,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-594-Captions.srt",
+        "role": "captions",
+        "size": 2830,
+        "sha256": "f9d25b735f96438a0ac94113f388188e090fa1d203604f769c43673011331ee9",
+        "episode": 594,
+        "zip_path": "594/Engineering-Mysteries-594-Captions.srt",
+        "url": "media/594/Engineering-Mysteries-594-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-594-Credits.txt",
+        "role": "credits",
+        "size": 1742,
+        "sha256": "11d82a4eaaf56ca83d0d6d7bdee6f2730225bf23eda8f24d4f2748889e4dd21f",
+        "episode": 594,
+        "zip_path": "594/Engineering-Mysteries-594-Credits.txt",
+        "url": "media/594/Engineering-Mysteries-594-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-594-Narration.txt",
+        "role": "narration",
+        "size": 1697,
+        "sha256": "93ef0d95e5cb3d1e15ee9d4f29b6b61dbe89ef53199d48d8398e7d0e66c1f645",
+        "episode": 594,
+        "zip_path": "594/Engineering-Mysteries-594-Narration.txt",
+        "url": "media/594/Engineering-Mysteries-594-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-594-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 591222,
+        "sha256": "96dfc7299f51f87d0b9484013e6bdff28b51a49341c1630e17e947602bfa6b45",
+        "episode": 594,
+        "zip_path": "594/Engineering-Mysteries-594-Thumbnail.jpg",
+        "url": "media/594/Engineering-Mysteries-594-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-594-Why-Concrete-Walls-Have-Movement-Joints.mp4",
+        "role": "video",
+        "size": 16291608,
+        "sha256": "814da4c136a2f16f59ac490334a526a656b922e9bed15b716e1a2717baeb9012",
+        "episode": 594,
+        "zip_path": "594/Engineering-Mysteries-594-Why-Concrete-Walls-Have-Movement-Joints.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-594-Why-Concrete-Walls-Have-Movement-Joints.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-594-YouTube.txt",
+        "role": "youtube",
+        "size": 1656,
+        "sha256": "802dd6a23f38e443cb42c115ed2342c91da2febdf859ad69a7e83e7a06ed236a",
+        "episode": 594,
+        "zip_path": "594/Engineering-Mysteries-594-YouTube.txt",
+        "url": "media/594/Engineering-Mysteries-594-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-594-Why-Concrete-Walls-Have-Movement-Joints.mp4",
+    "sha256": "814da4c136a2f16f59ac490334a526a656b922e9bed15b716e1a2717baeb9012",
+    "bytes": 16291608,
+    "thumbnail": "media/594/Engineering-Mysteries-594-Thumbnail.jpg"
+  },
+  {
+    "number": 595,
+    "title": "How Coordinating Street Construction Reduces Repeated Roadworks",
+    "description": "The public planning concept of coordinating compatible utility projects and shared civil construction, avoiding exact corridors, access details, routes, maps or layouts.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18156675,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-595-Captions.srt",
+        "role": "captions",
+        "size": 3108,
+        "sha256": "2864fd361ef9d3b8aedecd592d02e7d1e9c171d52d91b46082fbd22341f8240c",
+        "episode": 595,
+        "zip_path": "595/Engineering-Mysteries-595-Captions.srt",
+        "url": "media/595/Engineering-Mysteries-595-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-595-Credits.txt",
+        "role": "credits",
+        "size": 1599,
+        "sha256": "862357abcb6093cceeee0f80444529d9bd17e360bd5699740ed1809e85b05d10",
+        "episode": 595,
+        "zip_path": "595/Engineering-Mysteries-595-Credits.txt",
+        "url": "media/595/Engineering-Mysteries-595-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-595-How-Coordinated-Street-Works-Save-Excavation.mp4",
+        "role": "video",
+        "size": 17502890,
+        "sha256": "3843b50c1ff35a086ddc39dccd80639081f921671f3bebf4a6353c8e85520e8d",
+        "episode": 595,
+        "zip_path": "595/Engineering-Mysteries-595-How-Coordinated-Street-Works-Save-Excavation.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-595-How-Coordinated-Street-Works-Save-Excavation.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-595-Narration.txt",
+        "role": "narration",
+        "size": 1873,
+        "sha256": "778921880e5ed1cdee3d0bc2e9916a56e1448cb12de5d92d9f260cb287998123",
+        "episode": 595,
+        "zip_path": "595/Engineering-Mysteries-595-Narration.txt",
+        "url": "media/595/Engineering-Mysteries-595-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-595-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 645739,
+        "sha256": "1aa49b85fefa9e088e85cb6db103a68bdf2f6fe13b232bae76218db998f8b94e",
+        "episode": 595,
+        "zip_path": "595/Engineering-Mysteries-595-Thumbnail.jpg",
+        "url": "media/595/Engineering-Mysteries-595-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-595-YouTube.txt",
+        "role": "youtube",
+        "size": 1466,
+        "sha256": "26dd3451f4df5ab124f1631fd1b50627834d10ca2230184a0f060fadab2009f0",
+        "episode": 595,
+        "zip_path": "595/Engineering-Mysteries-595-YouTube.txt",
+        "url": "media/595/Engineering-Mysteries-595-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-595-How-Coordinated-Street-Works-Save-Excavation.mp4",
+    "sha256": "3843b50c1ff35a086ddc39dccd80639081f921671f3bebf4a6353c8e85520e8d",
+    "bytes": 17502890,
+    "thumbnail": "media/595/Engineering-Mysteries-595-Thumbnail.jpg"
+  },
+  {
+    "number": 596,
+    "title": "Why Some Collection Trucks Compact Your Bin Contents",
+    "description": "How collection trucks conserve space by compressing suitable material; actual recycling trucks and separately labelled general waste-collection footage, no machinery operating instructions.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 39963878,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-596-Captions.srt",
+        "role": "captions",
+        "size": 2786,
+        "sha256": "e8386f20096fd56ac70551eb821a007e5cdf3c1929bbcca780a63cd660e12a00",
+        "episode": 596,
+        "zip_path": "596/Engineering-Mysteries-596-Captions.srt",
+        "url": "media/596/Engineering-Mysteries-596-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-596-Credits.txt",
+        "role": "credits",
+        "size": 2199,
+        "sha256": "ad0587c9120017e93e5df78a0734c8f086f2160494a1d049582b3b8ea0e0f2f9",
+        "episode": 596,
+        "zip_path": "596/Engineering-Mysteries-596-Credits.txt",
+        "url": "media/596/Engineering-Mysteries-596-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-596-Narration.txt",
+        "role": "narration",
+        "size": 1687,
+        "sha256": "78571a6886ddfb583d73fd8643b79964c5602c892b075e26ba1091e731bbf12d",
+        "episode": 596,
+        "zip_path": "596/Engineering-Mysteries-596-Narration.txt",
+        "url": "media/596/Engineering-Mysteries-596-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-596-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 448811,
+        "sha256": "ab274c644053b4eb4cd3ff2c1d0673b9ead99348433e997a724e9505d9bf9776",
+        "episode": 596,
+        "zip_path": "596/Engineering-Mysteries-596-Thumbnail.jpg",
+        "url": "media/596/Engineering-Mysteries-596-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-596-Why-Collection-Trucks-Compact-Bin-Contents.mp4",
+        "role": "video",
+        "size": 39506309,
+        "sha256": "cfdd549c31c4d8e4407815cb4301a1ba7b9f7115cd6d44c5938f22b88ae65cf1",
+        "episode": 596,
+        "zip_path": "596/Engineering-Mysteries-596-Why-Collection-Trucks-Compact-Bin-Contents.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-596-Why-Collection-Trucks-Compact-Bin-Contents.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-596-YouTube.txt",
+        "role": "youtube",
+        "size": 2086,
+        "sha256": "8166a19abe8e69bea0eabe9cf57374b453f622c8621543c7d8a4aafc28270542",
+        "episode": 596,
+        "zip_path": "596/Engineering-Mysteries-596-YouTube.txt",
+        "url": "media/596/Engineering-Mysteries-596-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-596-Why-Collection-Trucks-Compact-Bin-Contents.mp4",
+    "sha256": "cfdd549c31c4d8e4407815cb4301a1ba7b9f7115cd6d44c5938f22b88ae65cf1",
+    "bytes": 39506309,
+    "thumbnail": "media/596/Engineering-Mysteries-596-Thumbnail.jpg"
+  },
+  {
+    "number": 597,
+    "title": "How Public Drop-Off Centers Keep Different Materials Apart",
+    "description": "How Public Drop-Off Centers Keep Different Materials Apart — discover the hidden engineering of material recovery with credited real photographs and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15627627,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-597-Captions.srt",
+        "role": "captions",
+        "size": 3128,
+        "sha256": "966523a5bf50554d82b7f95717c27b04fa7f09f64e481be4a7d0436d14a194f3",
+        "episode": 597,
+        "zip_path": "597/Engineering-Mysteries-597-Captions.srt",
+        "url": "media/597/Engineering-Mysteries-597-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-597-Credits.txt",
+        "role": "credits",
+        "size": 1598,
+        "sha256": "8577d8d2685ec9be07f1dcf9281a064d0c91335c18f0ad6f6d0bc03a2c5f2d65",
+        "episode": 597,
+        "zip_path": "597/Engineering-Mysteries-597-Credits.txt",
+        "url": "media/597/Engineering-Mysteries-597-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-597-How-Public-Drop-Off-Centers-Keep-Materials-Apart.mp4",
+        "role": "video",
+        "size": 15104804,
+        "sha256": "5e2c98b4e415e8b82c656934037b1bcaa82a439f644a3425915083e1d21a1cb1",
+        "episode": 597,
+        "zip_path": "597/Engineering-Mysteries-597-How-Public-Drop-Off-Centers-Keep-Materials-Apart.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-597-How-Public-Drop-Off-Centers-Keep-Materials-Apart.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-597-Narration.txt",
+        "role": "narration",
+        "size": 1893,
+        "sha256": "e951daa9ac3c51615b6f045ce1c51a8afd9f42efc33f48a731d9e921c293d429",
+        "episode": 597,
+        "zip_path": "597/Engineering-Mysteries-597-Narration.txt",
+        "url": "media/597/Engineering-Mysteries-597-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-597-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 514730,
+        "sha256": "f70d2879454a01d19d37cd45f68cfb2e1fdb64b244a30d2145447a008898a6a2",
+        "episode": 597,
+        "zip_path": "597/Engineering-Mysteries-597-Thumbnail.jpg",
+        "url": "media/597/Engineering-Mysteries-597-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-597-YouTube.txt",
+        "role": "youtube",
+        "size": 1474,
+        "sha256": "aa2e03be49a8c7f3cc95d41d1570f49e9975b365eb6efecdb5847f9e5bcf3515",
+        "episode": 597,
+        "zip_path": "597/Engineering-Mysteries-597-YouTube.txt",
+        "url": "media/597/Engineering-Mysteries-597-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-597-How-Public-Drop-Off-Centers-Keep-Materials-Apart.mp4",
+    "sha256": "5e2c98b4e415e8b82c656934037b1bcaa82a439f644a3425915083e1d21a1cb1",
+    "bytes": 15104804,
+    "thumbnail": "media/597/Engineering-Mysteries-597-Thumbnail.jpg"
+  },
+  {
+    "number": 598,
+    "title": "What Happens to Old Mattresses After Collection",
+    "description": "What Happens to Old Mattresses After Collection — discover the hidden engineering of material recovery with credited real photographs and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 16164618,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-598-Captions.srt",
+        "role": "captions",
+        "size": 3085,
+        "sha256": "a15e44ec9091872345430231e6c92dadcee907334491cbac2c07912f6d3e90b4",
+        "episode": 598,
+        "zip_path": "598/Engineering-Mysteries-598-Captions.srt",
+        "url": "media/598/Engineering-Mysteries-598-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-598-Credits.txt",
+        "role": "credits",
+        "size": 2221,
+        "sha256": "d459c14b3d9c2a8be4562852fdc47c49f3fd5c989e3f2a16f3a912fda87d551c",
+        "episode": 598,
+        "zip_path": "598/Engineering-Mysteries-598-Credits.txt",
+        "url": "media/598/Engineering-Mysteries-598-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-598-Narration.txt",
+        "role": "narration",
+        "size": 1884,
+        "sha256": "78926689562a41ecbfdd92e2ca46e41355e8e5b0e09871cab50a5531ad1b475b",
+        "episode": 598,
+        "zip_path": "598/Engineering-Mysteries-598-Narration.txt",
+        "url": "media/598/Engineering-Mysteries-598-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-598-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 660912,
+        "sha256": "330fd3091eeea28466af3a4d83fea2a09200b5bd1358b970b17975af1077bc8f",
+        "episode": 598,
+        "zip_path": "598/Engineering-Mysteries-598-Thumbnail.jpg",
+        "url": "media/598/Engineering-Mysteries-598-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-598-What-Happens-to-Old-Mattresses-After-Collection.mp4",
+        "role": "video",
+        "size": 15494430,
+        "sha256": "9425d69b03bbe0cabe916a9925884dfabfea91cfb9c7748aef3a9c8a34236ca8",
+        "episode": 598,
+        "zip_path": "598/Engineering-Mysteries-598-What-Happens-to-Old-Mattresses-After-Collection.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-598-What-Happens-to-Old-Mattresses-After-Collection.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-598-YouTube.txt",
+        "role": "youtube",
+        "size": 2086,
+        "sha256": "d84fd884589112c7c2656c51d4fe12117cc16f8c7312822a19636c18ddc01be4",
+        "episode": 598,
+        "zip_path": "598/Engineering-Mysteries-598-YouTube.txt",
+        "url": "media/598/Engineering-Mysteries-598-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-598-What-Happens-to-Old-Mattresses-After-Collection.mp4",
+    "sha256": "9425d69b03bbe0cabe916a9925884dfabfea91cfb9c7748aef3a9c8a34236ca8",
+    "bytes": 15494430,
+    "thumbnail": "media/598/Engineering-Mysteries-598-Thumbnail.jpg"
+  },
+  {
+    "number": 599,
+    "title": "How Used Tyres Become Rubber Granules",
+    "description": "How Used Tyres Become Rubber Granules — discover the hidden engineering of material recovery with credited real photographs and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15189631,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-599-Captions.srt",
+        "role": "captions",
+        "size": 3179,
+        "sha256": "21d44ec398e73aa60984b19df9f1129891fd0e8b62541f258bcc243aad2364be",
+        "episode": 599,
+        "zip_path": "599/Engineering-Mysteries-599-Captions.srt",
+        "url": "media/599/Engineering-Mysteries-599-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-599-Credits.txt",
+        "role": "credits",
+        "size": 2087,
+        "sha256": "1f63dd7fc51372ec79d94b0e421ec55f7a941234a5fb43bdf5081a14a74179c3",
+        "episode": 599,
+        "zip_path": "599/Engineering-Mysteries-599-Credits.txt",
+        "url": "media/599/Engineering-Mysteries-599-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-599-How-Used-Tyres-Become-Rubber-Granules.mp4",
+        "role": "video",
+        "size": 14605364,
+        "sha256": "5c6e7b2d4911efae5b2b94bd2014d38168d06db45437030697faeb4454da2180",
+        "episode": 599,
+        "zip_path": "599/Engineering-Mysteries-599-How-Used-Tyres-Become-Rubber-Granules.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-599-How-Used-Tyres-Become-Rubber-Granules.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-599-Narration.txt",
+        "role": "narration",
+        "size": 1910,
+        "sha256": "449a27816204041700ccfac96ead126407167e608a3dc798f3f1b458de39dd71",
+        "episode": 599,
+        "zip_path": "599/Engineering-Mysteries-599-Narration.txt",
+        "url": "media/599/Engineering-Mysteries-599-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-599-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 575149,
+        "sha256": "bfc4fb988dae5d8f711086f60ed5ff7246e83be3cca15d52c621e98b07837199",
+        "episode": 599,
+        "zip_path": "599/Engineering-Mysteries-599-Thumbnail.jpg",
+        "url": "media/599/Engineering-Mysteries-599-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-599-YouTube.txt",
+        "role": "youtube",
+        "size": 1942,
+        "sha256": "675dbabd61b2d000690376bc4a129567961292d3552cc00692f5831e86ea90e0",
+        "episode": 599,
+        "zip_path": "599/Engineering-Mysteries-599-YouTube.txt",
+        "url": "media/599/Engineering-Mysteries-599-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-599-How-Used-Tyres-Become-Rubber-Granules.mp4",
+    "sha256": "5c6e7b2d4911efae5b2b94bd2014d38168d06db45437030697faeb4454da2180",
+    "bytes": 14605364,
+    "thumbnail": "media/599/Engineering-Mysteries-599-Thumbnail.jpg"
+  },
+  {
+    "number": 600,
+    "title": "Why Old Glass Bottles Are Often Sorted by Color",
+    "description": "Why Old Glass Bottles Are Often Sorted by Color — discover the hidden engineering of material recovery with credited real photographs and original conceptual diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 24917708,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-600-Captions.srt",
+        "role": "captions",
+        "size": 3047,
+        "sha256": "4b46ebd190c0fb7437e3851f86a0f53e94a1e8955a88c78d48b85485b523ddd7",
+        "episode": 600,
+        "zip_path": "600/Engineering-Mysteries-600-Captions.srt",
+        "url": "media/600/Engineering-Mysteries-600-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-600-Credits.txt",
+        "role": "credits",
+        "size": 2680,
+        "sha256": "4e9756ae0350abcd547852e1f6e9cae281429ff59653829591a105ce65556449",
+        "episode": 600,
+        "zip_path": "600/Engineering-Mysteries-600-Credits.txt",
+        "url": "media/600/Engineering-Mysteries-600-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-600-Narration.txt",
+        "role": "narration",
+        "size": 1812,
+        "sha256": "e3a338a1cf1efeec792fd001f80d7570c25d2b21e56a4837cb481b812339b941",
+        "episode": 600,
+        "zip_path": "600/Engineering-Mysteries-600-Narration.txt",
+        "url": "media/600/Engineering-Mysteries-600-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-600-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 519963,
+        "sha256": "c96a19bdacaccc7e2b533ba1d5541e90c908058598faaa160899a40670c2efb0",
+        "episode": 600,
+        "zip_path": "600/Engineering-Mysteries-600-Thumbnail.jpg",
+        "url": "media/600/Engineering-Mysteries-600-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-600-Why-Old-Glass-Bottles-Are-Sorted-by-Color.mp4",
+        "role": "video",
+        "size": 24387661,
+        "sha256": "1e8e961f5c028ff5b0c4f660c459d0f2b0cf60fb667bedaf287b2f9f32859e01",
+        "episode": 600,
+        "zip_path": "600/Engineering-Mysteries-600-Why-Old-Glass-Bottles-Are-Sorted-by-Color.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-600-Why-Old-Glass-Bottles-Are-Sorted-by-Color.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-600-YouTube.txt",
+        "role": "youtube",
+        "size": 2545,
+        "sha256": "91002f852c13445f9b729c29430cd254a5b5f10eaa0d295dccf7d72eb8879f71",
+        "episode": 600,
+        "zip_path": "600/Engineering-Mysteries-600-YouTube.txt",
+        "url": "media/600/Engineering-Mysteries-600-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-600-Why-Old-Glass-Bottles-Are-Sorted-by-Color.mp4",
+    "sha256": "1e8e961f5c028ff5b0c4f660c459d0f2b0cf60fb667bedaf287b2f9f32859e01",
+    "bytes": 24387661,
+    "thumbnail": "media/600/Engineering-Mysteries-600-Thumbnail.jpg"
+  },
+  {
+    "number": 601,
+    "title": "How Food Waste Becomes Useful Compost at Industrial Scale",
+    "description": "How Food Waste Becomes Useful Compost at Industrial Scale — discover hidden environmental engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18555788,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-601-Captions.srt",
+        "role": "captions",
+        "size": 2999,
+        "sha256": "0fe9b404a3b5375f7abd28f83f73883e946971142d382b65300b8072680e464d",
+        "episode": 601,
+        "zip_path": "601/Engineering-Mysteries-601-Captions.srt",
+        "url": "media/601/Engineering-Mysteries-601-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-601-Credits.txt",
+        "role": "credits",
+        "size": 2348,
+        "sha256": "82550a6cc4123c154bb044a2b7933e0529580c3186ed223fb769c48b8784a557",
+        "episode": 601,
+        "zip_path": "601/Engineering-Mysteries-601-Credits.txt",
+        "url": "media/601/Engineering-Mysteries-601-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-601-How-Food-Waste-Becomes-Industrial-Compost.mp4",
+        "role": "video",
+        "size": 17825285,
+        "sha256": "2a7e8c0403a648749cf2af2f50944d47f6c9c720c3563a139fd21f7a868c1f55",
+        "episode": 601,
+        "zip_path": "601/Engineering-Mysteries-601-How-Food-Waste-Becomes-Industrial-Compost.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-601-How-Food-Waste-Becomes-Industrial-Compost.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-601-Narration.txt",
+        "role": "narration",
+        "size": 1832,
+        "sha256": "a5fdf05166e4f77b2000879bdaeeb5d5c416a9c5ff435477d640eaa56d9d62df",
+        "episode": 601,
+        "zip_path": "601/Engineering-Mysteries-601-Narration.txt",
+        "url": "media/601/Engineering-Mysteries-601-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-601-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 721113,
+        "sha256": "a345c9dbaa20040f3d0f06e3c195ef162d2621381bd7686c8e68aea0f1a9b424",
+        "episode": 601,
+        "zip_path": "601/Engineering-Mysteries-601-Thumbnail.jpg",
+        "url": "media/601/Engineering-Mysteries-601-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-601-YouTube.txt",
+        "role": "youtube",
+        "size": 2211,
+        "sha256": "6da00fd436ea44bb6c8994b71ce2e529348a1c8e5e87ab69dd47d988842dc4a5",
+        "episode": 601,
+        "zip_path": "601/Engineering-Mysteries-601-YouTube.txt",
+        "url": "media/601/Engineering-Mysteries-601-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-601-How-Food-Waste-Becomes-Industrial-Compost.mp4",
+    "sha256": "2a7e8c0403a648749cf2af2f50944d47f6c9c720c3563a139fd21f7a868c1f55",
+    "bytes": 17825285,
+    "thumbnail": "media/601/Engineering-Mysteries-601-Thumbnail.jpg"
+  },
+  {
+    "number": 602,
+    "title": "How Compost Facilities Use Living Filters to Control Odors",
+    "description": "How Compost Facilities Use Living Filters to Control Odors — discover hidden environmental engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 14463451,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-602-Captions.srt",
+        "role": "captions",
+        "size": 2900,
+        "sha256": "f30ff974d7418aa16041580c100b69016c8d6ac497519150e37dab7e176dfd23",
+        "episode": 602,
+        "zip_path": "602/Engineering-Mysteries-602-Captions.srt",
+        "url": "media/602/Engineering-Mysteries-602-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-602-Credits.txt",
+        "role": "credits",
+        "size": 1836,
+        "sha256": "dfee9664f2da841c0555304b004d35d430bcfe82135365e89df3a29c6c7fc094",
+        "episode": 602,
+        "zip_path": "602/Engineering-Mysteries-602-Credits.txt",
+        "url": "media/602/Engineering-Mysteries-602-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-602-How-Compost-Facilities-Control-Odors.mp4",
+        "role": "video",
+        "size": 13974355,
+        "sha256": "141af957d8b11dfb7190d9e10857ccb0d645de6fcf83ca4c39bb7112e555121f",
+        "episode": 602,
+        "zip_path": "602/Engineering-Mysteries-602-How-Compost-Facilities-Control-Odors.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-602-How-Compost-Facilities-Control-Odors.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-602-Narration.txt",
+        "role": "narration",
+        "size": 1801,
+        "sha256": "46eb7e9d7145a7b3f4aee5ddbd577bb043b859c6e14683e4ce9acd0e395bc49f",
+        "episode": 602,
+        "zip_path": "602/Engineering-Mysteries-602-Narration.txt",
+        "url": "media/602/Engineering-Mysteries-602-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-602-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 480859,
+        "sha256": "7320a6bb3479fadc6a3f5f02fd1493ebab5e8e1843a74e23b4f5e67ff9a52db5",
+        "episode": 602,
+        "zip_path": "602/Engineering-Mysteries-602-Thumbnail.jpg",
+        "url": "media/602/Engineering-Mysteries-602-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-602-YouTube.txt",
+        "role": "youtube",
+        "size": 1700,
+        "sha256": "161a0a16d80867495ad36da807ecef3e8fa19f8b5017ab1e3087145f67c2260b",
+        "episode": 602,
+        "zip_path": "602/Engineering-Mysteries-602-YouTube.txt",
+        "url": "media/602/Engineering-Mysteries-602-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-602-How-Compost-Facilities-Control-Odors.mp4",
+    "sha256": "141af957d8b11dfb7190d9e10857ccb0d645de6fcf83ca4c39bb7112e555121f",
+    "bytes": 13974355,
+    "thumbnail": "media/602/Engineering-Mysteries-602-Thumbnail.jpg"
+  },
+  {
+    "number": 603,
+    "title": "How Floating Machines Collect River Litter Before It Spreads",
+    "description": "How Floating Machines Collect River Litter Before It Spreads — discover hidden environmental engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 18076239,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-603-Captions.srt",
+        "role": "captions",
+        "size": 2845,
+        "sha256": "2806f471c78d848cd51e2f7ecf6f1affeef691e8fb05e717b6eb3b385539354f",
+        "episode": 603,
+        "zip_path": "603/Engineering-Mysteries-603-Captions.srt",
+        "url": "media/603/Engineering-Mysteries-603-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-603-Credits.txt",
+        "role": "credits",
+        "size": 2041,
+        "sha256": "48470e1b33326d69329abf65b5012e052120994ddf59f484657844ae9b858fd2",
+        "episode": 603,
+        "zip_path": "603/Engineering-Mysteries-603-Credits.txt",
+        "url": "media/603/Engineering-Mysteries-603-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-603-How-Floating-Machines-Collect-River-Litter.mp4",
+        "role": "video",
+        "size": 17546006,
+        "sha256": "13748495a1a1e0aab819b38f76a354b5914c3c7b317f957aba09028a1988a8c2",
+        "episode": 603,
+        "zip_path": "603/Engineering-Mysteries-603-How-Floating-Machines-Collect-River-Litter.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-603-How-Floating-Machines-Collect-River-Litter.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-603-Narration.txt",
+        "role": "narration",
+        "size": 1780,
+        "sha256": "561bb2e88943eb1cefe0eaa61e0975b20bd98b917606c99ae8475ecab34ad9c3",
+        "episode": 603,
+        "zip_path": "603/Engineering-Mysteries-603-Narration.txt",
+        "url": "media/603/Engineering-Mysteries-603-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-603-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 521660,
+        "sha256": "2674f5ed4f644f6604bf6bc4b28a299932719d8fa3ee76647c0be48292e5c1b6",
+        "episode": 603,
+        "zip_path": "603/Engineering-Mysteries-603-Thumbnail.jpg",
+        "url": "media/603/Engineering-Mysteries-603-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-603-YouTube.txt",
+        "role": "youtube",
+        "size": 1907,
+        "sha256": "5fc4d5c783a211778c4aa5d10c411c27ae7cf0eef2469633b74992e5440af8f3",
+        "episode": 603,
+        "zip_path": "603/Engineering-Mysteries-603-YouTube.txt",
+        "url": "media/603/Engineering-Mysteries-603-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-603-How-Floating-Machines-Collect-River-Litter.mp4",
+    "sha256": "13748495a1a1e0aab819b38f76a354b5914c3c7b317f957aba09028a1988a8c2",
+    "bytes": 17546006,
+    "thumbnail": "media/603/Engineering-Mysteries-603-Thumbnail.jpg"
+  },
+  {
+    "number": 604,
+    "title": "Why Modern Landfills Are Built as Engineered Layers",
+    "description": "Why Modern Landfills Are Built as Engineered Layers — discover hidden environmental engineering through authentic, credited photographs and original explanatory diagrams.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 15648878,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-604-Captions.srt",
+        "role": "captions",
+        "size": 3060,
+        "sha256": "c47d5fa2460d37a08e6e95aa5c7b57ec0b81a789ec6a22a0ec9b4973f1cf13ad",
+        "episode": 604,
+        "zip_path": "604/Engineering-Mysteries-604-Captions.srt",
+        "url": "media/604/Engineering-Mysteries-604-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-604-Credits.txt",
+        "role": "credits",
+        "size": 1914,
+        "sha256": "7c162b2f67be0729400bd547a6bbda16c5dbf5b09a44d70aa7ef7a5728b56a74",
+        "episode": 604,
+        "zip_path": "604/Engineering-Mysteries-604-Credits.txt",
+        "url": "media/604/Engineering-Mysteries-604-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-604-Narration.txt",
+        "role": "narration",
+        "size": 1859,
+        "sha256": "c10dff0d03a8ce375fcdd6782caaa05bad4bd764ff92706d7c833b7b75e17e77",
+        "episode": 604,
+        "zip_path": "604/Engineering-Mysteries-604-Narration.txt",
+        "url": "media/604/Engineering-Mysteries-604-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-604-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 498688,
+        "sha256": "4f97ec54a736a8c6c77b8a50cabd419be1abd9598dfca5e887ff3c7d450eeb03",
+        "episode": 604,
+        "zip_path": "604/Engineering-Mysteries-604-Thumbnail.jpg",
+        "url": "media/604/Engineering-Mysteries-604-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-604-Why-Landfills-Have-Engineered-Layers.mp4",
+        "role": "video",
+        "size": 15141586,
+        "sha256": "1d9a8bf9df5eb1236bc2a2f52dbef69a2445b9a4e8452a51ee5885dabf4095bd",
+        "episode": 604,
+        "zip_path": "604/Engineering-Mysteries-604-Why-Landfills-Have-Engineered-Layers.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-604-Why-Landfills-Have-Engineered-Layers.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-604-YouTube.txt",
+        "role": "youtube",
+        "size": 1771,
+        "sha256": "b65994f636a2b8d384376f127a4a32e2c961b7f91c518a6cdfa93c9c3fe76a58",
+        "episode": 604,
+        "zip_path": "604/Engineering-Mysteries-604-YouTube.txt",
+        "url": "media/604/Engineering-Mysteries-604-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-604-Why-Landfills-Have-Engineered-Layers.mp4",
+    "sha256": "1d9a8bf9df5eb1236bc2a2f52dbef69a2445b9a4e8452a51ee5885dabf4095bd",
+    "bytes": 15141586,
+    "thumbnail": "media/604/Engineering-Mysteries-604-Thumbnail.jpg"
+  },
+  {
+    "number": 605,
+    "title": "How Landfill Gas Can Be Used Instead of Escaping",
+    "description": "These engines can generate electricity using fuel made by buried rubbish. Where does that fuel originate? So an old pile of rubbish may become an unexpected energy resource, thanks to microorganisms and carefully managed industrial engineering.",
+    "category": "Invisible Infrastructure",
+    "duration": 105,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "narration": true,
+    "audio_codec": "aac",
+    "size": 11174315,
+    "archive": "engineering-mysteries-archive-49",
+    "assets": [
+      {
+        "name": "Engineering-Mysteries-605-Captions.srt",
+        "role": "captions",
+        "size": 2864,
+        "sha256": "0403c3132494deee898583f23054926147049a32278a36ca02cdac2a67f589f3",
+        "episode": 605,
+        "zip_path": "605/Engineering-Mysteries-605-Captions.srt",
+        "url": "media/605/Engineering-Mysteries-605-Captions.srt"
+      },
+      {
+        "name": "Engineering-Mysteries-605-Credits.txt",
+        "role": "credits",
+        "size": 982,
+        "sha256": "0cfe2f25b4c7f839022d99bb0da87ebb05d0fac7a07b941c82d57bcb32897e73",
+        "episode": 605,
+        "zip_path": "605/Engineering-Mysteries-605-Credits.txt",
+        "url": "media/605/Engineering-Mysteries-605-Credits.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-605-How-Landfill-Gas-Can-Be-Used-Instead-of-Escaping.mp4",
+        "role": "video",
+        "size": 10802705,
+        "sha256": "75d574e9ec3f847b7698827ee9a2ab211d0cab8798612c9fd91e1710d529788f",
+        "episode": 605,
+        "zip_path": "605/Engineering-Mysteries-605-How-Landfill-Gas-Can-Be-Used-Instead-of-Escaping.mp4",
+        "url": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-605-How-Landfill-Gas-Can-Be-Used-Instead-of-Escaping.mp4"
+      },
+      {
+        "name": "Engineering-Mysteries-605-Narration.txt",
+        "role": "narration",
+        "size": 1662,
+        "sha256": "9109be81fb218dcf2be02364c8d6c0137d004b32a5b9d609e218fbf443f9ace3",
+        "episode": 605,
+        "zip_path": "605/Engineering-Mysteries-605-Narration.txt",
+        "url": "media/605/Engineering-Mysteries-605-Narration.txt"
+      },
+      {
+        "name": "Engineering-Mysteries-605-Thumbnail.jpg",
+        "role": "thumbnail",
+        "size": 364769,
+        "sha256": "396a552b61d4f3d9ae3a35322b7437989af1225177173cf7e067150edd3c8d1c",
+        "episode": 605,
+        "zip_path": "605/Engineering-Mysteries-605-Thumbnail.jpg",
+        "url": "media/605/Engineering-Mysteries-605-Thumbnail.jpg"
+      },
+      {
+        "name": "Engineering-Mysteries-605-YouTube.txt",
+        "role": "youtube",
+        "size": 1333,
+        "sha256": "e7bcaaa69a71af37cec183dde5504e39bc04e03100c6b3a695ca4f5a9724d0f1",
+        "episode": 605,
+        "zip_path": "605/Engineering-Mysteries-605-YouTube.txt",
+        "url": "media/605/Engineering-Mysteries-605-YouTube.txt"
+      }
+    ],
+    "video": "https://github.com/JuMatovu/engineering-mysteries-archive-49/releases/download/archive-v1/Engineering-Mysteries-605-How-Landfill-Gas-Can-Be-Used-Instead-of-Escaping.mp4",
+    "sha256": "75d574e9ec3f847b7698827ee9a2ab211d0cab8798612c9fd91e1710d529788f",
+    "bytes": 10802705,
+    "thumbnail": "media/605/Engineering-Mysteries-605-Thumbnail.jpg"
   }
 ]

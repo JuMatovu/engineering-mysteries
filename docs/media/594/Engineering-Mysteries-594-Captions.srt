@@ -1,0 +1,181 @@
+1
+00:00:00,040 --> 00:00:02,600
+A gap in a wall might look
+like a mistake.
+
+2
+00:00:02,600 --> 00:00:05,523
+Some joints, however, are
+deliberately designed.
+
+3
+00:00:05,668 --> 00:00:09,318
+Even strong, rigid concrete
+is not perfectly unchanging.
+
+4
+00:00:09,318 --> 00:00:11,824
+Temperature, moisture and
+the behaviour
+
+5
+00:00:11,824 --> 00:00:14,623
+of its surroundings can
+affect dimensions.
+
+6
+00:00:14,759 --> 00:00:17,962
+When its temperature
+changes, concrete can
+expand
+
+7
+00:00:17,962 --> 00:00:21,210
+or contract slightly. This
+basic material behaviour
+
+8
+00:00:21,210 --> 00:00:23,740
+occurs in many engineering
+structures.
+
+9
+00:00:23,888 --> 00:00:26,351
+Concrete may also shrink as
+it dries.
+
+10
+00:00:26,351 --> 00:00:29,486
+Over time, the material can
+undergo small changes
+
+11
+00:00:29,486 --> 00:00:31,657
+even when it appears
+motionless.
+
+12
+00:00:31,798 --> 00:00:34,851
+Separate parts of a
+structure can settle
+differently.
+
+13
+00:00:34,851 --> 00:00:38,807
+The movement can be small
+but still important to a
+structural design.
+
+14
+00:00:38,948 --> 00:00:42,321
+This photograph shows a
+documented building
+expansion
+
+15
+00:00:42,321 --> 00:00:45,473
+joint, a comparison rather
+than a retaining wall.
+
+16
+00:00:45,611 --> 00:00:48,563
+Movement joints can
+separate parts of a
+structure
+
+17
+00:00:48,563 --> 00:00:53,023
+so some relative movement
+can be accommodated
+rather than fully restrained.
+
+18
+00:00:53,171 --> 00:00:56,181
+The engineering concept is
+to provide for expected
+
+19
+00:00:56,181 --> 00:00:59,840
+motion while preserving the
+functions of the wall as a
+whole.
+
+20
+00:00:59,985 --> 00:01:03,286
+Concrete walls can be
+constructed in different
+ways.
+
+21
+00:01:03,286 --> 00:01:06,628
+This precast example
+illustrates another
+approach, not
+
+22
+00:01:06,628 --> 00:01:08,790
+a specific movement joint
+design.
+
+23
+00:01:08,936 --> 00:01:11,945
+Some joints accommodate
+movement. Others relate to
+
+24
+00:01:11,945 --> 00:01:14,185
+construction stages or
+shrinkage. They
+
+25
+00:01:14,185 --> 00:01:16,407
+are designed for different
+purposes.
+
+26
+00:01:16,553 --> 00:01:19,575
+Walls that contact the
+ground may need additional
+
+27
+00:01:19,575 --> 00:01:22,870
+protection against
+moisture. Joint design
+considers the
+
+28
+00:01:22,870 --> 00:01:25,507
+requirements of each
+particular structure.
+
+29
+00:01:25,643 --> 00:01:29,241
+Engineers consider how
+materials and their
+surroundings
+
+30
+00:01:29,241 --> 00:01:31,473
+may behave over years of
+service.
+
+31
+00:01:31,619 --> 00:01:34,982
+A deliberate joint is part of
+an engineering decision,
+
+32
+00:01:34,982 --> 00:01:38,907
+but the appearance alone
+does not establish a wall’s
+condition.
+
+33
+00:01:39,044 --> 00:01:42,357
+Rigid materials still move
+slightly. Deliberate joints
+
+34
+00:01:42,357 --> 00:01:44,940
+can accommodate some of
+those changes.
