@@ -1,0 +1,27 @@
+A faucet turns on when you move your hand beneath it, then stops when you move away. How does it know?
+
+A common touchless faucet has an infrared sensor aimed toward the area where hands are placed for washing.
+
+The sensor emits infrared light, which is beyond the range of wavelengths normally visible to human eyes.
+
+When a hand enters the sensing area, some emitted light can reflect back toward a receiver inside the sensor.
+
+This real automatic tap responds to the presence of hands, rather than requiring the user to turn a handle.
+
+The electronic control circuit interprets the sensor signal and commands a valve to open the water path when required.
+
+Many designs use a solenoid valve, which employs an electromagnetic actuator to control movement of the water valve.
+
+When the valve opens, the water supply flows through the faucet and out of the spout.
+
+When hands move outside the sensing area, the controller stops detecting them and can close the water path.
+
+Some faucets also have a timeout. Two Sloan models have default limits of ten and thirty seconds.
+
+This prevents water running continuously if the sensor remains blocked, as well as stopping flow during ordinary use.
+
+The sensing arrangement, flow rate and timeout vary by model. Some use batteries, and others use plug adapters.
+
+Three cooperating systems sense an object, interpret that information and control whether water is allowed to flow.
+
+That ordinary touchless faucet uses light, electronics and a controlled valve to do something you might otherwise need your fingers to do.

@@ -1,0 +1,27 @@
+Electric motors spin, but their stator remains stationary. Its core and windings help create a magnetic field.
+
+Instead of making many motor cores from one solid piece, manufacturers use thin shapes of electrical steel called laminations.
+
+In high volume production, stamping creates repeated shapes in electrical steel. Their slots and teeth depend on the motor design.
+
+Thin pieces combine into a magnetic core. Aligned slots provide space for insulated conductors.
+
+This actual hydroelectric generator core shows stacking at a much bigger scale.
+
+Changing magnetic fields can induce unwanted currents in steel. Insulated laminations help limit these currents and the resulting energy loss.
+
+Copper windings are arranged within or around the core, so electrical current can produce magnetic fields when the motor operates.
+
+Insulation separates conducting parts, preventing unintended electrical contact while allowing magnetic fields to interact.
+
+Manufacturers produce coils of insulated wire and assemble them into the designed core. The exact method varies with motor technology.
+
+A completed stator shows repeated groups of copper winding around the central rotor opening.
+
+Depending on the product, insulation can help protect windings from movement, heat and environmental exposure.
+
+This real opened motor shows the stationary windings around a rotor. Both components interact magnetically during normal operation.
+
+The stationary part creates or guides a magnetic field. The rotor is the moving component which transfers rotational motion to the load.
+
+A motor stator combines precisely shaped steel and electrically insulated copper, helping turn electrical energy into useful motion.

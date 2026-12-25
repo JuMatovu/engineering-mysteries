@@ -1,0 +1,187 @@
+1
+00:00:00,120 --> 00:00:02,908
+Electric motors spin, but
+their stator remains
+
+2
+00:00:02,908 --> 00:00:05,212
+stationary. Its core and
+windings help
+
+3
+00:00:05,212 --> 00:00:06,667
+create a magnetic field.
+
+4
+00:00:06,988 --> 00:00:09,295
+Instead of making many
+motor cores from
+
+5
+00:00:09,295 --> 00:00:12,017
+one solid piece,
+manufacturers use thin
+shapes
+
+6
+00:00:12,017 --> 00:00:14,324
+of electrical steel called
+laminations.
+
+7
+00:00:14,645 --> 00:00:17,788
+In high volume production,
+stamping creates repeated
+
+8
+00:00:17,788 --> 00:00:20,387
+shapes in electrical steel.
+Their slots and
+
+9
+00:00:20,387 --> 00:00:22,381
+teeth depend on the motor
+design.
+
+10
+00:00:22,702 --> 00:00:25,354
+Thin pieces combine into a
+magnetic core.
+
+11
+00:00:25,354 --> 00:00:28,781
+Aligned slots provide space
+for insulated conductors.
+
+12
+00:00:29,102 --> 00:00:32,393
+This actual hydroelectric
+generator core shows
+stacking
+
+13
+00:00:32,393 --> 00:00:33,769
+at a much bigger scale.
+
+14
+00:00:34,090 --> 00:00:37,425
+Changing magnetic fields can
+induce unwanted currents
+
+15
+00:00:37,425 --> 00:00:40,445
+in steel. Insulated
+laminations help limit these
+
+16
+00:00:40,445 --> 00:00:42,899
+currents and the resulting
+energy loss.
+
+17
+00:00:43,220 --> 00:00:45,837
+Copper windings are
+arranged within or around
+
+18
+00:00:45,837 --> 00:00:48,339
+the core, so electrical
+current can produce
+
+19
+00:00:48,339 --> 00:00:50,666
+magnetic fields when the
+motor operates.
+
+20
+00:00:50,987 --> 00:00:55,207
+Insulation separates
+conducting parts, preventing
+unintended electrical
+
+21
+00:00:55,207 --> 00:00:58,239
+contact while allowing
+magnetic fields to interact.
+
+22
+00:00:58,560 --> 00:01:01,644
+Manufacturers produce coils
+of insulated wire and
+
+23
+00:01:01,644 --> 00:01:04,225
+assemble them into the
+designed core. The
+
+24
+00:01:04,225 --> 00:01:06,869
+exact method varies with
+motor technology.
+
+25
+00:01:07,190 --> 00:01:09,713
+A completed stator shows
+repeated groups of
+
+26
+00:01:09,713 --> 00:01:12,529
+copper winding around the
+central rotor opening.
+
+27
+00:01:12,850 --> 00:01:15,451
+Depending on the product,
+insulation can help
+
+28
+00:01:15,451 --> 00:01:19,150
+protect windings from
+movement, heat and
+environmental exposure.
+
+29
+00:01:19,471 --> 00:01:22,206
+This real opened motor
+shows the stationary
+
+30
+00:01:22,206 --> 00:01:24,750
+windings around a rotor.
+Both components
+
+31
+00:01:24,750 --> 00:01:27,676
+interact magnetically during
+normal operation.
+
+32
+00:01:27,997 --> 00:01:30,400
+The stationary part creates
+or guides a
+
+33
+00:01:30,400 --> 00:01:32,803
+magnetic field. The rotor is
+the moving
+
+34
+00:01:32,803 --> 00:01:36,253
+component which transfers
+rotational motion to the
+load.
+
+35
+00:01:36,574 --> 00:01:39,431
+A motor stator combines
+precisely shaped steel
+
+36
+00:01:39,431 --> 00:01:42,351
+and electrically insulated
+copper, helping turn
+
+37
+00:01:42,351 --> 00:01:44,650
+electrical energy into useful
+motion.

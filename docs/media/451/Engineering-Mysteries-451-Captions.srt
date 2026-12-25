@@ -1,0 +1,182 @@
+1
+00:00:00,120 --> 00:00:02,306
+A hair dryer sends hot air
+towards
+
+2
+00:00:02,306 --> 00:00:05,970
+your hair without heating its
+entire casing equally. How?
+
+3
+00:00:06,291 --> 00:00:08,816
+The housing provides a grip
+and directs
+
+4
+00:00:08,816 --> 00:00:12,701
+air, separating users from
+internal heated and moving
+parts.
+
+5
+00:00:13,023 --> 00:00:16,198
+This older dryer reveals the
+heating assembly
+
+6
+00:00:16,198 --> 00:00:20,150
+enclosed inside its casing.
+Designs vary between
+models.
+
+7
+00:00:20,471 --> 00:00:22,558
+A fan moves air through an
+internal
+
+8
+00:00:22,558 --> 00:00:25,182
+path. Air passing through the
+heater absorbs
+
+9
+00:00:25,182 --> 00:00:27,627
+energy before leaving
+through the outlet.
+
+10
+00:00:27,948 --> 00:00:30,504
+The heating element
+produces heat inside the
+
+11
+00:00:30,504 --> 00:00:32,828
+airflow channel. The hot
+region does not
+
+12
+00:00:32,828 --> 00:00:35,035
+need to extend throughout
+the housing.
+
+13
+00:00:35,357 --> 00:00:38,294
+Heat can travel through
+touching materials and
+
+14
+00:00:38,294 --> 00:00:42,636
+surrounding air. Engineers
+reduce unwanted heat
+reaching the casing.
+
+15
+00:00:42,958 --> 00:00:45,942
+Some designs use insulating
+materials or air
+
+16
+00:00:45,942 --> 00:00:49,401
+cavities between heated
+components and the outside.
+
+17
+00:00:49,401 --> 00:00:51,707
+These reduce the transfer of
+heat.
+
+18
+00:00:52,029 --> 00:00:55,336
+Other dryers use quite
+different airflow
+arrangements.
+
+19
+00:00:55,336 --> 00:00:57,786
+This actual product
+illustrates how much
+
+20
+00:00:57,786 --> 00:00:58,949
+the shape can vary.
+
+21
+00:00:59,271 --> 00:01:02,242
+A documented dryer patent
+describes two airflow
+
+22
+00:01:02,242 --> 00:01:04,961
+paths. One passes the
+heater, while another
+
+23
+00:01:04,961 --> 00:01:07,364
+avoids it and stays relatively
+cooler.
+
+24
+00:01:07,685 --> 00:01:10,284
+In that design, cooler airflow
+travels near
+
+25
+00:01:10,284 --> 00:01:12,701
+the outside of the hot
+channel, reducing
+
+26
+00:01:12,701 --> 00:01:15,118
+heat transfer towards the
+outer housing.
+
+27
+00:01:15,440 --> 00:01:19,042
+Certain styling attachments
+similarly use heat shielding
+
+28
+00:01:19,042 --> 00:01:22,258
+to reduce exterior
+temperatures. Other
+surfaces of
+
+29
+00:01:22,258 --> 00:01:24,509
+an appliance can still become
+warm.
+
+30
+00:01:24,830 --> 00:01:27,718
+Housing and air path work
+together. Exact
+
+31
+00:01:27,718 --> 00:01:30,395
+temperatures depend on
+design and use.
+
+32
+00:01:30,717 --> 00:01:33,154
+The fan and heater direct
+energy into
+
+33
+00:01:33,154 --> 00:01:36,778
+air, rather than deliberately
+heating outside surfaces.
+
+34
+00:01:37,100 --> 00:01:40,094
+A hair dryer demonstrates a
+thermal challenge:
+
+35
+00:01:40,094 --> 00:01:42,827
+concentrate useful heat and
+limit unwanted
+
+36
+00:01:42,827 --> 00:01:44,650
+heat reaching its enclosure.

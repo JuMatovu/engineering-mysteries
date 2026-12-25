@@ -1,0 +1,182 @@
+1
+00:00:00,040 --> 00:00:03,149
+A spinning cooling fan
+needs a bearing to support
+
+2
+00:00:03,149 --> 00:00:06,421
+its shaft. One clever bearing
+design stores lubricant
+
+3
+00:00:06,421 --> 00:00:08,040
+inside the metal itself.
+
+4
+00:00:08,176 --> 00:00:11,464
+This real computer cooling
+fan uses a sleeve bearing.
+
+5
+00:00:11,464 --> 00:00:15,123
+Different fan models,
+however, may use other
+bearing types.
+
+6
+00:00:15,268 --> 00:00:18,063
+A sleeve bearing fits around
+a rotating shaft,
+
+7
+00:00:18,063 --> 00:00:20,894
+providing a supporting
+surface. These are actual
+
+8
+00:00:20,894 --> 00:00:22,790
+sintered metal motor
+bushings.
+
+9
+00:00:22,926 --> 00:00:26,198
+Self lubricating bronze
+bushes begin as a
+controlled
+
+10
+00:00:26,198 --> 00:00:29,973
+powder mixture containing
+the appropriate metal
+ingredients.
+
+11
+00:00:30,113 --> 00:00:33,389
+A press compresses the
+powder inside a die to
+create
+
+12
+00:00:33,389 --> 00:00:36,873
+a shaped component with
+spaces between metal
+particles.
+
+13
+00:00:37,007 --> 00:00:39,779
+During sintering, heat
+bonds the metal particles
+
+14
+00:00:39,779 --> 00:00:41,373
+together, forming a
+stronger
+
+15
+00:00:41,373 --> 00:00:44,057
+structure while retaining
+controlled porosity.
+
+16
+00:00:44,196 --> 00:00:47,651
+This microscope image
+shows sintering bridges
+between
+
+17
+00:00:47,651 --> 00:00:50,464
+particles in a related metal
+powder process,
+
+18
+00:00:50,464 --> 00:00:52,507
+not a bronze bearing
+specimen.
+
+19
+00:00:52,643 --> 00:00:56,421
+The interconnected pores in
+suitable bronze are
+deliberately
+
+20
+00:00:56,421 --> 00:01:00,940
+retained, forming
+microscopic storage spaces
+and passages for lubricant.
+
+21
+00:01:01,087 --> 00:01:04,327
+Vacuum impregnation fills
+those connected pores with
+
+22
+00:01:04,327 --> 00:01:08,423
+oil, rather than simply
+coating the outside of the
+sintered metal.
+
+23
+00:01:08,562 --> 00:01:11,196
+The finished bronze bushing
+may look solid,
+
+24
+00:01:11,196 --> 00:01:14,155
+but its specially
+manufactured material
+contains a
+
+25
+00:01:14,155 --> 00:01:15,990
+network of microscopic
+pores.
+
+26
+00:01:16,137 --> 00:01:19,058
+During operation, lubricant
+can migrate toward the
+
+27
+00:01:19,058 --> 00:01:22,773
+running surface, supporting
+a film between the sleeve
+and shaft.
+
+28
+00:01:22,921 --> 00:01:26,183
+When the bearing rests,
+capillary action can
+redistribute
+
+29
+00:01:26,183 --> 00:01:29,307
+oil into its pore network,
+replenishing the reservoir.
+
+30
+00:01:29,441 --> 00:01:32,881
+Such bushings are
+engineered for particular
+operating
+
+31
+00:01:32,881 --> 00:01:37,023
+conditions. Not every motor
+or fan uses the same
+bearing design.
+
+32
+00:01:37,166 --> 00:01:39,735
+The secret is not a
+miniature oil tank,
+
+33
+00:01:39,735 --> 00:01:42,783
+but the engineered porosity
+of the metal itself,
+
+34
+00:01:42,783 --> 00:01:44,940
+created by powder
+metallurgy.

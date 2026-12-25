@@ -1,0 +1,27 @@
+A spinning cooling fan needs a bearing to support its shaft. One clever bearing design stores lubricant inside the metal itself.
+
+This real computer cooling fan uses a sleeve bearing. Different fan models, however, may use other bearing types.
+
+A sleeve bearing fits around a rotating shaft, providing a supporting surface. These are actual sintered metal motor bushings.
+
+Self lubricating bronze bushes begin as a controlled powder mixture containing the appropriate metal ingredients.
+
+A press compresses the powder inside a die to create a shaped component with spaces between metal particles.
+
+During sintering, heat bonds the metal particles together, forming a stronger structure while retaining controlled porosity.
+
+This microscope image shows sintering bridges between particles in a related metal powder process, not a bronze bearing specimen.
+
+The interconnected pores in suitable bronze are deliberately retained, forming microscopic storage spaces and passages for lubricant.
+
+Vacuum impregnation fills those connected pores with oil, rather than simply coating the outside of the sintered metal.
+
+The finished bronze bushing may look solid, but its specially manufactured material contains a network of microscopic pores.
+
+During operation, lubricant can migrate toward the running surface, supporting a film between the sleeve and shaft.
+
+When the bearing rests, capillary action can redistribute oil into its pore network, replenishing the reservoir.
+
+Such bushings are engineered for particular operating conditions. Not every motor or fan uses the same bearing design.
+
+The secret is not a miniature oil tank, but the engineered porosity of the metal itself, created by powder metallurgy.

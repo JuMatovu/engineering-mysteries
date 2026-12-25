@@ -1,0 +1,27 @@
+A hair dryer sends hot air towards your hair without heating its entire casing equally. How?
+
+The housing provides a grip and directs air, separating users from internal heated and moving parts.
+
+This older dryer reveals the heating assembly enclosed inside its casing. Designs vary between models.
+
+A fan moves air through an internal path. Air passing through the heater absorbs energy before leaving through the outlet.
+
+The heating element produces heat inside the airflow channel. The hot region does not need to extend throughout the housing.
+
+Heat can travel through touching materials and surrounding air. Engineers reduce unwanted heat reaching the casing.
+
+Some designs use insulating materials or air cavities between heated components and the outside. These reduce the transfer of heat.
+
+Other dryers use quite different airflow arrangements. This actual product illustrates how much the shape can vary.
+
+A documented dryer patent describes two airflow paths. One passes the heater, while another avoids it and stays relatively cooler.
+
+In that design, cooler airflow travels near the outside of the hot channel, reducing heat transfer towards the outer housing.
+
+Certain styling attachments similarly use heat shielding to reduce exterior temperatures. Other surfaces of an appliance can still become warm.
+
+Housing and air path work together. Exact temperatures depend on design and use.
+
+The fan and heater direct energy into air, rather than deliberately heating outside surfaces.
+
+A hair dryer demonstrates a thermal challenge: concentrate useful heat and limit unwanted heat reaching its enclosure.

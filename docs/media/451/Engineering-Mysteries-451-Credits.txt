@@ -1,0 +1,23 @@
+Engineering Mysteries 451 — Why Hair Dryers Don't Heat Their Entire Housing Equally
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL SOURCES
+Braun silencio 1000-3101.jpg — Raimond Spekking. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Braun_silencio_1000-3101.jpg
+Braun silencio 1000 - case opened-3587.jpg — Raimond Spekking. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Braun_silencio_1000_-_case_opened-3587.jpg
+Braun silencio 1000 - case opened-3582.jpg — Raimond Spekking. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Braun_silencio_1000_-_case_opened-3582.jpg
+Dyson Supersonic Hair Dryer 3 2017-01-28.jpg — FASTILY. CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Dyson_Supersonic_Hair_Dryer_3_2017-01-28.jpg
+Braun hair dryer.jpg — Lewis Ronald. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Braun_hair_dryer.jpg
+A Man Drying a Man's Hair Using Blow Dryer — Pavel Danilyuk. Pexels license https://www.pexels.com/license/; excerpt muted/cropped.
+https://www.pexels.com/video/4178100/
+
+FACT SOURCES
+European Patent Office EP2863770 B1 https://data.epo.org/publication-server/rest/v1.2/publication-dates/20170607/patents/EP2863770NWB1/document.pdf
+Patent applicant description of separated cool air path GB2543135A https://patents.google.com/patent/GB2543135A/en
+Patent applicant description of insulating materials/air cavities and active cooling https://patents.google.com/patent/US20140290087A1/en
+Dyson user guide heat shield for attachments https://www.dyson.com/content/dam/dyson/for-business/business-refresh/docs/mea/hair-care/supersonic-user-guide-EN-AE-SA.pdf#page=6

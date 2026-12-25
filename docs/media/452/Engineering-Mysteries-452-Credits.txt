@@ -1,0 +1,22 @@
+Engineering Mysteries 452 — How an Electric Motor's Stator Is Made
+Original educational edit, explanatory diagrams and narration. Source footage excerpts are muted, cropped or resized with separate labels. No music or source audio used. Images and footage come from different documented sources, not one tracked production line.
+The episode and adapted thumbnail are released under CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL SOURCES
+Motor laminations by Zureks.jpg — Zureks. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Motor_laminations_by_Zureks.jpg
+Stator Winding of a BLDC Motor.jpg — Medvedev. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Stator_Winding_of_a_BLDC_Motor.jpg
+Uzwojenie.jpg — Zureks. Public domain ; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Uzwojenie.jpg
+Motor inside (38826357971).jpg — tony_duell. CC BY 2.0 https://creativecommons.org/licenses/by/2.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Motor_inside_%2838826357971%29.jpg
+Generator Core In progress.JPG — Wtshymanski. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0; cropped/resized.
+https://commons.wikimedia.org/wiki/File:Generator_Core_In_progress.JPG
+
+FACT SOURCES
+Electron Energy Corporation stator manufacturing https://www.electronenergy.com/stators
+Motor Components Ltd electrical steel stamping https://motorcomponents.com/products/motor-laminations/
+Thomson Lamination Co assembly and magnetic core materials https://www.tlclam.net/capabilities/assembly-and-machining/
+Oberg Industries lamination manufacturing https://www.oberg.com/consumer-products/electric-motor-laminations/
+Thyssenkrupp non-grain-oriented electrical steel insulating laminations and eddy current losses https://www.thyssenkrupp-steel.com/media/content_1/publikationen/lieferprogramme/thyssenkrupp_product-range_no-electrical-steel_powercore_steel_en.pdf#page=27

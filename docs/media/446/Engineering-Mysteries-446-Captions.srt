@@ -1,0 +1,160 @@
+1
+00:00:00,040 --> 00:00:03,116
+A faucet turns on when you
+move your hand beneath
+
+2
+00:00:03,116 --> 00:00:05,213
+it, then stops when you
+move away.
+
+3
+00:00:05,213 --> 00:00:06,390
+How does it know?
+
+4
+00:00:06,534 --> 00:00:09,850
+A common touchless faucet
+has an infrared sensor
+
+5
+00:00:09,850 --> 00:00:13,773
+aimed toward the area
+where hands are placed for
+washing.
+
+6
+00:00:13,922 --> 00:00:17,219
+The sensor emits infrared
+light, which is beyond
+
+7
+00:00:17,219 --> 00:00:21,057
+the range of wavelengths
+normally visible to human
+eyes.
+
+8
+00:00:21,203 --> 00:00:23,603
+When a hand enters the
+sensing area,
+
+9
+00:00:23,603 --> 00:00:28,273
+some emitted light can
+reflect back toward a
+receiver inside the sensor.
+
+10
+00:00:28,421 --> 00:00:31,719
+This real automatic tap
+responds to the presence
+
+11
+00:00:31,719 --> 00:00:35,690
+of hands, rather than
+requiring the user to turn a
+handle.
+
+12
+00:00:35,835 --> 00:00:39,269
+The electronic control
+circuit interprets the sensor
+
+13
+00:00:39,269 --> 00:00:43,540
+signal and commands a
+valve to open the water
+path when required.
+
+14
+00:00:43,689 --> 00:00:47,262
+Many designs use a
+solenoid valve, which
+employs
+
+15
+00:00:47,262 --> 00:00:52,207
+an electromagnetic actuator
+to control movement of the
+water valve.
+
+16
+00:00:52,352 --> 00:00:55,626
+When the valve opens, the
+water supply flows through
+
+17
+00:00:55,626 --> 00:00:57,723
+the faucet and out of the
+spout.
+
+18
+00:00:57,857 --> 00:01:00,560
+When hands move outside
+the sensing area,
+
+19
+00:01:00,560 --> 00:01:04,790
+the controller stops
+detecting them and can
+close the water path.
+
+20
+00:01:04,925 --> 00:01:08,493
+Some faucets also have a
+timeout. Two Sloan models
+
+21
+00:01:08,493 --> 00:01:11,807
+have default limits of ten
+and thirty seconds.
+
+22
+00:01:11,948 --> 00:01:15,654
+This prevents water running
+continuously if the sensor
+
+23
+00:01:15,654 --> 00:01:19,907
+remains blocked, as well as
+stopping flow during
+ordinary use.
+
+24
+00:01:20,049 --> 00:01:23,440
+The sensing arrangement,
+flow rate and timeout vary
+
+25
+00:01:23,440 --> 00:01:27,357
+by model. Some use
+batteries, and others use
+plug adapters.
+
+26
+00:01:27,503 --> 00:01:31,220
+Three cooperating systems
+sense an object, interpret
+
+27
+00:01:31,220 --> 00:01:35,640
+that information and control
+whether water is allowed to
+flow.
+
+28
+00:01:35,785 --> 00:01:39,341
+That ordinary touchless
+faucet uses light,
+electronics
+
+29
+00:01:39,341 --> 00:01:42,438
+and a controlled valve to do
+something you might
+
+30
+00:01:42,438 --> 00:01:44,940
+otherwise need your fingers
+to do.

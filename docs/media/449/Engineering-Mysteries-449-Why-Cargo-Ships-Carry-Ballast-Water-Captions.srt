@@ -1,0 +1,63 @@
+1
+00:00:00,120 --> 00:00:06,230
+Ships are built to keep water out, so why do many merchant vessels deliberately carry large amounts of seawater?
+
+2
+00:00:06,551 --> 00:00:12,215
+A cargo ship's load changes as goods are added or removed at different ports along its route.
+
+3
+00:00:12,536 --> 00:00:19,314
+A floating object displaces water according to its weight. Changes in that weight alter its floating position.
+
+4
+00:00:19,636 --> 00:00:25,115
+The vessel must remain within its approved operating conditions even when its cargo changes.
+
+5
+00:00:25,436 --> 00:00:32,660
+Many commercial ships carry water in dedicated compartments called ballast tanks, separate from the goods being transported.
+
+6
+00:00:32,982 --> 00:00:39,417
+Ballast water allows the ship's crew to manage its overall weight and distribution as the other loads change.
+
+7
+00:00:39,738 --> 00:00:45,517
+The ship needs to remain stable and seaworthy, both in the open sea and when loading or unloading.
+
+8
+00:00:45,839 --> 00:00:52,860
+Ballast is part of the overall stability management system, alongside cargo placement, the hull shape and other factors.
+
+9
+00:00:53,182 --> 00:01:00,265
+Ballast operations are carefully controlled by trained crews according to the particular vessel's safety and management plans.
+
+10
+00:01:00,587 --> 00:01:06,972
+But seawater contains tiny aquatic organisms that may travel with a ship's ballast to another part of the world.
+
+11
+00:01:07,293 --> 00:01:13,598
+When organisms arrive in a new ecosystem, some can become invasive and disrupt local habitats.
+
+12
+00:01:13,919 --> 00:01:21,301
+The International Maritime Organization developed a convention to address this unwanted movement of aquatic species.
+
+13
+00:01:21,622 --> 00:01:27,703
+Ships must manage ballast water under applicable requirements, using approved systems and practices.
+
+14
+00:01:28,024 --> 00:01:35,046
+Ballast management therefore concerns both the safe operation of a vessel and protection of marine ecosystems.
+
+15
+00:01:35,367 --> 00:01:39,197
+Some weight aboard a ship is deliberately carried water, not goods.
+
+16
+00:01:39,519 --> 00:01:44,650
+The ballast system helps ships adapt to changing conditions on their journeys around the world.

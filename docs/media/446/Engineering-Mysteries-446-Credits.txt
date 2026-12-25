@@ -1,0 +1,29 @@
+ENGINEERING MYSTERIES EPISODE 446 — How Touchless Faucets Know When to Stop the Water
+All source media is credited below. Original narration; no music or source audio used. Photo crops, excerpted muted footage and explanatory overlays are adaptations. Original diagrams are explicitly labelled. Media assembled from different documented locations, not one tracked supply chain.
+This episode, including the adapted thumbnail, is released CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+VISUAL MEDIA
+Sensor faucet in a hotel room.webm — © Raimond Spekking / CC BY-SA 4.0 (via Wikimedia Commons) — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Sensor_faucet_in_a_hotel_room.webm
+Sensor faucet in a hotel room. The sensor does not react on the water glass. The faucet is activated only when you move your hand into the sensor beam
+
+Sensor Tap.jpg — BPE innovationas — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Sensor_Tap.jpg
+Automatic tap with sensor control is a hygienic solution for hand washing.
+
+Grifo automático 02.jpg — Wiki LIC — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Grifo_autom%C3%A1tico_02.jpg
+Grifo automático que detecta la presencia de las manos para verter agua
+
+Tap with an included sensor for water saving (4343167291).jpg — SuSanA Secretariat — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Tap_with_an_included_sensor_for_water_saving_(4343167291).jpg
+This tap has a sensor managing the water for handwashing without touching the tap.
+
+センサー付きの蛇口.jpg — CHANCE TO — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:%E3%82%BB%E3%83%B3%E3%82%B5%E3%83%BC%E4%BB%98%E3%81%8D%E3%81%AE%E8%9B%87%E5%8F%A3.jpg
+島根県出雲市のとあるスーパーマーケットのお手洗いで撮った蛇口（自動）の写真
+
+FACT SOURCES
+Sloan Optima sensor faucet, infrared sensor, solenoid and default timeout: https://www.sloan.com/spec-sheet/3335127
+Sloan Basys infrared faucet ten-second default timeout: https://www.sloan.com/spec-sheet/33243015
+Sloan infrared sensor operation manual: https://www.manualslib.com/manual/3623942/Sloan-Basys-Efx-1009-A.html?page=4
